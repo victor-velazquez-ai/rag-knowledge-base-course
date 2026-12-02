@@ -1,0 +1,36 @@
+{
+  "discarded": [
+    {
+      "chunk_id": "northstar-health:NSH-IT-240:2026.1:ff5bbbd16f4e:0007",
+      "reason": "context_budget"
+    }
+  ],
+  "included": [
+    {
+      "chunk_id": "northstar-health:NSH-IT-240:2026.1:123814f7860e:0000",
+      "document_id": "NSH-IT-240",
+      "page_end": 1,
+      "page_start": 1,
+      "ref": "S1",
+      "revision": "2026.1",
+      "score": 0.03252247488101534,
+      "span_id": "northstar-health:NSH-IT-240:2026.1:123814f7860e:0000",
+      "text": "MFA-042 means the registered authenticator clock is outside the accepted window. This section is identified as NSH-IT-240-P01-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "token_count": 178
+    },
+    {
+      "chunk_id": "northstar-health:NSH-IT-240:2026.1:06e0205c9eeb:0014",
+      "document_id": "NSH-IT-240",
+      "page_end": 5,
+      "page_start": 5,
+      "ref": "S2",
+      "revision": "2026.1",
+      "score": 0.032266458495966696,
+      "span_id": "northstar-health:NSH-IT-240:2026.1:06e0205c9eeb:0014",
+      "text": "MFA-042 means the registered authenticator clock is outside the accepted window. This section is identified as NSH-IT-240-P05-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "token_count": 178
+    }
+  ],
+  "token_budget": 402,
+  "tokens_used": 356
+}

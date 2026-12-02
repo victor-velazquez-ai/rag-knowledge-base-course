@@ -1,32 +1,107 @@
 {
+  "backend": "postgres",
   "discarded": [],
   "included": [
     {
-      "chunk_id": "northstar-health:NSH-IT-220:2026.2:97a8bec08770:0002",
-      "document_id": "NSH-IT-220",
-      "page_end": 2,
-      "page_start": 2,
-      "ref": "S1",
-      "revision": "2026.2",
-      "score": 0.0,
-      "span_id": "northstar-health:NSH-IT-220:2026.2:97a8bec08770:0002",
-      "text": "The enrollment reference for standard workforce devices is `NSH-IT-220-E7`. The code identifies the workflow; it is not a password and does not grant access by itself.\nNew device registration must be completed within 72 hours of receipt. Identity verification occurs through the approved portal and support never asks for a password or recovery code.",
-      "token_count": 115
-    },
-    {
-      "chunk_id": "northstar-health:NSH-IT-220:2026.3:9823f4ed45ea:0000",
+      "chunk_id": "northstar-health:NSH-IT-220:2026.2:0269009aa512:0001",
       "document_id": "NSH-IT-220",
       "page_end": 1,
       "page_start": 1,
+      "ref": "S1",
+      "revision": "2026.2",
+      "score": 0.0,
+      "span_id": "northstar-health:NSH-IT-220:2026.2:0269009aa512:0001",
+      "text": "Access removal uses ticket category IAM-OFFBOARD and requires the HR case number. This section is identified as NSH-IT-220-P01-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "token_count": 178
+    },
+    {
+      "chunk_id": "northstar-health:NSH-IT-220:2026.3:ea619ae88bfd:0001",
+      "document_id": "NSH-IT-220",
+      "page_end": 2,
+      "page_start": 2,
       "ref": "S2",
       "revision": "2026.3",
       "score": 0.0,
-      "span_id": "northstar-health:NSH-IT-220:2026.3:9823f4ed45ea:0000",
-      "text": "The enrollment reference remains `NSH-IT-220-E7`. Starting with revision 2026.3, new device registration must be completed within 48 hours of receipt. Identity verification remains in the approved portal, and support never asks for a password or recovery code.",
-      "token_count": 93
+      "span_id": "northstar-health:NSH-IT-220:2026.3:ea619ae88bfd:0001",
+      "text": "Revision 2026.3 uses ticket category IAM-OFFBOARD-V2 and still requires the HR-OFF-24 case number. The revision is inserted and validated before revision 2026.2 is retired.",
+      "token_count": 71
     }
   ],
+  "metrics": {
+    "chunk_span_coverage_at_5": {
+      "n": 1,
+      "value": 1.0
+    }
+  },
+  "postgres_evidence": {
+    "rows": {
+      "northstar-health:NSH-IT-220:2026.2:0269009aa512:0001": {
+        "content": "Access removal uses ticket category IAM-OFFBOARD and requires the HR case number. This section is identified as NSH-IT-220-P01-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin"
+          ],
+          "chunk_id": "northstar-health:NSH-IT-220:2026.2:0269009aa512:0001",
+          "content_sha256": "0269009aa5122bda426b7f9e4cfa71d5aad24c7618238603c1ac9255c3c741fc",
+          "department": "information-technology",
+          "document_id": "NSH-IT-220",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.2",
+          "page_end": 1,
+          "page_start": 1,
+          "revision": "2026.2",
+          "section_path": [
+            "Ownership and audience"
+          ],
+          "source_refs": [
+            "#/texts/7"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Device and Access Policy 2026"
+        },
+        "state": "retired"
+      },
+      "northstar-health:NSH-IT-220:2026.3:ea619ae88bfd:0001": {
+        "content": "Revision 2026.3 uses ticket category IAM-OFFBOARD-V2 and still requires the HR-OFF-24 case number. The revision is inserted and validated before revision 2026.2 is retired.",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin"
+          ],
+          "chunk_id": "northstar-health:NSH-IT-220:2026.3:ea619ae88bfd:0001",
+          "content_sha256": "ea619ae88bfd1bfb5bba52354d4078f6ea1e918b083332c93535cdcb5b8c5c22",
+          "document_id": "NSH-IT-220",
+          "effective_date": "2026-03-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.3",
+          "page_end": 2,
+          "page_start": 2,
+          "revision": "2026.3",
+          "section_path": [
+            "Access-removal workflow"
+          ],
+          "status": "staged",
+          "tenant_id": "northstar-health",
+          "title": "Device and Access Policy 2026"
+        },
+        "state": "active"
+      }
+    },
+    "states": {
+      "2026.2": "retired",
+      "2026.3": "active"
+    }
+  },
   "revision_artifact": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\artifacts\\captures\\rag-5-3\\update-transaction.json",
-  "token_budget": 500,
-  "tokens_used": 208
+  "token_budget": 800,
+  "tokens_used": 249
 }

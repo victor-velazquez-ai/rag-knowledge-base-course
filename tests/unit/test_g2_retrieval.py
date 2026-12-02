@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 import math
 from pathlib import Path
 
@@ -11,6 +12,7 @@ from rag_course.retrieval.rerank import (
     apply_listwise,
     benchmark_cross_encoder,
     cross_encoder_rerank,
+    listwise_messages,
     parse_listwise,
 )
 from rag_course.retrieval.rewrite import bounded_queries, parse_rewrites
@@ -94,6 +96,14 @@ def test_listwise_exige_exactamente_el_shortlist() -> None:
             '{"ordered_chunk_ids":["a","invented"],"rationale":""}',
             ["a", "b"],
         )
+
+
+def test_listwise_acota_texto_pero_no_el_shortlist() -> None:
+    items = [candidate("a").with_trace(embed_text="x" * 400)]
+    messages = listwise_messages("question", items, max_passage_chars=200)
+    payload = json.loads(messages[-1]["content"])
+    assert len(payload["passages"][0]["text"]) == 200
+    assert payload["passages"][0]["chunk_id"] == "a"
 
 
 def test_rewrite_original_siempre_participa_y_hay_maximo_tres() -> None:

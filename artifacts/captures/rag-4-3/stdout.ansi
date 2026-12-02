@@ -1,6 +1,7 @@
-[36mRAPTOR retrieval · mismas tres preguntas de síntesis
-strategy          recall@5  MRR@10  nodes/query  context tokens/query
-leaves            1.0000    1.0000  38.00        461.7
-collapsed_tree    1.0000    1.0000  52.00        628.7
-traversal         1.0000    1.0000  10.67        1284.3
+[36mRAPTOR retrieval · mismas preguntas de síntesis · n=5
+backend=PostgreSQL pgvector · northstar_health.raptor_nodes · db=18.6 pgvector=0.8.6
+strategy          span coverage@5  recall@5  MRR@10  nodes/query  context tokens/query
+leaves            0.4000           0.8000    0.4167  5.00         798.8
+collapsed_tree    0.4667           0.6000    0.2167  5.00         837.0
+traversal         0.7333           0.6000    0.2000  12.00        1024.4
 [0m

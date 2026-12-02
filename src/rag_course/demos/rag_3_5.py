@@ -25,12 +25,13 @@ def main() -> None:
     args = demo_parser(LESSON_ID).parse_args()
     started = time.perf_counter()
     inputs = [
-        ("vector exact", Path("artifacts/evals/baseline-vector.json")),
+        ("vector (secured dense)", report_path("rag-3-1")),
         ("dense + FTS + RRF", report_path("rag-3-2")),
-        ("dense exact cache + cross-encoder", report_path("rag-3-3")),
-        ("dense exact cache + cross-encoder + multi-query", report_path("rag-3-4")),
+        ("+ cross-encoder", report_path("rag-3-3")),
+        ("+ multi-query", report_path("rag-3-4")),
     ]
     matrix: list[dict[str, Any]] = []
+    previous: dict[str, Any] | None = None
     for variant, path in inputs:
         if not path.exists():
             matrix.append(
@@ -43,21 +44,34 @@ def main() -> None:
             )
             continue
         aggregate = _aggregate(path)
-        matrix.append(
-            {
-                "variant": variant,
-                "status": "measured",
-                "recall_at_5": aggregate["recall_at_5"],
-                "mrr_at_10": aggregate["mrr_at_10"],
-                "p50_latency_ms": aggregate["p50_latency_ms"],
-                "p95_latency_ms": aggregate["p95_latency_ms"],
-                "unauthorized_hit_rate_at_5": aggregate["unauthorized_hit_rate_at_5"],
-                "tenant_leak_rate_at_5": aggregate["tenant_leak_rate_at_5"],
-                "source": path.relative_to(Path.cwd()).as_posix()
-                if path.is_absolute()
-                else path.as_posix(),
-            }
-        )
+        measured = {
+            "variant": variant,
+            "status": "measured",
+            "recall_at_5": aggregate["recall_at_5"],
+            "mrr_at_10": aggregate["mrr_at_10"],
+            "relevance_n": aggregate["recall_at_5_n"],
+            "p50_latency_ms": aggregate["p50_latency_ms"],
+            "p95_latency_ms": aggregate["p95_latency_ms"],
+            "unauthorized_hit_rate_at_5": aggregate["unauthorized_hit_rate_at_5"],
+            "tenant_leak_rate_at_5": aggregate["tenant_leak_rate_at_5"],
+            "source": path.relative_to(Path.cwd()).as_posix()
+            if path.is_absolute()
+            else path.as_posix(),
+        }
+        if previous is not None:
+            measured["recall_delta"] = measured["recall_at_5"] - previous["recall_at_5"]
+            measured["mrr_delta"] = measured["mrr_at_10"] - previous["mrr_at_10"]
+            measured["improves_relevance"] = (
+                measured["recall_delta"] >= 0
+                and measured["mrr_delta"] >= 0
+                and (measured["recall_delta"] > 0 or measured["mrr_delta"] > 0)
+            )
+        else:
+            measured["recall_delta"] = None
+            measured["mrr_delta"] = None
+            measured["improves_relevance"] = None
+        matrix.append(measured)
+        previous = measured
     safe = [
         row
         for row in matrix
@@ -68,18 +82,26 @@ def main() -> None:
     accepted = max(safe, key=lambda row: (row["mrr_at_10"], row["recall_at_5"]))
     lines = [
         "Ablation · mismo corpus, gold set y gates de seguridad",
-        "variant                         recall@5  MRR@10  p50 ms  p95 ms  unauthorized  tenant",
+        (
+            "variant                         n   recall@5  MRR@10  delta_recall  delta_MRR  "
+            "p50 ms  p95 ms  unauthorized  tenant"
+        ),
     ]
     pending = [row for row in matrix if row["status"] != "measured"]
     for row in matrix:
         if row["status"] != "measured":
             lines.append(f"{row['variant']:<31} PENDING: required report missing")
             continue
+        recall_delta = "base" if row["recall_delta"] is None else f"{row['recall_delta']:+.4f}"
+        mrr_delta = "base" if row["mrr_delta"] is None else f"{row['mrr_delta']:+.4f}"
         lines.append(
-            f"{row['variant']:<31} {row['recall_at_5']:<9.4f} {row['mrr_at_10']:<7.4f} "
+            f"{row['variant']:<31} {row['relevance_n']:<3} {row['recall_at_5']:<9.4f} "
+            f"{row['mrr_at_10']:<7.4f} {recall_delta:<8} {mrr_delta:<7} "
             f"{row['p50_latency_ms']:<7.3f} {row['p95_latency_ms']:<7.3f} "
             f"{row['unauthorized_hit_rate_at_5']:<12.4f} {row['tenant_leak_rate_at_5']:.4f}"
         )
+        if row["improves_relevance"] is False:
+            lines.append(f"  resultado={row['variant']} no mejoró ambas métricas de relevancia")
     lines.append(f"mejor variante medida en esta suite={accepted['variant']}")
     lines.append(f"matrix_complete={str(not pending).lower()}")
     capture(

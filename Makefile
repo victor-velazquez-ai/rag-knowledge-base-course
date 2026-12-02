@@ -5,7 +5,7 @@ PYTHON := uv run --frozen python
 check:
 	uv run --frozen ruff check .
 	uv run --frozen ruff format --check .
-	uv run --frozen pytest -q -m "not integration and not live"
+	uv run --frozen pytest -q -m "not integration and not live" tests exercises
 	$(PYTHON) scripts/validate_data.py
 	$(PYTHON) scripts/validate_artifacts.py --offline
 

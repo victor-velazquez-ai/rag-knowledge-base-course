@@ -1,12 +1,14 @@
 Chunks planos frente a una pregunta de síntesis distante
-query_id=q09 pregunta=How does the operations manual connect opening readiness, downtime ownership, reconciliation, and coordinator training?
-gold_pages=[2, 20, 24, 33]
-flat_recall_at_5=1.0000 flat_mrr_at_10=1.0000
-gold_span_coverage_at_5=0.5000
+backend=PostgreSQL + pgvector exacto; filtro de tenant/ACL/documento en SQL
+db=18.6 pgvector=0.8.6
+query_id=q31 pregunta=What evidence keeps an outage handoff continuous from activation through shift change and closeout?
+gold_pages=[22, 37, 45]
+flat_recall_at_5=0.0000 flat_mrr_at_10=0.0000
+span_coverage_at_5=0.0000 n=5
 hojas planas
-  01 northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033 dense=0.66612
-  02 northstar-health:NSH-OPS-410:2026.4:95b977069856:0037 dense=0.65488
-  03 northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036 dense=0.62733
-  04 northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002 dense=0.61855
-  05 northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014 dense=0.55961
-resultado={"flat_recall_at_5": 1.0, "gold_span_coverage_at_5": 0.5, "distant_pages": [2, 20, 24, 33]}
+  01 northstar-health:NSH-OPS-410:2026.1:a6f177a86aad:0059 dense=0.66569
+  02 northstar-health:NSH-OPS-410:2026.1:9ae0790dc619:0131 dense=0.65295
+  03 northstar-health:NSH-OPS-410:2026.1:d8fa30a8816d:0050 dense=0.65277
+  04 northstar-health:NSH-OPS-410:2026.1:b37129907d63:0110 dense=0.65140
+  05 northstar-health:NSH-OPS-410:2026.1:8f5d21020b0a:0053 dense=0.64345
+resultado={"flat_recall_at_5": 0.0, "span_coverage_at_5": 0.0, "mean_span_coverage_at_5": 0.4, "n": 5, "distant_pages": [22, 37, 45]}

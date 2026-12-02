@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import time
+from collections import Counter
 from collections.abc import Sequence
 
 from rag_course.capture import write_capture_package
@@ -14,14 +15,18 @@ LESSON_ID = "rag-2-3"
 
 
 def select_samples(chunks: Sequence[ChunkRecord]) -> list[ChunkRecord]:
-    manual = [chunk for chunk in chunks if chunk.metadata["document_id"] == "NSH-OPS-410"]
+    counts = Counter(str(chunk.metadata["document_id"]) for chunk in chunks)
+    if not counts:
+        raise ValueError("No hay chunks cacheados.")
+    long_document_id = sorted(counts, key=lambda item: (-counts[item], item))[0]
+    manual = [chunk for chunk in chunks if chunk.metadata["document_id"] == long_document_id]
     tables = [chunk for chunk in chunks if chunk.metadata["kind"] == "table"]
     if len(manual) < 2 or not tables:
         raise ValueError("Faltan dos chunks del manual largo o un chunk de tabla.")
     return [manual[0], manual[-1], tables[0]]
 
 
-def build_evidence() -> dict:
+def build_evidence(*, validate_v2_size: bool = False) -> dict:
     first_records = build_chunks_from_cache()
     second_records = build_chunks_from_cache()
     first = [record.model_dump() for record in first_records]
@@ -29,6 +34,11 @@ def build_evidence() -> dict:
     comparison = stable_chunk_comparison(first, second)
     if not comparison["same_ids"] or not comparison["same_page_content"]:
         raise ValueError("HybridChunker no produjo chunks estables.")
+    if validate_v2_size and not 700 <= comparison["first_count"] <= 1200:
+        raise ValueError(
+            "El corpus v2 debe producir entre 700 y 1200 chunks; "
+            f"produjo {comparison['first_count']}."
+        )
     samples = [record.model_dump() for record in select_samples(first_records)]
     return {
         "comparison": comparison,
@@ -60,7 +70,7 @@ def main() -> None:
     parser = demo_parser(LESSON_ID)
     args = parser.parse_args()
     started = time.perf_counter()
-    evidence = build_evidence()
+    evidence = build_evidence(validate_v2_size=True)
     stdout = render(evidence)
     table = evidence["table_chunk"]
     write_capture_package(

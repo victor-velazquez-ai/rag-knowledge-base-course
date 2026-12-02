@@ -2,32 +2,70 @@
 
 ## Employee Handbook 2026
 
-Pinebridge Care is a fictional tenant with policies intentionally different from Northstar. Workforce Services owns this handbook.
+## Scope and authority
 
-## Scope
+Pinebridge full-time employees receive 12 paid-time-off days per calendar year. This section is identified as PBC-HR-101-P01-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-The handbook applies to Pinebridge employees. Northstar identifiers, benefits, and approvals never apply to a Pinebridge principal.
+## Ownership and audience
 
-## Paid time off
+At most 2 unused days carry into the next year. This section is identified as PBC-HR-101-P01-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Full-time Pinebridge employees receive 22 days of PTO per calendar year. New hires receive a prorated balance on their start date. Requests should be submitted seven calendar days before planned leave.
+## How to identify the current revision
 
-Managers respond within three business days. Up to eight unused days carry into the next calendar year.
+Eligible employees may work remotely 1 day each week. This section is identified as PBC-HR-101-P01-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## Flexible work
+## Employee Handbook 2026 - 2
 
-Eligible positions may use a manager-approved hybrid schedule of up to three remote days per week. Site coverage, equipment work, and required meetings take priority.
+## Controlling requirement
 
-Employees use Pinebridge-managed devices and the Pinebridge access service.
+At most 2 unused days carry into the next year. This section is identified as PBC-HR-101-P02-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## Attendance and conduct
+## Required workflow
 
-Unexpected absences are reported through the Pinebridge scheduling line before the shift. Employees raise workplace concerns through a manager, Workforce Services, or the ethics channel.
+Eligible employees may work remotely 1 day each week. This section is identified as PBC-HR-101-P02-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Retaliation for a good-faith report is prohibited.
+## Timing and exception handling
 
-## Revisions
+Pinebridge full-time employees receive 12 paid-time-off days per calendar year. This section is identified as PBC-HR-101-P02-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Workforce Services reviews this handbook annually and publishes a dated revision. Employees acknowledge access through the Pinebridge portal.
+## Employee Handbook 2026 - 3
 
-This document is not a Northstar policy even when a topic or document number is similar.
+## Records and exact identifiers
+
+Eligible employees may work remotely 1 day each week. This section is identified as PBC-HR-101-P03-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Evidence quality
+
+Pinebridge full-time employees receive 12 paid-time-off days per calendar year. This section is identified as PBC-HR-101-P03-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Audit trail
+
+At most 2 unused days carry into the next year. This section is identified as PBC-HR-101-P03-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Employee Handbook 2026 - 4
+
+## Escalation path
+
+Pinebridge full-time employees receive 12 paid-time-off days per calendar year. This section is identified as PBC-HR-101-P04-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Related policies
+
+At most 2 unused days carry into the next year. This section is identified as PBC-HR-101-P04-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Failure and recovery
+
+Eligible employees may work remotely 1 day each week. This section is identified as PBC-HR-101-P04-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Employee Handbook 2026 - 5
+
+## Training and acknowledgment
+
+At most 2 unused days carry into the next year. This section is identified as PBC-HR-101-P05-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Review cadence
+
+Eligible employees may work remotely 1 day each week. This section is identified as PBC-HR-101-P05-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Questions and support
+
+Pinebridge full-time employees receive 12 paid-time-off days per calendar year. This section is identified as PBC-HR-101-P05-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.

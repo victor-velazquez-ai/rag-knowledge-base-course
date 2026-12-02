@@ -1,59 +1,67 @@
 {
   "chunks": [
     {
-      "chunk_id": "northstar-health:NSH-IT-220:2026.3:9823f4ed45ea:0000",
-      "embed_text": "Device and Access Policy\nAccess codes and verification\nThe enrollment reference remains `NSH-IT-220-E7`. Starting with revision 2026.3, new device registration must be completed within 48 hours of receipt. Identity verification remains in the approved portal, and support never asks for a password or recovery code.",
+      "chunk_id": "northstar-health:NSH-IT-220:2026.3:1b26825d8928:0000",
+      "embed_text": "Device and Access Policy 2026\nDevice return window\nRevision 2026.3 changes the assigned-device return window to 3 business days after separation. The staged value replaces the active 5-business-day rule only after validation and activation.",
       "metadata": {
         "allowed_roles": [
           "employee",
+          "clinical_ops",
+          "compliance",
           "it_admin"
         ],
-        "chunk_id": "northstar-health:NSH-IT-220:2026.3:9823f4ed45ea:0000",
-        "content_sha256": "9823f4ed45ea2c20f310b2ff3dfc667b3957c990ade54ceba28775a969b7167c",
+        "chunk_id": "northstar-health:NSH-IT-220:2026.3:1b26825d8928:0000",
+        "content_sha256": "1b26825d8928b459cf17c9e92aa10f9f2d4166836efe0202865e9074b2a563bb",
         "document_id": "NSH-IT-220",
+        "effective_date": "2026-03-01",
         "fictional": true,
         "kind": "text",
-        "knowledge_version": "2026-09-01",
+        "knowledge_version": "2026.3",
         "page_end": 1,
         "page_start": 1,
         "revision": "2026.3",
         "section_path": [
-          "Access codes and verification"
+          "Device return window"
         ],
+        "status": "staged",
         "tenant_id": "northstar-health",
-        "title": "Device and Access Policy"
+        "title": "Device and Access Policy 2026"
       },
-      "page_content": "The enrollment reference remains `NSH-IT-220-E7`. Starting with revision 2026.3, new device registration must be completed within 48 hours of receipt. Identity verification remains in the approved portal, and support never asks for a password or recovery code."
+      "page_content": "Revision 2026.3 changes the assigned-device return window to 3 business days after separation. The staged value replaces the active 5-business-day rule only after validation and activation."
     },
     {
-      "chunk_id": "northstar-health:NSH-IT-220:2026.3:172f9fe2200d:0001",
-      "embed_text": "Device and Access Policy\nExceptions and review\nAn access exception requires an owner, documented business reason, compensating control, and expiration date no longer than 60 days. IT Security reviews active exceptions every two weeks. An expired exception fails closed until a new review is approved.",
+      "chunk_id": "northstar-health:NSH-IT-220:2026.3:ea619ae88bfd:0001",
+      "embed_text": "Device and Access Policy 2026\nAccess-removal workflow\nRevision 2026.3 uses ticket category IAM-OFFBOARD-V2 and still requires the HR-OFF-24 case number. The revision is inserted and validated before revision 2026.2 is retired.",
       "metadata": {
         "allowed_roles": [
           "employee",
+          "clinical_ops",
+          "compliance",
           "it_admin"
         ],
-        "chunk_id": "northstar-health:NSH-IT-220:2026.3:172f9fe2200d:0001",
-        "content_sha256": "172f9fe2200df433fce90c0c193a9a2bcc0c2103633e8188bb668aa4e435703b",
+        "chunk_id": "northstar-health:NSH-IT-220:2026.3:ea619ae88bfd:0001",
+        "content_sha256": "ea619ae88bfd1bfb5bba52354d4078f6ea1e918b083332c93535cdcb5b8c5c22",
         "document_id": "NSH-IT-220",
+        "effective_date": "2026-03-01",
         "fictional": true,
         "kind": "text",
-        "knowledge_version": "2026-09-01",
+        "knowledge_version": "2026.3",
         "page_end": 2,
         "page_start": 2,
         "revision": "2026.3",
         "section_path": [
-          "Exceptions and review"
+          "Access-removal workflow"
         ],
+        "status": "staged",
         "tenant_id": "northstar-health",
-        "title": "Device and Access Policy"
+        "title": "Device and Access Policy 2026"
       },
-      "page_content": "An access exception requires an owner, documented business reason, compensating control, and expiration date no longer than 60 days. IT Security reviews active exceptions every two weeks. An expired exception fails closed until a new review is approved."
+      "page_content": "Revision 2026.3 uses ticket category IAM-OFFBOARD-V2 and still requires the HR-OFF-24 case number. The revision is inserted and validated before revision 2026.2 is retired."
     }
   ],
   "document_id": "NSH-IT-220",
   "revision": "2026.3",
   "schema_version": 1,
   "source_path": "data/sources/updates/NSH-IT-220-2026.3.md",
-  "source_sha256": "9765cedfac79ebc5bae2d3dcd77f843e9754a66fe02563a2af368f34cbebd04d"
+  "source_sha256": "43e771404248981db39572001c159d754f196405e3c6aef409d02a760174296b"
 }

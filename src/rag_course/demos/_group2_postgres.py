@@ -58,9 +58,17 @@ def _table_sql(schema: str, table: str = TABLE_NAME) -> tuple[str, str]:
     return schema, table
 
 
-def dense_sql(schema: str, table: str = TABLE_NAME) -> str:
+def dense_sql(
+    schema: str,
+    table: str = TABLE_NAME,
+    *,
+    restrict_document: bool = False,
+) -> str:
     """Coseno exacto sobre la tabla de PGVectorStore con prefiltrado SQL."""
     schema, table = _table_sql(schema, table)
+    document_predicate = (
+        "  AND langchain_metadata ->> 'document_id' = %s\n" if restrict_document else ""
+    )
     return f"""
 WITH request AS (SELECT %s::vector AS query_embedding)
 SELECT
@@ -72,14 +80,23 @@ FROM "{schema}"."{table}"
 CROSS JOIN request
 WHERE langchain_metadata ->> 'tenant_id' = %s
   AND (langchain_metadata -> 'allowed_roles')::jsonb ? %s
+{document_predicate.rstrip()}
 ORDER BY embedding <=> request.query_embedding, langchain_id
 LIMIT %s
 """.strip()
 
 
-def fts_sql(schema: str, table: str = TABLE_NAME) -> str:
+def fts_sql(
+    schema: str,
+    table: str = TABLE_NAME,
+    *,
+    restrict_document: bool = False,
+) -> str:
     """FTS usa la columna ``fts`` generada e indexada por el loader."""
     schema, table = _table_sql(schema, table)
+    document_predicate = (
+        "  AND langchain_metadata ->> 'document_id' = %s\n" if restrict_document else ""
+    )
     return f"""
 WITH request AS (SELECT websearch_to_tsquery('english', %s) AS tsquery)
 SELECT
@@ -91,6 +108,7 @@ FROM "{schema}"."{table}"
 CROSS JOIN request
 WHERE langchain_metadata ->> 'tenant_id' = %s
   AND (langchain_metadata -> 'allowed_roles')::jsonb ? %s
+{document_predicate.rstrip()}
   AND fts @@ request.tsquery
 ORDER BY lexical_score DESC, langchain_id
 LIMIT %s
@@ -146,15 +164,22 @@ def dense_pgvector_rank(
     query_vector: Sequence[float],
     *,
     limit: int = 10,
+    document_id: str | None = None,
 ) -> list[RankedHit]:
     """Consulta pgvector exacto; tenant y rol entran al WHERE antes del LIMIT."""
     if limit <= 0:
         raise ValueError("limit debe ser positivo.")
     principal, role = _trusted_principal(row)
     schema = schema_for_principal(principal)
+    params: list[Any] = [_vector_literal(query_vector), principal.tenant_id, role]
+    if document_id is not None:
+        if not document_id.strip():
+            raise ValueError("document_id no puede estar vacío.")
+        params.append(document_id)
+    params.append(limit)
     rows = connection.execute(
-        dense_sql(schema),
-        (_vector_literal(query_vector), principal.tenant_id, role, limit),
+        dense_sql(schema, restrict_document=document_id is not None),
+        tuple(params),
     ).fetchall()
     return _hits(rows, channel="dense")
 
@@ -164,15 +189,24 @@ def fts_postgres_rank(
     row: Mapping[str, Any],
     *,
     limit: int = 10,
+    query: str | None = None,
+    document_id: str | None = None,
 ) -> list[RankedHit]:
     """Ejecuta websearch_to_tsquery/ts_rank_cd dentro de PostgreSQL."""
     if limit <= 0:
         raise ValueError("limit debe ser positivo.")
     principal, role = _trusted_principal(row)
     schema = schema_for_principal(principal)
+    question = str(row["question"] if query is None else query)
+    params: list[Any] = [fts_query_text(question), principal.tenant_id, role]
+    if document_id is not None:
+        if not document_id.strip():
+            raise ValueError("document_id no puede estar vacío.")
+        params.append(document_id)
+    params.append(limit)
     rows = connection.execute(
-        fts_sql(schema),
-        (fts_query_text(str(row["question"])), principal.tenant_id, role, limit),
+        fts_sql(schema, restrict_document=document_id is not None),
+        tuple(params),
     ).fetchall()
     return _hits(rows, channel="fts")
 
@@ -184,9 +218,23 @@ def hybrid_postgres_rank(
     *,
     limit: int = 10,
     rrf_k: int = 60,
+    query: str | None = None,
+    document_id: str | None = None,
 ) -> dict[str, list[RankedHit]]:
-    dense = dense_pgvector_rank(connection, row, query_vector, limit=limit)
-    lexical = fts_postgres_rank(connection, row, limit=limit)
+    dense = dense_pgvector_rank(
+        connection,
+        row,
+        query_vector,
+        limit=limit,
+        document_id=document_id,
+    )
+    lexical = fts_postgres_rank(
+        connection,
+        row,
+        limit=limit,
+        query=query,
+        document_id=document_id,
+    )
     return {
         "dense": dense,
         "lexical": lexical,

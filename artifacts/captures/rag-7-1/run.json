@@ -1,16 +1,34 @@
 {
   "closed_crag_variant": true,
   "command": "uv run --frozen python -m rag_course.demos.rag_7_1 --capture-dir artifacts/captures/rag-7-1",
-  "commit": "uncommitted",
-  "corpus_hash": "1dfd465c080872b1ef341f38c51aff7069f64d2ecda649b3c109873c08253a9e",
-  "database": null,
+  "commit": "a0a655aaf9f08c85cc60cac87c4cc09e682f07c1",
+  "corpus_hash": "dd82329f397d286b491bf30a730281ee99e764411f7444ebb3761416a1d5ca25",
+  "database": {
+    "pgdata": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\.cache\\pgdata",
+    "pgvector_extversion": "0.8.6",
+    "pid": 22108,
+    "postmaster_rss_mb": 21.656,
+    "process_count": 9,
+    "rss_mb": 117.352,
+    "server_version": "18.6"
+  },
   "dirty": true,
-  "duration_seconds": 7.52347,
-  "eval_hash": "d799dc65e8ffdeab878caead558aae92e41910178a9fa5d214dfb617a836fc26",
+  "duration_seconds": 2.346391,
+  "eval_hash": "de9476828718035e0b53d8d0d53eb3406774c9c09deba22fd1efd889d14558f6",
   "key_values": {
+    "abstention_accuracy": 1.0,
+    "abstention_accuracy_n": 1,
+    "backend": "postgres-pgvector-fts-rrf",
+    "chunk_mrr_at_10": 0.5,
+    "chunk_mrr_at_10_n": 2,
+    "chunk_recall_at_5": 0.5,
+    "chunk_recall_at_5_n": 2,
     "max_corrections": 1,
     "openai_calls": 5,
-    "openai_cost_usd": 7.6e-05,
+    "openai_cost_usd": 0.0001487,
+    "prior_rejected_attempt_shown": true,
+    "prior_rejected_cost_usd": 0.0001225,
+    "rewrite_rescued": false,
     "routes_captured": 3,
     "web_node_present": false
   },
@@ -34,5 +52,5 @@
   },
   "provider": "openai",
   "schema_version": 1,
-  "timestamp_utc": "2026-12-02T05:30:24.764847+00:00"
+  "timestamp_utc": "2026-12-02T06:22:34.261111+00:00"
 }

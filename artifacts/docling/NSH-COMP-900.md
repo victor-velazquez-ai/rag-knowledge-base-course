@@ -2,32 +2,70 @@
 
 ## Audit Response Playbook
 
-Restricted fictional playbook for Compliance. It coordinates records and communications and does not replace legal advice.
+## Scope and authority
 
-## Activation
+Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P01-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-The compliance director or delegate opens an audit workspace, names a response lead, records scope and deadlines, and limits membership to approved participants.
+## Ownership and audience
 
-## Request control
+Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P01-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Every request receives a unique item number, owner, source, due date, reviewer, and release status. Team members do not send records directly from personal inboxes.
+## How to identify the current revision
 
-Clarifying questions are logged against the item so later reviewers can reproduce why a record was included or withheld.
+Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P01-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## Collection and review
+## Audit Response Playbook - 2
 
-Collectors preserve source paths, revision dates, checksums, and access restrictions. A reviewer checks responsiveness, consistency, and unrelated information before release.
+## Controlling requirement
 
-The response lead maintains a gap log. Missing evidence is reported as missing; a substitute is not presented as the original.
+Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P02-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## Release and communication
+## Required workflow
 
-Only the response lead releases an approved package. The release manifest lists every file hash, redaction note, reviewer, and timestamp.
+Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P02-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Operational staff route external questions to the response lead and do not speculate about scope or findings.
+## Timing and exception handling
 
-## Closeout
+Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P02-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-At closeout, Compliance freezes the final manifest, decisions, correspondence, and follow-up commitments. Access is reduced to the retention team.
+## Audit Response Playbook - 3
 
-Lessons learned may update a public procedure, but restricted audit details remain in the controlled workspace.
+## Records and exact identifiers
+
+Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P03-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Evidence quality
+
+Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P03-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Audit trail
+
+Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P03-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Audit Response Playbook - 4
+
+## Escalation path
+
+Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P04-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Related policies
+
+Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P04-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Failure and recovery
+
+Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P04-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Audit Response Playbook - 5
+
+## Training and acknowledgment
+
+Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P05-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Review cadence
+
+Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P05-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Questions and support
+
+Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P05-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.

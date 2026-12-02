@@ -1,0 +1,81 @@
+---
+document_id: PBC-COMP-310
+title: Incident Reporting and Notification 2026
+tenant_id: pinebridge-care
+department: compliance
+revision: 2026.1
+status: active
+effective_date: 2026-01-01
+knowledge_version: 2026.1
+allowed_roles: clinical_ops,compliance
+target_pages: 5
+---
+# Incident Reporting and Notification 2026
+
+## Scope and authority
+
+Pinebridge operational incidents are submitted within 36 hours. This section is identified as PBC-COMP-310-P01-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Ownership and audience
+
+The controlling form is PBC-FRM-310. This section is identified as PBC-COMP-310-P01-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## How to identify the current revision
+
+Northstar's 24-hour rule and NSH form do not apply. This section is identified as PBC-COMP-310-P01-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+[[PAGE]]
+# Incident Reporting and Notification 2026 — 2
+
+## Controlling requirement
+
+The controlling form is PBC-FRM-310. This section is identified as PBC-COMP-310-P02-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Required workflow
+
+Northstar's 24-hour rule and NSH form do not apply. This section is identified as PBC-COMP-310-P02-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Timing and exception handling
+
+Pinebridge operational incidents are submitted within 36 hours. This section is identified as PBC-COMP-310-P02-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+[[PAGE]]
+# Incident Reporting and Notification 2026 — 3
+
+## Records and exact identifiers
+
+Northstar's 24-hour rule and NSH form do not apply. This section is identified as PBC-COMP-310-P03-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Evidence quality
+
+Pinebridge operational incidents are submitted within 36 hours. This section is identified as PBC-COMP-310-P03-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Audit trail
+
+The controlling form is PBC-FRM-310. This section is identified as PBC-COMP-310-P03-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+[[PAGE]]
+# Incident Reporting and Notification 2026 — 4
+
+## Escalation path
+
+Pinebridge operational incidents are submitted within 36 hours. This section is identified as PBC-COMP-310-P04-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Related policies
+
+The controlling form is PBC-FRM-310. This section is identified as PBC-COMP-310-P04-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Failure and recovery
+
+Northstar's 24-hour rule and NSH form do not apply. This section is identified as PBC-COMP-310-P04-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+[[PAGE]]
+# Incident Reporting and Notification 2026 — 5
+
+## Training and acknowledgment
+
+The controlling form is PBC-FRM-310. This section is identified as PBC-COMP-310-P05-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Review cadence
+
+Northstar's 24-hour rule and NSH form do not apply. This section is identified as PBC-COMP-310-P05-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Questions and support
+
+Pinebridge operational incidents are submitted within 36 hours. This section is identified as PBC-COMP-310-P05-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.

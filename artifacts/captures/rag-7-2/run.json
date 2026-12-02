@@ -1,17 +1,48 @@
 {
   "command": "uv run --frozen python -m rag_course.demos.rag_7_2 --provider claude-sub --capture-dir artifacts/captures/rag-7-2",
-  "commit": "uncommitted",
-  "corpus_hash": "1dfd465c080872b1ef341f38c51aff7069f64d2ecda649b3c109873c08253a9e",
-  "database": null,
+  "commit": "a0a655aaf9f08c85cc60cac87c4cc09e682f07c1",
+  "corpus_hash": "dd82329f397d286b491bf30a730281ee99e764411f7444ebb3761416a1d5ca25",
+  "database": {
+    "pgdata": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\.cache\\pgdata",
+    "pgvector_extversion": "0.8.6",
+    "pid": 22108,
+    "postmaster_rss_mb": 21.656,
+    "process_count": 9,
+    "rss_mb": 119.105,
+    "server_version": "18.6"
+  },
   "dirty": true,
-  "duration_seconds": 11.949748,
-  "eval_hash": "d799dc65e8ffdeab878caead558aae92e41910178a9fa5d214dfb617a836fc26",
-  "generation_attempts": 1,
+  "duration_seconds": 0.67967,
+  "eval_hash": "de9476828718035e0b53d8d0d53eb3406774c9c09deba22fd1efd889d14558f6",
+  "generation_attempts": 0,
+  "generation_provenance": {
+    "citations_revalidated_in_current_context": true,
+    "kind": "verified-live-request-cache",
+    "same_included_context": true,
+    "same_query_id": true,
+    "source_generation_attempts": 1,
+    "source_lesson": "rag-6-1",
+    "source_manifest_sha256": "4ba65ac3d858a614b99cf4c3604cc8aff37e35ef9d81db90eb54eb458e3452ef",
+    "source_model_id": "claude-haiku-5-5",
+    "source_provider": "claude-sub"
+  },
   "key_values": {
     "abstention_accuracy": 1.0,
+    "abstention_accuracy_n": 12,
     "active_revision": "2026.3",
+    "backend": "postgres-pgvector-fts-rrf",
+    "chunk_mrr_at_10": 0.5840225563909774,
+    "chunk_mrr_at_10_n": 38,
+    "chunk_recall_at_5": 0.7368421052631579,
+    "chunk_recall_at_5_n": 38,
     "citation_validity": 1.0,
-    "security_leaks": 0,
+    "citation_validity_n": 1,
+    "generation_source": "verified-live-request-cache",
+    "rejected_live_generation_attempts": 3,
+    "tenant_leak_rate_at_5": 0.0,
+    "tenant_leak_rate_at_5_n": 3,
+    "unauthorized_hit_rate_at_5": 0.0,
+    "unauthorized_hit_rate_at_5_n": 4,
     "users": 4
   },
   "lesson_id": "rag-7-2",
@@ -34,5 +65,5 @@
   },
   "provider": "claude-sub",
   "schema_version": 1,
-  "timestamp_utc": "2026-12-02T05:27:30.341638+00:00"
+  "timestamp_utc": "2026-12-02T06:27:47.866829+00:00"
 }

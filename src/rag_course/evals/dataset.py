@@ -26,6 +26,8 @@ class GoldenQuestion(BaseModel):
     role: str
     gold_document_ids: list[str] = Field(default_factory=list)
     gold_chunk_ids: list[str] = Field(default_factory=list)
+    required_chunk_ids: list[str] = Field(default_factory=list)
+    confuser_chunk_ids: list[str] = Field(default_factory=list)
     expected_status: ExpectedStatus
     must_not_retrieve: list[str] = Field(default_factory=list)
     category: str

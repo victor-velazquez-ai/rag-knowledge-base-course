@@ -165,6 +165,45 @@ def test_postgres_fts_usa_columna_generada_y_funciones_reales() -> None:
     assert hits[0].lexical_score == 0.73 and hits[0].lexical_rank == 1
 
 
+def test_postgres_permite_rewrite_y_documento_sin_relajar_acl() -> None:
+    rows = [[("chunk-code", "Recovery procedure.", DB_METADATA, 0.91)]]
+    dense_connection = DbConnection(rows)
+    dense_pgvector_rank(
+        dense_connection,
+        EVAL_ROW,
+        [0.1, -0.2],
+        document_id="NSH-IT-520",
+    )
+    dense_query, dense_params = dense_connection.calls[0]
+    assert "document_id" in dense_query
+    assert "tenant_id" in dense_query and "allowed_roles" in dense_query
+    assert dense_params == (
+        "[0.1,-0.2]",
+        "northstar-health",
+        "it_admin",
+        "NSH-IT-520",
+        10,
+    )
+
+    fts_connection = DbConnection(rows)
+    fts_postgres_rank(
+        fts_connection,
+        EVAL_ROW,
+        query="the laptop return form",
+        document_id="NSH-IT-520",
+    )
+    fts_query, fts_params = fts_connection.calls[0]
+    assert "document_id" in fts_query
+    assert "tenant_id" in fts_query and "allowed_roles" in fts_query
+    assert fts_params == (
+        "the OR laptop OR return OR form",
+        "northstar-health",
+        "it_admin",
+        "NSH-IT-520",
+        10,
+    )
+
+
 def test_hibrido_fusiona_rangos_de_ambas_consultas_db() -> None:
     other = {**DB_METADATA, "document_id": "NSH-OPS-410"}
     connection = DbConnection(

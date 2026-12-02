@@ -34,13 +34,13 @@ def repair_table_chunk(
     chunks = build_table_row_chunks(
         html,
         tenant_id=str(metadata.get("tenant_id", "northstar-health")),
-        document_id=str(metadata.get("document_id", "NSH-COMP-310")),
+        document_id=str(metadata.get("document_id", "NSH-COMP-320")),
         revision=str(metadata.get("revision", "2026.1")),
-        title=str(metadata.get("title", "Incident Reporting and Retention")),
-        section_path=["Retention matrix"],
+        title=str(metadata.get("title", "Records Retention Schedule")),
+        section_path=["Controlling table"],
         page=resolved_page,
-        allowed_roles=list(metadata.get("allowed_roles", ["clinical_ops", "compliance"])),
-        knowledge_version="2026-12-01",
+        allowed_roles=list(metadata.get("allowed_roles", ["compliance"])),
+        knowledge_version="2026.1",
     )
     if known_cell is None:
         raise ValueError("La celda conocida es obligatoria.")

@@ -2,38 +2,70 @@
 
 ## Employee Handbook 2026
 
-Northstar Health publishes this handbook for fictional workforce operations. It defines shared expectations and points employees to the responsible internal team when an exception is needed.
+## Scope and authority
 
-## Scope and ownership
+Full-time employees receive 18 paid-time-off days per calendar year. This section is identified as NSH-HR-101-P01-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-People Operations owns this handbook. Local job aids may add detail but cannot reduce an employee benefit stated here. Questions are handled through the People Operations portal.
+## Ownership and audience
 
-## Paid time off
+At most 5 unused PTO days carry into the next year and expire on March 31. This section is identified as NSH-HR-101-P01-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Full-time employees receive 18 days of paid time off per calendar year. New hires receive a prorated balance posted after their first completed pay cycle. PTO requests should be submitted at least ten calendar days before planned leave.
+## How to identify the current revision
 
-Managers respond within five business days and consider coverage, previously approved leave, and essential opening duties. Unused PTO carries over up to five days; larger balances expire unless law requires otherwise.
+Eligible employees may work remotely up to 3 days each week unless an addendum applies. This section is identified as NSH-HR-101-P01-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## Remote work
+## Employee Handbook 2026 - 2
 
-Eligible roles may work remotely up to two days each week with written manager approval. Remote days are not guaranteed on dates that require on-site training, facility drills, equipment exchange, or operational coverage.
+## Controlling requirement
 
-Employees use a company-managed device, connect through the approved secure access service, and avoid discussing internal operations where unauthorized people can hear.
+At most 5 unused PTO days carry into the next year and expire on March 31. This section is identified as NSH-HR-101-P02-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## Attendance and scheduling
+## Required workflow
 
-Employees notify their manager as soon as they know they will miss a scheduled shift. For foreseeable absences, the normal PTO workflow applies. For an unexpected absence, the employee uses the scheduling hotline before the shift begins.
+Eligible employees may work remotely up to 3 days each week unless an addendum applies. This section is identified as NSH-HR-101-P02-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Managers document schedule changes in the workforce system. A text message to a colleague does not update the official schedule.
+## Timing and exception handling
 
-## Conduct and reporting
+Full-time employees receive 18 paid-time-off days per calendar year. This section is identified as NSH-HR-101-P02-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Employees treat colleagues, visitors, and vendors respectfully. Concerns about workplace conduct may be raised with a manager, People Operations, or the confidential ethics channel without retaliation.
+## Employee Handbook 2026 - 3
 
-Operational incidents follow NSH-COMP-310. This handbook does not replace that incident classification and retention policy.
+## Records and exact identifiers
 
-## Acknowledgment and changes
+Eligible employees may work remotely up to 3 days each week unless an addendum applies. This section is identified as NSH-HR-101-P03-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-People Operations reviews the handbook each November. Approved changes become a new revision with an effective date; earlier copies remain available for audit but are not active policy.
+## Evidence quality
 
-Employees acknowledge receipt in the portal. Acknowledgment confirms access to the policy and does not waive rights or create a contract.
+Full-time employees receive 18 paid-time-off days per calendar year. This section is identified as NSH-HR-101-P03-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Audit trail
+
+At most 5 unused PTO days carry into the next year and expire on March 31. This section is identified as NSH-HR-101-P03-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Employee Handbook 2026 - 4
+
+## Escalation path
+
+Full-time employees receive 18 paid-time-off days per calendar year. This section is identified as NSH-HR-101-P04-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Related policies
+
+At most 5 unused PTO days carry into the next year and expire on March 31. This section is identified as NSH-HR-101-P04-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Failure and recovery
+
+Eligible employees may work remotely up to 3 days each week unless an addendum applies. This section is identified as NSH-HR-101-P04-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Employee Handbook 2026 - 5
+
+## Training and acknowledgment
+
+At most 5 unused PTO days carry into the next year and expire on March 31. This section is identified as NSH-HR-101-P05-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Review cadence
+
+Eligible employees may work remotely up to 3 days each week unless an addendum applies. This section is identified as NSH-HR-101-P05-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Questions and support
+
+Full-time employees receive 18 paid-time-off days per calendar year. This section is identified as NSH-HR-101-P05-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.

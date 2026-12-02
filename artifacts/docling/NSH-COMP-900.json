@@ -4,7 +4,7 @@
   "name": "NSH-COMP-900",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 4353753825836273354,
+    "binary_hash": 17129157998468096207,
     "filename": "NSH-COMP-900.pdf"
   },
   "furniture": {
@@ -127,6 +127,63 @@
       },
       {
         "$ref": "#/texts/36"
+      },
+      {
+        "$ref": "#/texts/37"
+      },
+      {
+        "$ref": "#/texts/38"
+      },
+      {
+        "$ref": "#/texts/39"
+      },
+      {
+        "$ref": "#/texts/40"
+      },
+      {
+        "$ref": "#/texts/41"
+      },
+      {
+        "$ref": "#/texts/42"
+      },
+      {
+        "$ref": "#/texts/43"
+      },
+      {
+        "$ref": "#/texts/44"
+      },
+      {
+        "$ref": "#/texts/45"
+      },
+      {
+        "$ref": "#/texts/46"
+      },
+      {
+        "$ref": "#/texts/47"
+      },
+      {
+        "$ref": "#/texts/48"
+      },
+      {
+        "$ref": "#/texts/49"
+      },
+      {
+        "$ref": "#/texts/50"
+      },
+      {
+        "$ref": "#/texts/51"
+      },
+      {
+        "$ref": "#/texts/52"
+      },
+      {
+        "$ref": "#/texts/53"
+      },
+      {
+        "$ref": "#/texts/54"
+      },
+      {
+        "$ref": "#/texts/55"
       }
     ],
     "content_layer": "body",
@@ -252,28 +309,56 @@
       },
       "children": [],
       "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 690.456,
+            "r": 167.196,
+            "b": 679.356,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Scope and authority",
+      "text": "Scope and authority",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
       "label": "text",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 688.4456,
-            "r": 469.9160000000001,
-            "b": 666.9756,
+            "t": 664.6856,
+            "r": 489.31880000000007,
+            "b": 591.3756,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            122
+            584
           ]
         }
       ],
-      "orig": "Restricted fictional playbook for Compliance. It coordinates records and communications and does not replace legal advice.",
-      "text": "Restricted fictional playbook for Compliance. It coordinates records and communications and does not replace legal advice."
+      "orig": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P01-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P01-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
     },
     {
-      "self_ref": "#/texts/5",
+      "self_ref": "#/texts/6",
       "parent": {
         "$ref": "#/body"
       },
@@ -285,23 +370,23 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 655.896,
-            "r": 109.84799999999997,
-            "b": 644.7959999999999,
+            "t": 580.2959999999999,
+            "r": 193.88399999999996,
+            "b": 569.1959999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            10
+            22
           ]
         }
       ],
-      "orig": "Activation",
-      "text": "Activation",
+      "orig": "Ownership and audience",
+      "text": "Ownership and audience",
       "level": 1
     },
     {
-      "self_ref": "#/texts/6",
+      "self_ref": "#/texts/7",
       "parent": {
         "$ref": "#/body"
       },
@@ -313,22 +398,77 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 630.1256,
-            "r": 492.4376000000002,
-            "b": 608.6555999999999,
+            "t": 554.5255999999999,
+            "r": 489.31880000000007,
+            "b": 481.2156,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            161
+            574
           ]
         }
       ],
-      "orig": "The compliance director or delegate opens an audit workspace, names a response lead, records scope and deadlines, and limits membership to approved participants.",
-      "text": "The compliance director or delegate opens an audit workspace, names a response lead, records scope and deadlines, and limits membership to approved participants."
+      "orig": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P01-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P01-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
     },
     {
-      "self_ref": "#/texts/7",
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 470.13599999999997,
+            "r": 253.21200000000002,
+            "b": 459.036,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "How to identify the current revision",
+      "text": "How to identify the current revision",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 444.3656,
+            "r": 476.5308000000001,
+            "b": 371.05559999999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            590
+          ]
+        }
+      ],
+      "orig": "Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P01-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P01-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+    },
+    {
+      "self_ref": "#/texts/10",
       "parent": {
         "$ref": "#/body"
       },
@@ -355,7 +495,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/8",
+      "self_ref": "#/texts/11",
       "parent": {
         "$ref": "#/body"
       },
@@ -382,7 +522,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/9",
+      "self_ref": "#/texts/12",
       "parent": {
         "$ref": "#/body"
       },
@@ -409,7 +549,7 @@
       "text": "NSH-COMP-900"
     },
     {
-      "self_ref": "#/texts/10",
+      "self_ref": "#/texts/13",
       "parent": {
         "$ref": "#/body"
       },
@@ -436,7 +576,7 @@
       "text": "Audit Response Playbook"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/14",
       "parent": {
         "$ref": "#/body"
       },
@@ -448,101 +588,20 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 738.696,
-            "r": 143.18399999999997,
-            "b": 727.596,
+            "t": 740.85,
+            "r": 268.55999999999995,
+            "b": 726.975,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            15
+            27
           ]
         }
       ],
-      "orig": "Request control",
-      "text": "Request control",
+      "orig": "Audit Response Playbook - 2",
+      "text": "Audit Response Playbook - 2",
       "level": 1
-    },
-    {
-      "self_ref": "#/texts/12",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 712.9256,
-            "r": 466.3464,
-            "b": 691.4556,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            164
-          ]
-        }
-      ],
-      "orig": "Every request receives a unique item number, owner, source, due date, reviewer, and release status. Team members do not send records directly from personal inboxes.",
-      "text": "Every request receives a unique item number, owner, source, due date, reviewer, and release status. Team members do not send records directly from personal inboxes."
-    },
-    {
-      "self_ref": "#/texts/13",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 678.3656,
-            "r": 458.65520000000015,
-            "b": 656.8956,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            120
-          ]
-        }
-      ],
-      "orig": "Clarifying questions are logged against the item so later reviewers can reproduce why a record was included or withheld.",
-      "text": "Clarifying questions are logged against the item so later reviewers can reproduce why a record was included or withheld."
-    },
-    {
-      "self_ref": "#/texts/14",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "furniture",
-      "label": "page_footer",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 46.8,
-            "t": 39.37059999999997,
-            "r": 340.126,
-            "b": 33.17309999999998,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            73
-          ]
-        }
-      ],
-      "orig": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
-      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
       "self_ref": "#/texts/15",
@@ -550,70 +609,16 @@
         "$ref": "#/body"
       },
       "children": [],
-      "content_layer": "furniture",
-      "label": "page_footer",
+      "content_layer": "body",
+      "label": "section_header",
       "prov": [
         {
           "page_no": 2,
           "bbox": {
-            "l": 529.824,
-            "t": 39.37059999999997,
-            "r": 565.1999999999999,
-            "b": 33.17309999999998,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            11
-          ]
-        }
-      ],
-      "orig": "Page 2 of 5",
-      "text": "Page 2 of 5"
-    },
-    {
-      "self_ref": "#/texts/16",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "furniture",
-      "label": "page_header",
-      "prov": [
-        {
-          "page_no": 3,
-          "bbox": {
-            "l": 46.8,
-            "t": 763.902,
-            "r": 113.805,
-            "b": 755.577,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            12
-          ]
-        }
-      ],
-      "orig": "NSH-COMP-900",
-      "text": "NSH-COMP-900"
-    },
-    {
-      "self_ref": "#/texts/17",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "furniture",
-      "label": "page_header",
-      "prov": [
-        {
-          "page_no": 3,
-          "bbox": {
-            "l": 473.6,
-            "t": 763.1840000000001,
-            "r": 565.1999999999998,
-            "b": 755.7840000000001,
+            "l": 51.84,
+            "t": 714.936,
+            "r": 188.51999999999998,
+            "b": 703.836,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -622,8 +627,64 @@
           ]
         }
       ],
-      "orig": "Audit Response Playbook",
-      "text": "Audit Response Playbook"
+      "orig": "Controlling requirement",
+      "text": "Controlling requirement",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 689.1655999999999,
+            "r": 489.31880000000007,
+            "b": 615.8556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            574
+          ]
+        }
+      ],
+      "orig": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P02-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P02-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 604.776,
+            "r": 159.192,
+            "b": 593.6759999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Required workflow",
+      "text": "Required workflow",
+      "level": 1
     },
     {
       "self_ref": "#/texts/18",
@@ -632,26 +693,25 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "section_header",
+      "label": "text",
       "prov": [
         {
-          "page_no": 3,
+          "page_no": 2,
           "bbox": {
-            "l": 51.84,
-            "t": 738.696,
-            "r": 175.212,
-            "b": 727.596,
+            "l": 54.72,
+            "t": 579.0056,
+            "r": 476.02480000000014,
+            "b": 505.6956,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            21
+            590
           ]
         }
       ],
-      "orig": "Collection and review",
-      "text": "Collection and review",
-      "level": 1
+      "orig": "Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P02-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P02-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
     },
     {
       "self_ref": "#/texts/19",
@@ -660,25 +720,26 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "text",
+      "label": "section_header",
       "prov": [
         {
-          "page_no": 3,
+          "page_no": 2,
           "bbox": {
-            "l": 54.72,
-            "t": 712.9256,
-            "r": 480.6156000000002,
-            "b": 691.4556,
+            "l": 51.84,
+            "t": 494.616,
+            "r": 228.53999999999996,
+            "b": 483.516,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            174
+            29
           ]
         }
       ],
-      "orig": "Collectors preserve source paths, revision dates, checksums, and access restrictions. A reviewer checks responsiveness, consistency, and unrelated information before release.",
-      "text": "Collectors preserve source paths, revision dates, checksums, and access restrictions. A reviewer checks responsiveness, consistency, and unrelated information before release."
+      "orig": "Timing and exception handling",
+      "text": "Timing and exception handling",
+      "level": 1
     },
     {
       "self_ref": "#/texts/20",
@@ -690,22 +751,22 @@
       "label": "text",
       "prov": [
         {
-          "page_no": 3,
+          "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 678.3656,
-            "r": 457.65239999999994,
-            "b": 656.8956,
+            "t": 468.8456,
+            "r": 489.8248000000001,
+            "b": 395.5356,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            126
+            584
           ]
         }
       ],
-      "orig": "The response lead maintains a gap log. Missing evidence is reported as missing; a substitute is not presented as the original.",
-      "text": "The response lead maintains a gap log. Missing evidence is reported as missing; a substitute is not presented as the original."
+      "orig": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P02-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P02-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
     },
     {
       "self_ref": "#/texts/21",
@@ -717,7 +778,7 @@
       "label": "page_footer",
       "prov": [
         {
-          "page_no": 3,
+          "page_no": 2,
           "bbox": {
             "l": 46.8,
             "t": 39.37059999999997,
@@ -744,7 +805,7 @@
       "label": "page_footer",
       "prov": [
         {
-          "page_no": 3,
+          "page_no": 2,
           "bbox": {
             "l": 529.824,
             "t": 39.37059999999997,
@@ -758,8 +819,8 @@
           ]
         }
       ],
-      "orig": "Page 3 of 5",
-      "text": "Page 3 of 5"
+      "orig": "Page 2 of 5",
+      "text": "Page 2 of 5"
     },
     {
       "self_ref": "#/texts/23",
@@ -771,7 +832,7 @@
       "label": "page_header",
       "prov": [
         {
-          "page_no": 4,
+          "page_no": 3,
           "bbox": {
             "l": 46.8,
             "t": 763.902,
@@ -798,7 +859,7 @@
       "label": "page_header",
       "prov": [
         {
-          "page_no": 4,
+          "page_no": 3,
           "bbox": {
             "l": 473.6,
             "t": 763.1840000000001,
@@ -825,22 +886,22 @@
       "label": "section_header",
       "prov": [
         {
-          "page_no": 4,
+          "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 738.696,
-            "r": 213.88799999999998,
-            "b": 727.596,
+            "t": 740.85,
+            "r": 268.55999999999995,
+            "b": 726.975,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            25
+            27
           ]
         }
       ],
-      "orig": "Release and communication",
-      "text": "Release and communication",
+      "orig": "Audit Response Playbook - 3",
+      "text": "Audit Response Playbook - 3",
       "level": 1
     },
     {
@@ -850,25 +911,26 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "text",
+      "label": "section_header",
       "prov": [
         {
-          "page_no": 4,
+          "page_no": 3,
           "bbox": {
-            "l": 54.72,
-            "t": 712.9256,
-            "r": 451.52519999999987,
-            "b": 691.4556,
+            "l": 51.84,
+            "t": 714.936,
+            "r": 219.22800000000004,
+            "b": 703.836,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            137
+            29
           ]
         }
       ],
-      "orig": "Only the response lead releases an approved package. The release manifest lists every file hash, redaction note, reviewer, and timestamp.",
-      "text": "Only the response lead releases an approved package. The release manifest lists every file hash, redaction note, reviewer, and timestamp."
+      "orig": "Records and exact identifiers",
+      "text": "Records and exact identifiers",
+      "level": 1
     },
     {
       "self_ref": "#/texts/27",
@@ -880,25 +942,436 @@
       "label": "text",
       "prov": [
         {
-          "page_no": 4,
+          "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 678.3656,
-            "r": 460.26520000000016,
-            "b": 656.8956,
+            "t": 689.1655999999999,
+            "r": 476.02480000000014,
+            "b": 615.8556,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            109
+            590
           ]
         }
       ],
-      "orig": "Operational staff route external questions to the response lead and do not speculate about scope or findings.",
-      "text": "Operational staff route external questions to the response lead and do not speculate about scope or findings."
+      "orig": "Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P03-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P03-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
     },
     {
       "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 604.776,
+            "r": 146.544,
+            "b": 593.6759999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Evidence quality",
+      "text": "Evidence quality",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 579.0056,
+            "r": 489.31880000000007,
+            "b": 505.6956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            584
+          ]
+        }
+      ],
+      "orig": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P03-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P03-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 494.616,
+            "r": 107.84399999999998,
+            "b": 483.516,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Audit trail",
+      "text": "Audit trail",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 468.8456,
+            "r": 489.8248000000001,
+            "b": 395.5356,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            574
+          ]
+        }
+      ],
+      "orig": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P03-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P03-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 46.8,
+            "t": 39.37059999999997,
+            "r": 340.126,
+            "b": 33.17309999999998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            73
+          ]
+        }
+      ],
+      "orig": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
+      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 529.824,
+            "t": 39.37059999999997,
+            "r": 565.1999999999999,
+            "b": 33.17309999999998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 3 of 5",
+      "text": "Page 3 of 5"
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 46.8,
+            "t": 763.902,
+            "r": 113.805,
+            "b": 755.577,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "NSH-COMP-900",
+      "text": "NSH-COMP-900"
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 473.6,
+            "t": 763.1840000000001,
+            "r": 565.1999999999998,
+            "b": 755.7840000000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "Audit Response Playbook",
+      "text": "Audit Response Playbook"
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 740.85,
+            "r": 268.55999999999995,
+            "b": 726.975,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "Audit Response Playbook - 4",
+      "text": "Audit Response Playbook - 4",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 714.936,
+            "r": 140.53199999999998,
+            "b": 703.836,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "Escalation path",
+      "text": "Escalation path",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 689.1655999999999,
+            "r": 489.31880000000007,
+            "b": 615.8556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            584
+          ]
+        }
+      ],
+      "orig": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P04-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P04-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 604.776,
+            "r": 143.20799999999997,
+            "b": 593.6759999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Related policies",
+      "text": "Related policies",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 579.0056,
+            "r": 489.31880000000007,
+            "b": 505.6956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            574
+          ]
+        }
+      ],
+      "orig": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P04-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P04-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 494.616,
+            "r": 169.224,
+            "b": 483.516,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Failure and recovery",
+      "text": "Failure and recovery",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 468.8456,
+            "r": 476.5308000000001,
+            "b": 395.5356,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            590
+          ]
+        }
+      ],
+      "orig": "Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P04-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P04-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+    },
+    {
+      "self_ref": "#/texts/43",
       "parent": {
         "$ref": "#/body"
       },
@@ -925,7 +1398,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/44",
       "parent": {
         "$ref": "#/body"
       },
@@ -952,7 +1425,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/45",
       "parent": {
         "$ref": "#/body"
       },
@@ -979,7 +1452,7 @@
       "text": "NSH-COMP-900"
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/46",
       "parent": {
         "$ref": "#/body"
       },
@@ -1006,7 +1479,7 @@
       "text": "Audit Response Playbook"
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/47",
       "parent": {
         "$ref": "#/body"
       },
@@ -1018,23 +1491,51 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 738.696,
-            "r": 103.17599999999997,
-            "b": 727.596,
+            "t": 740.85,
+            "r": 268.55999999999995,
+            "b": 726.975,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            8
+            27
           ]
         }
       ],
-      "orig": "Closeout",
-      "text": "Closeout",
+      "orig": "Audit Response Playbook - 5",
+      "text": "Audit Response Playbook - 5",
       "level": 1
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 714.936,
+            "r": 224.54399999999995,
+            "b": 703.836,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "Training and acknowledgment",
+      "text": "Training and acknowledgment",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/49",
       "parent": {
         "$ref": "#/body"
       },
@@ -1046,22 +1547,50 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 712.9256,
-            "r": 433.1068,
-            "b": 691.4556,
+            "t": 689.1655999999999,
+            "r": 489.31880000000007,
+            "b": 615.8556,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            146
+            574
           ]
         }
       ],
-      "orig": "At closeout, Compliance freezes the final manifest, decisions, correspondence, and follow-up commitments. Access is reduced to the retention team.",
-      "text": "At closeout, Compliance freezes the final manifest, decisions, correspondence, and follow-up commitments. Access is reduced to the retention team."
+      "orig": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P05-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P05-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 604.776,
+            "r": 144.55199999999996,
+            "b": 593.6759999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Review cadence",
+      "text": "Review cadence",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/51",
       "parent": {
         "$ref": "#/body"
       },
@@ -1073,22 +1602,77 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 678.3656,
-            "r": 459.1979999999998,
-            "b": 656.8956,
+            "t": 579.0056,
+            "r": 476.02480000000014,
+            "b": 505.6956,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            111
+            590
           ]
         }
       ],
-      "orig": "Lessons learned may update a public procedure, but restricted audit details remain in the controlled workspace.",
-      "text": "Lessons learned may update a public procedure, but restricted audit details remain in the controlled workspace."
+      "orig": "Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P05-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P05-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 494.616,
+            "r": 183.19199999999995,
+            "b": 483.516,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "Questions and support",
+      "text": "Questions and support",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 468.8456,
+            "r": 489.8248000000001,
+            "b": 395.5356,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            584
+          ]
+        }
+      ],
+      "orig": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P05-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P05-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+    },
+    {
+      "self_ref": "#/texts/54",
       "parent": {
         "$ref": "#/body"
       },
@@ -1115,7 +1699,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/55",
       "parent": {
         "$ref": "#/body"
       },

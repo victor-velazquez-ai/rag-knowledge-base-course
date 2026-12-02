@@ -1,32 +1,40 @@
 {
   "authorization": "sql-prefilter-tenant-and-role",
   "command": "uv run --frozen python -m rag_course.demos.rag_3_1 --capture-dir artifacts\\captures\\rag-3-1",
-  "commit": "uncommitted",
-  "corpus_hash": "1dfd465c080872b1ef341f38c51aff7069f64d2ecda649b3c109873c08253a9e",
+  "commit": "a0a655aaf9f08c85cc60cac87c4cc09e682f07c1",
+  "corpus_hash": "dd82329f397d286b491bf30a730281ee99e764411f7444ebb3761416a1d5ca25",
   "database": {
     "pgdata": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\.cache\\pgdata",
     "pgvector_extversion": "0.8.6",
     "pid": 22108,
-    "postmaster_rss_mb": 21.664,
+    "postmaster_rss_mb": 21.656,
     "process_count": 10,
-    "row_count": 87,
-    "rss_mb": 124.539,
+    "row_count": 785,
+    "rss_mb": 137.824,
     "server_version": "18.6",
     "tables": {
-      "northstar_health.knowledge_chunks": 76,
-      "pinebridge_care.knowledge_chunks": 11
+      "northstar_health.knowledge_chunks": 634,
+      "pinebridge_care.knowledge_chunks": 151
     }
   },
   "dirty": true,
-  "duration_seconds": 0.258398,
+  "duration_seconds": 0.549843,
   "embedding_cache_only": true,
-  "eval_hash": "d799dc65e8ffdeab878caead558aae92e41910178a9fa5d214dfb617a836fc26",
+  "eval_hash": "de9476828718035e0b53d8d0d53eb3406774c9c09deba22fd1efd889d14558f6",
   "key_values": {
-    "db_rows": 87,
-    "mrr_at_10": 0.7222222222222222,
-    "recall_at_5": 0.7222222222222222,
+    "baseline_mrr_delta": 0.0,
+    "baseline_recall_delta": 0.0,
+    "db_rows": 785,
+    "document_mrr_at_10": 0.758500417710944,
+    "document_recall_at_5": 0.8421052631578947,
+    "mrr_at_10": 0.5132518796992481,
+    "mrr_at_10_n": 38,
+    "recall_at_5": 0.6842105263157895,
+    "recall_at_5_n": 38,
     "tenant_leak_rate_at_5": 0.0,
-    "unauthorized_hit_rate_at_5": 0.0
+    "tenant_leak_rate_at_5_n": 3,
+    "unauthorized_hit_rate_at_5": 0.0,
+    "unauthorized_hit_rate_at_5_n": 4
   },
   "lesson_id": "rag-3-1",
   "model_id": "text-embedding-3-small",
@@ -48,5 +56,5 @@
   "provider": "openai",
   "retrieval_backend": "pgvector-exact-pgvectorstore-table",
   "schema_version": 1,
-  "timestamp_utc": "2026-12-02T05:28:56.830131+00:00"
+  "timestamp_utc": "2026-12-02T06:05:33.400750+00:00"
 }

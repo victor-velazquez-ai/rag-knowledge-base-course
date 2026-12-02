@@ -54,9 +54,8 @@ def main() -> None:
         key_values={
             "expected_rows": result["expected_rows"],
             "reconciled_rows": result["reconciled_rows"],
-            "inserted_this_run": result["inserted"],
-            "embedding_dimensions": OPENAI_EMBEDDING_DIMENSIONS,
             "database_version": db_info["server_version"],
+            "pgvector_version": db_info["pgvector_extversion"],
             "postgres_peak_rss_mb": db_info["peak_rss_mb"],
         },
         artifacts={

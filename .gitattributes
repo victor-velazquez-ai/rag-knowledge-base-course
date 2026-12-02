@@ -1,0 +1,11 @@
+* text=auto eol=lf
+
+*.pdf -text
+*.npy -text
+*.onnx -text
+*.png -text
+*.jpg -text
+*.jpeg -text
+*.mp4 -text
+*.ansi -text
+artifacts/** -text

@@ -3,9 +3,12 @@ from docling_core.types.doc import DoclingDocument
 from rag_course.demos import rag_2_3
 from rag_course.demos._group1 import (
     build_failure_matrix,
-    diagnostic_fixture,
     stable_chunk_comparison,
+    validate_baseline,
+    validate_docling_benchmark,
+    validate_frozen_hashes,
 )
+from rag_course.demos.rag_1_2 import render as render_baseline
 from rag_course.demos.rag_2_1 import benchmark_entry, inspect_cached_document
 from rag_course.demos.rag_2_3 import select_samples
 from rag_course.demos.rag_2_4 import render as render_reconciliation
@@ -22,7 +25,13 @@ def _question(query_id: str, category: str, status: str = "answered") -> GoldenQ
         role="employee",
         gold_document_ids=[f"DOC-{query_id}"],
         expected_status=status,
-        must_not_retrieve=["PBC-HR-101"] if category == "tenant" else [],
+        must_not_retrieve=(
+            ["PBC-HR-101"]
+            if category == "tenant"
+            else ["NSH-COMP-900"]
+            if category == "acl"
+            else []
+        ),
         category=category,
     )
 
@@ -34,60 +43,106 @@ def test_matriz_diagnostica_cubre_los_seis_fallos() -> None:
         _question("q03", "codigo exacto"),
         _question("q04", "fuera", "not_in_documents"),
         _question("q05", "acl", "not_authorized"),
-        _question("q06", "tenant"),
+        _question("q06", "tenant", "not_authorized"),
     ]
     rows = []
     for question in questions:
+        document_id = question.gold_document_ids[0]
+        tenant_id = "northstar-health"
+        allowed_roles = ["employee"]
+        if question.query_id == "q05":
+            document_id = "NSH-COMP-900"
+            allowed_roles = ["compliance"]
+        elif question.query_id == "q06":
+            document_id = "PBC-HR-101"
+            tenant_id = "pinebridge-care"
         rows.append(
             {
                 "query_id": question.query_id,
-                "observed_status": question.expected_status,
-                "recall_at_5": 0.0 if question.query_id == "q02" else 1.0,
-                "mrr_at_10": 1.0,
-                "retrieved_document_ids": [question.gold_document_ids[0]],
-                "tenant_leak_rate_at_5": 1.0 if question.query_id == "q06" else 0.0,
+                "observed_status": "answered",
+                "chunk_recall_at_5": 0.0 if question.query_id in {"q02", "q03"} else 1.0,
+                "chunk_mrr_at_10": 0.0 if question.query_id in {"q02", "q03"} else 1.0,
+                "retrieved_chunk_ids": [f"{document_id}:chunk"],
+                "retrieved_document_ids": [document_id],
+                "retrieved_hits": [
+                    {
+                        "chunk_id": f"{document_id}:chunk",
+                        "document_id": document_id,
+                        "tenant_id": tenant_id,
+                        "allowed_roles": allowed_roles,
+                    }
+                ],
             }
         )
     matrix = build_failure_matrix(questions, {"per_question": rows})
     assert [item["case"] for item in matrix] == [
         "hit",
-        "semantic_miss",
-        "exact_code",
-        "out_of_corpus",
-        "forbidden_document",
-        "other_tenant",
+        "chunk_miss",
+        "exact_code_miss",
+        "out_of_corpus_answered",
+        "forbidden_chunk_leak",
+        "other_tenant_chunk_leak",
     ]
+    assert matrix[4]["leak"] is True
+    assert matrix[5]["leak"] is True
 
 
-def test_fixture_inyecta_fallos_sin_mutar_baseline() -> None:
-    questions = [
-        _question("q01", "directo"),
-        _question("q02", "parafrasis"),
-        _question("q03", "codigo exacto"),
-        _question("q04", "fuera", "not_in_documents"),
-        _question("q05", "acl", "not_authorized"),
-        _question("q06", "tenant", "not_authorized"),
-    ]
-    questions[4].must_not_retrieve = ["NSH-COMP-900"]
-    rows = [
+def test_baseline_v2_exige_entre_50_y_60_preguntas() -> None:
+    rows = [{"query_id": f"q{index:02d}"} for index in range(1, 51)]
+    validate_baseline({"per_question": rows, "aggregates": {}}, minimum_questions=50)
+
+
+def test_baseline_v2_debe_coincidir_con_hashes_congelados(tmp_path) -> None:
+    corpus = tmp_path / "corpus-manifest.json"
+    golden = tmp_path / "golden.jsonl"
+    corpus_hash = "c" * 64
+    corpus.write_text(f'{{"corpus_hash":"{corpus_hash}"}}\n', encoding="utf-8")
+    golden.write_text('{"query_id":"q01"}\n', encoding="utf-8")
+    validate_frozen_hashes(
+        {"corpus_hash": corpus_hash, "eval_hash": sha256_file(golden)},
+        corpus_manifest=corpus,
+        golden=golden,
+    )
+
+
+def test_baseline_v2_muestra_n_y_separa_chunk_documento_seguridad() -> None:
+    aggregate = {
+        "chunk_recall_at_5": {"value": 0.5, "n": 40},
+        "chunk_mrr_at_10": {"value": 0.4, "n": 40},
+        "document_recall_at_5": {"value": 0.6, "n": 40},
+        "document_mrr_at_10": {"value": 0.5, "n": 40},
+        "span_coverage_at_5": {"value": 0.25, "n": 5},
+        "unauthorized_hit_rate_at_5": {"value": 0.2, "n": 4},
+        "tenant_leak_rate_at_5": {"value": 0.1, "n": 3},
+        "abstention_accuracy": {"value": 0.0, "n": 12},
+        "p50_latency_ms": {"value": 2.0, "n": 55},
+        "p95_latency_ms": {"value": 4.0, "n": 55},
+    }
+    stdout = render_baseline(
         {
-            "query_id": question.query_id,
-            "observed_status": "answered",
-            "recall_at_5": 1.0,
-            "mrr_at_10": 1.0,
-            "retrieved_document_ids": question.gold_document_ids,
-            "retrieved_chunk_ids": [],
-            "tenant_leak_rate_at_5": 0.0,
+            "backend": "postgresql-pgvector-exact-shared-unfiltered",
+            "per_question": [
+                {
+                    "query_id": "q01",
+                    "category": "vocabulary_mismatch",
+                    "observed_status": "answered",
+                    "chunk_recall_at_5": 0.0,
+                    "chunk_mrr_at_10": 0.0,
+                },
+                {
+                    "query_id": "q02",
+                    "category": "near_domain_out_of_corpus",
+                    "observed_status": "answered",
+                    "chunk_recall_at_5": None,
+                    "chunk_mrr_at_10": None,
+                },
+            ],
+            "aggregates": aggregate,
         }
-        for question in questions
-    ]
-    baseline = {"per_question": rows}
-    fixture = diagnostic_fixture(questions, baseline)
-    assert rows[1]["recall_at_5"] == 1.0
-    fixture_rows = {row["query_id"]: row for row in fixture["per_question"]}
-    assert fixture_rows["q02"]["fixture_fault"] == "semantic_miss"
-    assert fixture_rows["q05"]["fixture_fault"] == "unauthorized_hit"
-    assert fixture_rows["q06"]["fixture_fault"] == "tenant_leak"
+    )
+    assert "chunk recall@5: 0.500 (n=40)" in stdout
+    assert "document recall@5: 0.600 (n=40)" in stdout
+    assert "unauthorized_hit_rate@5: 0.200 (n=4)" in stdout
 
 
 def test_comparacion_de_chunks_detecta_estabilidad() -> None:
@@ -114,11 +169,31 @@ def test_benchmark_frio_enfoca_el_pdf_con_tabla() -> None:
         {
             "pdfs": [
                 {"document_id": "NSH-HR-101", "parse_seconds": 1.0},
-                {"document_id": "NSH-COMP-310", "parse_seconds": 2.0},
+                {"document_id": "NSH-COMP-320", "parse_seconds": 2.0},
             ]
         }
     )
-    assert entry == {"document_id": "NSH-COMP-310", "parse_seconds": 2.0}
+    assert entry == {"document_id": "NSH-COMP-320", "parse_seconds": 2.0}
+
+
+def test_benchmark_frio_debe_coincidir_con_pdf_y_paginas(tmp_path) -> None:
+    corpus = tmp_path / "corpus-manifest.json"
+    corpus.write_text(
+        '{"documents":[{"document_id":"D1","pdf_sha256":"' + "a" * 64 + '","target_pages":5}]}\n',
+        encoding="utf-8",
+    )
+    validate_docling_benchmark(
+        {
+            "pdfs": [
+                {
+                    "document_id": "D1",
+                    "pdf_sha256": "a" * 64,
+                    "page_count": 5,
+                }
+            ]
+        },
+        corpus_manifest=corpus,
+    )
 
 
 def test_hybrid_chunks_compara_dos_runs_y_conserva_tabla(monkeypatch) -> None:
@@ -159,9 +234,9 @@ def test_muestras_incluyen_extremos_del_manual_y_tabla() -> None:
 
 def test_reconciliacion_visible_conserva_versiones_y_cero_llamadas() -> None:
     stdout = render_reconciliation(
-        {"expected_rows": 87, "reconciled_rows": 87, "inserted": 0, "errors": []},
+        {"expected_rows": 864, "reconciled_rows": 864, "inserted": 0, "errors": []},
         {"server_version": "18.6", "pgvector_extversion": "0.8.6"},
     )
-    assert "filas reconciliadas: 87" in stdout
+    assert "filas reconciliadas: 864" in stdout
     assert "PostgreSQL: 18.6 | pgvector: 0.8.6" in stdout
     assert "nuevas llamadas OpenAI: 0" in stdout

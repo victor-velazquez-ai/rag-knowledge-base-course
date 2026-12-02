@@ -36,9 +36,11 @@ LESSONS = (
     "rag-7-1",
     "rag-7-2",
 )
-OPENAI_PROVIDER_FLAG = {"rag-3-3", "rag-3-4", "rag-4-2"}
+OPENAI_PROVIDER_FLAG = {"rag-3-3", "rag-3-4", "rag-4-2", "rag-7-1"}
 SELECTABLE_PROVIDER_FLAG = {"rag-6-1", "rag-6-2", "rag-7-2"}
-MEMORY_GATED = {"rag-2-1", "rag-2-4", "rag-3-1", "rag-3-2", "rag-3-3"}
+# La comprobación es barata y evita que una captura ligera se solape por error
+# con un proceso pesado externo en la laptop de grabación.
+MEMORY_GATED = set(LESSONS)
 
 
 def wait_for_memory(minimum_mb: float = 3500.0) -> float:

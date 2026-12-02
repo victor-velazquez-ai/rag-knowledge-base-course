@@ -1,18 +1,32 @@
 {
   "command": "uv run --frozen python -m rag_course.demos.rag_6_1 --provider claude-sub --capture-dir artifacts/captures/rag-6-1",
-  "commit": "uncommitted",
-  "corpus_hash": "1dfd465c080872b1ef341f38c51aff7069f64d2ecda649b3c109873c08253a9e",
-  "database": null,
+  "commit": "a0a655aaf9f08c85cc60cac87c4cc09e682f07c1",
+  "corpus_hash": "dd82329f397d286b491bf30a730281ee99e764411f7444ebb3761416a1d5ca25",
+  "database": {
+    "pgdata": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\.cache\\pgdata",
+    "pgvector_extversion": "0.8.6",
+    "pid": 22108,
+    "postmaster_rss_mb": 21.656,
+    "process_count": 10,
+    "rss_mb": 139.734,
+    "server_version": "18.6"
+  },
   "dirty": true,
-  "duration_seconds": 12.86802,
-  "eval_hash": "d799dc65e8ffdeab878caead558aae92e41910178a9fa5d214dfb617a836fc26",
+  "duration_seconds": 10.448586,
+  "eval_hash": "de9476828718035e0b53d8d0d53eb3406774c9c09deba22fd1efd889d14558f6",
   "generation_attempts": 1,
   "key_values": {
+    "backend": "postgres-pgvector-fts-rrf",
+    "chunk_mrr_at_10": 1.0,
+    "chunk_mrr_at_10_n": 1,
+    "chunk_recall_at_5": 1.0,
+    "chunk_recall_at_5_n": 1,
     "citation_validity": 1.0,
-    "context_token_budget": 125,
-    "context_tokens_used": 112,
+    "context_token_budget": 402,
+    "context_tokens_used": 356,
     "discarded_citation_rejected": true,
-    "included_spans": 1
+    "included_spans": 2,
+    "query_id": "q11"
   },
   "lesson_id": "rag-6-1",
   "metrics_narratable_as_api": false,
@@ -34,5 +48,5 @@
   },
   "provider": "claude-sub",
   "schema_version": 1,
-  "timestamp_utc": "2026-12-02T05:13:32.354921+00:00"
+  "timestamp_utc": "2026-12-02T06:08:13.740074+00:00"
 }

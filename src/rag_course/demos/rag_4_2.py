@@ -7,9 +7,12 @@ import time
 from collections.abc import Sequence
 from typing import Any
 
+import psycopg
+
 from rag_course.budget import budgeted_openai_chat, budgeted_openai_embeddings
 from rag_course.cli import demo_parser
 from rag_course.config import ARTIFACTS_ROOT, OPENAI_CHAT_MODEL
+from rag_course.db import database, server_info, wait_for_memory
 from rag_course.manifests import write_json
 from rag_course.raptor.build import (
     PROMPT_VERSION,
@@ -22,7 +25,10 @@ from rag_course.raptor.build import (
     validate_tree,
     write_tree_jsonl,
 )
+from rag_course.raptor.retrieve import index_tree_postgres
+from rag_course.security.tenancy import TENANT_SCHEMAS
 
+from ._group2_postgres import raw_psycopg_uri
 from ._group2_runtime import capture
 from ._group2_support import load_chunks, load_embedding_map
 from .rag_3_3 import _text_content
@@ -54,6 +60,18 @@ def _leaf_inputs() -> list[LeafInput]:
         )
         for chunk in chunks
     ]
+
+
+def _manual_access() -> tuple[str, list[str]]:
+    chunks = [chunk for chunk in load_chunks() if chunk.document_id == DOCUMENT_ID]
+    tenants = {chunk.tenant_id for chunk in chunks}
+    if len(tenants) != 1:
+        raise ValueError("El manual RAPTOR debe pertenecer a un solo tenant.")
+    role_sets = [set(chunk.allowed_roles) for chunk in chunks]
+    common_roles = sorted(set.intersection(*role_sets)) if role_sets else []
+    if not common_roles:
+        raise ValueError("El manual RAPTOR no tiene un ACL común válido.")
+    return tenants.pop(), common_roles
 
 
 def _summary_prompt(children: Sequence[RaptorNode], level: int) -> str:
@@ -93,6 +111,7 @@ def _build_live() -> tuple[list[RaptorNode], dict[str, Any]]:
                 "request_hash": result.request_hash,
                 "cache_hit": result.cache_hit,
                 "cost_usd": result.cost_usd,
+                "model_id": result.model_id,
             }
         )
         return SummaryResult(
@@ -139,7 +158,7 @@ def _build_live() -> tuple[list[RaptorNode], dict[str, Any]]:
         },
         "document_id": DOCUMENT_ID,
         "prompt_version": PROMPT_VERSION,
-        "model_id": OPENAI_CHAT_MODEL,
+        "model_id": calls[0]["model_id"] if calls else OPENAI_CHAT_MODEL,
         "tree_digest": tree_digest(nodes),
         **validation.model_dump(),
         "openai_cost_usd": round(sum(item["cost_usd"] for item in calls + embedding_calls), 10),
@@ -167,6 +186,7 @@ def main() -> None:
         nodes, build_manifest = _load_cached()
         replayed = True
     else:
+        wait_for_memory()
         nodes, build_manifest = _build_live()
         TREE_PATH.parent.mkdir(parents=True, exist_ok=True)
         write_tree_jsonl(TREE_PATH, nodes)
@@ -180,6 +200,17 @@ def main() -> None:
         for level in sorted({node.level for node in nodes})
     }
     root = next(node for node in nodes if node.node_id == validation.root_id)
+    tenant_id, allowed_roles = _manual_access()
+    with database() as uri, psycopg.connect(raw_psycopg_uri(uri)) as connection:
+        postgres_tree = index_tree_postgres(
+            connection,
+            TENANT_SCHEMAS["northstar-health"],
+            tenant_id,
+            allowed_roles,
+            DOCUMENT_ID,
+            nodes,
+        )
+        db = server_info()
     lines = [
         "RAPTOR-style determinista · no es la reproducción UMAP + GMM del paper",
         "clustering=AgglomerativeClustering(metric='cosine', linkage='average')",
@@ -191,6 +222,10 @@ def main() -> None:
         ),
         f"tree_cache_replayed={str(replayed).lower()}",
         f"validated=true source_page_count={len(root.source_pages)}",
+        (
+            f"postgres={postgres_tree['schema']}.{postgres_tree['table']} "
+            f"db={db['server_version']} pgvector={db['pgvector_extversion']}"
+        ),
     ]
     capture(
         LESSON_ID,
@@ -203,11 +238,22 @@ def main() -> None:
             "levels": validation.max_level + 1,
             "orphan_count": validation.orphan_count,
             "openai_cost_usd": build_manifest["openai_cost_usd"],
+            "postgres_node_count": postgres_tree["node_count"],
         },
-        artifacts={"tree.jsonl": TREE_PATH, "summary-manifest.json": build_manifest},
+        artifacts={
+            "tree.jsonl": TREE_PATH,
+            "summary-manifest.json": build_manifest,
+            "postgres-tree.json": postgres_tree,
+            "database.json": db,
+        },
         provider="openai",
-        model_id=OPENAI_CHAT_MODEL,
-        run_extra={"raptor_variant": "deterministic-agglomerative"},
+        model_id=str(build_manifest["model_id"]),
+        run_extra={
+            "raptor_variant": "deterministic-agglomerative",
+            "lesson_cap_usd": 0.08,
+            "database": db,
+            "retrieval_backend": "postgresql-pgvector-raptor-nodes",
+        },
         command_args=("--provider", args.provider) if args.provider else (),
     )
 

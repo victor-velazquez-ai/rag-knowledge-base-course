@@ -3,16 +3,28 @@
     "active_revision": "2026.2",
     "active_revision_count": 1,
     "served_chunk_ids": [
-      "northstar-health:NSH-IT-220:2026.2:b45ec91161f7:0000",
-      "northstar-health:NSH-IT-220:2026.2:a8e16e00c341:0001",
-      "northstar-health:NSH-IT-220:2026.2:97a8bec08770:0002",
-      "northstar-health:NSH-IT-220:2026.2:bdf9a02de2f3:0003",
-      "northstar-health:NSH-IT-220:2026.2:8c9df6fb1fd4:0004",
-      "northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005"
+      "northstar-health:NSH-IT-220:2026.2:00678be5aa75:0013",
+      "northstar-health:NSH-IT-220:2026.2:0269009aa512:0001",
+      "northstar-health:NSH-IT-220:2026.2:0756d2916feb:0008",
+      "northstar-health:NSH-IT-220:2026.2:16e977d44747:0002",
+      "northstar-health:NSH-IT-220:2026.2:23f2806c7f83:0005",
+      "northstar-health:NSH-IT-220:2026.2:35274813704f:0000",
+      "northstar-health:NSH-IT-220:2026.2:359869aba37a:0007",
+      "northstar-health:NSH-IT-220:2026.2:4cbc0753f5b4:0003",
+      "northstar-health:NSH-IT-220:2026.2:58993479ae91:0012",
+      "northstar-health:NSH-IT-220:2026.2:842b6203ab18:0014",
+      "northstar-health:NSH-IT-220:2026.2:8868d965a6d6:0010",
+      "northstar-health:NSH-IT-220:2026.2:8fb46cdb5b56:0006",
+      "northstar-health:NSH-IT-220:2026.2:a558062ac822:0004",
+      "northstar-health:NSH-IT-220:2026.2:b312e78321c6:0011",
+      "northstar-health:NSH-IT-220:2026.2:f48e7db9998f:0009"
+    ],
+    "served_revisions": [
+      "2026.2"
     ],
     "states": [
       {
-        "expected_chunks": 6,
+        "expected_chunks": 15,
         "revision": "2026.2",
         "state": "active",
         "validated": true
@@ -29,12 +41,15 @@
     "active_revision": "2026.3",
     "active_revision_count": 1,
     "served_chunk_ids": [
-      "northstar-health:NSH-IT-220:2026.3:172f9fe2200d:0001",
-      "northstar-health:NSH-IT-220:2026.3:9823f4ed45ea:0000"
+      "northstar-health:NSH-IT-220:2026.3:1b26825d8928:0000",
+      "northstar-health:NSH-IT-220:2026.3:ea619ae88bfd:0001"
+    ],
+    "served_revisions": [
+      "2026.3"
     ],
     "states": [
       {
-        "expected_chunks": 6,
+        "expected_chunks": 15,
         "revision": "2026.2",
         "state": "retired",
         "validated": true
@@ -47,26 +62,35 @@
       }
     ]
   },
+  "backend": "postgres",
   "base_reconciliation_after": {
     "errors": [],
-    "expected_rows": 87,
-    "reconciled_rows": 87
+    "expected_rows": 785,
+    "reconciled_rows": 785
   },
   "base_reconciliation_before": {
     "errors": [],
-    "expected_rows": 87,
-    "reconciled_rows": 87
+    "expected_rows": 785,
+    "reconciled_rows": 785
   },
+  "chunk_table": "update_demo_chunks",
+  "document_id": "NSH-IT-220",
   "embedding_api_calls": 0,
   "embedding_dimensions": 1536,
-  "embedding_request_hash": "2d57bacfb9af07f027a464f9f41e7dd5ef4f84c3d6ccc1f2c21af18074aacc69",
-  "fault_injected": "injected_after_insert",
+  "embedding_request_hash": "d4fca95a4c5b1ff044e71e06706de6d9156bd3cccc2bd126d02b1cae68165550",
+  "fault_injected": "fault_after_insert",
   "frozen_update_chunk_ids": [
-    "northstar-health:NSH-IT-220:2026.3:9823f4ed45ea:0000",
-    "northstar-health:NSH-IT-220:2026.3:172f9fe2200d:0001"
+    "northstar-health:NSH-IT-220:2026.3:1b26825d8928:0000",
+    "northstar-health:NSH-IT-220:2026.3:ea619ae88bfd:0001"
   ],
   "frozen_update_path": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\data\\updates\\NSH-IT-220-2026.3.json",
   "idempotent_reset_scope": "NSH-IT-220",
+  "metrics": {
+    "chunk_validation_pass_rate": {
+      "n": 2,
+      "value": 1.0
+    }
+  },
   "orphan_ids": 0,
   "resume": {
     "activated_revision": "2026.3",
@@ -76,22 +100,30 @@
   },
   "revision_evidence": [
     {
-      "chunk_id": "northstar-health:NSH-IT-220:2026.2:97a8bec08770:0002",
-      "document_id": "NSH-IT-220",
-      "page_end": 2,
-      "page_start": 2,
-      "revision": "2026.2",
-      "text": "The enrollment reference for standard workforce devices is `NSH-IT-220-E7`. The code identifies the workflow; it is not a password and does not grant access by itself.\nNew device registration must be completed within 72 hours of receipt. Identity verification occurs through the approved portal and support never asks for a password or recovery code."
-    },
-    {
-      "chunk_id": "northstar-health:NSH-IT-220:2026.3:9823f4ed45ea:0000",
+      "chunk_id": "northstar-health:NSH-IT-220:2026.2:0269009aa512:0001",
       "document_id": "NSH-IT-220",
       "page_end": 1,
       "page_start": 1,
+      "revision": "2026.2",
+      "section_path": [
+        "Ownership and audience"
+      ],
+      "text": "Access removal uses ticket category IAM-OFFBOARD and requires the HR case number. This section is identified as NSH-IT-220-P01-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+    },
+    {
+      "chunk_id": "northstar-health:NSH-IT-220:2026.3:ea619ae88bfd:0001",
+      "document_id": "NSH-IT-220",
+      "page_end": 2,
+      "page_start": 2,
       "revision": "2026.3",
-      "text": "The enrollment reference remains `NSH-IT-220-E7`. Starting with revision 2026.3, new device registration must be completed within 48 hours of receipt. Identity verification remains in the approved portal, and support never asks for a password or recovery code."
+      "section_path": [
+        "Access-removal workflow"
+      ],
+      "text": "Revision 2026.3 uses ticket category IAM-OFFBOARD-V2 and still requires the HR-OFF-24 case number. The revision is inserted and validated before revision 2026.2 is retired."
     }
   ],
+  "revision_table": "update_demo_revisions",
+  "schema": "northstar_health",
   "status": "completed",
-  "update_embedding_sha256": "e07f6f493ab8d1ddf3849d6da9a9af5bb39d222951b792eed08f4791bb9c152a"
+  "update_embedding_sha256": "e87ff41df678142cd1cb409d7d63972fbfa969c2988c02d9622528e23fac62cf"
 }

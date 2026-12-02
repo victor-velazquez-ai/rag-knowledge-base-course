@@ -15,6 +15,15 @@ def main() -> None:
     parser.parse_args()
     capture_root = Path("artifacts/captures")
     errors: list[str] = []
+    attributes_path = Path(".gitattributes")
+    attributes = (
+        attributes_path.read_text(encoding="utf-8").splitlines() if attributes_path.exists() else []
+    )
+    if "artifacts/** -text" not in attributes:
+        errors.append(
+            ".gitattributes debe marcar artifacts/** -text para que los hashes binarios "
+            "coincidan byte por byte tras checkout"
+        )
     if capture_root.exists():
         for capture in sorted(path for path in capture_root.iterdir() if path.is_dir()):
             errors.extend(f"{capture.name}: {error}" for error in verify_file_manifest(capture))

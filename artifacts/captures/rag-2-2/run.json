@@ -1,14 +1,14 @@
 {
   "command": "uv run --frozen python -m rag_course.demos.rag_2_2 --capture-dir artifacts/captures/rag-2-2",
-  "commit": "uncommitted",
-  "corpus_hash": "1dfd465c080872b1ef341f38c51aff7069f64d2ecda649b3c109873c08253a9e",
+  "commit": "a0a655aaf9f08c85cc60cac87c4cc09e682f07c1",
+  "corpus_hash": "dd82329f397d286b491bf30a730281ee99e764411f7444ebb3761416a1d5ca25",
   "database": null,
   "dirty": true,
-  "duration_seconds": 0.032332,
-  "eval_hash": "d799dc65e8ffdeab878caead558aae92e41910178a9fa5d214dfb617a836fc26",
+  "duration_seconds": 0.033199,
+  "eval_hash": "de9476828718035e0b53d8d0d53eb3406774c9c09deba22fd1efd889d14558f6",
   "key_values": {
-    "chunk_id": "northstar-health:NSH-COMP-310:2026.3:f2d8a850211a:0000",
-    "document_id": "NSH-COMP-310",
+    "chunk_id": "northstar-health:NSH-COMP-320:2026.1:68ed10b5481b:0000",
+    "document_id": "NSH-COMP-320",
     "header_count": 4,
     "known_cell": "7 years",
     "page": 3
@@ -32,6 +32,6 @@
   },
   "provider": "none",
   "schema_version": 1,
-  "source_document_json": "artifacts/docling/NSH-COMP-310.json",
-  "timestamp_utc": "2026-12-02T05:13:55.172161+00:00"
+  "source_document_json": "artifacts/docling/NSH-COMP-320.json",
+  "timestamp_utc": "2026-12-02T06:06:50.216250+00:00"
 }

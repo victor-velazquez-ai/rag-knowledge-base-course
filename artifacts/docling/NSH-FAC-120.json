@@ -4,7 +4,7 @@
   "name": "NSH-FAC-120",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 7375460453724717593,
+    "binary_hash": 10957264840920371387,
     "filename": "NSH-FAC-120.pdf"
   },
   "furniture": {
@@ -127,6 +127,63 @@
       },
       {
         "$ref": "#/texts/36"
+      },
+      {
+        "$ref": "#/texts/37"
+      },
+      {
+        "$ref": "#/texts/38"
+      },
+      {
+        "$ref": "#/texts/39"
+      },
+      {
+        "$ref": "#/texts/40"
+      },
+      {
+        "$ref": "#/texts/41"
+      },
+      {
+        "$ref": "#/texts/42"
+      },
+      {
+        "$ref": "#/texts/43"
+      },
+      {
+        "$ref": "#/texts/44"
+      },
+      {
+        "$ref": "#/texts/45"
+      },
+      {
+        "$ref": "#/texts/46"
+      },
+      {
+        "$ref": "#/texts/47"
+      },
+      {
+        "$ref": "#/texts/48"
+      },
+      {
+        "$ref": "#/texts/49"
+      },
+      {
+        "$ref": "#/texts/50"
+      },
+      {
+        "$ref": "#/texts/51"
+      },
+      {
+        "$ref": "#/texts/52"
+      },
+      {
+        "$ref": "#/texts/53"
+      },
+      {
+        "$ref": "#/texts/54"
+      },
+      {
+        "$ref": "#/texts/55"
       }
     ],
     "content_layer": "body",
@@ -196,7 +253,7 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "text",
+      "label": "section_header",
       "prov": [
         {
           "page_no": 1,
@@ -214,7 +271,8 @@
         }
       ],
       "orig": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
-      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
+      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
+      "level": 1
     },
     {
       "self_ref": "#/texts/3",
@@ -251,28 +309,56 @@
       },
       "children": [],
       "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 690.456,
+            "r": 167.196,
+            "b": 679.356,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Scope and authority",
+      "text": "Scope and authority",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
       "label": "text",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 688.4456,
-            "r": 456.61279999999994,
-            "b": 666.9756,
+            "t": 664.6856,
+            "r": 462.2707999999999,
+            "b": 591.3756,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            143
+            585
           ]
         }
       ],
-      "orig": "This procedure coordinates building operations only. Follow public emergency services and trained on-site responders for life-safety direction.",
-      "text": "This procedure coordinates building operations only. Follow public emergency services and trained on-site responders for life-safety direction."
+      "orig": "FAC-RED means close the affected zone and notify the facilities duty lead. This section is identified as NSH-FAC-120-P01-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "FAC-RED means close the affected zone and notify the facilities duty lead. This section is identified as NSH-FAC-120-P01-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
     },
     {
-      "self_ref": "#/texts/5",
+      "self_ref": "#/texts/6",
       "parent": {
         "$ref": "#/body"
       },
@@ -284,23 +370,23 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 655.896,
-            "r": 217.20000000000002,
-            "b": 644.7959999999999,
+            "t": 580.2959999999999,
+            "r": 193.88399999999996,
+            "b": 569.1959999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            30
+            22
           ]
         }
       ],
-      "orig": "Reporting a facility condition",
-      "text": "Reporting a facility condition",
+      "orig": "Ownership and audience",
+      "text": "Ownership and audience",
       "level": 1
     },
     {
-      "self_ref": "#/texts/6",
+      "self_ref": "#/texts/7",
       "parent": {
         "$ref": "#/body"
       },
@@ -312,22 +398,77 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 630.1256,
-            "r": 458.1768000000001,
-            "b": 608.6555999999999,
+            "t": 554.5255999999999,
+            "r": 491.3519999999999,
+            "b": 481.2156,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            179
+            559
           ]
         }
       ],
-      "orig": "Call the posted facilities number, state the site and room, describe observable conditions, and keep clear of a restricted area. Do not investigate equipment beyond your training.",
-      "text": "Call the posted facilities number, state the site and room, describe observable conditions, and keep clear of a restricted area. Do not investigate equipment beyond your training."
+      "orig": "Building events use hotline category FAC-URGENT. This section is identified as NSH-FAC-120-P01-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "Building events use hotline category FAC-URGENT. This section is identified as NSH-FAC-120-P01-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
     },
     {
-      "self_ref": "#/texts/7",
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 470.13599999999997,
+            "r": 253.21200000000002,
+            "b": 459.036,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "How to identify the current revision",
+      "text": "How to identify the current revision",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 444.3656,
+            "r": 468.8672,
+            "b": 371.05559999999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            588
+          ]
+        }
+      ],
+      "orig": "This procedure coordinates facilities only and gives no medical instructions. This section is identified as NSH-FAC-120-P01-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "This procedure coordinates facilities only and gives no medical instructions. This section is identified as NSH-FAC-120-P01-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+    },
+    {
+      "self_ref": "#/texts/10",
       "parent": {
         "$ref": "#/body"
       },
@@ -354,7 +495,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/8",
+      "self_ref": "#/texts/11",
       "parent": {
         "$ref": "#/body"
       },
@@ -381,7 +522,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/9",
+      "self_ref": "#/texts/12",
       "parent": {
         "$ref": "#/body"
       },
@@ -408,7 +549,7 @@
       "text": "NSH-FAC-120"
     },
     {
-      "self_ref": "#/texts/10",
+      "self_ref": "#/texts/13",
       "parent": {
         "$ref": "#/body"
       },
@@ -435,7 +576,7 @@
       "text": "Facilities Emergency Procedure"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/14",
       "parent": {
         "$ref": "#/body"
       },
@@ -447,101 +588,20 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 738.696,
-            "r": 158.52,
-            "b": 727.596,
+            "t": 740.85,
+            "r": 311.115,
+            "b": 726.975,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            18
+            34
           ]
         }
       ],
-      "orig": "Power interruption",
-      "text": "Power interruption",
+      "orig": "Facilities Emergency Procedure - 2",
+      "text": "Facilities Emergency Procedure - 2",
       "level": 1
-    },
-    {
-      "self_ref": "#/texts/12",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 712.9256,
-            "r": 498.5464000000005,
-            "b": 691.4556,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            200
-          ]
-        }
-      ],
-      "orig": "The site operations lead confirms the affected area, contacts Facilities, and starts the downtime communications card in NSH-OPS-410. Staff protect work in progress and use approved backup procedures.",
-      "text": "The site operations lead confirms the affected area, contacts Facilities, and starts the downtime communications card in NSH-OPS-410. Staff protect work in progress and use approved backup procedures."
-    },
-    {
-      "self_ref": "#/texts/13",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 678.3656,
-            "r": 449.9703999999999,
-            "b": 656.8956,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            149
-          ]
-        }
-      ],
-      "orig": "Facilities records generator status and estimated restoration time. Operations does not promise a reopening time until Facilities confirms stability.",
-      "text": "Facilities records generator status and estimated restoration time. Operations does not promise a reopening time until Facilities confirms stability."
-    },
-    {
-      "self_ref": "#/texts/14",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "furniture",
-      "label": "page_footer",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 46.8,
-            "t": 39.37059999999997,
-            "r": 340.126,
-            "b": 33.17309999999998,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            73
-          ]
-        }
-      ],
-      "orig": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
-      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
       "self_ref": "#/texts/15",
@@ -549,26 +609,27 @@
         "$ref": "#/body"
       },
       "children": [],
-      "content_layer": "furniture",
-      "label": "page_footer",
+      "content_layer": "body",
+      "label": "section_header",
       "prov": [
         {
           "page_no": 2,
           "bbox": {
-            "l": 529.824,
-            "t": 39.37059999999997,
-            "r": 565.1999999999999,
-            "b": 33.17309999999998,
+            "l": 51.84,
+            "t": 714.936,
+            "r": 188.51999999999998,
+            "b": 703.836,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            11
+            23
           ]
         }
       ],
-      "orig": "Page 2 of 5",
-      "text": "Page 2 of 5"
+      "orig": "Controlling requirement",
+      "text": "Controlling requirement",
+      "level": 1
     },
     {
       "self_ref": "#/texts/16",
@@ -576,26 +637,26 @@
         "$ref": "#/body"
       },
       "children": [],
-      "content_layer": "furniture",
-      "label": "page_header",
+      "content_layer": "body",
+      "label": "text",
       "prov": [
         {
-          "page_no": 3,
+          "page_no": 2,
           "bbox": {
-            "l": 46.8,
-            "t": 763.902,
-            "r": 105.30000000000001,
-            "b": 755.577,
+            "l": 54.72,
+            "t": 689.1655999999999,
+            "r": 491.3519999999999,
+            "b": 615.8556,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            11
+            559
           ]
         }
       ],
-      "orig": "NSH-FAC-120",
-      "text": "NSH-FAC-120"
+      "orig": "Building events use hotline category FAC-URGENT. This section is identified as NSH-FAC-120-P02-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "Building events use hotline category FAC-URGENT. This section is identified as NSH-FAC-120-P02-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
     },
     {
       "self_ref": "#/texts/17",
@@ -603,26 +664,27 @@
         "$ref": "#/body"
       },
       "children": [],
-      "content_layer": "furniture",
-      "label": "page_header",
+      "content_layer": "body",
+      "label": "section_header",
       "prov": [
         {
-          "page_no": 3,
+          "page_no": 2,
           "bbox": {
-            "l": 452.28,
-            "t": 763.1840000000001,
-            "r": 565.1999999999998,
-            "b": 755.7840000000001,
+            "l": 51.84,
+            "t": 604.776,
+            "r": 159.192,
+            "b": 593.6759999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            30
+            17
           ]
         }
       ],
-      "orig": "Facilities Emergency Procedure",
-      "text": "Facilities Emergency Procedure"
+      "orig": "Required workflow",
+      "text": "Required workflow",
+      "level": 1
     },
     {
       "self_ref": "#/texts/18",
@@ -631,26 +693,25 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "section_header",
+      "label": "text",
       "prov": [
         {
-          "page_no": 3,
+          "page_no": 2,
           "bbox": {
-            "l": 51.84,
-            "t": 738.696,
-            "r": 208.536,
-            "b": 727.596,
+            "l": 54.72,
+            "t": 579.0056,
+            "r": 468.36120000000005,
+            "b": 505.6956,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            27
+            588
           ]
         }
       ],
-      "orig": "Water, heating, and cooling",
-      "text": "Water, heating, and cooling",
-      "level": 1
+      "orig": "This procedure coordinates facilities only and gives no medical instructions. This section is identified as NSH-FAC-120-P02-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "This procedure coordinates facilities only and gives no medical instructions. This section is identified as NSH-FAC-120-P02-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
     },
     {
       "self_ref": "#/texts/19",
@@ -659,25 +720,26 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "text",
+      "label": "section_header",
       "prov": [
         {
-          "page_no": 3,
+          "page_no": 2,
           "bbox": {
-            "l": 54.72,
-            "t": 712.9256,
-            "r": 480.6431999999998,
-            "b": 691.4556,
+            "l": 51.84,
+            "t": 494.616,
+            "r": 228.53999999999996,
+            "b": 483.516,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            149
+            29
           ]
         }
       ],
-      "orig": "Report leaks, unusual temperature, odor, or equipment alarms immediately. The site lead marks affected rooms unavailable when directed by Facilities.",
-      "text": "Report leaks, unusual temperature, odor, or equipment alarms immediately. The site lead marks affected rooms unavailable when directed by Facilities."
+      "orig": "Timing and exception handling",
+      "text": "Timing and exception handling",
+      "level": 1
     },
     {
       "self_ref": "#/texts/20",
@@ -689,22 +751,22 @@
       "label": "text",
       "prov": [
         {
-          "page_no": 3,
+          "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 678.3656,
-            "r": 486.2736,
-            "b": 656.8956,
+            "t": 468.8456,
+            "r": 462.2707999999999,
+            "b": 395.5356,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            147
+            585
           ]
         }
       ],
-      "orig": "Only authorized technicians operate valves, panels, or mechanical controls. Employees move records and equipment only when it is safe and approved.",
-      "text": "Only authorized technicians operate valves, panels, or mechanical controls. Employees move records and equipment only when it is safe and approved."
+      "orig": "FAC-RED means close the affected zone and notify the facilities duty lead. This section is identified as NSH-FAC-120-P02-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "FAC-RED means close the affected zone and notify the facilities duty lead. This section is identified as NSH-FAC-120-P02-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
     },
     {
       "self_ref": "#/texts/21",
@@ -716,7 +778,7 @@
       "label": "page_footer",
       "prov": [
         {
-          "page_no": 3,
+          "page_no": 2,
           "bbox": {
             "l": 46.8,
             "t": 39.37059999999997,
@@ -743,7 +805,7 @@
       "label": "page_footer",
       "prov": [
         {
-          "page_no": 3,
+          "page_no": 2,
           "bbox": {
             "l": 529.824,
             "t": 39.37059999999997,
@@ -757,8 +819,8 @@
           ]
         }
       ],
-      "orig": "Page 3 of 5",
-      "text": "Page 3 of 5"
+      "orig": "Page 2 of 5",
+      "text": "Page 2 of 5"
     },
     {
       "self_ref": "#/texts/23",
@@ -770,7 +832,7 @@
       "label": "page_header",
       "prov": [
         {
-          "page_no": 4,
+          "page_no": 3,
           "bbox": {
             "l": 46.8,
             "t": 763.902,
@@ -797,7 +859,7 @@
       "label": "page_header",
       "prov": [
         {
-          "page_no": 4,
+          "page_no": 3,
           "bbox": {
             "l": 452.28,
             "t": 763.1840000000001,
@@ -824,22 +886,22 @@
       "label": "section_header",
       "prov": [
         {
-          "page_no": 4,
+          "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 738.696,
-            "r": 202.56,
-            "b": 727.596,
+            "t": 740.85,
+            "r": 311.115,
+            "b": 726.975,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            25
+            34
           ]
         }
       ],
-      "orig": "Access and accountability",
-      "text": "Access and accountability",
+      "orig": "Facilities Emergency Procedure - 3",
+      "text": "Facilities Emergency Procedure - 3",
       "level": 1
     },
     {
@@ -849,25 +911,26 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "text",
+      "label": "section_header",
       "prov": [
         {
-          "page_no": 4,
+          "page_no": 3,
           "bbox": {
-            "l": 54.72,
-            "t": 712.9256,
-            "r": 447.4219999999999,
-            "b": 691.4556,
+            "l": 51.84,
+            "t": 714.936,
+            "r": 219.22800000000004,
+            "b": 703.836,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            152
+            29
           ]
         }
       ],
-      "orig": "The site lead uses the current roster to account for staff at the assembly location. Visitors remain with their host unless responders direct otherwise.",
-      "text": "The site lead uses the current roster to account for staff at the assembly location. Visitors remain with their host unless responders direct otherwise."
+      "orig": "Records and exact identifiers",
+      "text": "Records and exact identifiers",
+      "level": 1
     },
     {
       "self_ref": "#/texts/27",
@@ -879,25 +942,436 @@
       "label": "text",
       "prov": [
         {
-          "page_no": 4,
+          "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 678.3656,
-            "r": 431.5611999999999,
-            "b": 669.8556,
+            "t": 689.1655999999999,
+            "r": 468.36120000000005,
+            "b": 615.8556,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            96
+            588
           ]
         }
       ],
-      "orig": "Reentry occurs only after the responsible public authority or Facilities lead releases the area.",
-      "text": "Reentry occurs only after the responsible public authority or Facilities lead releases the area."
+      "orig": "This procedure coordinates facilities only and gives no medical instructions. This section is identified as NSH-FAC-120-P03-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "This procedure coordinates facilities only and gives no medical instructions. This section is identified as NSH-FAC-120-P03-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
     },
     {
       "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 604.776,
+            "r": 146.544,
+            "b": 593.6759999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Evidence quality",
+      "text": "Evidence quality",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 579.0056,
+            "r": 462.2707999999999,
+            "b": 505.6956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            585
+          ]
+        }
+      ],
+      "orig": "FAC-RED means close the affected zone and notify the facilities duty lead. This section is identified as NSH-FAC-120-P03-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "FAC-RED means close the affected zone and notify the facilities duty lead. This section is identified as NSH-FAC-120-P03-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 494.616,
+            "r": 107.84399999999998,
+            "b": 483.516,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Audit trail",
+      "text": "Audit trail",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 468.8456,
+            "r": 491.85799999999995,
+            "b": 395.5356,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            559
+          ]
+        }
+      ],
+      "orig": "Building events use hotline category FAC-URGENT. This section is identified as NSH-FAC-120-P03-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "Building events use hotline category FAC-URGENT. This section is identified as NSH-FAC-120-P03-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 46.8,
+            "t": 39.37059999999997,
+            "r": 340.126,
+            "b": 33.17309999999998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            73
+          ]
+        }
+      ],
+      "orig": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
+      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 529.824,
+            "t": 39.37059999999997,
+            "r": 565.1999999999999,
+            "b": 33.17309999999998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 3 of 5",
+      "text": "Page 3 of 5"
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 46.8,
+            "t": 763.902,
+            "r": 105.30000000000001,
+            "b": 755.577,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "NSH-FAC-120",
+      "text": "NSH-FAC-120"
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 452.28,
+            "t": 763.1840000000001,
+            "r": 565.1999999999998,
+            "b": 755.7840000000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "Facilities Emergency Procedure",
+      "text": "Facilities Emergency Procedure"
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 740.85,
+            "r": 311.115,
+            "b": 726.975,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "Facilities Emergency Procedure - 4",
+      "text": "Facilities Emergency Procedure - 4",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 714.936,
+            "r": 140.53199999999998,
+            "b": 703.836,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "Escalation path",
+      "text": "Escalation path",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 689.1655999999999,
+            "r": 462.2707999999999,
+            "b": 615.8556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            585
+          ]
+        }
+      ],
+      "orig": "FAC-RED means close the affected zone and notify the facilities duty lead. This section is identified as NSH-FAC-120-P04-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "FAC-RED means close the affected zone and notify the facilities duty lead. This section is identified as NSH-FAC-120-P04-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 604.776,
+            "r": 143.20799999999997,
+            "b": 593.6759999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Related policies",
+      "text": "Related policies",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 579.0056,
+            "r": 491.3519999999999,
+            "b": 505.6956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            559
+          ]
+        }
+      ],
+      "orig": "Building events use hotline category FAC-URGENT. This section is identified as NSH-FAC-120-P04-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "Building events use hotline category FAC-URGENT. This section is identified as NSH-FAC-120-P04-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 494.616,
+            "r": 169.224,
+            "b": 483.516,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Failure and recovery",
+      "text": "Failure and recovery",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 468.8456,
+            "r": 468.8672,
+            "b": 395.5356,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            588
+          ]
+        }
+      ],
+      "orig": "This procedure coordinates facilities only and gives no medical instructions. This section is identified as NSH-FAC-120-P04-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "This procedure coordinates facilities only and gives no medical instructions. This section is identified as NSH-FAC-120-P04-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+    },
+    {
+      "self_ref": "#/texts/43",
       "parent": {
         "$ref": "#/body"
       },
@@ -924,7 +1398,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/44",
       "parent": {
         "$ref": "#/body"
       },
@@ -951,7 +1425,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/45",
       "parent": {
         "$ref": "#/body"
       },
@@ -978,7 +1452,7 @@
       "text": "NSH-FAC-120"
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/46",
       "parent": {
         "$ref": "#/body"
       },
@@ -1005,7 +1479,7 @@
       "text": "Facilities Emergency Procedure"
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/47",
       "parent": {
         "$ref": "#/body"
       },
@@ -1017,23 +1491,51 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 738.696,
-            "r": 146.54399999999998,
-            "b": 727.596,
+            "t": 740.85,
+            "r": 311.115,
+            "b": 726.975,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            15
+            34
           ]
         }
       ],
-      "orig": "Recovery record",
-      "text": "Recovery record",
+      "orig": "Facilities Emergency Procedure - 5",
+      "text": "Facilities Emergency Procedure - 5",
       "level": 1
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 714.936,
+            "r": 224.54399999999995,
+            "b": 703.836,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "Training and acknowledgment",
+      "text": "Training and acknowledgment",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/49",
       "parent": {
         "$ref": "#/body"
       },
@@ -1045,22 +1547,50 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 712.9256,
-            "r": 450.4856,
-            "b": 691.4556,
+            "t": 689.1655999999999,
+            "r": 491.3519999999999,
+            "b": 615.8556,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            148
+            559
           ]
         }
       ],
-      "orig": "The recovery record includes start and end times, rooms affected, vendor or authority references, inspections, approvals, and follow-up work orders.",
-      "text": "The recovery record includes start and end times, rooms affected, vendor or authority references, inspections, approvals, and follow-up work orders."
+      "orig": "Building events use hotline category FAC-URGENT. This section is identified as NSH-FAC-120-P05-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "Building events use hotline category FAC-URGENT. This section is identified as NSH-FAC-120-P05-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 604.776,
+            "r": 144.55199999999996,
+            "b": 593.6759999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Review cadence",
+      "text": "Review cadence",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/51",
       "parent": {
         "$ref": "#/body"
       },
@@ -1072,22 +1602,77 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 678.3656,
-            "r": 436.72239999999994,
-            "b": 656.8956,
+            "t": 579.0056,
+            "r": 468.36120000000005,
+            "b": 505.6956,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            107
+            588
           ]
         }
       ],
-      "orig": "Repeated failures or extended closure are escalated through the operational continuity path in NSH-OPS-410.",
-      "text": "Repeated failures or extended closure are escalated through the operational continuity path in NSH-OPS-410."
+      "orig": "This procedure coordinates facilities only and gives no medical instructions. This section is identified as NSH-FAC-120-P05-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "This procedure coordinates facilities only and gives no medical instructions. This section is identified as NSH-FAC-120-P05-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 494.616,
+            "r": 183.19199999999995,
+            "b": 483.516,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "Questions and support",
+      "text": "Questions and support",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 468.8456,
+            "r": 462.2707999999999,
+            "b": 395.5356,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            585
+          ]
+        }
+      ],
+      "orig": "FAC-RED means close the affected zone and notify the facilities duty lead. This section is identified as NSH-FAC-120-P05-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "text": "FAC-RED means close the affected zone and notify the facilities duty lead. This section is identified as NSH-FAC-120-P05-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+    },
+    {
+      "self_ref": "#/texts/54",
       "parent": {
         "$ref": "#/body"
       },
@@ -1114,7 +1699,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/55",
       "parent": {
         "$ref": "#/body"
       },

@@ -57,8 +57,7 @@ def test_physical_schema_comes_from_trusted_principal() -> None:
 
 def test_staged_update_ids_match_frozen_embedding_cache() -> None:
     data = load_update_inputs()
-    assert data.old_revision == "2026.2"
-    assert data.new_revision == "2026.3"
-    assert len(data.new_chunk_ids) == 2
-    assert all(":2026.3:" in chunk_id for chunk_id in data.new_chunk_ids)
+    assert data.old_revision != data.new_revision
+    assert len(data.new_chunk_ids) == len(data.new_chunks) == len(data.vectors)
+    assert all(f":{data.new_revision}:" in chunk_id for chunk_id in data.new_chunk_ids)
     assert len(data.embedding_sha256) == 64

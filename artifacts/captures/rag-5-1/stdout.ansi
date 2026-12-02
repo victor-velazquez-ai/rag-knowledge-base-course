@@ -1,7 +1,8 @@
-[1mrag-5-1 · ACL antes de recuperar[0m
-[32memployee reranker: 10 chunks autorizados[0m
-[32memployee contexto: 5 chunks autorizados[0m
-[36mcompliance recupera NSH-COMP-900: sí[0m
-chunks prohibidos en reranker employee: 0
-chunks prohibidos en contexto employee: 0
-unauthorized_hit_rate@5: 0.000
+[1mrag-5-1 · ACL en SQL antes del ranking[0m
+[36mquery congelada: q44 · backend: pgvector exacto[0m
+[32mrol denegado: employee · reranker: 10 hits[0m
+[32mrol autorizado: compliance · recupera NSH-COMP-900: sí[0m
+chunks prohibidos en reranker: 0
+chunks prohibidos en contexto: 0
+unauthorized_hit_rate@5: 0.000 (n=1)
+chunk recall@5: 1.000 · MRR@10: 1.000 (n=1)

@@ -1,27 +1,28 @@
 {
+  "abstention": false,
+  "acl_filter": false,
   "baseline_backend": "postgresql-pgvector-exact",
   "command": "uv run --frozen python -m rag_course.demos.rag_1_1 --capture-dir artifacts/captures/rag-1-1",
-  "commit": "uncommitted",
-  "corpus_hash": "1dfd465c080872b1ef341f38c51aff7069f64d2ecda649b3c109873c08253a9e",
+  "commit": "a0a655aaf9f08c85cc60cac87c4cc09e682f07c1",
+  "corpus_hash": "dd82329f397d286b491bf30a730281ee99e764411f7444ebb3761416a1d5ca25",
   "database": {
     "pgdata": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\.cache\\pgdata",
     "pgvector_extversion": "0.8.6",
     "pid": 22108,
-    "postmaster_rss_mb": 21.648,
+    "postmaster_rss_mb": 21.625,
     "process_count": 10,
-    "rss_mb": 122.77,
+    "rss_mb": 123.445,
     "server_version": "18.6"
   },
-  "diagnostic_fixture": false,
   "dirty": true,
-  "duration_seconds": 0.000737,
-  "eval_hash": "d799dc65e8ffdeab878caead558aae92e41910178a9fa5d214dfb617a836fc26",
-  "frozen_baseline_modified": false,
+  "duration_seconds": 0.003498,
+  "eval_hash": "de9476828718035e0b53d8d0d53eb3406774c9c09deba22fd1efd889d14558f6",
   "key_values": {
+    "chunk_misses": 2,
     "diagnostic_cases": 6,
+    "leak_cases": 2,
     "model_calls": 0,
-    "semantic_case_recall_at_5": 1.0,
-    "visible_failures": 3
+    "visible_failures": 5
   },
   "lesson_id": "rag-1-1",
   "model_id": null,
@@ -42,6 +43,9 @@
   },
   "provider": "none",
   "schema_version": 1,
-  "source_baseline": "artifacts/evals/baseline-vector.json",
-  "timestamp_utc": "2026-12-02T05:26:21.918698+00:00"
+  "selection": "frozen-v2-results",
+  "shared_index": true,
+  "source_baseline": "artifacts/evals/demo-rag.json",
+  "tenant_filter": false,
+  "timestamp_utc": "2026-12-02T06:06:32.555969+00:00"
 }

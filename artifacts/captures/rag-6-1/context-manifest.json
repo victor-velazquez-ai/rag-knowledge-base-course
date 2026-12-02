@@ -1,9 +1,21 @@
 {
-  "chunk_artifact": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\artifacts\\chunks.jsonl",
+  "backend": "postgres-pgvector-fts-rrf",
   "discarded": [
     {
-      "chunk_id": "northstar-health:NSH-IT-520:2026.1:e25606e1a3a4:0003:duplicate",
+      "chunk_id": "northstar-health:NSH-IT-240:2026.1:123814f7860e:0000:duplicate",
       "reason": "duplicate_content"
+    },
+    {
+      "chunk_id": "northstar-health:NSH-IT-240:2026.1:ff5bbbd16f4e:0007",
+      "reason": "context_budget"
+    },
+    {
+      "chunk_id": "northstar-health:NSH-IT-240:2026.1:3fba454fb732:0005",
+      "reason": "context_budget"
+    },
+    {
+      "chunk_id": "northstar-health:NSH-IT-240:2026.1:ac158117abad:0009",
+      "reason": "context_budget"
     },
     {
       "chunk_id": "synthetic-budget-overflow",
@@ -12,18 +24,30 @@
   ],
   "included": [
     {
-      "chunk_id": "northstar-health:NSH-IT-520:2026.1:e25606e1a3a4:0003",
-      "document_id": "NSH-IT-520",
-      "page_end": 3,
-      "page_start": 3,
+      "chunk_id": "northstar-health:NSH-IT-240:2026.1:123814f7860e:0000",
+      "document_id": "NSH-IT-240",
+      "page_end": 1,
+      "page_start": 1,
       "ref": "S1",
       "revision": "2026.1",
-      "score": 0.0,
-      "span_id": "northstar-health:NSH-IT-520:2026.1:e25606e1a3a4:0003",
-      "text": "Validate one non-destructive health check for each recorded dependency. If validation fails, revoke the new credential, restore the prior active version when available, and keep the maintenance state.\nThe ticket records timestamps, approvers, dependency checks, and rollback outcome. Application logs must not contain credential material.",
-      "token_count": 112
+      "score": 0.03252247488101534,
+      "span_id": "northstar-health:NSH-IT-240:2026.1:123814f7860e:0000",
+      "text": "MFA-042 means the registered authenticator clock is outside the accepted window. This section is identified as NSH-IT-240-P01-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "token_count": 178
+    },
+    {
+      "chunk_id": "northstar-health:NSH-IT-240:2026.1:06e0205c9eeb:0014",
+      "document_id": "NSH-IT-240",
+      "page_end": 5,
+      "page_start": 5,
+      "ref": "S2",
+      "revision": "2026.1",
+      "score": 0.032266458495966696,
+      "span_id": "northstar-health:NSH-IT-240:2026.1:06e0205c9eeb:0014",
+      "text": "MFA-042 means the registered authenticator clock is outside the accepted window. This section is identified as NSH-IT-240-P05-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "token_count": 178
     }
   ],
-  "token_budget": 125,
-  "tokens_used": 112
+  "token_budget": 402,
+  "tokens_used": 356
 }

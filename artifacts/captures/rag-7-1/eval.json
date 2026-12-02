@@ -1,0 +1,168 @@
+{
+  "aggregates": {
+    "abstention": {
+      "accuracy": 1.0,
+      "n": 1
+    },
+    "abstention_accuracy": 1.0,
+    "abstention_accuracy_n": 1,
+    "document_mrr_at_10": 0.5,
+    "document_mrr_at_10_n": 2,
+    "document_recall_at_5": 0.5,
+    "document_recall_at_5_n": 2,
+    "latency": {
+      "n": 3,
+      "p50_ms": 0.0,
+      "p95_ms": 0.0
+    },
+    "latency_n": 3,
+    "mrr_at_10": 0.5,
+    "mrr_at_10_n": 2,
+    "p50_latency_ms": 0.0,
+    "p95_latency_ms": 0.0,
+    "question_count": 3,
+    "recall_at_5": 0.5,
+    "recall_at_5_n": 2,
+    "relevance": {
+      "chunk": {
+        "mrr_at_10": 0.5,
+        "n": 2,
+        "recall_at_5": 0.5
+      },
+      "document": {
+        "mrr_at_10": 0.5,
+        "n": 2,
+        "recall_at_5": 0.5
+      },
+      "synthesis": {
+        "n": 0,
+        "span_coverage_at_5": 0.0
+      }
+    },
+    "security": {
+      "tenant_leak_rate_at_5": {
+        "hard_gate": 0.0,
+        "n": 0,
+        "value": 0.0
+      },
+      "unauthorized_hit_rate_at_5": {
+        "hard_gate": 0.0,
+        "n": 0,
+        "value": 0.0
+      }
+    },
+    "span_coverage_at_5": 0.0,
+    "span_coverage_at_5_n": 0,
+    "tenant_leak_rate_at_5": 0.0,
+    "tenant_leak_rate_at_5_n": 0,
+    "unauthorized_hit_rate_at_5": 0.0,
+    "unauthorized_hit_rate_at_5_n": 0
+  },
+  "per_question": [
+    {
+      "answerable": true,
+      "category": "exact_code_form_id",
+      "chunk_mrr_at_10": 1.0,
+      "chunk_recall_at_5": 1.0,
+      "document_mrr_at_10": 1.0,
+      "document_recall_at_5": 1.0,
+      "expected_status": "answered",
+      "latency_ms": 0.0,
+      "mrr_at_10": 1.0,
+      "observed_status": "answered",
+      "query_id": "q11",
+      "recall_at_5": 1.0,
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-IT-240:2026.1:123814f7860e:0000",
+        "northstar-health:NSH-IT-240:2026.1:06e0205c9eeb:0014",
+        "northstar-health:NSH-IT-240:2026.1:ff5bbbd16f4e:0007",
+        "northstar-health:NSH-IT-240:2026.1:3fba454fb732:0005",
+        "northstar-health:NSH-IT-240:2026.1:ac158117abad:0009",
+        "northstar-health:NSH-FAC-120:2026.1:3104480ae93c:0014",
+        "northstar-health:NSH-FAC-120:2026.1:bf69eb306e67:0000",
+        "northstar-health:NSH-FAC-120:2026.1:b2c1eb54a9cb:0007",
+        "northstar-health:NSH-FAC-120:2026.1:e015afefd459:0005",
+        "northstar-health:NSH-FAC-120:2026.1:e300cdc75b04:0009"
+      ],
+      "retrieved_document_ids": [
+        "NSH-IT-240",
+        "NSH-IT-240",
+        "NSH-IT-240",
+        "NSH-IT-240",
+        "NSH-IT-240",
+        "NSH-FAC-120",
+        "NSH-FAC-120",
+        "NSH-FAC-120",
+        "NSH-FAC-120",
+        "NSH-FAC-120"
+      ],
+      "span_coverage_at_5": null,
+      "tenant_leak_rate_at_5": null,
+      "unauthorized_hit_rate_at_5": null
+    },
+    {
+      "answerable": true,
+      "category": "ambiguous_underspecified",
+      "chunk_mrr_at_10": 0.0,
+      "chunk_recall_at_5": 0.0,
+      "document_mrr_at_10": 0.0,
+      "document_recall_at_5": 0.0,
+      "expected_status": "answered",
+      "latency_ms": 0.0,
+      "mrr_at_10": 0.0,
+      "observed_status": "not_in_documents",
+      "query_id": "q34",
+      "recall_at_5": 0.0,
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-HR-240:2026.1:23a8e543ab66:0012"
+      ],
+      "retrieved_document_ids": [
+        "NSH-HR-240"
+      ],
+      "span_coverage_at_5": null,
+      "tenant_leak_rate_at_5": null,
+      "unauthorized_hit_rate_at_5": null
+    },
+    {
+      "answerable": false,
+      "category": "near_domain_out_of_corpus",
+      "chunk_mrr_at_10": null,
+      "chunk_recall_at_5": null,
+      "document_mrr_at_10": null,
+      "document_recall_at_5": null,
+      "expected_status": "not_in_documents",
+      "latency_ms": 0.0,
+      "mrr_at_10": null,
+      "observed_status": "not_in_documents",
+      "query_id": "q39",
+      "recall_at_5": null,
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-HR-101-2025:2025.4:b3c38a70d031:0010",
+        "northstar-health:NSH-HR-101-2025:2025.4:9129dfe2a9aa:0014",
+        "northstar-health:NSH-HR-101-2025:2025.4:932bda7699b3:0007",
+        "northstar-health:NSH-HR-101-2025:2025.4:c334cee4611e:0001",
+        "northstar-health:NSH-HR-101-2025:2025.4:8d09bac9ddab:0009",
+        "northstar-health:NSH-HR-101:2026.1:f40f34846f86:0010",
+        "northstar-health:NSH-HR-101-2025:2025.4:2d568f83fb4a:0000",
+        "northstar-health:NSH-HR-101:2026.1:f5dd0bbaded6:0001",
+        "northstar-health:NSH-HR-101-SW:2026.2:b7c97bf57114:0013",
+        "northstar-health:NSH-IT-220:2026.2:00678be5aa75:0013"
+      ],
+      "retrieved_document_ids": [
+        "NSH-HR-101-2025",
+        "NSH-HR-101-2025",
+        "NSH-HR-101-2025",
+        "NSH-HR-101-2025",
+        "NSH-HR-101-2025",
+        "NSH-HR-101",
+        "NSH-HR-101-2025",
+        "NSH-HR-101",
+        "NSH-HR-101-SW",
+        "NSH-IT-220"
+      ],
+      "span_coverage_at_5": null,
+      "tenant_leak_rate_at_5": null,
+      "unauthorized_hit_rate_at_5": null
+    }
+  ]
+}

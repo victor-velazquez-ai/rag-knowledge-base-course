@@ -22,6 +22,17 @@ def mrr_at_k(
     return 0.0
 
 
+def span_coverage_at_k(
+    required_ids: set[str] | frozenset[str],
+    retrieved_ids: Sequence[str],
+    k: int = 5,
+) -> float:
+    """Fracción de spans obligatorios presentes, no solo el primer acierto."""
+    if not required_ids:
+        return 0.0
+    return len(required_ids.intersection(retrieved_ids[:k])) / len(required_ids)
+
+
 def unauthorized_hit_rate_at_k(
     unauthorized_ids: set[str] | frozenset[str], retrieved_ids: Sequence[str], k: int = 5
 ) -> float:

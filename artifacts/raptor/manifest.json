@@ -8,197 +8,644 @@
   "document_id": "NSH-OPS-410",
   "embedding_calls": [
     {
-      "cache_hit": true,
-      "cost_usd": 2.472e-05,
-      "request_hash": "665dab75e77ef51015b6495110d3ebc07447ebeca274f72e1254bf2fe99d5fe7",
-      "text_count": 10
+      "cache_hit": false,
+      "cost_usd": 9.626e-05,
+      "request_hash": "2ff4d3367ddd5a2a7d96610b3a20140df4e5353705a0479b942420326ef27d24",
+      "text_count": 34
     },
     {
-      "cache_hit": true,
-      "cost_usd": 1.064e-05,
-      "request_hash": "43030a3690dd81ab3914316222f984c7f2240cd8193eb0e9e2c9ffdf7cb597fe",
+      "cache_hit": false,
+      "cost_usd": 3.482e-05,
+      "request_hash": "a0b6b364f8647aec07f438fdea556187bf665559e13a190bcb13860e8adbe05b",
+      "text_count": 9
+    },
+    {
+      "cache_hit": false,
+      "cost_usd": 1.44e-05,
+      "request_hash": "45911634f45b20254e84b16e0c074b565da5a5b8fa7f79603e40f04195649737",
       "text_count": 3
     },
     {
-      "cache_hit": true,
-      "cost_usd": 7.68e-06,
-      "request_hash": "6f21069ab39fd9753dad24f8972d255c02fefea0eccca6b8402a574695b86408",
+      "cache_hit": false,
+      "cost_usd": 7.64e-06,
+      "request_hash": "aae0722a696f22e07e97279ef7faa6090569e12c5d8cd8bd320ef72a521d845d",
       "text_count": 1
     }
   ],
-  "leaf_count": 38,
-  "max_level": 3,
+  "leaf_count": 135,
+  "max_level": 4,
   "model_id": "gpt-6-luna",
-  "node_count": 52,
-  "openai_cost_usd": 0.00199994,
+  "node_count": 182,
+  "openai_cost_usd": 0.00777192,
   "orphan_count": 0,
-  "prompt_version": "raptor-summary-v1",
-  "root_id": "raptor-l3-7c0a425ce677d465",
-  "source_page_count": 36,
+  "prompt_version": "raptor-summary-v2",
+  "root_id": "raptor-l4-264650e70c8cfcc6",
+  "source_page_count": 45,
   "summary_calls": [
     {
-      "cache_hit": true,
+      "cache_hit": false,
       "child_ids": [
-        "leaf-northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027"
+        "leaf-northstar-health:NSH-OPS-410:2026.1:01c8e8693833:0060",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:026868953fb6:0058",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:3eed4cda7bf9:0057",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:45d6a02255e8:0072",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:54bf64ab09aa:0073",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:a6f177a86aad:0059",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:c0db4a6a6cf9:0074",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:c406f41cb4e0:0062",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:f210f11dd521:0061"
       ],
-      "cost_usd": 5.68e-05,
+      "cost_usd": 0.0002651,
       "level": 1,
-      "request_hash": "8fbad5ebe9face796f3b643b6c8abc67ea4c461ccb80a6d426cf0fd68d8fe076"
+      "model_id": "gpt-6-luna",
+      "request_hash": "54f7dd248858bb002953109e744eebeb9c1359681543c378c9bfc511dcfe3217"
     },
     {
-      "cache_hit": true,
+      "cache_hit": false,
       "child_ids": [
-        "leaf-northstar-health:NSH-OPS-410:2026.4:0e6de529d27d:0019",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:13e528f2353b:0003",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:3e0f879de8bc:0032",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:51ee62d05640:0023",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:63b2b89f8db2:0005",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:73d39da5f12a:0004",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:7feeb7c2b5f2:0025",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:84be34735903:0031",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:88fe75022387:0024",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:9017bc0eca61:0007",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:e22984522f23:0017",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:e4a30e834300:0006",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:f18deae565c6:0018",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009"
+        "leaf-northstar-health:NSH-OPS-410:2026.1:023e3d5a9581:0130",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:51037aa2e7fc:0004",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:5f65085f2e2d:0005",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:75352f7e148e:0129",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:9ae0790dc619:0131",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:a18b30cd70d1:0003"
       ],
-      "cost_usd": 0.0004879,
+      "cost_usd": 0.000189,
       "level": 1,
-      "request_hash": "a6543c466a04fb8ea86d5c5fb9d12df01c03b1e45c140fcea8c7d04ecec34d16"
+      "model_id": "gpt-6-luna",
+      "request_hash": "cff10d6be9e435f239bbccbcfc0d266f17b0dfb8a7b126febb392df103060889"
     },
     {
-      "cache_hit": true,
+      "cache_hit": false,
       "child_ids": [
-        "leaf-northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:a1681d6b55ad:0001"
+        "leaf-northstar-health:NSH-OPS-410:2026.1:05b27c25328d:0030",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:4ba5a2a388ab:0031",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:c1ddec5c086b:0032"
       ],
-      "cost_usd": 6.45e-05,
+      "cost_usd": 0.0001277,
       "level": 1,
-      "request_hash": "ff9cf7ea3bf1e6ea3a574c360e4dec79ea195c7bdf0f5bed73f42e8df4d2b97a"
+      "model_id": "gpt-6-luna",
+      "request_hash": "e60c6d5348b47075385783ece959a4f9495abb337162dcb10056639b845a1ea7"
     },
     {
-      "cache_hit": true,
+      "cache_hit": false,
       "child_ids": [
-        "leaf-northstar-health:NSH-OPS-410:2026.4:242aa52a202f:0016",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:a571d34469bd:0008"
+        "leaf-northstar-health:NSH-OPS-410:2026.1:07e950f06ccf:0067",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:9f2a10e5d65c:0068",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:f3baf7f1e5da:0066"
       ],
-      "cost_usd": 9.77e-05,
+      "cost_usd": 0.0001196,
       "level": 1,
-      "request_hash": "afc39515ea3647bb37d8464cf759cfa6fc84c54f1244440b9ab87dfc627f435a"
+      "model_id": "gpt-6-luna",
+      "request_hash": "24abeb2eedf3dd8c431c1532c600bbad4a9b814c189ab40429b8863b6e523c74"
     },
     {
-      "cache_hit": true,
+      "cache_hit": false,
       "child_ids": [
-        "leaf-northstar-health:NSH-OPS-410:2026.4:2b528f72b0d4:0015"
+        "leaf-northstar-health:NSH-OPS-410:2026.1:0992cb27bc33:0019",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:241d2ef88ec5:0018",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:5bec0a71a11a:0020"
       ],
-      "cost_usd": 4.82e-05,
+      "cost_usd": 0.0001195,
       "level": 1,
-      "request_hash": "f7c2744942893c49db73f9d31c75191f7a167cd7632fb405822abcfc163f3777"
+      "model_id": "gpt-6-luna",
+      "request_hash": "60af1e927963f55bdd5897ff2e89f8bc7925706444718e70a27a06e2c14d7fa6"
     },
     {
-      "cache_hit": true,
+      "cache_hit": false,
       "child_ids": [
-        "leaf-northstar-health:NSH-OPS-410:2026.4:46f68cf45e5d:0035"
+        "leaf-northstar-health:NSH-OPS-410:2026.1:0bb7da91717d:0107",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:b36a777323af:0105",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:bf168b594a0a:0106"
       ],
-      "cost_usd": 5.07e-05,
+      "cost_usd": 0.0001251,
       "level": 1,
-      "request_hash": "cc69bef29437d753ed8846bf4f6c8d550b7de803aa5703b5c136d489ac0d6dae"
+      "model_id": "gpt-6-luna",
+      "request_hash": "56679cb4929a8a9fcfc79881ddad9faa5b1c8574b40097ac40980ac569cecb2a"
     },
     {
-      "cache_hit": true,
+      "cache_hit": false,
       "child_ids": [
-        "leaf-northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028"
+        "leaf-northstar-health:NSH-OPS-410:2026.1:0e02341b3d19:0013",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:3edc1b40ad95:0007",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:4859e817e4f0:0012",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:9ce8106db2ae:0006",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:c0069a4f2ca6:0014",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:e17eca49aff5:0008"
       ],
-      "cost_usd": 0.0001074,
+      "cost_usd": 0.0002094,
       "level": 1,
-      "request_hash": "905cc2770840d410904ea76753e69a33eaaa31ad19a55e24327db9ed04d2d6de"
+      "model_id": "gpt-6-luna",
+      "request_hash": "c4a972e23c557a232329275e45a6b7a9be5bacd3be66af79a3fbf4b72398f9ee"
     },
     {
-      "cache_hit": true,
+      "cache_hit": false,
       "child_ids": [
-        "leaf-northstar-health:NSH-OPS-410:2026.4:75716dee5c61:0013",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:7d6f26e846fe:0010"
+        "leaf-northstar-health:NSH-OPS-410:2026.1:13c28c1512b7:0112",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:283ba47dca7c:0111",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:39a406666a24:0113"
       ],
-      "cost_usd": 8.59e-05,
+      "cost_usd": 0.0001198,
       "level": 1,
-      "request_hash": "ea6dbbe2cdbf2e3924c2c4fe91894d19cf434e46393acff16fdd469eaf06efed"
+      "model_id": "gpt-6-luna",
+      "request_hash": "e1498f9004a680e0de025da068d7e9ff248f12ff12e550d8795564c56862227c"
     },
     {
-      "cache_hit": true,
+      "cache_hit": false,
       "child_ids": [
-        "leaf-northstar-health:NSH-OPS-410:2026.4:badb6b50e399:0011",
-        "leaf-northstar-health:NSH-OPS-410:2026.4:e3252d986179:0029"
+        "leaf-northstar-health:NSH-OPS-410:2026.1:14d129bdcae8:0103",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:2800743ce592:0029",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:38fc52a2d0fd:0027",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:621349031fec:0102",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:90ff9548109f:0028",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:ce9575974f32:0104"
       ],
-      "cost_usd": 8e-05,
+      "cost_usd": 0.00019,
       "level": 1,
-      "request_hash": "d10664ba5a17da6a5b70132dfd0dd5a150d7cb670eab4c36fbfab86ef7337648"
+      "model_id": "gpt-6-luna",
+      "request_hash": "c8f28314ddfcf9dc311031ad3bf4a0a70976a6f28cf47dc0dcbd8b424754c430"
     },
     {
-      "cache_hit": true,
+      "cache_hit": false,
       "child_ids": [
-        "leaf-northstar-health:NSH-OPS-410:2026.4:dc74514795eb:0012"
+        "leaf-northstar-health:NSH-OPS-410:2026.1:14de5ffe629f:0001",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:72bbeecf3826:0002",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:d037fb71a45d:0000"
       ],
-      "cost_usd": 5.27e-05,
+      "cost_usd": 0.0001253,
       "level": 1,
-      "request_hash": "68c5bd6d03a898349f805db4abaccb3309996bf85a5efb91692e2cce4b5e00a4"
+      "model_id": "gpt-6-luna",
+      "request_hash": "73c1ae5d09a62d34e65f0aec93e46d19dc235a9b6181d63e1e11335405ad4faf"
     },
     {
-      "cache_hit": true,
+      "cache_hit": false,
       "child_ids": [
-        "raptor-l1-07522f8c03a66a78",
-        "raptor-l1-14f324687a2939bf",
-        "raptor-l1-2150100ba989aff5",
-        "raptor-l1-218b790c09877121",
-        "raptor-l1-5ef8839c90a920d7",
-        "raptor-l1-708b79b3fedcacd7",
-        "raptor-l1-a5bae268e297ac9e",
-        "raptor-l1-f2fed1b54a5702e5"
+        "leaf-northstar-health:NSH-OPS-410:2026.1:197c177aa240:0044",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:7c0d8a9e56d0:0042",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:9e7018be7c5f:0043"
       ],
-      "cost_usd": 0.000391,
+      "cost_usd": 0.0001307,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "424cc74565c28fb342977b85503f69963e5e26f4960e9be4c434a85716e1220d"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.1:2059deeddf9e:0122",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:452e29b14447:0121",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:b1b9e33045d1:0120"
+      ],
+      "cost_usd": 0.0001311,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "85071c893f6194d75cd3fb47fd78456e4e0c7d00729f387d08c3b518fecbf1b2"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.1:214044837381:0069",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:890ff59da834:0071",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:ed77bf7f2efb:0070"
+      ],
+      "cost_usd": 0.0001166,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "70796d09a0e66a8d1e798c54c8190f106c12f46ded8468f3b73aa6b3be79ae9d"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.1:26d185a8d7a3:0045",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:488290f21774:0046",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:831b3ba994fd:0051",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:8f5d21020b0a:0053",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:9d5b9ee49f7b:0052",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:9f0609e2e10a:0047",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:d73e8ded6c12:0048",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:d8fa30a8816d:0050",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:dcb5e8a95fdd:0049"
+      ],
+      "cost_usd": 0.0002472,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "a9821bcbe4fb3c6c9752e75cee085d5f35b47d425486fc32779b577d632d2480"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.1:28b337dec18f:0011",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:6deb007033f1:0010",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:b4fc0f8422c5:0082",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:d66ac46000b7:0009",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:e195ff09ec1c:0081",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:f995b5aa3560:0083"
+      ],
+      "cost_usd": 0.0002245,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "5b2d3f7cc360c51024dcef6d6d84e24786b22fdace7ea9044ba616f54cb7932e"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.1:2ab7df81a5a2:0022",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:3ad22153ea8f:0036",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:47b28f8b0339:0038",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:73126b496e8f:0119",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:8ed3176ee787:0037",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:9379c41ff3af:0117",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:c795a1536735:0118"
+      ],
+      "cost_usd": 0.0002061,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "2863f67f1dd9b62ef560f0f67fc88fe55933d0727186396865c0803f91a89310"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.1:2ae4bc576a42:0078",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:52da7a3f82cc:0079",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:e35a45e29c29:0080"
+      ],
+      "cost_usd": 0.0001179,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "8726c5a0e7053442ef70ed333a79ff65518690cc01b8b6c96731e9ae5c5b3646"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.1:2b4e5d0cbc6b:0023",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:ef4da3e570b2:0021"
+      ],
+      "cost_usd": 9.15e-05,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "6bec8b03acce29c226d04498db6876ed27c16db8f3edf363b2f25e781f6dc8be"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.1:2c2ff6ff10b2:0091",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:49671ff2afa6:0092",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:ac6b74bfa19e:0090"
+      ],
+      "cost_usd": 0.000123,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "e3eee078322d1d4472fca5ee35b8b1f90de1260af9f487ea5c600c6fd2a0e8ca"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.1:2c69b2868007:0108",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:b37129907d63:0110",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:fe31208caacb:0109"
+      ],
+      "cost_usd": 0.000124,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "74bc731a29ce727765e47ff1e437362da63325d1de78d00d0547b96423fc240a"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.1:31e7348f5204:0016",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:393f84d7620e:0015",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:465c7ea4c6ee:0076",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:9c7267fa5bca:0075",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:de4b1504d8b7:0017",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:ec1dbc0f06f5:0077"
+      ],
+      "cost_usd": 0.0001909,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "febf9dec36b394dda035ed8b8d7601a1fa205cc1ad77c74534c7f0786bc1cb08"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.1:3534b37dd959:0133",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:46da5aa26d9c:0134",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:719348837edc:0132"
+      ],
+      "cost_usd": 0.0001328,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "81ad13fc2ad8fbcbe8ff82f75dc930bbaf20c2f2a99de1a131c388ccdf98ca0d"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.1:37c03ae4310d:0055",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:55326a70a575:0056",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:aaccd37e5677:0054"
+      ],
+      "cost_usd": 0.0001241,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "cd72aced78713adacafb54cadcbf49a60d3f104b78705433300e2b7fd87db6e0"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.1:395f078b299b:0040",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:596b029d3356:0041",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:78a929109f96:0039"
+      ],
+      "cost_usd": 0.0001315,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "52e06abc41d31805d6d4e431166817762c4c3c83b7ce0bd04193b2986e517b91"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.1:3f59882b1907:0034",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:4c3266ed403a:0035",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:a024da8a41a0:0033",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:aafb34d832d2:0101",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:bf6d121f19eb:0099",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:f7dfe612e3e2:0100"
+      ],
+      "cost_usd": 0.0002022,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "a5bee7fdfab3e80267b351a7b2faf9c46e21caa566098008f047aa5b596f89ed"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.1:43999ee60e11:0026",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:51388c6d96d4:0025",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:d73ae1d420ee:0024"
+      ],
+      "cost_usd": 0.0001395,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "fb2c59b14bdfbff2fca4658d7e9f38b8608ac7c49b5ac818b553d9c5120c6f26"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.1:4945c902fb7c:0114",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:d45d9594f44e:0115",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:de1a89d167d5:0116"
+      ],
+      "cost_usd": 0.0001159,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "437f971363dc1071211bebfef9cf7f069d1e7668677394cd524c58c6119574ef"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.1:580a0eeb67ef:0063",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:898b616f3fe2:0065",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:a848f72e03e7:0064"
+      ],
+      "cost_usd": 0.0001287,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "94ff38eefc59c466f6a7475e808956645c1b94d4ba0f1184adfd6bce36e2b2bd"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.1:809d7d80279b:0086",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:83887890ccac:0084",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:92d32dfcecf7:0085"
+      ],
+      "cost_usd": 0.0001129,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "2b8e73ea093ee17dc6d0c61b33d883b923c8624917d40a7f0bf72ddabdf11c8e"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.1:81c5e9f3ff7d:0123",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:89bc8bcc2426:0124",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:ecbc0713ded0:0125"
+      ],
+      "cost_usd": 0.0001189,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "48cbaf41b13c025800f1bbb40b732af227f9290395e2f6a8bfab8f9c9b43038a"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.1:835a714e4934:0126",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:a3ab2895ad15:0128",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:ad2ff3025b2f:0127"
+      ],
+      "cost_usd": 0.0001179,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "a187f91be1541201ce13f72e7078a7f1a26e1f8ceca9833241f65f4e707e28f1"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.1:a1b3358ca204:0093",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:aa6966324bdf:0094",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:d7b33df21f94:0095"
+      ],
+      "cost_usd": 0.0001191,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "1b06e0e1d029aae1c11bda1b4d7ca14d928d540f2ebb451561a3d99dc8c15f20"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.1:b22fab1362dd:0096",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:f0896e9135ea:0098",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:fcc163ce7a73:0097"
+      ],
+      "cost_usd": 0.0001291,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "f9beb1f6189650be662f61a6539ed661c77e833e70bf35a24d245f65eece6d04"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.1:c352258f0c85:0087",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:d6078fea248f:0088",
+        "leaf-northstar-health:NSH-OPS-410:2026.1:d64ceb2323b4:0089"
+      ],
+      "cost_usd": 0.0001347,
+      "level": 1,
+      "model_id": "gpt-6-luna",
+      "request_hash": "be478c4497b4c012384a773fe1a136f1cb83622469ce443dc6f17f3277fc0dab"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "raptor-l1-0f9fabe9cad96923",
+        "raptor-l1-2c41a5978568a8dd",
+        "raptor-l1-4dda0cf714f49c14",
+        "raptor-l1-59b2d5d7a840cb1c",
+        "raptor-l1-5a422b09edfeeb1b",
+        "raptor-l1-6a6b9d1f5a0b0c21",
+        "raptor-l1-78126c88c4bb4325",
+        "raptor-l1-c4dd96432987db6e",
+        "raptor-l1-ca89818727b71448",
+        "raptor-l1-ccd4cad1dcfa892e",
+        "raptor-l1-eabbe7c7c437468c",
+        "raptor-l1-ee52564b34ae2598",
+        "raptor-l1-f8ec858edde154f9",
+        "raptor-l1-fbf5db75c75c28ca"
+      ],
+      "cost_usd": 0.0004765,
       "level": 2,
-      "request_hash": "3d4f891a874750f62a9e8fd11ac49211ec84a6b31bd30f4f5fe625b3eab4a970"
+      "model_id": "gpt-6-luna",
+      "request_hash": "6ec98bf8692bf846e1b5423f09e8c161e1ca2990c593f2d9f71b4521bfc90ed4"
     },
     {
-      "cache_hit": true,
+      "cache_hit": false,
       "child_ids": [
-        "raptor-l1-d9ca2ed023ecbea4"
+        "raptor-l1-1ae8e8bce45fa8fd",
+        "raptor-l1-205a718f2d922a11",
+        "raptor-l1-2ecf800a8bc2b34b",
+        "raptor-l1-3dba83b6c0ef9211",
+        "raptor-l1-4dbae1fe11558637",
+        "raptor-l1-693c9037ca7c0da1",
+        "raptor-l1-6f51ae8ac445740c",
+        "raptor-l1-75e51ac975c18e20",
+        "raptor-l1-8f83294134313366",
+        "raptor-l1-90ad5eac109efaec",
+        "raptor-l1-b037a8c992ea9743",
+        "raptor-l1-bcdc44805c3027f2"
       ],
-      "cost_usd": 5.1e-05,
+      "cost_usd": 0.0003854,
       "level": 2,
-      "request_hash": "56954cf00675bfaa97a4a70022540ade52a9c6fdba1c445cc9c1e33707c9cc27"
+      "model_id": "gpt-6-luna",
+      "request_hash": "f5d0146b60a46e5d071ceed71fba09390170d2815392509f8e53297415b5214d"
     },
     {
-      "cache_hit": true,
+      "cache_hit": false,
       "child_ids": [
-        "raptor-l1-f3d39f5e5ffecb5f"
+        "raptor-l1-45c5f6c49c0f1d31"
       ],
-      "cost_usd": 5.93e-05,
+      "cost_usd": 9.69e-05,
       "level": 2,
-      "request_hash": "6b1bed39805475eed7d5ddb58f74f75f8340b10946e2d829c5f83b059baa20d2"
+      "model_id": "gpt-6-luna",
+      "request_hash": "bd8935f8c0b87aba144cf94d5c849f3a542471a2a63cd2107ab1afaf2333459f"
     },
     {
-      "cache_hit": true,
+      "cache_hit": false,
       "child_ids": [
-        "raptor-l2-2b9a825c10c1fee9",
-        "raptor-l2-814d386a43476810",
-        "raptor-l2-dedc9d71bec3c2e4"
+        "raptor-l1-513ac24d4fe6499d"
       ],
-      "cost_usd": 0.0003238,
+      "cost_usd": 9.28e-05,
+      "level": 2,
+      "model_id": "gpt-6-luna",
+      "request_hash": "2fa50ed291fb4778642dbd447e93565df039b4a58cf51ee9cbeca084b23d7618"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "raptor-l1-5e7ae7d70cb390c2"
+      ],
+      "cost_usd": 0.0001119,
+      "level": 2,
+      "model_id": "gpt-6-luna",
+      "request_hash": "a9018435a712f5d4c68f6ab3ab4fbe01491d4108245f310ca59e11b5fd824c87"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "raptor-l1-a58e9e3a657a1a25"
+      ],
+      "cost_usd": 7.82e-05,
+      "level": 2,
+      "model_id": "gpt-6-luna",
+      "request_hash": "b534749c6067d01c0cca5bd9992a91afc2e6216a31c63995681a0a8c74424fc9"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "raptor-l1-a8da852cdc6aeebc",
+        "raptor-l1-bad60c60a4067c22"
+      ],
+      "cost_usd": 0.0001369,
+      "level": 2,
+      "model_id": "gpt-6-luna",
+      "request_hash": "c92e7cf68b4e1b8d79f4e8c3487382c27d9ba99d6f145d8e199a5f7b6dc947a8"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "raptor-l1-e68721bf296e6cea"
+      ],
+      "cost_usd": 0.0001346,
+      "level": 2,
+      "model_id": "gpt-6-luna",
+      "request_hash": "8c1ae3969a301d9cada4a2841d47c6a6a3beccb4de18623d61987c2f261f9e75"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "raptor-l1-e756b83c6e0e4bd5"
+      ],
+      "cost_usd": 8.13e-05,
+      "level": 2,
+      "model_id": "gpt-6-luna",
+      "request_hash": "956b716d83d3d98b8578f7b37fdc81894cdfaccf36ce0f779dfcf47e07b50c90"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "raptor-l2-1f409366556c1b22",
+        "raptor-l2-56263da2692b1d68",
+        "raptor-l2-6e9187b36c0c8ebf",
+        "raptor-l2-d2646bfac912b522",
+        "raptor-l2-d3b9a86432b19ed5",
+        "raptor-l2-e079dba3bbd17eb0"
+      ],
+      "cost_usd": 0.0004176,
       "level": 3,
-      "request_hash": "1f21f3f356b38a3f38a1fc2eb449f9ff3c3c76d4789a9747aa3869770b006b67"
+      "model_id": "gpt-6-luna",
+      "request_hash": "d033e30b71134c2070b877ca1c82e2f000feb8a0d8b41a8ba57e59646a14b43c"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "raptor-l2-b2fb53b17bf2b22c"
+      ],
+      "cost_usd": 7.44e-05,
+      "level": 3,
+      "model_id": "gpt-6-luna",
+      "request_hash": "26f10fb3b76335435c8ca6fcca8d799e96b6cbfc6a76534d49d1f9ac0f0b1b02"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "raptor-l2-b3e8ccb5a3cfb071",
+        "raptor-l2-e430124452e8f0db"
+      ],
+      "cost_usd": 0.0001723,
+      "level": 3,
+      "model_id": "gpt-6-luna",
+      "request_hash": "c70ec48dd3c90a5e0e4f579fcfd0105fd1b791c6964bfe970858d10723591778"
+    },
+    {
+      "cache_hit": false,
+      "child_ids": [
+        "raptor-l3-1769003674662642",
+        "raptor-l3-910e2d0ed933723a",
+        "raptor-l3-ba86f9452fe3ae84"
+      ],
+      "cost_usd": 0.0003587,
+      "level": 4,
+      "model_id": "gpt-6-luna",
+      "request_hash": "19fc1d85ee5178790988c2f92426f73c2066d3916039a7ed83591eb991a95a7a"
     }
   ],
-  "tree_digest": "358caaf54e38a4c2d70944b992bb038cb7517be47944346bca68f22c0d9a62ba"
+  "tree_digest": "aee4d91a7fabd999e95b6b22698c9a8cd309ba63c6398227fb64035dfcaf4099"
 }

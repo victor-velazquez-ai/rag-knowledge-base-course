@@ -1,9 +1,14 @@
 {
   "files": [
     {
-      "bytes": 10536,
+      "bytes": 944,
+      "path": "answer.json",
+      "sha256": "f09ad81f7b9cd5d17c1c8fbb7fb8edd8441b86639b525f5707a657820f77879f"
+    },
+    {
+      "bytes": 86372,
       "path": "capstone-report.json",
-      "sha256": "35920472fb077d7195a3dbcfb781960b4f50636d07a4fcaeff5fb3efb30c8330"
+      "sha256": "6f73fa0447dd70751d6f98f91a7b7c146ad83f6ba145c02461d7dff2fc14b731"
     },
     {
       "bytes": 114,
@@ -11,9 +16,29 @@
       "sha256": "680c790099c9d275413cf501ee2792621e8c66f5915aef1f56a7b7d0179d0ae8"
     },
     {
-      "bytes": 1201,
+      "bytes": 2144,
+      "path": "context-manifest.json",
+      "sha256": "95bc3cd28d68c4280494f7f010499ea39451b417d74b15d98f1c925359216fe7"
+    },
+    {
+      "bytes": 391,
+      "path": "generation-provenance.json",
+      "sha256": "826cb0849257804302bbac5d1533acfc58173d7b8c39a828da01f26bf2550c81"
+    },
+    {
+      "bytes": 77730,
+      "path": "matrix-rankings.json",
+      "sha256": "4c6c9662a6e3b24da024b798e95efad8fc69a68bb4c2b989f1f043a3fc2d9d20"
+    },
+    {
+      "bytes": 3424,
+      "path": "rejected-live-generation.json",
+      "sha256": "eb6a2cb83c67d1a85d725fa284fa249e6f671c5f1b729927b2e1120747635389"
+    },
+    {
+      "bytes": 2399,
       "path": "run.json",
-      "sha256": "c8c5b647e0ee82eb945fa3134a46aa94ce2b25f33337aad6ada2e475c663a4a1"
+      "sha256": "1545448dfacb5183f51b96e9ed42d80f9e25619e30807962b3965c29fd7a0495"
     },
     {
       "bytes": 0,
@@ -21,16 +46,16 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "bytes": 231,
+      "bytes": 422,
       "path": "stdout.ansi",
-      "sha256": "ac86a4a4ffa584bf34f63700ccf0ed1cc3381454a541ec59f401f8510e4e3f0a"
+      "sha256": "3e93365121e57cf56dc078882a23bddde1ea9def8623e5c05fc5a44c7e420947"
     },
     {
-      "bytes": 196,
+      "bytes": 378,
       "path": "stdout.txt",
-      "sha256": "25c63f814779200dff4d50b656bb796e7aad9ae2b2094fa94d0193dc86b75bac"
+      "sha256": "1d951491fff4f240731e8d2eeea1f10d1678dc50076a0f7c746ab557115137df"
     }
   ],
-  "package_sha256": "096e1bd7dd7d41dad3c3b4035fee25f541ef2ad6dbe18ded2ed6bb4e92129a89",
+  "package_sha256": "1a4e0ba453dc5ad79dffcac42a6229bc65b12885463483a101877acef21d0ca8",
   "schema_version": 1
 }

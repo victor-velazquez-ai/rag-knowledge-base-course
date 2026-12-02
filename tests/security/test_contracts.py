@@ -5,6 +5,14 @@ from rag_course.security.identity import Principal, principal_from_trusted_claim
 from rag_course.security.tenancy import reject_prompt_tenant_override, schema_for_principal
 
 
+def test_identidad_acepta_todos_los_roles_confiables_v2() -> None:
+    roles = {"facilities", "procurement", "finance", "trainer"}
+    principal = principal_from_trusted_claims(
+        {"sub": "specialist-1", "tenant_id": "northstar-health", "roles": sorted(roles)}
+    )
+    assert principal.roles == roles
+
+
 def test_acl_y_tenant_se_aplican_antes_de_recuperar() -> None:
     principal = Principal("user-1", "northstar-health", frozenset({"employee"}))
     candidates = [

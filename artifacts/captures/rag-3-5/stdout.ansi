@@ -1,9 +1,10 @@
 [36mAblation · mismo corpus, gold set y gates de seguridad
-variant                         recall@5  MRR@10  p50 ms  p95 ms  unauthorized  tenant
-vector exact                    0.7222    0.7222  2.721   3.025   0.0000       0.0000
-dense + FTS + RRF               0.7222    0.6944  2.528   6.320   0.0000       0.0000
-dense exact cache + cross-encoder 0.7222    0.6667  137.828 236.117 0.0000       0.0000
-dense exact cache + cross-encoder + multi-query 0.7222    0.6667  141.352 240.053 0.0000       0.0000
-mejor variante medida en esta suite=vector exact
+variant                         n   recall@5  MRR@10  delta_recall  delta_MRR  p50 ms  p95 ms  unauthorized  tenant
+vector (secured dense)          38  0.6842    0.5133  base     base    4.077   5.666   0.0000       0.0000
+dense + FTS + RRF               38  0.7632    0.5880  +0.0789  +0.0748 6.950   35.770  0.0000       0.0000
++ cross-encoder                 38  0.6842    0.5774  -0.0789  -0.0106 174.709 230.378 0.0000       0.0000
+  resultado=+ cross-encoder no mejoró ambas métricas de relevancia
++ multi-query                   38  0.6842    0.5792  +0.0000  +0.0018 168.221 221.034 0.0000       0.0000
+mejor variante medida en esta suite=dense + FTS + RRF
 matrix_complete=true
 [0m

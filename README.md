@@ -68,7 +68,7 @@ un lock entre procesos. El primer arranque dentro del sandbox de grabación fue
 rechazado por Windows con el error 87; el servidor se inició fuera del sandbox
 y el helper reutilizó ese mismo PID, sin abrir Docker ni un segundo Postgres.
 Las capturas finales miden PostgreSQL 18.6, pgvector 0.8.6 y un pico agregado de
-138.234 MiB durante la carga y reconciliación de 87 filas.
+155.086 MiB durante la reconciliación de 785 filas.
 
 ## Ejecutar los demos
 
@@ -108,7 +108,7 @@ uv run --frozen python -m rag_course.demos.rag_6_1 --provider claude-sub --captu
 uv run --frozen python -m rag_course.demos.rag_6_2 --provider claude-sub --capture-dir artifacts/captures/rag-6-2
 
 # 7 · CRAG y entrega
-uv run --frozen python -m rag_course.demos.rag_7_1 --capture-dir artifacts/captures/rag-7-1
+uv run --frozen python -m rag_course.demos.rag_7_1 --provider openai --capture-dir artifacts/captures/rag-7-1
 uv run --frozen python -m rag_course.demos.rag_7_2 --provider claude-sub --capture-dir artifacts/captures/rag-7-2
 ```
 
@@ -126,14 +126,16 @@ código distinto de cero si alguna lección no terminó.
 
 ## Datos y artefactos
 
-Los nueve documentos editables están en `data/sources/`; sus PDFs incluyen el
-banner de ficción en portada, footer y metadatos. El backbone congelado contiene
-87 chunks, 18 preguntas gold y embeddings OpenAI para corpus, preguntas y la
-revisión staged `2026.3`.
+Los 44 documentos editables (34 Northstar y 10 Pinebridge) están en
+`data/sources/`; sus PDFs incluyen el banner de ficción en cada página y en los
+metadatos. El backbone congelado contiene 260 páginas, 785 chunks y 50 preguntas
+gold. Una sola solicitud OpenAI produjo los embeddings del corpus, las preguntas
+y los dos chunks de la revisión staged `2026.3`.
 
 ```powershell
 uv run --frozen python scripts/generate_corpus.py
 uv run --frozen python scripts/build_chunks.py
+uv run --frozen python scripts/build_eval_v2.py
 uv run --frozen python scripts/validate_data.py
 uv run --frozen python scripts/build_embeddings.py
 ```
@@ -165,7 +167,7 @@ En Windows sin GNU Make, el equivalente de `make check` es:
 ```powershell
 uv run --frozen ruff check .
 uv run --frozen ruff format --check .
-uv run --frozen pytest -q -m "not integration and not live"
+uv run --frozen pytest -q -m "not integration and not live" tests exercises
 uv run --frozen python scripts/validate_data.py
 uv run --frozen python scripts/validate_artifacts.py --offline
 ```

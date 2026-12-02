@@ -1,0 +1,34 @@
+{
+  "answer": "MFA-042 significa que el reloj del autenticador registrado está fuera de la ventana aceptada.",
+  "citation_report": {
+    "citation_coverage": 1.0,
+    "citation_validity": 1.0,
+    "errors": [],
+    "valid": true
+  },
+  "claims": [
+    {
+      "citations": [
+        {
+          "document_id": "NSH-IT-240",
+          "page": 1,
+          "ref": "S1",
+          "revision": "2026.1",
+          "span_id": "northstar-health:NSH-IT-240:2026.1:123814f7860e:0000"
+        },
+        {
+          "document_id": "NSH-IT-240",
+          "page": 5,
+          "ref": "S2",
+          "revision": "2026.1",
+          "span_id": "northstar-health:NSH-IT-240:2026.1:06e0205c9eeb:0014"
+        }
+      ],
+      "text": "MFA-042 significa que el reloj del autenticador registrado está fuera de la ventana aceptada.",
+      "verifiable": true
+    }
+  ],
+  "generator_called": true,
+  "model_id": "claude-haiku-5-5",
+  "status": "answered"
+}

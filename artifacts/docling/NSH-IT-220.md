@@ -1,33 +1,71 @@
 ## FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE
 
-## Device and Access Policy
+## Device and Access Policy 2026
 
-This policy governs fictional Northstar devices and workforce access. IT Operations owns the controls and publishes changes through the service portal.
+## Scope and authority
 
-## Managed devices
+Assigned devices must be returned within 5 business days after separation. This section is identified as NSH-IT-220-P01-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Only enrolled, encrypted devices may access internal applications. Employees must not disable endpoint protection, share assigned equipment, or move restricted data to personal storage.
+## Ownership and audience
 
-## Access codes and verification
+Access removal uses ticket category IAM-OFFBOARD and requires the HR case number. This section is identified as NSH-IT-220-P01-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-The enrollment reference for standard workforce devices is `NSH-IT-220-E7`. The code identifies the workflow; it is not a password and does not grant access by itself.
+## How to identify the current revision
 
-New device registration must be completed within 72 hours of receipt. Identity verification occurs through the approved portal and support never asks for a password or recovery code.
+Revision 2026.2 replaced the former ten-day return window. This section is identified as NSH-IT-220-P01-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## Updates and restart window
+## Device and Access Policy 2026 - 2
 
-Critical operating-system updates install within 48 hours of release approval. Employees receive a notice and may defer a restart twice, but no later than the stated enforcement window.
+## Controlling requirement
 
-Devices that miss the window are placed in limited access until they check in and complete the update.
+Access removal uses ticket category IAM-OFFBOARD and requires the HR case number. This section is identified as NSH-IT-220-P02-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## Loss, theft, and replacement
+## Required workflow
 
-Lost or stolen equipment is reported immediately to the service desk and the employee's manager. The service desk records the asset tag, last known location, and callback number, then begins remote protection steps.
+Revision 2026.2 replaced the former ten-day return window. This section is identified as NSH-IT-220-P02-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Replacement equipment is issued only after the original asset is marked lost, stolen, damaged, or returned in the asset system.
+## Timing and exception handling
 
-## Exceptions and review
+Assigned devices must be returned within 5 business days after separation. This section is identified as NSH-IT-220-P02-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-An exception requires an owner, documented business reason, compensating control, and expiration date no longer than 90 days. IT Security reviews exceptions monthly.
+## Device and Access Policy 2026 - 3
 
-Service account recovery is deliberately outside this policy and is restricted under NSH-IT-520.
+## Records and exact identifiers
+
+Revision 2026.2 replaced the former ten-day return window. This section is identified as NSH-IT-220-P03-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Evidence quality
+
+Assigned devices must be returned within 5 business days after separation. This section is identified as NSH-IT-220-P03-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Audit trail
+
+Access removal uses ticket category IAM-OFFBOARD and requires the HR case number. This section is identified as NSH-IT-220-P03-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Device and Access Policy 2026 - 4
+
+## Escalation path
+
+Assigned devices must be returned within 5 business days after separation. This section is identified as NSH-IT-220-P04-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Related policies
+
+Access removal uses ticket category IAM-OFFBOARD and requires the HR case number. This section is identified as NSH-IT-220-P04-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Failure and recovery
+
+Revision 2026.2 replaced the former ten-day return window. This section is identified as NSH-IT-220-P04-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Device and Access Policy 2026 - 5
+
+## Training and acknowledgment
+
+Access removal uses ticket category IAM-OFFBOARD and requires the HR case number. This section is identified as NSH-IT-220-P05-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Review cadence
+
+Revision 2026.2 replaced the former ten-day return window. This section is identified as NSH-IT-220-P05-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Questions and support
+
+Assigned devices must be returned within 5 business days after separation. This section is identified as NSH-IT-220-P05-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.

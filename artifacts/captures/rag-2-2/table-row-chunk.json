@@ -1,24 +1,23 @@
 {
-  "chunk_id": "northstar-health:NSH-COMP-310:2026.3:f2d8a850211a:0000",
-  "embed_text": "Incident Reporting and Retention\nReporting and retention schedule\nLevel: Critical | Notify within: 30 minutes | Retain: 7 years | Operational criteria: Multi-site outage, confirmed restricted-data exposure, or regulator contact",
+  "chunk_id": "northstar-health:NSH-COMP-320:2026.1:68ed10b5481b:0000",
+  "embed_text": "Records Retention Schedule\nRecords retention schedule\nRecord class: Security access logs | Code: SEC-LOG | Retention: 7 years | Owner: Information Security",
   "metadata": {
     "allowed_roles": [
-      "clinical_ops",
       "compliance"
     ],
-    "content_sha256": "f2d8a850211adb247222d63ef15476bfa47b9f75d5d6c2750c2c16bf69f76a76",
-    "document_id": "NSH-COMP-310",
+    "content_sha256": "68ed10b5481b291c1c2d4ee5ea46ecfcd1e32d830e464b1376b3b25389f5e3c1",
+    "document_id": "NSH-COMP-320",
     "fictional": true,
     "kind": "table_row",
-    "knowledge_version": "2026-04-10",
+    "knowledge_version": "2026.1",
     "page_end": 3,
     "page_start": 3,
-    "revision": "2026.3",
+    "revision": "2026.1",
     "section_path": [
-      "Reporting and retention schedule"
+      "Records retention schedule"
     ],
     "tenant_id": "northstar-health",
-    "title": "Incident Reporting and Retention"
+    "title": "Records Retention Schedule"
   },
-  "page_content": "Incident Reporting and Retention\nReporting and retention schedule\nLevel: Critical | Notify within: 30 minutes | Retain: 7 years | Operational criteria: Multi-site outage, confirmed restricted-data exposure, or regulator contact"
+  "page_content": "Records Retention Schedule\nRecords retention schedule\nRecord class: Security access logs | Code: SEC-LOG | Retention: 7 years | Owner: Information Security"
 }

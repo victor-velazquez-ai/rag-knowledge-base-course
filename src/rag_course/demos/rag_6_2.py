@@ -1,4 +1,4 @@
-"""rag-6-2: abstención tipada y conflicto autorizado entre revisiones."""
+"""rag-6-2: abstención tipada y conflicto autorizado desde PostgreSQL."""
 
 from __future__ import annotations
 
@@ -6,38 +6,70 @@ import json
 import time
 from pathlib import Path
 
+import psycopg
+
 from rag_course.cli import demo_parser
 from rag_course.config import ARTIFACTS_ROOT
+from rag_course.db import database_url, server_info
+from rag_course.evals.metrics import span_coverage_at_k
 from rag_course.generation.answer import abstain, generate_grounded_answer
 from rag_course.generation.context import Passage, build_context
 from rag_course.generation.demo_support import emit_capture
 from rag_course.providers import choose_provider, create_chat_model, provider_identity
 from rag_course.testing import DeterministicChat
 
+from ._group3_postgres import raw_psycopg_uri
+from .rag_5_3 import CHUNK_TABLE, load_update_inputs
+
 LESSON_ID = "rag-6-2"
 
 
-def _revision_passages() -> tuple[list[Passage], Path]:
-    path = ARTIFACTS_ROOT / "captures" / "rag-5-3" / "update-transaction.json"
-    if not path.exists():
-        raise FileNotFoundError("Ejecuta rag-5-3 antes de capturar rag-6-2.")
-    payload = json.loads(path.read_text(encoding="utf-8"))
-    revisions = payload.get("revision_evidence", [])
-    if len(revisions) < 2:
-        raise ValueError("rag-5-3 no guardó las dos revisiones de evidencia.")
-    passages = [
-        Passage(
-            chunk_id=str(item["chunk_id"]),
-            document_id=str(item["document_id"]),
-            revision=item["revision"],
-            page_start=int(item["page_start"]),
-            page_end=int(item["page_end"]),
-            text=str(item["text"]),
-            span_id=str(item["chunk_id"]),
+def _revision_passages(connection_url: str) -> tuple[list[Passage], dict, Path]:
+    inputs = load_update_inputs()
+    evidence = list(inputs.revision_evidence)
+    wanted = [str(item["chunk_id"]) for item in evidence]
+    with psycopg.connect(raw_psycopg_uri(connection_url)) as connection:
+        rows = connection.execute(
+            f"""
+            SELECT chunk_id, content, metadata, state
+            FROM {inputs.schema}.{CHUNK_TABLE}
+            WHERE document_id = %s AND chunk_id = ANY(%s)
+            ORDER BY chunk_id
+            """,
+            (inputs.document_id, wanted),
+        ).fetchall()
+    by_id = {
+        str(chunk_id): {
+            "content": str(content),
+            "metadata": dict(metadata),
+            "state": str(state),
+        }
+        for chunk_id, content, metadata, state in rows
+    }
+    if set(by_id) != set(wanted):
+        raise AssertionError("rag-5-3 no dejó las dos revisiones comparables en Postgres.")
+    passages = []
+    states = {}
+    for item in evidence:
+        chunk_id = str(item["chunk_id"])
+        row = by_id[chunk_id]
+        metadata = row["metadata"]
+        states[str(metadata["revision"])] = row["state"]
+        passages.append(
+            Passage(
+                chunk_id=chunk_id,
+                document_id=str(metadata["document_id"]),
+                revision=str(metadata["revision"]),
+                page_start=int(metadata["page_start"]),
+                page_end=int(metadata["page_end"]),
+                text=row["content"],
+                span_id=chunk_id,
+            )
         )
-        for item in revisions[:2]
-    ]
-    return passages, path
+    if set(states.values()) != {"active", "retired"}:
+        raise AssertionError(f"Estados de revisión inesperados: {states}")
+    artifact = ARTIFACTS_ROOT / "captures" / "rag-5-3" / "update-transaction.json"
+    return passages, {"states": states, "rows": by_id}, artifact
 
 
 def _offline_payload(context) -> str:
@@ -87,14 +119,15 @@ def main() -> None:
     parser = demo_parser(LESSON_ID, accepts_provider=True)
     args = parser.parse_args()
     started = time.perf_counter()
-    passages, revision_artifact = _revision_passages()
-    context = build_context(passages, token_budget=500)
+    connection_url = database_url()
+    passages, postgres_evidence, revision_artifact = _revision_passages(connection_url)
+    context = build_context(passages, token_budget=800)
     if len(context.entries) != 2:
         raise AssertionError("El conflicto autorizado necesita ambas revisiones en contexto.")
 
     outside = abstain("not_in_documents")
     forbidden = abstain("not_authorized")
-    if "NSH-COMP-900" in forbidden.answer:
+    if any(passage.document_id in forbidden.answer for passage in passages):
         raise AssertionError("La abstención autorizada reveló el documento bloqueado.")
 
     provider = "offline-fake"
@@ -107,20 +140,27 @@ def main() -> None:
     if not conflict.citation_report.valid:
         raise AssertionError("El conflicto debe citar ambas revisiones.")
 
+    required_ids = {passage.chunk_id for passage in passages}
+    included_ids = list(context.included_chunk_ids)
+    coverage = span_coverage_at_k(required_ids, included_ids, 5)
+    if coverage != 1.0:
+        raise AssertionError("El contexto del conflicto no cubre las dos revisiones.")
     states = {
         "outside_corpus": outside.as_dict(),
         "authorized_conflict": conflict.as_dict(),
         "forbidden": forbidden.as_dict(),
     }
-    generator_calls = attempts
+    database = server_info()
     identity = provider_identity(provider) if provider != "offline-fake" else {}
     model_id = conflict.model_id or str(identity.get("model") or "deterministic-fake")
     lines = [
         ("bold", "rag-6-2 · Abstenerse también es responder"),
+        ("cyan", "evidencia del conflicto: PostgreSQL active + retired"),
         ("green", "fuera de corpus -> not_in_documents · generador: 0"),
-        ("cyan", f"conflicto autorizado -> conflict · generador: {generator_calls}"),
+        ("cyan", f"conflicto autorizado -> conflict · generador: {attempts}"),
         ("yellow", "sin permiso -> not_authorized · generador: 0"),
         (None, f"citas del conflicto válidas: {conflict.citation_report.valid}"),
+        (None, f"chunk span coverage@5: {coverage:.3f} (n=1)"),
         (None, "título bloqueado revelado: False"),
     ]
     emit_capture(
@@ -131,23 +171,31 @@ def main() -> None:
             "answer-states.json": states,
             "conflict-context.json": {
                 **context.as_dict(),
+                "backend": "postgres",
+                "postgres_evidence": postgres_evidence,
                 "revision_artifact": str(revision_artifact),
+                "metrics": {"chunk_span_coverage_at_5": {"value": coverage, "n": 1}},
             },
         },
         key_values={
+            "backend": "postgres",
             "outside_status": outside.status,
             "conflict_status": conflict.status,
             "forbidden_status": forbidden.status,
-            "generator_calls": generator_calls,
+            "generator_calls": attempts,
+            "chunk_span_coverage_at_5": coverage,
+            "chunk_span_coverage_at_5_n": 1,
             "blocked_title_revealed": False,
         },
         duration_seconds=time.perf_counter() - started,
         provider=provider,
         model_id=model_id,
         run_extra={
+            "database": database,
             "generation_attempts": attempts,
             "metrics_narratable_as_api": provider not in {"claude-sub", "offline-fake"},
         },
+        mirror=not args.offline,
     )
 
 

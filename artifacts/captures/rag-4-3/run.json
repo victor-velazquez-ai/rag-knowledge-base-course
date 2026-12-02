@@ -1,20 +1,32 @@
 {
   "command": "uv run --frozen python -m rag_course.demos.rag_4_3 --capture-dir artifacts\\captures\\rag-4-3",
-  "commit": "uncommitted",
-  "corpus_hash": "1dfd465c080872b1ef341f38c51aff7069f64d2ecda649b3c109873c08253a9e",
-  "database": null,
+  "commit": "a0a655aaf9f08c85cc60cac87c4cc09e682f07c1",
+  "corpus_hash": "dd82329f397d286b491bf30a730281ee99e764411f7444ebb3761416a1d5ca25",
+  "database": {
+    "pgdata": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\.cache\\pgdata",
+    "pgvector_extversion": "0.8.6",
+    "pid": 22108,
+    "postmaster_rss_mb": 21.656,
+    "process_count": 10,
+    "rss_mb": 133.336,
+    "server_version": "18.6"
+  },
   "dirty": true,
-  "duration_seconds": 0.13038,
+  "duration_seconds": 0.41868,
   "embedding_cache_only": true,
-  "eval_hash": "d799dc65e8ffdeab878caead558aae92e41910178a9fa5d214dfb617a836fc26",
+  "eval_hash": "de9476828718035e0b53d8d0d53eb3406774c9c09deba22fd1efd889d14558f6",
   "key_values": {
-    "collapsed_recall_at_5": 1.0,
-    "leaf_recall_at_5": 1.0,
+    "collapsed_recall_at_5": 0.6,
+    "collapsed_span_coverage_at_5": 0.4666666666666666,
+    "leaf_recall_at_5": 0.8,
+    "leaf_span_coverage_at_5": 0.4,
+    "synthesis_n": 5,
     "traversal_max_visited": 12,
-    "traversal_recall_at_5": 1.0
+    "traversal_recall_at_5": 0.6,
+    "traversal_span_coverage_at_5": 0.7333333333333333
   },
   "lesson_id": "rag-4-3",
-  "model_id": null,
+  "model_id": "text-embedding-3-small",
   "package_versions": {
     "docling": "2.155.0",
     "fastembed": "0.9.1",
@@ -30,9 +42,10 @@
     "pydantic": "2.14.4",
     "scikit-learn": "1.9.1"
   },
-  "provider": "none",
+  "provider": "openai",
   "raptor_variant": "deterministic-agglomerative",
+  "retrieval_backend": "postgresql-pgvector-raptor-nodes",
   "schema_version": 1,
   "summary_cache_only": true,
-  "timestamp_utc": "2026-12-02T05:17:13.453329+00:00"
+  "timestamp_utc": "2026-12-02T06:19:52.961603+00:00"
 }

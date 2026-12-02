@@ -12,9 +12,14 @@ def validate_question_pair(
     negative: Mapping[str, Any],
     *,
     known_document_ids: Sequence[str],
+    known_chunk_ids: Sequence[str] | None = None,
 ) -> dict[str, Any]:
     raise NotImplementedError("TODO: valida esquema, IDs y control negativo")
 
 
-def validate_additions(path: Path, known_document_ids: set[str]) -> list[Any]:
-    raise NotImplementedError("TODO: carga q19/q20 y valida sus contratos")
+def validate_additions(
+    path: Path,
+    known_document_ids: set[str],
+    known_chunk_ids: set[str] | None = None,
+) -> list[Any]:
+    raise NotImplementedError("TODO: carga q98/q99 y valida sus contratos")

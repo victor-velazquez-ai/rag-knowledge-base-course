@@ -15,7 +15,12 @@ from rag_course.raptor.build import (
 )
 from rag_course.raptor.retrieve import (
     collapsed_tree_search,
+    index_tree_postgres,
     leaf_search,
+    postgres_collapsed_tree_search,
+    postgres_leaf_search,
+    postgres_traversal_search,
+    span_coverage_at_k,
     traversal_search,
 )
 from rag_course.testing import DeterministicEmbeddings
@@ -102,6 +107,133 @@ def test_tres_estrategias_reportan_nodos_y_presupuesto_reales() -> None:
     assert traversal.visited_nodes <= 6
     assert traversal.context_tokens == sum(hit.token_count for hit in traversal.hits)
     assert all(result.context_tokens > 0 for result in (leaves, collapsed, traversal))
+
+
+def test_span_coverage_cuenta_spans_requeridos_y_no_nodos() -> None:
+    nodes = build_tree(inputs(), summarize=summarize, embed_texts=embed, max_children=2)
+    query = DeterministicEmbeddings(dimensions=8).embed_query("downtime escalation")
+    collapsed = collapsed_tree_search(query, nodes, top_k=3)
+    required = ["chunk-1", "chunk-3", "chunk-5"]
+    expected = {
+        chunk_id
+        for hit in collapsed.hits[:2]
+        for chunk_id in hit.source_chunk_ids
+        if chunk_id in required
+    }
+    assert span_coverage_at_k(required, collapsed.hits, k=2) == len(expected) / 3
+    assert span_coverage_at_k([], collapsed.hits, k=2) == 0.0
+    with pytest.raises(ValueError, match="positivo"):
+        span_coverage_at_k(required, collapsed.hits, k=0)
+
+
+class _Cursor:
+    def __init__(self, rows=()):
+        self._rows = list(rows)
+
+    def fetchall(self):
+        return self._rows
+
+
+class _RecordingConnection:
+    def __init__(self, rows=()):
+        self.rows = list(rows)
+        self.calls = []
+
+    def execute(self, query, params=()):
+        self.calls.append((query, params))
+        return _Cursor(self.rows if query.lstrip().startswith("WITH request") else ())
+
+
+def _db_row(node_id, level, score, source_ids, child_ids=()):
+    return (
+        node_id,
+        level,
+        score,
+        list(source_ids),
+        [{"document_id": "NSH-OPS-410", "page": 1}],
+        20,
+        list(child_ids),
+    )
+
+
+def test_arbol_se_indexa_y_busca_en_postgres_pgvector() -> None:
+    nodes = build_tree(inputs(), summarize=summarize, embed_texts=embed, max_children=2)
+    writer = _RecordingConnection()
+    inventory = index_tree_postgres(
+        writer,
+        "northstar_health",
+        "northstar-health",
+        ["clinical_ops", "compliance"],
+        "NSH-OPS-410",
+        nodes,
+    )
+    assert inventory["node_count"] == len(nodes)
+    assert "vector(8)" in writer.calls[0][0]
+    assert writer.calls[1][1] == ("NSH-OPS-410",)
+    assert len(writer.calls) == len(nodes) + 2
+
+    rows = [_db_row("leaf-chunk-3", 0, 0.91, ["chunk-3"])]
+    reader = _RecordingConnection(rows)
+    leaves = postgres_leaf_search(
+        reader,
+        "northstar_health",
+        "NSH-OPS-410",
+        [1.0, 0.0],
+        tenant_id="northstar-health",
+        role="clinical_ops",
+        top_k=1,
+    )
+    collapsed = postgres_collapsed_tree_search(
+        reader,
+        "northstar_health",
+        "NSH-OPS-410",
+        [1.0, 0.0],
+        tenant_id="northstar-health",
+        role="clinical_ops",
+        top_k=1,
+    )
+    assert leaves.hits[0].source_chunk_ids == ("chunk-3",)
+    assert leaves.strategy == "leaves" and collapsed.strategy == "collapsed_tree"
+    assert "embedding <=> request.query_embedding" in reader.calls[0][0]
+    assert "level = 0" in reader.calls[0][0]
+    assert "level = 0" not in reader.calls[1][0]
+
+
+class _TraversalConnection:
+    def __init__(self):
+        self.calls = []
+        self.rows = {
+            "root": _db_row("root", 2, 0.5, ["chunk-1", "chunk-2"], ["a", "b"]),
+            "a": _db_row("a", 1, 0.9, ["chunk-1"], ["leaf-1"]),
+            "b": _db_row("b", 1, 0.4, ["chunk-2"], ["leaf-2"]),
+            "leaf-1": _db_row("leaf-1", 0, 0.95, ["chunk-1"]),
+            "leaf-2": _db_row("leaf-2", 0, 0.3, ["chunk-2"]),
+        }
+
+    def execute(self, query, params=()):
+        self.calls.append((query, params))
+        ids = params[4]
+        rows = sorted((self.rows[item] for item in ids), key=lambda row: -row[2])
+        return _Cursor(rows)
+
+
+def test_traversal_postgres_puntua_hijos_y_respeta_presupuesto() -> None:
+    connection = _TraversalConnection()
+    result = postgres_traversal_search(
+        connection,
+        "northstar_health",
+        "NSH-OPS-410",
+        [1.0, 0.0],
+        tenant_id="northstar-health",
+        role="clinical_ops",
+        root_id="root",
+        top_k=3,
+        beam_width=1,
+        max_visited=3,
+    )
+    assert result.visited_node_ids == ("root", "a", "leaf-1")
+    assert result.visited_nodes == 3
+    assert all("node_id = ANY" in query for query, _ in connection.calls)
 
 
 def test_adaptadores_openai_de_raptor_usan_resultados_cacheables(monkeypatch) -> None:

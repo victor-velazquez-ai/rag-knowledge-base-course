@@ -1,0 +1,49 @@
+{
+  "available_memory_mb_before": 5148.9,
+  "database": {
+    "pgdata": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\.cache\\pgdata",
+    "pgvector_extversion": "0.8.6",
+    "pid": 22108,
+    "postmaster_rss_mb": 21.625,
+    "process_count": 10,
+    "rss_mb": 138.023,
+    "server_version": "18.6"
+  },
+  "final_rows": {
+    "northstar-health": 634,
+    "pinebridge-care": 151
+  },
+  "fts": {
+    "northstar-health": {
+      "gin_index": true,
+      "non_null_rows": 634
+    },
+    "pinebridge-care": {
+      "gin_index": true,
+      "non_null_rows": 151
+    }
+  },
+  "peak_postgres_process_tree_rss_mb": 167.465,
+  "previous_v1_rows_replaced": {
+    "northstar-health": 76,
+    "pinebridge-care": 11
+  },
+  "reconciliation": {
+    "errors": [],
+    "expected_rows": 785,
+    "inserted": 785,
+    "reconciled_rows": 785
+  },
+  "schema_version": 2,
+  "server_before": {
+    "pgdata": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\.cache\\pgdata",
+    "pgvector_extversion": "0.8.6",
+    "pid": 22108,
+    "postmaster_rss_mb": 21.625,
+    "process_count": 9,
+    "rss_mb": 108.82,
+    "server_version": "18.6"
+  },
+  "server_stopped": false,
+  "timestamp_utc": "2026-12-02T06:01:29.034940+00:00"
+}

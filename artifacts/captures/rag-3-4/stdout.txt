@@ -1,35 +1,86 @@
-Query rewriting acotado · original + dos alternativas · una ronda
-retrieval_backend=numpy-exact-cache (aislado para medir solo la reescritura)
+Query rewriting acotado · original + máximo dos alternativas · una ronda
+retrieval_backend=PostgreSQL pgvector + FTS + RRF; tenant/ACL antes del ranking
+db=18.6 pgvector=0.8.6
 
-query_id=q12 original=How do administrators rescue a non-human account credential and verify rollback?
-consultas=["How do administrators rescue a non-human account credential and verify rollback?", "administrator procedure to recover or retrieve non-human account credentials", "rollback verification steps after service account credential recovery"]
-mrr_before=1.0000 mrr_after=1.0000 delta=+0.0000
-before
-  01 northstar-health:NSH-IT-520:2026.1:e25606e1a3a4:0003 dense=0.56564 rerank=2.52622
-  02 northstar-health:NSH-IT-520:2026.1:25ed5d17d603:0002 dense=0.60113 rerank=-0.07554
-  03 northstar-health:NSH-IT-520:2026.1:62fae9c0abc2:0000 dense=0.44892 rerank=-5.93282
-  04 northstar-health:NSH-IT-520:2026.1:f3790b9b36cb:0004 dense=0.50287 rerank=-6.43682
-  05 northstar-health:NSH-IT-520:2026.1:c645b8b4d301:0001 dense=0.41673 rerank=-8.01931
-after multi-query
-  01 northstar-health:NSH-IT-520:2026.1:e25606e1a3a4:0003 dense=0.56564 rrf=0.046906 rerank=2.52622
-  02 northstar-health:NSH-IT-520:2026.1:25ed5d17d603:0002 dense=0.60113 rrf=0.049180 rerank=-0.07554
-  03 northstar-health:NSH-IT-520:2026.1:62fae9c0abc2:0000 dense=0.44892 rrf=0.047627 rerank=-5.93282
-  04 northstar-health:NSH-IT-520:2026.1:f3790b9b36cb:0004 dense=0.50287 rrf=0.047875 rerank=-6.43682
-  05 northstar-health:NSH-IT-520:2026.1:c645b8b4d301:0001 dense=0.41673 rrf=0.046394 rerank=-8.01931
+query_id=q34 original=Where's the checklist for the laptop thing when somebody leaves?
+consultas=["Where's the checklist for the laptop thing when somebody leaves?", "Employee offboarding laptop return checklist", "Departing employee equipment recovery and laptop checklist"]
+mrr_before=0.0000 mrr_after=0.0000 delta=+0.0000
+before: hybrid + cross-encoder
+  01 northstar-health:NSH-HR-FAQ-01:2026.1:251c753af5ef:0011 dense=0.46604 fts=0.30000 rrf=0.031778 rerank=1.42289
+  02 northstar-health:NSH-HR-FAQ-01:2026.1:5f583ad321e9:0013 dense=0.44808 fts=0.30000 rrf=0.030579 rerank=1.40172
+  03 northstar-health:NSH-HR-FAQ-01:2026.1:99b40af0b832:0004 dense=0.44868 fts=0.30000 rrf=0.030310 rerank=1.39680
+  04 northstar-health:NSH-HR-FAQ-01:2026.1:2c6ac9fcd897:0006 dense=0.47840 fts=0.30000 rrf=0.032258 rerank=1.38509
+  05 northstar-health:NSH-HR-FAQ-01:2026.1:7c75103eb1db:0002 fts=0.30000 rrf=0.015625 rerank=1.37001
+after: + multi-query
+  01 northstar-health:NSH-HR-FAQ-01:2026.1:251c753af5ef:0011 dense=0.46604 fts=0.30000 rrf=0.047674 rerank=1.42289
+  02 northstar-health:NSH-HR-FAQ-01:2026.1:5f583ad321e9:0013 dense=0.44808 fts=0.30000 rrf=0.030769 rerank=1.40172
+  03 northstar-health:NSH-HR-FAQ-01:2026.1:99b40af0b832:0004 dense=0.44868 fts=0.30000 rrf=0.044570 rerank=1.39680
+  04 northstar-health:NSH-HR-FAQ-01:2026.1:2c6ac9fcd897:0006 dense=0.47840 fts=0.30000 rrf=0.046759 rerank=1.38509
+  05 northstar-health:NSH-HR-FAQ-01:2026.1:7c75103eb1db:0002 fts=0.30000 rrf=0.029211 rerank=1.37001
 
-query_id=q13 original=For the incident record, what must happen before actions and final disposition can be closed?
-consultas=["For the incident record, what must happen before actions and final disposition can be closed?", "incident record requirements before actions and final disposition can be closed", "incident closure prerequisites for completing actions and recording final disposition"]
+query_id=q35 original=Where do I put that access issue with the second sign-in step?
+consultas=["Where do I put that access issue with the second sign-in step?", "Where should I report or escalate an issue with the second sign-in step?", "Policy for reporting multi-factor authentication or two-step verification access issues"]
+mrr_before=0.0000 mrr_after=0.0000 delta=+0.0000
+before: hybrid + cross-encoder
+  01 northstar-health:NSH-IT-220-2025:2025.3:cb8de4978d05:0008 fts=0.20000 rrf=0.015625 rerank=-10.43957
+  02 northstar-health:NSH-IT-220-2025:2025.3:f58e6d730729:0003 fts=0.20000 rrf=0.015385 rerank=-10.45376
+  03 northstar-health:NSH-IT-220-2025:2025.3:25f0c602d8e9:0010 fts=0.20000 rrf=0.016393 rerank=-10.45515
+  04 northstar-health:NSH-IT-220-2025:2025.3:3194cc56f9e9:0012 fts=0.20000 rrf=0.016129 rerank=-10.47937
+  05 northstar-health:NSH-IT-220-2025:2025.3:4ff9a5ac0529:0001 fts=0.20000 rrf=0.015873 rerank=-10.51297
+after: + multi-query
+  01 northstar-health:NSH-IT-220-2025:2025.3:25f0c602d8e9:0010 fts=0.20000 rrf=0.016129 rerank=-10.45515
+  02 northstar-health:NSH-IT-220-2025:2025.3:3194cc56f9e9:0012 fts=0.20000 rrf=0.015625 rerank=-10.47937
+  03 northstar-health:NSH-FAC-130:2026.1:26b996aaa6e4:0013 fts=0.30000 rrf=0.016129 rerank=-10.97966
+  04 northstar-health:NSH-IT-230:2026.1:13b391369f39:0009 dense=0.39053 rrf=0.031258 rerank=-11.33706
+  05 northstar-health:NSH-FAC-130:2026.1:7bf7022faaa2:0008 fts=0.10000 rrf=0.030777 rerank=-11.36902
+
+query_id=q36 original=What's the new person training place called?
+consultas=["What's the new person training place called?", "What is the name of the new employee training location?", "New hire training site or onboarding center name"]
 mrr_before=1.0000 mrr_after=1.0000 delta=+0.0000
-before
-  01 northstar-health:NSH-COMP-310:2026.3:64ceacbf55a5:0006 dense=0.60369 rerank=0.38267
-  02 northstar-health:NSH-COMP-310:2026.3:af4c35a51be7:0002 dense=0.46957 rerank=-6.34276
-  03 northstar-health:NSH-COMP-310:2026.3:b05f8d5b3ff9:0005 dense=0.44109 rerank=-6.57348
-  04 northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030 dense=0.42892 rerank=-7.09360
-  05 northstar-health:NSH-OPS-410:2026.4:f18deae565c6:0018 dense=0.51465 rerank=-7.28256
-after multi-query
-  01 northstar-health:NSH-COMP-310:2026.3:64ceacbf55a5:0006 dense=0.60369 rrf=0.049180 rerank=0.38267
-  02 northstar-health:NSH-COMP-310:2026.3:934852e49c63:0007 dense=0.50641 rrf=0.030331 rerank=-3.75769
-  03 northstar-health:NSH-COMP-310:2026.3:af4c35a51be7:0002 dense=0.46957 rrf=0.045462 rerank=-6.34276
-  04 northstar-health:NSH-COMP-310:2026.3:b05f8d5b3ff9:0005 dense=0.44109 rrf=0.014706 rerank=-6.57348
-  05 northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030 dense=0.42892 rrf=0.029710 rerank=-7.09360
-agregados={"abstention_accuracy": 0.0, "mrr_at_10": 0.6666666666666666, "p50_latency_ms": 141.35175000410527, "p95_latency_ms": 240.0529999868013, "question_count": 18, "recall_at_5": 0.7222222222222222, "tenant_leak_rate_at_5": 0.0, "unauthorized_hit_rate_at_5": 0.0}
+before: hybrid + cross-encoder
+  01 northstar-health:NSH-TRN-310:2026.1:4f3a0bfeca43:0014 dense=0.45632 rrf=0.016129 rerank=-4.15007
+  02 northstar-health:NSH-TRN-310:2026.1:4edbd297f2e9:0007 dense=0.44530 rrf=0.015625 rerank=-4.18828
+  03 northstar-health:NSH-TRN-310:2026.1:b0f666cf51ac:0000 dense=0.44737 rrf=0.015873 rerank=-4.31674
+  04 northstar-health:NSH-TRN-110:2026.1:e6f772af8491:0012 dense=0.47185 fts=0.20000 rrf=0.030679 rerank=-6.62281
+  05 northstar-health:NSH-TRN-110:2026.1:c7429281db25:0008 dense=0.40722 fts=0.20000 rrf=0.029412 rerank=-6.68962
+after: + multi-query
+  01 northstar-health:NSH-TRN-310:2026.1:f02e3b9e46ec:0009 dense=0.52048 fts=0.30000 rrf=0.029670 rerank=-4.13806
+  02 northstar-health:NSH-TRN-310:2026.1:4f3a0bfeca43:0014 dense=0.45632 fts=0.20000 rrf=0.046930 rerank=-4.15007
+  03 northstar-health:NSH-TRN-310:2026.1:59c41cb8c91d:0005 dense=0.50453 fts=0.20000 rrf=0.030331 rerank=-4.15791
+  04 northstar-health:NSH-TRN-310:2026.1:4edbd297f2e9:0007 dense=0.44530 fts=0.20000 rrf=0.045084 rerank=-4.18828
+  05 northstar-health:NSH-TRN-310:2026.1:b0f666cf51ac:0000 dense=0.44737 fts=0.30000 rrf=0.045328 rerank=-4.31674
+
+query_id=q37 original=When is that incdent sheet due?
+consultas=["When is that incdent sheet due?", "When is the incident sheet due?", "Incident sheet submission deadline or due date"]
+mrr_before=0.1000 mrr_after=0.1667 delta=+0.0667
+before: hybrid + cross-encoder
+  01 northstar-health:NSH-COMP-320:2026.1:10e4100fea1b:0014 fts=0.10000 rrf=0.016129 rerank=-10.48955
+  02 northstar-health:NSH-COMP-320:2026.1:b0d575988327:0004 fts=0.10000 rrf=0.015385 rerank=-10.49091
+  03 northstar-health:NSH-COMP-320:2026.1:7f02ef02b8aa:0012 fts=0.10000 rrf=0.015625 rerank=-10.52175
+  04 northstar-health:NSH-COMP-320:2026.1:79c9c82c7d42:0006 fts=0.10000 rrf=0.015873 rerank=-10.53793
+  05 northstar-health:NSH-COMP-320:2026.1:b6d1ddc47966:0009 fts=0.30000 rrf=0.016393 rerank=-11.07095
+after: + multi-query
+  01 northstar-health:NSH-COMP-320:2026.1:10e4100fea1b:0014 fts=0.10000 rrf=0.029911 rerank=-10.48955
+  02 northstar-health:NSH-COMP-320:2026.1:b6d1ddc47966:0009 fts=0.30000 rrf=0.045773 rerank=-11.07095
+  03 northstar-health:NSH-OPS-410:2026.1:d73ae1d420ee:0024 dense=0.37233 rrf=0.029851 rerank=-11.31806
+  04 northstar-health:NSH-COMP-310-2025:2025.2:2e03e12b18cf:0007 dense=0.36470 fts=0.10000 rrf=0.030118 rerank=-11.34543
+  05 northstar-health:NSH-COMP-310-2025:2025.2:ca7ff9c8e90c:0005 dense=0.39042 fts=0.10000 rrf=0.047228 rerank=-11.35101
+
+query_id=q38 original=Who is on call in week three?
+consultas=["Who is on call in week three?", "Who is on call during week three?", "Week 3 on-call schedule or rota"]
+mrr_before=0.1667 mrr_after=0.1667 delta=+0.0000
+before: hybrid + cross-encoder
+  01 northstar-health:NSH-OPS-460:2026.1:7a3161da4b5c:0013 dense=0.44528 rrf=0.015625 rerank=-0.04521
+  02 northstar-health:NSH-OPS-460:2026.1:fce8fe55a13f:0011 dense=0.44721 rrf=0.015873 rerank=-0.05900
+  03 northstar-health:NSH-OPS-460:2026.1:1efc64e6cadc:0014 dense=0.44283 rrf=0.015385 rerank=-6.75452
+  04 northstar-health:NSH-OPS-460:2026.1:af96d6391e74:0004 dense=0.45970 rrf=0.016393 rerank=-6.78155
+  05 northstar-health:NSH-FAQ-001:2026.1:18e6f7df13b9:0010 fts=0.10000 rrf=0.015873 rerank=-10.42266
+after: + multi-query
+  01 northstar-health:NSH-OPS-460:2026.1:7a3161da4b5c:0013 dense=0.44528 fts=0.20000 rrf=0.045980 rerank=-0.04521
+  02 northstar-health:NSH-OPS-460:2026.1:fce8fe55a13f:0011 dense=0.44721 rrf=0.030769 rerank=-0.05900
+  03 northstar-health:NSH-OPS-460:2026.1:1efc64e6cadc:0014 dense=0.44283 rrf=0.044859 rerank=-6.75452
+  04 northstar-health:NSH-OPS-460:2026.1:af96d6391e74:0004 dense=0.45970 rrf=0.048172 rerank=-6.78155
+  05 northstar-health:NSH-FAQ-001:2026.1:18e6f7df13b9:0010 fts=0.10000 rrf=0.030303 rerank=-10.42266
+chunk_MRR@10 before=0.577444 after=0.579198 delta=+0.001754 n=38
+document_secondary_MRR@10 before=0.774854 after=0.776974 n=38
+ambiguous_n=5 improved=1 not_improved=4

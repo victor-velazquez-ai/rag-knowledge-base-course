@@ -1,6 +1,6 @@
 {
   "authorized_conflict": {
-    "answer": "The registration deadline changed. Revision 2026.2 required new device registration within 72 hours of receipt. Starting with revision 2026.3, the deadline is 48 hours. The enrollment reference (NSH-IT-220-E7) and the identity verification and no-password rules did not change.",
+    "answer": "El cambio de regla entre las revisiones 2026.2 y 2026.3 es la categoría de ticket para la remoción de acceso: pasa de IAM-OFFBOARD a IAM-OFFBOARD-V2. El requisito de número de caso de RR. HH. se mantiene como HR-OFF-24. Las dos revisiones contradicen la categoría de ticket vigente, por lo que se reporta como conflicto.",
     "citation_report": {
       "citation_coverage": 1.0,
       "citation_validity": 1.0,
@@ -12,20 +12,13 @@
         "citations": [
           {
             "document_id": "NSH-IT-220",
-            "page": 2,
+            "page": 1,
             "ref": "S1",
             "revision": "2026.2",
-            "span_id": "northstar-health:NSH-IT-220:2026.2:97a8bec08770:0002"
-          },
-          {
-            "document_id": "NSH-IT-220",
-            "page": 1,
-            "ref": "S2",
-            "revision": "2026.3",
-            "span_id": "northstar-health:NSH-IT-220:2026.3:9823f4ed45ea:0000"
+            "span_id": "northstar-health:NSH-IT-220:2026.2:0269009aa512:0001"
           }
         ],
-        "text": "The new device registration deadline was reduced from 72 hours of receipt in revision 2026.2 to 48 hours of receipt starting in revision 2026.3.",
+        "text": "La revisión 2026.2 exige la categoría de ticket IAM-OFFBOARD para la remoción de acceso.",
         "verifiable": true
       },
       {
@@ -33,19 +26,52 @@
           {
             "document_id": "NSH-IT-220",
             "page": 2,
-            "ref": "S1",
-            "revision": "2026.2",
-            "span_id": "northstar-health:NSH-IT-220:2026.2:97a8bec08770:0002"
-          },
+            "ref": "S2",
+            "revision": "2026.3",
+            "span_id": "northstar-health:NSH-IT-220:2026.3:ea619ae88bfd:0001"
+          }
+        ],
+        "text": "La revisión 2026.3 exige la categoría de ticket IAM-OFFBOARD-V2 para la remoción de acceso, en lugar de IAM-OFFBOARD.",
+        "verifiable": true
+      },
+      {
+        "citations": [
           {
             "document_id": "NSH-IT-220",
             "page": 1,
+            "ref": "S1",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-IT-220:2026.2:0269009aa512:0001"
+          },
+          {
+            "document_id": "NSH-IT-220",
+            "page": 2,
             "ref": "S2",
             "revision": "2026.3",
-            "span_id": "northstar-health:NSH-IT-220:2026.3:9823f4ed45ea:0000"
+            "span_id": "northstar-health:NSH-IT-220:2026.3:ea619ae88bfd:0001"
           }
         ],
-        "text": "The enrollment reference NSH-IT-220-E7 is the same in both revisions.",
+        "text": "Existe un conflicto sobre la categoría de ticket de remoción de acceso: la revisión 2026.2 indica IAM-OFFBOARD y la revisión 2026.3 indica IAM-OFFBOARD-V2.",
+        "verifiable": true
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-IT-220",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-IT-220:2026.2:0269009aa512:0001"
+          },
+          {
+            "document_id": "NSH-IT-220",
+            "page": 2,
+            "ref": "S2",
+            "revision": "2026.3",
+            "span_id": "northstar-health:NSH-IT-220:2026.3:ea619ae88bfd:0001"
+          }
+        ],
+        "text": "El requisito de número de caso de RR. HH. no cambia entre revisiones: ambas exigen el número de caso, y la revisión 2026.3 especifica HR-OFF-24.",
         "verifiable": true
       },
       {
@@ -53,19 +79,12 @@
           {
             "document_id": "NSH-IT-220",
             "page": 2,
-            "ref": "S1",
-            "revision": "2026.2",
-            "span_id": "northstar-health:NSH-IT-220:2026.2:97a8bec08770:0002"
-          },
-          {
-            "document_id": "NSH-IT-220",
-            "page": 1,
             "ref": "S2",
             "revision": "2026.3",
-            "span_id": "northstar-health:NSH-IT-220:2026.3:9823f4ed45ea:0000"
+            "span_id": "northstar-health:NSH-IT-220:2026.3:ea619ae88bfd:0001"
           }
         ],
-        "text": "Identity verification stays in the approved portal, and support never asks for a password or recovery code, in both revisions.",
+        "text": "La revisión 2026.3 se inserta y valida antes de retirar la revisión 2026.2.",
         "verifiable": true
       }
     ],

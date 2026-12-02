@@ -195,14 +195,23 @@ def benchmark_cross_encoder(
     )
 
 
-def listwise_messages(query: str, candidates: Sequence[RetrievalCandidate]) -> list[dict[str, str]]:
+def listwise_messages(
+    query: str,
+    candidates: Sequence[RetrievalCandidate],
+    *,
+    max_passage_chars: int | None = None,
+) -> list[dict[str, str]]:
     if not 1 <= len(candidates) <= 10:
         raise ValueError("El reranking listwise acepta entre 1 y 10 candidatos.")
+    if max_passage_chars is not None and max_passage_chars < 200:
+        raise ValueError("max_passage_chars debe ser al menos 200.")
     passages = [
         {
             "chunk_id": candidate.chunk_id,
             "document_id": candidate.document_id,
-            "text": candidate.embed_text,
+            "text": candidate.embed_text
+            if max_passage_chars is None
+            else candidate.embed_text[:max_passage_chars],
         }
         for candidate in candidates
     ]

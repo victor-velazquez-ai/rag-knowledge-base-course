@@ -14,8 +14,8 @@ def test_cached_index_reconciles_without_api_calls() -> None:
         database_info = server_info()
     assert result == {
         "inserted": 0,
-        "expected_rows": 87,
-        "reconciled_rows": 87,
+        "expected_rows": 785,
+        "reconciled_rows": 785,
         "errors": [],
     }
     assert database_info["server_version"].startswith("18.")

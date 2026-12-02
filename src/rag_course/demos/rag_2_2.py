@@ -14,7 +14,9 @@ from rag_course.demos._group1 import (
     frozen_demo_command,
     load_json,
     resolve_document_json,
+    validate_docling_benchmark,
 )
+from rag_course.demos.rag_2_1 import benchmark_entry
 from rag_course.ingestion.table_chunks import build_table_row_chunks, parse_table_html
 
 LESSON_ID = "rag-2-2"
@@ -22,7 +24,7 @@ BENCHMARK = PROJECT_ROOT / "artifacts" / "benchmarks" / "docling-cold-parse.json
 CORPUS_MANIFEST = DATA_ROOT / "corpus-manifest.json"
 
 
-def corpus_record(document_id: str = "NSH-COMP-310") -> dict:
+def corpus_record(document_id: str = "NSH-COMP-320") -> dict:
     manifest = load_json(CORPUS_MANIFEST)
     try:
         return next(
@@ -40,29 +42,33 @@ def table_evidence(
     document = DoclingDocument.load_from_json(document_path)
     if not document.tables:
         raise ValueError("El documento canónico no contiene tablas.")
-    table = document.tables[0]
-    html = table.export_to_html(doc=document, add_caption=True)
-    page = table.prov[0].page_no if table.prov else 0
-    if page <= 0:
-        raise ValueError("La tabla no conserva una página de origen.")
-    rows = parse_table_html(html)
-    headers = [cell.text for cell in rows[0]]
-    chunks = build_table_row_chunks(
-        html,
-        tenant_id=record["tenant_id"],
-        document_id=record["document_id"],
-        revision=record["revision"],
-        title=record["title"],
-        section_path=["Reporting and retention schedule"],
-        page=page,
-        allowed_roles=record["allowed_roles"],
-        knowledge_version=record["knowledge_version"],
-    )
-    try:
-        chunk = next(item for item in chunks if known_cell in item["page_content"])
-    except StopIteration:
-        raise ValueError(f"La celda conocida {known_cell!r} no aparece en la tabla.") from None
-    return html, chunk, headers
+    for table in document.tables:
+        html = table.export_to_html(doc=document, add_caption=True)
+        if known_cell not in html:
+            continue
+        page = table.prov[0].page_no if table.prov else 0
+        if page <= 0:
+            raise ValueError("La tabla no conserva una página de origen.")
+        rows = parse_table_html(html)
+        header_row = next(row for row in rows if any(cell.is_header for cell in row))
+        headers = [cell.text for cell in header_row]
+        chunks = build_table_row_chunks(
+            html,
+            tenant_id=record["tenant_id"],
+            document_id=record["document_id"],
+            revision=record["revision"],
+            title=record["title"],
+            section_path=["Records retention schedule"],
+            page=page,
+            allowed_roles=record["allowed_roles"],
+            knowledge_version=record["knowledge_version"],
+        )
+        try:
+            chunk = next(item for item in chunks if known_cell in item["page_content"])
+        except StopIteration:
+            continue
+        return html, chunk, headers
+    raise ValueError(f"La celda conocida {known_cell!r} no aparece en ninguna tabla.")
 
 
 def render(chunk: dict, headers: list[str], known_cell: str) -> str:
@@ -85,8 +91,13 @@ def main() -> None:
     args = parser.parse_args()
     started = time.perf_counter()
     benchmark = load_json(args.benchmark)
+    validate_docling_benchmark(benchmark, corpus_manifest=CORPUS_MANIFEST)
+    focused_benchmark = {**benchmark, "pdfs": [benchmark_entry(benchmark)]}
     document_path = resolve_document_json(
-        benchmark, project_root=PROJECT_ROOT, explicit=args.document_json
+        focused_benchmark,
+        project_root=PROJECT_ROOT,
+        explicit=args.document_json,
+        document_id="NSH-COMP-320",
     )
     html, chunk, headers = table_evidence(
         document_path,

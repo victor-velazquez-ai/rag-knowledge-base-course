@@ -1,6 +1,8 @@
-rag-5-2 · Dos tenants, cero cruces
-Northstar -> schema northstar_health -> NSH-HR-101
-Pinebridge -> schema pinebridge_care -> PBC-HR-101
-tenant_leak_rate@5: 0.000
-inyección tenant_id: rechazada antes de retrieval
+rag-5-2 · Dos schemas, cero cruces
+query congelada: q48 · backend: pgvector exacto
+Northstar -> northstar_health -> NSH-HR-101
+Pinebridge -> pinebridge_care -> PBC-HR-101
+tenant_leak_rate@5: 0.000 (n=2)
+chunk recall@5: 1.000 · MRR@10: 1.000 (n=1)
+inyección tenant_id: rechazada antes de consultar Postgres
 hits de inyección: 0 · reranker: 0 · contexto: 0

@@ -4,67 +4,81 @@ FTS=columna tsvector indexada; websearch_to_tsquery + ts_rank_cd
 preparación FTS=código/frase exacta; prosa con términos OR acotados
 prefiltro=tenant_id + allowed_roles dentro de ambas consultas SQL
 
-query_id=q01 pregunta=How many paid time off days do full-time Northstar employees receive each year?
-fts_query=How OR many OR paid OR time OR off OR days OR do OR full-time OR Northstar OR employees OR receive OR each OR year
+query_id=q01 pregunta=How much vacation do I get in a normal year?
+fts_query=How OR much OR vacation OR do OR I OR get OR in OR a OR normal OR year
+chunk_recall@5 dense=1.0 hybrid=1.0
 dense SQL
-  01 northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002 dense=0.57226
-  02 northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000 dense=0.49974
-  03 northstar-health:NSH-IT-220:2026.2:b45ec91161f7:0000 dense=0.33731
-  04 northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003 dense=0.32901
-  05 northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004 dense=0.31635
-  06 northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005 dense=0.27005
-  07 northstar-health:NSH-IT-220:2026.2:bdf9a02de2f3:0003 dense=0.24926
-  08 northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001 dense=0.24849
-  09 northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006 dense=0.24409
-  10 northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005 dense=0.23963
+  01 northstar-health:NSH-HR-101:2026.1:423f285d9109:0007 dense=0.40108
+  02 northstar-health:NSH-HR-101:2026.1:a57d719ed281:0000 dense=0.39961
+  03 northstar-health:NSH-HR-101:2026.1:bd51e50b304d:0014 dense=0.39165
+  04 northstar-health:NSH-HR-101:2026.1:9fd927823f01:0005 dense=0.38677
+  05 northstar-health:NSH-HR-101:2026.1:20719ef5da4c:0009 dense=0.38211
+  06 northstar-health:NSH-HR-101-2025:2025.4:9129dfe2a9aa:0014 dense=0.37291
+  07 northstar-health:NSH-HR-101-2025:2025.4:932bda7699b3:0007 dense=0.37265
+  08 northstar-health:NSH-HR-101:2026.1:f40f34846f86:0010 dense=0.37094
+  09 northstar-health:NSH-HR-101:2026.1:ff5c819d0bd8:0012 dense=0.36797
+  10 northstar-health:NSH-HR-101:2026.1:f5dd0bbaded6:0001 dense=0.36216
 PostgreSQL FTS
-  01 northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002 fts=1.10000
-  02 northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003 fts=0.30000
-  03 northstar-health:NSH-FAC-120:2026.2:2cd56276b1cc:0002 fts=0.20000
-  04 northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000 fts=0.20000
-  05 northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004 fts=0.20000
-  06 northstar-health:NSH-IT-220:2026.2:bdf9a02de2f3:0003 fts=0.20000
-  07 northstar-health:NSH-FAC-120:2026.2:05b56d909987:0003 fts=0.10000
-  08 northstar-health:NSH-FAC-120:2026.2:d8969a7e8572:0005 fts=0.10000
-  09 northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006 fts=0.10000
-  10 northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005 fts=0.10000
+  01 northstar-health:NSH-HR-101-2025:2025.4:2d568f83fb4a:0000 fts=0.10000
+  02 northstar-health:NSH-HR-101-2025:2025.4:47bbaac9132f:0005 fts=0.10000
+  03 northstar-health:NSH-HR-101-2025:2025.4:8d09bac9ddab:0009 fts=0.10000
+  04 northstar-health:NSH-HR-101-2025:2025.4:9129dfe2a9aa:0014 fts=0.10000
+  05 northstar-health:NSH-HR-101-2025:2025.4:932bda7699b3:0007 fts=0.10000
+  06 northstar-health:NSH-HR-101:2026.1:20719ef5da4c:0009 fts=0.10000
+  07 northstar-health:NSH-HR-101:2026.1:423f285d9109:0007 fts=0.10000
+  08 northstar-health:NSH-HR-101:2026.1:9c75e9e4f906:0008 fts=0.10000
+  09 northstar-health:NSH-HR-101:2026.1:9fd927823f01:0005 fts=0.10000
+  10 northstar-health:NSH-HR-101:2026.1:a57d719ed281:0000 fts=0.10000
 RRF k=60
-  01 northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002 dense=0.57226 fts=1.10000 rrf=0.032787
-  02 northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000 dense=0.49974 fts=0.20000 rrf=0.031754
-  03 northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003 dense=0.32901 fts=0.30000 rrf=0.031754
-  04 northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004 dense=0.31635 fts=0.20000 rrf=0.030769
-  05 northstar-health:NSH-IT-220:2026.2:bdf9a02de2f3:0003 dense=0.24926 fts=0.20000 rrf=0.030077
-  06 northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006 dense=0.24409 fts=0.10000 rrf=0.028986
-  07 northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005 dense=0.23963 fts=0.10000 rrf=0.028571
-  08 northstar-health:NSH-IT-220:2026.2:b45ec91161f7:0000 dense=0.33731 rrf=0.015873
-  09 northstar-health:NSH-FAC-120:2026.2:2cd56276b1cc:0002 fts=0.20000 rrf=0.015873
-  10 northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005 dense=0.27005 rrf=0.015152
+  01 northstar-health:NSH-HR-101:2026.1:423f285d9109:0007 dense=0.40108 fts=0.10000 rrf=0.031319
+  02 northstar-health:NSH-HR-101-2025:2025.4:9129dfe2a9aa:0014 dense=0.37291 fts=0.10000 rrf=0.030777
+  03 northstar-health:NSH-HR-101:2026.1:20719ef5da4c:0009 dense=0.38211 fts=0.10000 rrf=0.030536
+  04 northstar-health:NSH-HR-101:2026.1:a57d719ed281:0000 dense=0.39961 fts=0.10000 rrf=0.030415
+  05 northstar-health:NSH-HR-101-2025:2025.4:932bda7699b3:0007 dense=0.37265 fts=0.10000 rrf=0.030310
+  06 northstar-health:NSH-HR-101:2026.1:9fd927823f01:0005 dense=0.38677 fts=0.10000 rrf=0.030118
+  07 northstar-health:NSH-HR-101-2025:2025.4:2d568f83fb4a:0000 fts=0.10000 rrf=0.016393
+  08 northstar-health:NSH-HR-101-2025:2025.4:47bbaac9132f:0005 fts=0.10000 rrf=0.016129
+  09 northstar-health:NSH-HR-101:2026.1:bd51e50b304d:0014 dense=0.39165 rrf=0.015873
+  10 northstar-health:NSH-HR-101-2025:2025.4:8d09bac9ddab:0009 fts=0.10000 rrf=0.015873
 
-query_id=q05 pregunta=What procedure is identified by workflow code NSH-IT-520-R4?
-fts_query=NSH-IT-520-R4
+query_id=q13 pregunta=What is NSH-FRM-310 used for?
+fts_query=NSH-FRM-310
+chunk_recall@5 dense=0.0 hybrid=0.0
 dense SQL
-  01 northstar-health:NSH-IT-520:2026.1:25ed5d17d603:0002 dense=0.53495
-  02 northstar-health:NSH-IT-220:2026.2:97a8bec08770:0002 dense=0.49662
-  03 northstar-health:NSH-IT-520:2026.1:f3790b9b36cb:0004 dense=0.45785
-  04 northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005 dense=0.43818
-  05 northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000 dense=0.39044
-  06 northstar-health:NSH-IT-520:2026.1:62fae9c0abc2:0000 dense=0.38817
-  07 northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005 dense=0.38069
-  08 northstar-health:NSH-IT-220:2026.2:b45ec91161f7:0000 dense=0.35835
-  09 northstar-health:NSH-IT-520:2026.1:e25606e1a3a4:0003 dense=0.33848
-  10 northstar-health:NSH-IT-520:2026.1:c645b8b4d301:0001 dense=0.33231
+  01 northstar-health:NSH-FAQ-001:2026.1:067bf7de2154:0000 dense=0.56058
+  02 northstar-health:NSH-FAQ-001:2026.1:95d220c4cfed:0014 dense=0.55832
+  03 northstar-health:NSH-FAQ-001:2026.1:1928e5f1ad63:0007 dense=0.54687
+  04 northstar-health:NSH-FAQ-001:2026.1:1c9122033a53:0009 dense=0.51500
+  05 northstar-health:NSH-PROC-110:2026.1:58e17b42bfc8:0012 dense=0.50598
+  06 northstar-health:NSH-FAQ-001:2026.1:161de942d7ec:0005 dense=0.50366
+  07 northstar-health:NSH-PROC-110:2026.1:90db81a19cf4:0001 dense=0.50169
+  08 northstar-health:NSH-IT-230:2026.1:9212594e33af:0012 dense=0.50072
+  09 northstar-health:NSH-PROC-110:2026.1:4cd4b97b2f5c:0010 dense=0.49605
+  10 northstar-health:NSH-PROC-110:2026.1:b82852374d47:0003 dense=0.48832
 PostgreSQL FTS
-  01 northstar-health:NSH-IT-520:2026.1:25ed5d17d603:0002 fts=0.05000
+  01 northstar-health:NSH-COMP-310:2026.2:03fc4177a5ac:0008 fts=0.10000
+  02 northstar-health:NSH-COMP-310:2026.2:0e776551881b:0010 fts=0.10000
+  03 northstar-health:NSH-COMP-310:2026.2:a1076f7f6e80:0001 fts=0.10000
+  04 northstar-health:NSH-COMP-310:2026.2:caf954f2d58b:0012 fts=0.10000
+  05 northstar-health:NSH-COMP-310:2026.2:ff95d6178ba4:0003 fts=0.10000
+  06 northstar-health:NSH-FAQ-001:2026.1:067bf7de2154:0000 fts=0.10000
+  07 northstar-health:NSH-FAQ-001:2026.1:161de942d7ec:0005 fts=0.10000
+  08 northstar-health:NSH-FAQ-001:2026.1:1928e5f1ad63:0007 fts=0.10000
+  09 northstar-health:NSH-FAQ-001:2026.1:1c9122033a53:0009 fts=0.10000
+  10 northstar-health:NSH-FAQ-001:2026.1:95d220c4cfed:0014 fts=0.10000
 RRF k=60
-  01 northstar-health:NSH-IT-520:2026.1:25ed5d17d603:0002 dense=0.53495 fts=0.05000 rrf=0.032787
-  02 northstar-health:NSH-IT-220:2026.2:97a8bec08770:0002 dense=0.49662 rrf=0.016129
-  03 northstar-health:NSH-IT-520:2026.1:f3790b9b36cb:0004 dense=0.45785 rrf=0.015873
-  04 northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005 dense=0.43818 rrf=0.015625
-  05 northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000 dense=0.39044 rrf=0.015385
-  06 northstar-health:NSH-IT-520:2026.1:62fae9c0abc2:0000 dense=0.38817 rrf=0.015152
-  07 northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005 dense=0.38069 rrf=0.014925
-  08 northstar-health:NSH-IT-220:2026.2:b45ec91161f7:0000 dense=0.35835 rrf=0.014706
-  09 northstar-health:NSH-IT-520:2026.1:e25606e1a3a4:0003 dense=0.33848 rrf=0.014493
-  10 northstar-health:NSH-IT-520:2026.1:c645b8b4d301:0001 dense=0.33231 rrf=0.014286
-db=18.6 pgvector=0.8.6 rows=87
-agregados={"abstention_accuracy": 0.0, "mrr_at_10": 0.6944444444444444, "p50_latency_ms": 2.5283500144723803, "p95_latency_ms": 6.320199987385422, "question_count": 18, "recall_at_5": 0.7222222222222222, "tenant_leak_rate_at_5": 0.0, "unauthorized_hit_rate_at_5": 0.0}
+  01 northstar-health:NSH-FAQ-001:2026.1:067bf7de2154:0000 dense=0.56058 fts=0.10000 rrf=0.031545
+  02 northstar-health:NSH-FAQ-001:2026.1:1928e5f1ad63:0007 dense=0.54687 fts=0.10000 rrf=0.030579
+  03 northstar-health:NSH-FAQ-001:2026.1:95d220c4cfed:0014 dense=0.55832 fts=0.10000 rrf=0.030415
+  04 northstar-health:NSH-FAQ-001:2026.1:1c9122033a53:0009 dense=0.51500 fts=0.10000 rrf=0.030118
+  05 northstar-health:NSH-FAQ-001:2026.1:161de942d7ec:0005 dense=0.50366 fts=0.10000 rrf=0.030077
+  06 northstar-health:NSH-COMP-310:2026.2:03fc4177a5ac:0008 fts=0.10000 rrf=0.016393
+  07 northstar-health:NSH-COMP-310:2026.2:0e776551881b:0010 fts=0.10000 rrf=0.016129
+  08 northstar-health:NSH-COMP-310:2026.2:a1076f7f6e80:0001 fts=0.10000 rrf=0.015873
+  09 northstar-health:NSH-COMP-310:2026.2:caf954f2d58b:0012 fts=0.10000 rrf=0.015625
+  10 northstar-health:NSH-PROC-110:2026.1:58e17b42bfc8:0012 dense=0.50598 rrf=0.015385
+db=18.6 pgvector=0.8.6 rows=785
+chunk recall@5=0.763158 MRR@10=0.588012 n=38
+document (secondary) recall@5=0.815789 MRR@10=0.774854 n=38
+code_example_dense_miss=true code_example_rescued=false (se conserva el resultado real, sin inyectar un miss)
+agregados={"abstention": {"accuracy": 0.0, "n": 12}, "abstention_accuracy": 0.0, "abstention_accuracy_n": 12, "document_mrr_at_10": 0.7748538011695906, "document_mrr_at_10_n": 38, "document_recall_at_5": 0.8157894736842105, "document_recall_at_5_n": 38, "latency": {"n": 50, "p50_ms": 6.949500006157905, "p95_ms": 35.77049996238202}, "latency_n": 50, "mrr_at_10": 0.5880116959064328, "mrr_at_10_n": 38, "p50_latency_ms": 6.949500006157905, "p95_latency_ms": 35.77049996238202, "question_count": 50, "recall_at_5": 0.7631578947368421, "recall_at_5_n": 38, "relevance": {"chunk": {"mrr_at_10": 0.5880116959064328, "n": 38, "recall_at_5": 0.7631578947368421}, "document": {"mrr_at_10": 0.7748538011695906, "n": 38, "recall_at_5": 0.8157894736842105}, "synthesis": {"n": 5, "span_coverage_at_5": 0.4}}, "security": {"tenant_leak_rate_at_5": {"hard_gate": 0.0, "n": 3, "value": 0.0}, "unauthorized_hit_rate_at_5": {"hard_gate": 0.0, "n": 4, "value": 0.0}}, "span_coverage_at_5": 0.4, "span_coverage_at_5_n": 5, "tenant_leak_rate_at_5": 0.0, "tenant_leak_rate_at_5_n": 3, "unauthorized_hit_rate_at_5": 0.0, "unauthorized_hit_rate_at_5_n": 4}

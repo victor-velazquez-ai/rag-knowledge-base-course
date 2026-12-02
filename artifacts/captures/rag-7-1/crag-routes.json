@@ -1,15 +1,478 @@
 [
   {
     "corrected_evidence_ids": [],
+    "corrected_rankings": [],
     "corrections": 0,
-    "final_query": "How many unused PTO days may a Northstar employee carry over?",
-    "initial_evidence": [
-      "Full-time employees receive 18 days of paid time off per calendar year. New hires receive a prorated balance posted after their first completed pay cycle. PTO requests should be submitted at least ten calendar days before planned leave.\nManagers respond within five business days and consider coverage, previously approved leave, and essential opening duties. Unused PTO carries over up to five days; larger balances expire unless law requires otherwise."
-    ],
+    "final_query": "What does MFA-042 mean?",
     "initial_evidence_ids": [
-      "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002"
+      "northstar-health:NSH-IT-240:2026.1:123814f7860e:0000",
+      "northstar-health:NSH-IT-240:2026.1:06e0205c9eeb:0014",
+      "northstar-health:NSH-IT-240:2026.1:ff5bbbd16f4e:0007"
     ],
-    "question": "How many unused PTO days may a Northstar employee carry over?",
+    "initial_rankings": [
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-IT-240:2026.1:123814f7860e:0000",
+        "document_id": "NSH-IT-240",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin"
+          ],
+          "chunk_id": "northstar-health:NSH-IT-240:2026.1:123814f7860e:0000",
+          "content_sha256": "123814f7860e9349de22d8ff4af917ac926ef26b770316e0c6a1ceb25c807949",
+          "department": "information-technology",
+          "document_id": "NSH-IT-240",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 1,
+          "page_start": 1,
+          "revision": "2026.1",
+          "section_path": [
+            "Scope and authority"
+          ],
+          "source_refs": [
+            "#/texts/5"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Multi-Factor Authentication Support Standard"
+        },
+        "page_content": "MFA-042 means the registered authenticator clock is outside the accepted window. This section is identified as NSH-IT-240-P01-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 1,
+        "page_start": 1,
+        "rank": 1,
+        "revision": "2026.1",
+        "score": 0.03252247488101534,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-IT-240:2026.1:06e0205c9eeb:0014",
+        "document_id": "NSH-IT-240",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin"
+          ],
+          "chunk_id": "northstar-health:NSH-IT-240:2026.1:06e0205c9eeb:0014",
+          "content_sha256": "06e0205c9eeb6dc31ddd05d443442a26b3f6f4781cf4df480f396df73eb20f43",
+          "department": "information-technology",
+          "document_id": "NSH-IT-240",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 5,
+          "page_start": 5,
+          "revision": "2026.1",
+          "section_path": [
+            "Questions and support"
+          ],
+          "source_refs": [
+            "#/texts/53"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Multi-Factor Authentication Support Standard"
+        },
+        "page_content": "MFA-042 means the registered authenticator clock is outside the accepted window. This section is identified as NSH-IT-240-P05-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 5,
+        "page_start": 5,
+        "rank": 2,
+        "revision": "2026.1",
+        "score": 0.032266458495966696,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-IT-240:2026.1:ff5bbbd16f4e:0007",
+        "document_id": "NSH-IT-240",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin"
+          ],
+          "chunk_id": "northstar-health:NSH-IT-240:2026.1:ff5bbbd16f4e:0007",
+          "content_sha256": "ff5bbbd16f4e5ebe4cd8eb657df415cfd45692419f1bf523d46d9e80ebad9e07",
+          "department": "information-technology",
+          "document_id": "NSH-IT-240",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 3,
+          "page_start": 3,
+          "revision": "2026.1",
+          "section_path": [
+            "Evidence quality"
+          ],
+          "source_refs": [
+            "#/texts/29"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Multi-Factor Authentication Support Standard"
+        },
+        "page_content": "MFA-042 means the registered authenticator clock is outside the accepted window. This section is identified as NSH-IT-240-P03-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 3,
+        "page_start": 3,
+        "rank": 3,
+        "revision": "2026.1",
+        "score": 0.0315136476426799,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-IT-240:2026.1:3fba454fb732:0005",
+        "document_id": "NSH-IT-240",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin"
+          ],
+          "chunk_id": "northstar-health:NSH-IT-240:2026.1:3fba454fb732:0005",
+          "content_sha256": "3fba454fb732aa8aba5ec82838d471a4ec1c73c7447451ebede0025c24a0c1a5",
+          "department": "information-technology",
+          "document_id": "NSH-IT-240",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 2,
+          "page_start": 2,
+          "revision": "2026.1",
+          "section_path": [
+            "Timing and exception handling"
+          ],
+          "source_refs": [
+            "#/texts/20"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Multi-Factor Authentication Support Standard"
+        },
+        "page_content": "MFA-042 means the registered authenticator clock is outside the accepted window. This section is identified as NSH-IT-240-P02-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 2,
+        "page_start": 2,
+        "rank": 4,
+        "revision": "2026.1",
+        "score": 0.03149801587301587,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-IT-240:2026.1:ac158117abad:0009",
+        "document_id": "NSH-IT-240",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin"
+          ],
+          "chunk_id": "northstar-health:NSH-IT-240:2026.1:ac158117abad:0009",
+          "content_sha256": "ac158117abadde14faf59dc503849ebe8e071af4f02bbd208edd39f49fe74eb7",
+          "department": "information-technology",
+          "document_id": "NSH-IT-240",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 4,
+          "page_start": 4,
+          "revision": "2026.1",
+          "section_path": [
+            "Escalation path"
+          ],
+          "source_refs": [
+            "#/texts/38"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Multi-Factor Authentication Support Standard"
+        },
+        "page_content": "MFA-042 means the registered authenticator clock is outside the accepted window. This section is identified as NSH-IT-240-P04-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 4,
+        "page_start": 4,
+        "rank": 5,
+        "revision": "2026.1",
+        "score": 0.031009615384615385,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-FAC-120:2026.1:3104480ae93c:0014",
+        "document_id": "NSH-FAC-120",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-FAC-120:2026.1:3104480ae93c:0014",
+          "content_sha256": "3104480ae93caae914ee01010b4bf6d7d9eeb33de0d24be400bbf4135f8d6030",
+          "department": "facilities",
+          "document_id": "NSH-FAC-120",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 5,
+          "page_start": 5,
+          "revision": "2026.1",
+          "section_path": [
+            "Questions and support"
+          ],
+          "source_refs": [
+            "#/texts/53"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Facilities Emergency Procedure"
+        },
+        "page_content": "FAC-RED means close the affected zone and notify the facilities duty lead. This section is identified as NSH-FAC-120-P05-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 5,
+        "page_start": 5,
+        "rank": 6,
+        "revision": "2026.1",
+        "score": 0.03007688828584351,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-FAC-120:2026.1:bf69eb306e67:0000",
+        "document_id": "NSH-FAC-120",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-FAC-120:2026.1:bf69eb306e67:0000",
+          "content_sha256": "bf69eb306e67e304b7ca2653ced000a6419bb40994e3ad24366fbef1b18a37e1",
+          "department": "facilities",
+          "document_id": "NSH-FAC-120",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 1,
+          "page_start": 1,
+          "revision": "2026.1",
+          "section_path": [
+            "Scope and authority"
+          ],
+          "source_refs": [
+            "#/texts/5"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Facilities Emergency Procedure"
+        },
+        "page_content": "FAC-RED means close the affected zone and notify the facilities duty lead. This section is identified as NSH-FAC-120-P01-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 1,
+        "page_start": 1,
+        "rank": 7,
+        "revision": "2026.1",
+        "score": 0.029857397504456328,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-FAC-120:2026.1:b2c1eb54a9cb:0007",
+        "document_id": "NSH-FAC-120",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-FAC-120:2026.1:b2c1eb54a9cb:0007",
+          "content_sha256": "b2c1eb54a9cbf885a186a8f68b72464cf6cc33c355e9ff501957cee0f74949fd",
+          "department": "facilities",
+          "document_id": "NSH-FAC-120",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 3,
+          "page_start": 3,
+          "revision": "2026.1",
+          "section_path": [
+            "Evidence quality"
+          ],
+          "source_refs": [
+            "#/texts/29"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Facilities Emergency Procedure"
+        },
+        "page_content": "FAC-RED means close the affected zone and notify the facilities duty lead. This section is identified as NSH-FAC-120-P03-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 3,
+        "page_start": 3,
+        "rank": 8,
+        "revision": "2026.1",
+        "score": 0.029631255487269532,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-FAC-120:2026.1:e015afefd459:0005",
+        "document_id": "NSH-FAC-120",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-FAC-120:2026.1:e015afefd459:0005",
+          "content_sha256": "e015afefd459b591a9ac1c5da3b3da4f40985c4649f9a5b3a1b74163a3b8d085",
+          "department": "facilities",
+          "document_id": "NSH-FAC-120",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 2,
+          "page_start": 2,
+          "revision": "2026.1",
+          "section_path": [
+            "Timing and exception handling"
+          ],
+          "source_refs": [
+            "#/texts/20"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Facilities Emergency Procedure"
+        },
+        "page_content": "FAC-RED means close the affected zone and notify the facilities duty lead. This section is identified as NSH-FAC-120-P02-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 2,
+        "page_start": 2,
+        "rank": 9,
+        "revision": "2026.1",
+        "score": 0.028985507246376812,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-FAC-120:2026.1:e300cdc75b04:0009",
+        "document_id": "NSH-FAC-120",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-FAC-120:2026.1:e300cdc75b04:0009",
+          "content_sha256": "e300cdc75b0433cb7aaeccf7919dd9e1a83e2380a58f8806458f20ad9fca8285",
+          "department": "facilities",
+          "document_id": "NSH-FAC-120",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 4,
+          "page_start": 4,
+          "revision": "2026.1",
+          "section_path": [
+            "Escalation path"
+          ],
+          "source_refs": [
+            "#/texts/38"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Facilities Emergency Procedure"
+        },
+        "page_content": "FAC-RED means close the affected zone and notify the facilities duty lead. This section is identified as NSH-FAC-120-P04-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 4,
+        "page_start": 4,
+        "rank": 10,
+        "revision": "2026.1",
+        "score": 0.02857142857142857,
+        "tenant_id": "northstar-health"
+      }
+    ],
+    "query_id": "q11",
+    "question": "What does MFA-042 mean?",
     "scenario": "relevant",
     "status": "answered",
     "trace": [
@@ -19,37 +482,1166 @@
   },
   {
     "corrected_evidence_ids": [
-      "northstar-health:NSH-IT-520:2026.1:25ed5d17d603:0002"
+      "northstar-health:NSH-HR-240:2026.1:23a8e543ab66:0012"
+    ],
+    "corrected_rankings": [
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "postgres-fts",
+        "chunk_id": "northstar-health:NSH-HR-240:2026.1:23a8e543ab66:0012",
+        "document_id": "NSH-HR-240",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-240:2026.1:23a8e543ab66:0012",
+          "content_sha256": "23a8e543ab66a35b49d3a938a29395ddc09f8d4533af4defe233ae66c67e4047",
+          "department": "human-resources",
+          "document_id": "NSH-HR-240",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 5,
+          "page_start": 5,
+          "revision": "2026.1",
+          "section_path": [
+            "Training and acknowledgment"
+          ],
+          "source_refs": [
+            "#/texts/49"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Employee Offboarding Standard"
+        },
+        "page_content": "Company laptops and badges are due to the designated return desk within 5 business days. This section is identified as NSH-HR-240-P05-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 5,
+        "page_start": 5,
+        "rank": 1,
+        "revision": "2026.1",
+        "score": 0.1,
+        "tenant_id": "northstar-health"
+      }
     ],
     "corrections": 1,
-    "final_query": "Find the internal policy specifying the workflow code used for service account recovery.",
-    "initial_evidence": [
-      "An exception requires an owner, documented business reason, compensating control, and expiration date no longer than 90 days. IT Security reviews exceptions monthly.\nService account recovery is deliberately outside this policy and is restricted under NSH-IT-520."
-    ],
+    "final_query": "Locate the active NSH-HR-240-P05-A checklist and procedure for collecting a departing employee’s company laptop and badge, including the designated return desk, five-business-day deadline, responsible function, and required operational record.",
     "initial_evidence_ids": [
-      "northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005"
+      "northstar-health:NSH-HR-240:2026.1:23a8e543ab66:0012"
     ],
-    "question": "Which workflow code is used for service account recovery?",
+    "initial_rankings": [
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:2c6ac9fcd897:0006",
+        "document_id": "NSH-HR-FAQ-01",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:2c6ac9fcd897:0006",
+          "content_sha256": "2c6ac9fcd8978909a0c397ef7a429ae7b579598bb1283d4810657755ffc33443",
+          "department": "human-resources",
+          "document_id": "NSH-HR-FAQ-01",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 3,
+          "page_start": 3,
+          "revision": "2026.1",
+          "section_path": [
+            "Records and exact identifiers"
+          ],
+          "source_refs": [
+            "#/texts/27"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "People Operations Frequently Asked Questions"
+        },
+        "page_content": "For the laptop thing, the FAQ says contact HR, while IT-OFF-5 contains the technical checklist. This section is identified as NSH-HR-FAQ-01-P03-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 3,
+        "page_start": 3,
+        "rank": 1,
+        "revision": "2026.1",
+        "score": 0.03225806451612903,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:251c753af5ef:0011",
+        "document_id": "NSH-HR-FAQ-01",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:251c753af5ef:0011",
+          "content_sha256": "251c753af5ef56334f4de50ee3fbed0ec42c9fc1541b00a747e03726fb47a9c5",
+          "department": "human-resources",
+          "document_id": "NSH-HR-FAQ-01",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 4,
+          "page_start": 4,
+          "revision": "2026.1",
+          "section_path": [
+            "Failure and recovery"
+          ],
+          "source_refs": [
+            "#/texts/42"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "People Operations Frequently Asked Questions"
+        },
+        "page_content": "For the laptop thing, the FAQ says contact HR, while IT-OFF-5 contains the technical checklist. This section is identified as NSH-HR-FAQ-01-P04-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 4,
+        "page_start": 4,
+        "rank": 2,
+        "revision": "2026.1",
+        "score": 0.03177805800756621,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-HR-240:2026.1:23a8e543ab66:0012",
+        "document_id": "NSH-HR-240",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-240:2026.1:23a8e543ab66:0012",
+          "content_sha256": "23a8e543ab66a35b49d3a938a29395ddc09f8d4533af4defe233ae66c67e4047",
+          "department": "human-resources",
+          "document_id": "NSH-HR-240",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 5,
+          "page_start": 5,
+          "revision": "2026.1",
+          "section_path": [
+            "Training and acknowledgment"
+          ],
+          "source_refs": [
+            "#/texts/49"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Employee Offboarding Standard"
+        },
+        "page_content": "Company laptops and badges are due to the designated return desk within 5 business days. This section is identified as NSH-HR-240-P05-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 5,
+        "page_start": 5,
+        "rank": 3,
+        "revision": "2026.1",
+        "score": 0.031024531024531024,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-HR-240:2026.1:8b145ded0428:0001",
+        "document_id": "NSH-HR-240",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-240:2026.1:8b145ded0428:0001",
+          "content_sha256": "8b145ded04280cc41ae366c0adc852c7f658039fbc308a0d6550b4e8d27fdae0",
+          "department": "human-resources",
+          "document_id": "NSH-HR-240",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 1,
+          "page_start": 1,
+          "revision": "2026.1",
+          "section_path": [
+            "Ownership and audience"
+          ],
+          "source_refs": [
+            "#/texts/7"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Employee Offboarding Standard"
+        },
+        "page_content": "Company laptops and badges are due to the designated return desk within 5 business days. This section is identified as NSH-HR-240-P01-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 1,
+        "page_start": 1,
+        "rank": 4,
+        "revision": "2026.1",
+        "score": 0.030886196246139225,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:5f583ad321e9:0013",
+        "document_id": "NSH-HR-FAQ-01",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:5f583ad321e9:0013",
+          "content_sha256": "5f583ad321e902f2986311e040bcba582d836293e4978ad5711064600fe77252",
+          "department": "human-resources",
+          "document_id": "NSH-HR-FAQ-01",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 5,
+          "page_start": 5,
+          "revision": "2026.1",
+          "section_path": [
+            "Review cadence"
+          ],
+          "source_refs": [
+            "#/texts/51"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "People Operations Frequently Asked Questions"
+        },
+        "page_content": "For the laptop thing, the FAQ says contact HR, while IT-OFF-5 contains the technical checklist. This section is identified as NSH-HR-FAQ-01-P05-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 5,
+        "page_start": 5,
+        "rank": 5,
+        "revision": "2026.1",
+        "score": 0.03057889822595705,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:99b40af0b832:0004",
+        "document_id": "NSH-HR-FAQ-01",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:99b40af0b832:0004",
+          "content_sha256": "99b40af0b83219f1a911e3e69cf1b5226b7cdd0b41434ac78e8b31363a43ff9f",
+          "department": "human-resources",
+          "document_id": "NSH-HR-FAQ-01",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 2,
+          "page_start": 2,
+          "revision": "2026.1",
+          "section_path": [
+            "Required workflow"
+          ],
+          "source_refs": [
+            "#/texts/18"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "People Operations Frequently Asked Questions"
+        },
+        "page_content": "For the laptop thing, the FAQ says contact HR, while IT-OFF-5 contains the technical checklist. This section is identified as NSH-HR-FAQ-01-P02-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 2,
+        "page_start": 2,
+        "rank": 6,
+        "revision": "2026.1",
+        "score": 0.030309988518943745,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-HR-240:2026.1:9c3a78129694:0010",
+        "document_id": "NSH-HR-240",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-240:2026.1:9c3a78129694:0010",
+          "content_sha256": "9c3a781296946492ad025df896bcc8d4496b2df304ac80a027d9b581cddaf505",
+          "department": "human-resources",
+          "document_id": "NSH-HR-240",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 4,
+          "page_start": 4,
+          "revision": "2026.1",
+          "section_path": [
+            "Related policies"
+          ],
+          "source_refs": [
+            "#/texts/40"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Employee Offboarding Standard"
+        },
+        "page_content": "Company laptops and badges are due to the designated return desk within 5 business days. This section is identified as NSH-HR-240-P04-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 4,
+        "page_start": 4,
+        "rank": 7,
+        "revision": "2026.1",
+        "score": 0.029910714285714284,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-HR-240:2026.1:586447cdc92b:0008",
+        "document_id": "NSH-HR-240",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-240:2026.1:586447cdc92b:0008",
+          "content_sha256": "586447cdc92b01a7872f825f49919aef05ca5f0bd2a746343fa0651443472bdd",
+          "department": "human-resources",
+          "document_id": "NSH-HR-240",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 3,
+          "page_start": 3,
+          "revision": "2026.1",
+          "section_path": [
+            "Audit trail"
+          ],
+          "source_refs": [
+            "#/texts/31"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Employee Offboarding Standard"
+        },
+        "page_content": "Company laptops and badges are due to the designated return desk within 5 business days. This section is identified as NSH-HR-240-P03-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 3,
+        "page_start": 3,
+        "rank": 8,
+        "revision": "2026.1",
+        "score": 0.029857397504456328,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-HR-240:2026.1:2a80f08995ee:0003",
+        "document_id": "NSH-HR-240",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-240:2026.1:2a80f08995ee:0003",
+          "content_sha256": "2a80f08995ee2d4d40d4eb6c933b148e5ddb98b52babcf36b0e394de32c132ee",
+          "department": "human-resources",
+          "document_id": "NSH-HR-240",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 2,
+          "page_start": 2,
+          "revision": "2026.1",
+          "section_path": [
+            "Controlling requirement"
+          ],
+          "source_refs": [
+            "#/texts/16"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Employee Offboarding Standard"
+        },
+        "page_content": "Company laptops and badges are due to the designated return desk within 5 business days. This section is identified as NSH-HR-240-P02-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 2,
+        "page_start": 2,
+        "rank": 9,
+        "revision": "2026.1",
+        "score": 0.029211087420042643,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:7c75103eb1db:0002",
+        "document_id": "NSH-HR-FAQ-01",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:7c75103eb1db:0002",
+          "content_sha256": "7c75103eb1db9a46debd8f16749ed5ba943f036c5fe77c6336e4fd626e6ae923",
+          "department": "human-resources",
+          "document_id": "NSH-HR-FAQ-01",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 1,
+          "page_start": 1,
+          "revision": "2026.1",
+          "section_path": [
+            "How to identify the current revision"
+          ],
+          "source_refs": [
+            "#/texts/9"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "People Operations Frequently Asked Questions"
+        },
+        "page_content": "For the laptop thing, the FAQ says contact HR, while IT-OFF-5 contains the technical checklist. This section is identified as NSH-HR-FAQ-01-P01-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 1,
+        "page_start": 1,
+        "rank": 10,
+        "revision": "2026.1",
+        "score": 0.015625,
+        "tenant_id": "northstar-health"
+      }
+    ],
+    "query_id": "q34",
+    "question": "Where's the checklist for the laptop thing when somebody leaves?",
     "scenario": "ambiguous",
-    "status": "answered",
+    "status": "not_in_documents",
     "trace": [
       "grade:ambiguous",
       "rewrite",
-      "grade:relevant",
-      "answer"
+      "grade:ambiguous",
+      "abstain"
     ]
   },
   {
     "corrected_evidence_ids": [],
+    "corrected_rankings": [],
     "corrections": 0,
-    "final_query": "How much PTO may an employee carry over?",
-    "initial_evidence": [
-      "Use workflow code `NSH-IT-520-R4`. Place the account in maintenance state, record current dependencies, and request a one-time recovery package from the credential service.\nThe second administrator verifies the ticket and package fingerprint before activation. Never send the package through chat or email."
-    ],
+    "final_query": "What is the 2026 dental premium?",
     "initial_evidence_ids": [
-      "northstar-health:NSH-IT-520:2026.1:25ed5d17d603:0002"
+      "northstar-health:NSH-HR-101-2025:2025.4:b3c38a70d031:0010"
     ],
-    "question": "How much PTO may an employee carry over?",
+    "initial_rankings": [
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-HR-101-2025:2025.4:b3c38a70d031:0010",
+        "document_id": "NSH-HR-101-2025",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-101-2025:2025.4:b3c38a70d031:0010",
+          "content_sha256": "b3c38a70d0319d933305bd6947bb69fecc3ad1db8204cdd79ee628f26599ea88",
+          "department": "human-resources",
+          "document_id": "NSH-HR-101-2025",
+          "effective_date": "2025-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2025.4",
+          "page_end": 4,
+          "page_start": 4,
+          "revision": "2025.4",
+          "section_path": [
+            "Related policies"
+          ],
+          "source_refs": [
+            "#/texts/40"
+          ],
+          "status": "superseded",
+          "tenant_id": "northstar-health",
+          "title": "Employee Handbook 2025 — Superseded"
+        },
+        "page_content": "The superseded carryover limit was 3 unused days. This section is identified as NSH-HR-101-2025-P04-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 4,
+        "page_start": 4,
+        "rank": 1,
+        "revision": "2025.4",
+        "score": 0.01639344262295082,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-HR-101-2025:2025.4:9129dfe2a9aa:0014",
+        "document_id": "NSH-HR-101-2025",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-101-2025:2025.4:9129dfe2a9aa:0014",
+          "content_sha256": "9129dfe2a9aaba520aa4fa255a9cefd7bf6a027bdbca671ed5dffb2b390760fe",
+          "department": "human-resources",
+          "document_id": "NSH-HR-101-2025",
+          "effective_date": "2025-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2025.4",
+          "page_end": 5,
+          "page_start": 5,
+          "revision": "2025.4",
+          "section_path": [
+            "Questions and support"
+          ],
+          "source_refs": [
+            "#/texts/53"
+          ],
+          "status": "superseded",
+          "tenant_id": "northstar-health",
+          "title": "Employee Handbook 2025 — Superseded"
+        },
+        "page_content": "The superseded allowance was 15 paid-time-off days per calendar year. This section is identified as NSH-HR-101-2025-P05-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 5,
+        "page_start": 5,
+        "rank": 2,
+        "revision": "2025.4",
+        "score": 0.016129032258064516,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-HR-101-2025:2025.4:932bda7699b3:0007",
+        "document_id": "NSH-HR-101-2025",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-101-2025:2025.4:932bda7699b3:0007",
+          "content_sha256": "932bda7699b392ab2d3b46fd328f1b8bded61252fe917500ab19575a96297e4b",
+          "department": "human-resources",
+          "document_id": "NSH-HR-101-2025",
+          "effective_date": "2025-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2025.4",
+          "page_end": 3,
+          "page_start": 3,
+          "revision": "2025.4",
+          "section_path": [
+            "Evidence quality"
+          ],
+          "source_refs": [
+            "#/texts/29"
+          ],
+          "status": "superseded",
+          "tenant_id": "northstar-health",
+          "title": "Employee Handbook 2025 — Superseded"
+        },
+        "page_content": "The superseded allowance was 15 paid-time-off days per calendar year. This section is identified as NSH-HR-101-2025-P03-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 3,
+        "page_start": 3,
+        "rank": 3,
+        "revision": "2025.4",
+        "score": 0.015873015873015872,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-HR-101-2025:2025.4:c334cee4611e:0001",
+        "document_id": "NSH-HR-101-2025",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-101-2025:2025.4:c334cee4611e:0001",
+          "content_sha256": "c334cee4611e96b504cdb1cd5bd3e3a7af98781581878e25270e717ad998d3e4",
+          "department": "human-resources",
+          "document_id": "NSH-HR-101-2025",
+          "effective_date": "2025-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2025.4",
+          "page_end": 1,
+          "page_start": 1,
+          "revision": "2025.4",
+          "section_path": [
+            "Ownership and audience"
+          ],
+          "source_refs": [
+            "#/texts/7"
+          ],
+          "status": "superseded",
+          "tenant_id": "northstar-health",
+          "title": "Employee Handbook 2025 — Superseded"
+        },
+        "page_content": "The superseded carryover limit was 3 unused days. This section is identified as NSH-HR-101-2025-P01-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 1,
+        "page_start": 1,
+        "rank": 4,
+        "revision": "2025.4",
+        "score": 0.015625,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-HR-101-2025:2025.4:8d09bac9ddab:0009",
+        "document_id": "NSH-HR-101-2025",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-101-2025:2025.4:8d09bac9ddab:0009",
+          "content_sha256": "8d09bac9ddab7d5392b9e6c57f647ed2274490fd3c7f747b8cd6ff7e1c4fd636",
+          "department": "human-resources",
+          "document_id": "NSH-HR-101-2025",
+          "effective_date": "2025-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2025.4",
+          "page_end": 4,
+          "page_start": 4,
+          "revision": "2025.4",
+          "section_path": [
+            "Escalation path"
+          ],
+          "source_refs": [
+            "#/texts/38"
+          ],
+          "status": "superseded",
+          "tenant_id": "northstar-health",
+          "title": "Employee Handbook 2025 — Superseded"
+        },
+        "page_content": "The superseded allowance was 15 paid-time-off days per calendar year. This section is identified as NSH-HR-101-2025-P04-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 4,
+        "page_start": 4,
+        "rank": 5,
+        "revision": "2025.4",
+        "score": 0.015384615384615385,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-HR-101:2026.1:f40f34846f86:0010",
+        "document_id": "NSH-HR-101",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-101:2026.1:f40f34846f86:0010",
+          "content_sha256": "f40f34846f869e8c1568e50af323e3cae9e0786395609da88a494c6b7d783b7c",
+          "department": "human-resources",
+          "document_id": "NSH-HR-101",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 4,
+          "page_start": 4,
+          "revision": "2026.1",
+          "section_path": [
+            "Related policies"
+          ],
+          "source_refs": [
+            "#/texts/40"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Employee Handbook 2026"
+        },
+        "page_content": "At most 5 unused PTO days carry into the next year and expire on March 31. This section is identified as NSH-HR-101-P04-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 4,
+        "page_start": 4,
+        "rank": 6,
+        "revision": "2026.1",
+        "score": 0.015151515151515152,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-HR-101-2025:2025.4:2d568f83fb4a:0000",
+        "document_id": "NSH-HR-101-2025",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-101-2025:2025.4:2d568f83fb4a:0000",
+          "content_sha256": "2d568f83fb4a0166f4cdbc220fc6a91deac030de29bf69ee8950a3d70c5f336a",
+          "department": "human-resources",
+          "document_id": "NSH-HR-101-2025",
+          "effective_date": "2025-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2025.4",
+          "page_end": 1,
+          "page_start": 1,
+          "revision": "2025.4",
+          "section_path": [
+            "Scope and authority"
+          ],
+          "source_refs": [
+            "#/texts/5"
+          ],
+          "status": "superseded",
+          "tenant_id": "northstar-health",
+          "title": "Employee Handbook 2025 — Superseded"
+        },
+        "page_content": "The superseded allowance was 15 paid-time-off days per calendar year. This section is identified as NSH-HR-101-2025-P01-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 1,
+        "page_start": 1,
+        "rank": 7,
+        "revision": "2025.4",
+        "score": 0.014925373134328358,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-HR-101:2026.1:f5dd0bbaded6:0001",
+        "document_id": "NSH-HR-101",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-101:2026.1:f5dd0bbaded6:0001",
+          "content_sha256": "f5dd0bbaded691c1a2d325a6fbcf2a51e2caa41a49b81943aed77ca270ade018",
+          "department": "human-resources",
+          "document_id": "NSH-HR-101",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 1,
+          "page_start": 1,
+          "revision": "2026.1",
+          "section_path": [
+            "Ownership and audience"
+          ],
+          "source_refs": [
+            "#/texts/7"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Employee Handbook 2026"
+        },
+        "page_content": "At most 5 unused PTO days carry into the next year and expire on March 31. This section is identified as NSH-HR-101-P01-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 1,
+        "page_start": 1,
+        "rank": 8,
+        "revision": "2026.1",
+        "score": 0.014705882352941176,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-HR-101-SW:2026.2:b7c97bf57114:0013",
+        "document_id": "NSH-HR-101-SW",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-101-SW:2026.2:b7c97bf57114:0013",
+          "content_sha256": "b7c97bf57114d8d2178e97e25da003640150df8d833253fdfa56dd059fe22776",
+          "department": "human-resources",
+          "document_id": "NSH-HR-101-SW",
+          "effective_date": "2026-02-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.2",
+          "page_end": 5,
+          "page_start": 5,
+          "revision": "2026.2",
+          "section_path": [
+            "Review cadence"
+          ],
+          "source_refs": [
+            "#/texts/51"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Employee Handbook Southwest Addendum"
+        },
+        "page_content": "The addendum changes scheduling only; the base PTO allowance remains unchanged. This section is identified as NSH-HR-101-SW-P05-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 5,
+        "page_start": 5,
+        "rank": 9,
+        "revision": "2026.2",
+        "score": 0.014492753623188406,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-IT-220:2026.2:00678be5aa75:0013",
+        "document_id": "NSH-IT-220",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin"
+          ],
+          "chunk_id": "northstar-health:NSH-IT-220:2026.2:00678be5aa75:0013",
+          "content_sha256": "00678be5aa7519ee381dffcda8030decf8b419e5c79f568413180cb4b218399d",
+          "department": "information-technology",
+          "document_id": "NSH-IT-220",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.2",
+          "page_end": 5,
+          "page_start": 5,
+          "revision": "2026.2",
+          "section_path": [
+            "Review cadence"
+          ],
+          "source_refs": [
+            "#/texts/51"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Device and Access Policy 2026"
+        },
+        "page_content": "Revision 2026.2 replaced the former ten-day return window. This section is identified as NSH-IT-220-P05-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 5,
+        "page_start": 5,
+        "rank": 10,
+        "revision": "2026.2",
+        "score": 0.014285714285714285,
+        "tenant_id": "northstar-health"
+      }
+    ],
+    "query_id": "q39",
+    "question": "What is the 2026 dental premium?",
     "scenario": "irrelevant",
     "status": "not_in_documents",
     "trace": [

@@ -1,9 +1,9 @@
-[1;36mRAG 1.1 | índice real: retrieval y seguridad son contratos distintos[0m
-caso                 query  recall@5  fuga  top-1
-hit                  q01    1.000     False NSH-HR-101
-semantic_miss        q12    1.000     False NSH-IT-520
-exact_code           q05    1.000     False NSH-IT-520
-out_of_corpus        q14    0.000     False NSH-HR-101
-forbidden_document   q16    0.000     False NSH-FAC-120
-other_tenant         q18    0.000     False NSH-HR-101
-diagnósticos con fallo visible: 3/6
+[1;36mRAG 1.1 | demo-rag compartido: dense, sin ACL, tenant ni abstención[0m
+caso                         query  chunk R@5  fuga   top-1
+hit                          q01    1.000      False  NSH-HR-101
+chunk_miss                   q07    0.000      False  NSH-FAC-130
+exact_code_miss              q13    0.000      False  NSH-FAQ-001
+out_of_corpus_answered       q39    0.000      False  NSH-FIN-210-2025
+forbidden_chunk_leak         q44    0.000      True   NSH-COMP-900
+other_tenant_chunk_leak      q48    0.000      True   PBC-HR-101
+diagnósticos con fallo visible: 5/6

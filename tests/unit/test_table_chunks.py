@@ -12,13 +12,13 @@ def _chunks():
     return build_table_row_chunks(
         HTML,
         tenant_id="northstar-health",
-        document_id="NSH-COMP-310",
+        document_id="NSH-COMP-320",
         revision="2026.1",
-        title="Incident Reporting and Retention",
-        section_path=["Retention matrix"],
-        page=4,
+        title="Records Retention Schedule",
+        section_path=["Controlling table"],
+        page=3,
         allowed_roles=["compliance"],
-        knowledge_version="2026-12-01",
+        knowledge_version="2026.1",
     )
 
 
@@ -28,8 +28,8 @@ def test_tabla_conserva_headers_celda_y_pagina() -> None:
     chunk = _chunks()[0]
     assert "Level: Critical" in chunk["page_content"]
     assert "Deadline: 15 minutes" in chunk["page_content"]
-    assert chunk["metadata"]["page_start"] == 4
-    assert chunk["metadata"]["page_end"] == 4
+    assert chunk["metadata"]["page_start"] == 3
+    assert chunk["metadata"]["page_end"] == 3
 
 
 def test_chunk_id_de_tabla_es_estable() -> None:

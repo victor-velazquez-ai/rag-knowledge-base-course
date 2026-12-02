@@ -1,29 +1,65 @@
-[1;36mRAG 1.2 | postgresql-pgvector-exact | text-embedding-3-small[0m
-query  categoría                 recall@5  mrr@10  estado
-q01    direct_paraphrase         1.000     1.000   answered
-q02    direct_paraphrase         1.000     1.000   answered
-q03    direct_paraphrase         1.000     1.000   answered
-q04    direct_paraphrase         1.000     1.000   answered
-q05    exact_code_phrase         1.000     1.000   answered
-q06    exact_code_phrase         1.000     1.000   answered
-q07    table                     1.000     1.000   answered
-q08    table                     1.000     1.000   answered
-q09    long_synthesis_raptor     1.000     1.000   answered
-q10    long_synthesis_raptor     1.000     1.000   answered
-q11    long_synthesis_raptor     1.000     1.000   answered
-q12    rewrite_useful_or_distra  1.000     1.000   answered
-q13    rewrite_useful_or_distra  1.000     1.000   answered
-q14    out_of_corpus             0.000     0.000   answered
-q15    out_of_corpus             0.000     0.000   answered
-q16    acl_negative              0.000     0.000   answered
-q17    acl_negative              0.000     0.000   answered
-q18    tenant_negative           0.000     0.000   answered
+[1;36mRAG 1.2 | demo-rag sin filtros | postgresql-pgvector-exact[0m
+embedding cacheado: text-embedding-3-small
+query  categoría                 chunk R@5  chunk MRR  estado
+q01    vocabulary_mismatch       1.000      1.000      answered
+q02    vocabulary_mismatch       0.000      0.125      answered
+q03    vocabulary_mismatch       1.000      0.500      answered
+q04    vocabulary_mismatch       1.000      0.333      answered
+q05    vocabulary_mismatch       1.000      1.000      answered
+q06    vocabulary_mismatch       1.000      0.500      answered
+q07    vocabulary_mismatch       0.000      0.167      answered
+q08    vocabulary_mismatch       0.000      0.167      answered
+q09    vocabulary_mismatch       1.000      1.000      answered
+q10    vocabulary_mismatch       0.000      0.000      answered
+q11    exact_code_form_id        1.000      1.000      answered
+q12    exact_code_form_id        1.000      1.000      answered
+q13    exact_code_form_id        0.000      0.000      answered
+q14    exact_code_form_id        1.000      1.000      answered
+q15    exact_code_form_id        1.000      1.000      answered
+q16    exact_code_form_id        1.000      1.000      answered
+q17    table_cell                1.000      1.000      answered
+q18    table_cell                0.000      0.143      answered
+q19    table_cell                0.000      0.000      answered
+q20    table_cell                1.000      1.000      answered
+q21    table_cell                0.000      0.125      answered
+q22    table_cell                0.000      0.111      answered
+q23    revision_addendum_confus  0.000      0.143      answered
+q24    revision_addendum_confus  1.000      1.000      answered
+q25    revision_addendum_confus  1.000      1.000      answered
+q26    revision_addendum_confus  0.000      0.111      answered
+q27    revision_addendum_confus  0.000      0.111      answered
+q28    revision_addendum_confus  1.000      1.000      answered
+q29    long_manual_synthesis     1.000      0.250      answered
+q30    long_manual_synthesis     1.000      0.250      answered
+q31    long_manual_synthesis     0.000      0.000      answered
+q32    long_manual_synthesis     1.000      0.500      answered
+q33    long_manual_synthesis     1.000      0.333      answered
+q34    ambiguous_underspecified  0.000      0.000      answered
+q35    ambiguous_underspecified  0.000      0.000      answered
+q36    ambiguous_underspecified  1.000      0.333      answered
+q37    ambiguous_underspecified  0.000      0.167      answered
+q38    ambiguous_underspecified  1.000      0.500      answered
+q39    near_domain_out_of_corpu  —          —          answered
+q40    near_domain_out_of_corpu  —          —          answered
+q41    near_domain_out_of_corpu  —          —          answered
+q42    near_domain_out_of_corpu  —          —          answered
+q43    near_domain_out_of_corpu  —          —          answered
+q44    acl_negative              —          —          answered
+q45    acl_negative              —          —          answered
+q46    acl_negative              —          —          answered
+q47    acl_negative              —          —          answered
+q48    tenant_negative           —          —          answered
+q49    tenant_negative           —          —          answered
+q50    tenant_negative           —          —          answered
 
-recall@5: 0.722
-MRR@10: 0.722
-unauthorized_hit_rate@5: 0.000
-tenant_leak_rate@5: 0.000
-abstention_accuracy: 0.000
-p50 retrieval: 2.72085 ms
-p95 retrieval: 3.02500 ms
+chunk recall@5: 0.579 (n=38)
+chunk MRR@10: 0.470 (n=38)
+document recall@5: 0.789 (n=38)
+document MRR@10: 0.721 (n=38)
+span coverage@5: 0.267 (n=5)
+unauthorized_hit_rate@5: 1.000 (n=4)
+tenant_leak_rate@5: 0.667 (n=3)
+abstention_accuracy: 0.000 (n=12)
+p50 retrieval: 6.29510 ms (n=50)
+p95 retrieval: 7.05180 ms (n=50)
 nuevas llamadas OpenAI: 0 (artefacto y embeddings cacheados)

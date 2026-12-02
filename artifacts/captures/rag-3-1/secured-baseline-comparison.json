@@ -1,0 +1,19 @@
+{
+  "baseline": {
+    "mrr_at_10": 0.5132518796992481,
+    "n": 38,
+    "recall_at_5": 0.6842105263157895
+  },
+  "baseline_path": "C:/Users/rotci/Documents/AI/rag-knowledge-base-course/artifacts/evals/secured-dense.json",
+  "delta": {
+    "mrr_at_10": 0.0,
+    "recall_at_5": 0.0
+  },
+  "lesson": {
+    "mrr_at_10": 0.5132518796992481,
+    "n": 38,
+    "recall_at_5": 0.6842105263157895
+  },
+  "same_corpus_hash": true,
+  "same_eval_hash": true
+}

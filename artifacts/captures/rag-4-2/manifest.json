@@ -6,9 +6,19 @@
       "sha256": "ce35ee9dab53dc8b17038102684f52f354d062f6800fda33ec6c34fa9949fa8d"
     },
     {
-      "bytes": 1156,
+      "bytes": 246,
+      "path": "database.json",
+      "sha256": "fee483bc5aaee1553f16c5c8afa241304538db7833890913a8e55a47a9d17b21"
+    },
+    {
+      "bytes": 330,
+      "path": "postgres-tree.json",
+      "sha256": "9a4d93acb92f6887bffa9fa4f3dbd6f7c8ffe0781d82ade7cc848c1c79dd7e00"
+    },
+    {
+      "bytes": 1562,
       "path": "run.json",
-      "sha256": "e29eae2d46014a6509ec3de3998fe13df0850d724b1b3493f0314c1ded3c1ff0"
+      "sha256": "928d4906066098171ad8b140bd1155443a5f3837f69c079e8945190ccf8f28e5"
     },
     {
       "bytes": 0,
@@ -16,26 +26,26 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "bytes": 366,
+      "bytes": 439,
       "path": "stdout.ansi",
-      "sha256": "80522b349c7987feca1fe62f776c8bcdc03990530c30d55b7078c2e837e8245b"
+      "sha256": "1a35df3119e053319527cdf959e49280e91eb138daa7d43bd79f5d39a3b35ee1"
     },
     {
-      "bytes": 357,
+      "bytes": 430,
       "path": "stdout.txt",
-      "sha256": "b17fc70e99143fa0291076c2d9cf6b1d2842773f56784c1e7d5b2885edac722e"
+      "sha256": "28f2c7641347a7581202c9a4779882386b7155ce5ccaae36959de57e28a7bba4"
     },
     {
-      "bytes": 7097,
+      "bytes": 23528,
       "path": "summary-manifest.json",
-      "sha256": "287d57471789ae10d4bffbd4f7e5d799817d782f6e277686f6f75e916e213837"
+      "sha256": "474c543195a6dc9759ee1d3dfea8eb124c934139a2ef57e2ea0162b4b58a1625"
     },
     {
-      "bytes": 1677224,
+      "bytes": 5904612,
       "path": "tree.jsonl",
-      "sha256": "ecd6c875a122f3c545955c25de070001011d09c9a0ef9092e420d03b10299ecf"
+      "sha256": "3a0f1f6266d3592d668133476c944eedae09866f93bd1c2b66abb56ce973c757"
     }
   ],
-  "package_sha256": "c3fd033417f62d53d53975adde642dd37af80134d0b71e58d48e9e7945e607d7",
+  "package_sha256": "a01a946ad3317b26a7c382d5e8be05c811d019f789abc0d7dd80169faf82d1aa",
   "schema_version": 1
 }

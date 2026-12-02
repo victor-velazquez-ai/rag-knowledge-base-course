@@ -1,33 +1,71 @@
-FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE
+## FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE
 
 ## Facilities Emergency Procedure
 
-This procedure coordinates building operations only. Follow public emergency services and trained on-site responders for life-safety direction.
+## Scope and authority
 
-## Reporting a facility condition
+FAC-RED means close the affected zone and notify the facilities duty lead. This section is identified as NSH-FAC-120-P01-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Call the posted facilities number, state the site and room, describe observable conditions, and keep clear of a restricted area. Do not investigate equipment beyond your training.
+## Ownership and audience
 
-## Power interruption
+Building events use hotline category FAC-URGENT. This section is identified as NSH-FAC-120-P01-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-The site operations lead confirms the affected area, contacts Facilities, and starts the downtime communications card in NSH-OPS-410. Staff protect work in progress and use approved backup procedures.
+## How to identify the current revision
 
-Facilities records generator status and estimated restoration time. Operations does not promise a reopening time until Facilities confirms stability.
+This procedure coordinates facilities only and gives no medical instructions. This section is identified as NSH-FAC-120-P01-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## Water, heating, and cooling
+## Facilities Emergency Procedure - 2
 
-Report leaks, unusual temperature, odor, or equipment alarms immediately. The site lead marks affected rooms unavailable when directed by Facilities.
+## Controlling requirement
 
-Only authorized technicians operate valves, panels, or mechanical controls. Employees move records and equipment only when it is safe and approved.
+Building events use hotline category FAC-URGENT. This section is identified as NSH-FAC-120-P02-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## Access and accountability
+## Required workflow
 
-The site lead uses the current roster to account for staff at the assembly location. Visitors remain with their host unless responders direct otherwise.
+This procedure coordinates facilities only and gives no medical instructions. This section is identified as NSH-FAC-120-P02-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Reentry occurs only after the responsible public authority or Facilities lead releases the area.
+## Timing and exception handling
 
-## Recovery record
+FAC-RED means close the affected zone and notify the facilities duty lead. This section is identified as NSH-FAC-120-P02-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-The recovery record includes start and end times, rooms affected, vendor or authority references, inspections, approvals, and follow-up work orders.
+## Facilities Emergency Procedure - 3
 
-Repeated failures or extended closure are escalated through the operational continuity path in NSH-OPS-410.
+## Records and exact identifiers
+
+This procedure coordinates facilities only and gives no medical instructions. This section is identified as NSH-FAC-120-P03-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Evidence quality
+
+FAC-RED means close the affected zone and notify the facilities duty lead. This section is identified as NSH-FAC-120-P03-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Audit trail
+
+Building events use hotline category FAC-URGENT. This section is identified as NSH-FAC-120-P03-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Facilities Emergency Procedure - 4
+
+## Escalation path
+
+FAC-RED means close the affected zone and notify the facilities duty lead. This section is identified as NSH-FAC-120-P04-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Related policies
+
+Building events use hotline category FAC-URGENT. This section is identified as NSH-FAC-120-P04-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Failure and recovery
+
+This procedure coordinates facilities only and gives no medical instructions. This section is identified as NSH-FAC-120-P04-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Facilities Emergency Procedure - 5
+
+## Training and acknowledgment
+
+Building events use hotline category FAC-URGENT. This section is identified as NSH-FAC-120-P05-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Review cadence
+
+This procedure coordinates facilities only and gives no medical instructions. This section is identified as NSH-FAC-120-P05-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Questions and support
+
+FAC-RED means close the affected zone and notify the facilities duty lead. This section is identified as NSH-FAC-120-P05-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.

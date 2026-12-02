@@ -1,225 +1,631 @@
-## FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE
+FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE
 
-## Clinic Operations Manual
+## Clinic Operations Coordination Manual 2026
 
-This fictional manual coordinates administrative and facility operations across Northstar sites. It contains no clinical decision rules, treatment instructions, patient stories, or patient data.
+## Purpose and safe scope: trigger
 
-## How to use this manual
+Page 1 defines the purpose and safe scope checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P01-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Site operations leaders use the active revision and record exceptions in the operations log. Job aids may summarize a step, but this manual controls when the two differ.
+## Purpose and safe scope: coordinated action
 
-## 1. Opening readiness - accountability
+The coordinator distinguishes purpose and safe scope from neighboring procedures and uses marker OPS410-01-B for the handoff. This section is identified as NSH-OPS-410-P01-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-The opening coordinator begins the readiness record 60 minutes before the published opening time. The record names the coordinator, site, date, expected staffing, facility status, and any carried issue from the prior close.
+## Purpose and safe scope: evidence and handoff
 
-The coordinator does not mark the site ready until the staffing roster, public areas, essential communications, and approved administrative systems have been checked. An unresolved item receives an owner and escalation time.
+The evidence entry for purpose and safe scope retains source page 1, the active manual revision, and marker OPS410-01-C. This section is identified as NSH-OPS-410-P01-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## 1.1 Opening readiness - facility walk
+## Clinic Operations Coordination Manual 2026 - 2
 
-The facility walk covers entrances, exits, accessible routes, public waiting areas, restrooms, lighting, temperature, posted notices, and visible damage. Observable hazards are isolated and reported to Facilities under NSH-FAC-120.
+## Daily ownership handoff: trigger
 
-Only trained facilities personnel operate building controls. Operations staff document what they observe, which area is affected, and the reference number supplied by Facilities.
+Page 2 defines the daily ownership handoff checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P02-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## 1.2 Opening readiness - systems and supplies
+## Daily ownership handoff: coordinated action
 
-The coordinator confirms that approved administrative systems accept a test sign-in, shared printers have paper, approved communication channels are available, and sealed continuity kits are present.
+The coordinator distinguishes daily ownership handoff from neighboring procedures and uses marker OPS410-02-B for the handoff. This section is identified as NSH-OPS-410-P02-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-A test uses fictional or designated test records only. Staff never create a real-person record merely to confirm system availability.
+## Daily ownership handoff: evidence and handoff
 
-## 1.3 Opening decision
+The evidence entry for daily ownership handoff retains source page 2, the active manual revision, and marker OPS410-02-C. This section is identified as NSH-OPS-410-P02-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-The coordinator records `ready`, `ready with limitation`, or `not ready`. A limitation states its scope, temporary control, owner, review time, and public communication if needed.
+## Clinic Operations Coordination Manual 2026 - 3
 
-The site operations leader approves a delayed opening. The decision log contains facts and references and avoids promises about restoration before the responsible team confirms them.
+## Opening readiness: trigger
 
-## 2. Daily staffing coordination
+The opening coordinator completes checklist OPS-OPEN-7, confirms the badge panel, and posts readiness in channel OPS-READY before opening the site. This section is identified as NSH-OPS-410-P03-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-The schedule owner compares the published roster with confirmed arrivals and known absences. Gaps are routed through the workforce coverage process, not informal credential sharing or unrecorded role substitution.
+## Opening readiness: coordinated action
 
-Coverage decisions preserve required operational roles and break schedules. This manual does not authorize anyone to perform work outside their training or assigned role.
+The coordinator distinguishes opening readiness from neighboring procedures and uses marker OPS410-03-B for the handoff. This section is identified as NSH-OPS-410-P03-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## 2.1 Handoff board
+## Opening readiness: evidence and handoff
 
-The handoff board contains only operational tasks: owner, due time, status, dependency, and escalation path. It excludes medical details, personal notes, and information unrelated to operating the site.
+The evidence entry for opening readiness retains source page 3, the active manual revision, and marker OPS410-03-C. This section is identified as NSH-OPS-410-P03-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-The outgoing coordinator reviews open items verbally with the incoming coordinator, then both record the handoff timestamp. Ownership changes only after acknowledgment.
+## Clinic Operations Coordination Manual 2026 - 4
 
-## 2.2 Vendor arrivals
+## Badge-panel verification: trigger
 
-Vendors sign in, display temporary identification, remain within approved areas, and leave at the scheduled end time. The site host confirms the work order before access.
+Page 4 defines the badge-panel verification checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P04-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Unexpected vendors wait in a public area while Facilities or Procurement validates the visit. Staff do not disclose internal schedules or restricted room details to an unverified caller.
+## Badge-panel verification: coordinated action
 
-## 3. Front-desk continuity
+The coordinator distinguishes badge-panel verification from neighboring procedures and uses marker OPS410-04-B for the handoff. This section is identified as NSH-OPS-410-P04-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-When an administrative queue grows beyond the local threshold, the coordinator opens a continuity event and assigns a queue lead. The lead posts an operational estimate, checks staffing, and reduces avoidable handoffs.
+## Badge-panel verification: evidence and handoff
 
-Messages remain factual and avoid discussing why a specific visitor is present. The queue log tracks volume and wait bands, not sensitive personal circumstances.
+The evidence entry for badge-panel verification retains source page 4, the active manual revision, and marker OPS410-04-C. This section is identified as NSH-OPS-410-P04-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## 3.1 Document intake
+## Clinic Operations Coordination Manual 2026 - 5
 
-Incoming operational mail and forms receive a date stamp and routing category. Items are stored in the approved location until the responsible team accepts them.
+## Shared workspace readiness: trigger
 
-Misrouted material is not copied for convenience. The coordinator records the transfer and sends it to the correct controlled destination.
+Page 5 defines the shared workspace readiness checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P05-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## 3.2 Translation and accessibility support
+## Shared workspace readiness: coordinated action
 
-Staff use approved accessibility and language-support channels for operational communication. They record the service requested, channel used, start time, and whether follow-up is needed.
+The coordinator distinguishes shared workspace readiness from neighboring procedures and uses marker OPS410-05-B for the handoff. This section is identified as NSH-OPS-410-P05-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Personal devices and unapproved public tools are not used to transmit internal content. A service outage is escalated as an operational dependency.
+## Shared workspace readiness: evidence and handoff
 
-## 4. Shared workspace controls
+The evidence entry for shared workspace readiness retains source page 5, the active manual revision, and marker OPS410-05-C. This section is identified as NSH-OPS-410-P05-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Shared desks are cleared at each handoff. Printed material is collected immediately, locked disposal bins remain closed, and screens are positioned away from public view.
+## Clinic Operations Coordination Manual 2026 - 6
 
-Access badges are individual and never loaned. A missing badge is reported and disabled through the access desk before a temporary credential is issued.
+## Facilities walk-through: trigger
 
-## 4.1 Records staging
+Page 6 defines the facilities walk-through checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P06-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Temporary staging areas have a named owner and end time. Containers are labeled with an internal route, not a person's name or a description of sensitive content.
+## Facilities walk-through: coordinated action
 
-At the end time, the owner reconciles every container against the staging list and records its approved destination.
+The coordinator distinguishes facilities walk-through from neighboring procedures and uses marker OPS410-06-B for the handoff. This section is identified as NSH-OPS-410-P06-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## 5. Routine facilities coordination
+## Facilities walk-through: evidence and handoff
 
-Operations reviews open facilities work orders each morning and afternoon. The review checks affected areas, temporary controls, vendor arrival, expected update, and reopening authority.
+The evidence entry for facilities walk-through retains source page 6, the active manual revision, and marker OPS410-06-C. This section is identified as NSH-OPS-410-P06-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Repeated work orders for the same asset are linked and escalated for trend review. Staff do not reset panels or repair equipment without authorization.
+## Clinic Operations Coordination Manual 2026 - 7
 
-## 5.1 Environmental observations
+## Supply staging: trigger
 
-An observation records location, time, visible or audible condition, and immediate area control. It does not guess at a technical cause.
+Page 7 defines the supply staging checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P07-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Facilities determines inspection and repair. Operations determines scheduling, area availability, and clear public communication based on confirmed information.
+## Supply staging: coordinated action
 
-## 5.2 Deliveries and loading area
+The coordinator distinguishes supply staging from neighboring procedures and uses marker OPS410-07-B for the handoff. This section is identified as NSH-OPS-410-P07-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Deliveries use the approved loading window and remain separated from public entrances. The receiving employee confirms the purchase reference and visible package condition.
+## Supply staging: evidence and handoff
 
-Unknown, damaged, or unscheduled shipments are held without opening while Procurement or Facilities provides direction.
+The evidence entry for supply staging retains source page 7, the active manual revision, and marker OPS410-07-C. This section is identified as NSH-OPS-410-P07-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## 6. Planned system maintenance
+## Clinic Operations Coordination Manual 2026 - 8
 
-For planned maintenance, the site lead reviews the change notice, affected administrative functions, start and end window, fallback job aid, communication owner, and validation contact.
+## Communication channels: trigger
 
-Continuity materials are checked before the window. Staff do not start an alternate workflow early unless the change owner declares the service unavailable.
+Page 8 defines the communication channels checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P08-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## 6.1 Maintenance closeout
+## Communication channels: coordinated action
 
-After maintenance, the validation contact confirms approved health checks. The site lead records availability, known limitations, delayed work, and the time normal processing resumed.
+The coordinator distinguishes communication channels from neighboring procedures and uses marker OPS410-08-B for the handoff. This section is identified as NSH-OPS-410-P08-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Failed validation keeps the continuity workflow active and routes the event to the change owner. A verbal assurance alone does not close the record.
+## Communication channels: evidence and handoff
 
-## 7. Unplanned downtime - declaration
+The evidence entry for communication channels retains source page 8, the active manual revision, and marker OPS410-08-C. This section is identified as NSH-OPS-410-P08-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-The first confirmed inability to use an essential administrative service starts a downtime record. The coordinator captures the service, first observed time, affected locations, help-desk reference, and known scope.
+## Clinic Operations Coordination Manual 2026 - 9
 
-At 15 minutes, or sooner when multiple areas are affected, the coordinator declares the appropriate continuity level and starts the communication cadence.
+## Operational incident intake: trigger
 
-## 7.1 Downtime roles
+Cross-team operational incidents begin with case OPS-INC-3; compliance and security reports remain separate required records. This section is identified as NSH-OPS-410-P09-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-The site operations leader owns local coordination. A communications owner posts factual updates, a workflow owner controls approved paper or alternate steps, and a reconciliation owner prepares recovery.
+## Operational incident intake: coordinated action
 
-One person may hold multiple roles at a small site, but every role remains named. Technical diagnosis stays with the responsible technology or facilities team.
+The coordinator distinguishes operational incident intake from neighboring procedures and uses marker OPS410-09-B for the handoff. This section is identified as NSH-OPS-410-P09-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## 7.2 Downtime communications
+## Operational incident intake: evidence and handoff
 
-The first update states the unavailable service, affected operational scope, approved alternative, next update time, and reference number. It never predicts restoration without confirmation.
+The evidence entry for operational incident intake retains source page 9, the active manual revision, and marker OPS410-09-C. This section is identified as NSH-OPS-410-P09-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Updates occur every 30 minutes for a local event and every 15 minutes when multiple sites are affected. The incident owner may shorten the interval.
+## Clinic Operations Coordination Manual 2026 - 10
 
-## 7.3 Approved alternate workflow
+## Severity classification: trigger
 
-Staff use the current sealed continuity packet and assign a sequential control number to each item. Packets stay within controlled areas and transfer through a recorded handoff.
+Page 10 defines the severity classification checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P10-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-The alternate workflow captures only the minimum operational information required for later reconciliation. It does not create new policy or relax role restrictions.
+## Severity classification: coordinated action
 
-## 7.4 Downtime escalation
+The coordinator distinguishes severity classification from neighboring procedures and uses marker OPS410-10-B for the handoff. This section is identified as NSH-OPS-410-P10-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Escalate when an outage passes 60 minutes, affects more than one site, blocks a required opening control, or reveals repeated recovery failure. Link the service reference and site downtime record.
+## Severity classification: evidence and handoff
 
-The escalation term is `OPS BRIDGE 410`. It convenes operations, technology, facilities, and compliance coordinators; it is not a clinical alert.
+The evidence entry for severity classification retains source page 10, the active manual revision, and marker OPS410-10-C. This section is identified as NSH-OPS-410-P10-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## 7.5 Restoration and reconciliation
+## Clinic Operations Coordination Manual 2026 - 11
 
-The responsible technical team declares the service restored; the site then performs approved validation. The reconciliation owner inventories every numbered continuity item before entering or routing it.
+## Duty-lead notification: trigger
 
-Two people verify the inventory total. Exceptions remain open with an owner, and the downtime record cannot close merely because the system is available.
+Page 11 defines the duty-lead notification checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P11-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## 7.6 Downtime after-action review
+## Duty-lead notification: coordinated action
 
-Within three business days, the owner records duration, scope, communication performance, reconciliation exceptions, repeat causes reported by technical teams, and assigned improvements.
+The coordinator distinguishes duty-lead notification from neighboring procedures and uses marker OPS410-11-B for the handoff. This section is identified as NSH-OPS-410-P11-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-The review focuses on operational controls. It does not infer causes beyond the evidence supplied by the responsible team.
+## Duty-lead notification: evidence and handoff
 
-## 8. Multi-site coordination
+The evidence entry for duty-lead notification retains source page 11, the active manual revision, and marker OPS410-11-C. This section is identified as NSH-OPS-410-P11-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-A multi-site event receives one coordination reference and a separate local record for each affected site. The central lead publishes shared facts; local leads record local impacts and controls.
+## Clinic Operations Coordination Manual 2026 - 12
 
-Conflicting reports are marked unresolved until validated. The newest message does not silently overwrite an earlier observation.
+## Escalation timing: trigger
 
-## 8.1 Resource requests
+Page 12 defines the escalation timing checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P12-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Resource requests state site, item or role needed, quantity, required time, delivery point, requester, and approval reference. The central lead ranks requests using documented operational impact.
+## Escalation timing: coordinated action
 
-Sites acknowledge receipt and return. Borrowed devices remain enrolled to the owning tenant and are never repurposed through an informal login.
+The coordinator distinguishes escalation timing from neighboring procedures and uses marker OPS410-12-B for the handoff. This section is identified as NSH-OPS-410-P12-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## 9. Escalation ladder
+## Escalation timing: evidence and handoff
 
-Level 1 stays with the site coordinator. Level 2 includes the site operations leader. Level 3 adds the regional operations lead, and Level 4 opens central coordination with Compliance when required.
+The evidence entry for escalation timing retains source page 12, the active manual revision, and marker OPS410-12-C. This section is identified as NSH-OPS-410-P12-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-An escalation records the triggering fact, time, person contacted, response, and next review. Titles alone do not satisfy the contact requirement.
+## Clinic Operations Coordination Manual 2026 - 13
 
-## 9.1 Communication discipline
+## Cross-team coordination: trigger
 
-Operational messages distinguish confirmed facts, working assumptions, decisions, and requests. Each message names its source and effective time.
+Page 13 defines the cross-team coordination checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P13-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Broad channels receive only information needed for coordination. Restricted details remain in the controlled incident or audit workspace.
+## Cross-team coordination: coordinated action
 
-## 10. Shift closing - preparation
+The coordinator distinguishes cross-team coordination from neighboring procedures and uses marker OPS410-13-B for the handoff. This section is identified as NSH-OPS-410-P13-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Closing begins 45 minutes before the published close. The coordinator reviews open tasks, facilities issues, outstanding continuity items, vendor presence, shared spaces, and next-day notices.
+## Cross-team coordination: evidence and handoff
 
-Items that cannot close receive an owner, due time, and handoff note. The team does not mark them complete merely to clear the board.
+The evidence entry for cross-team coordination retains source page 13, the active manual revision, and marker OPS410-13-C. This section is identified as NSH-OPS-410-P13-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## 10.1 Physical close
+## Clinic Operations Coordination Manual 2026 - 14
 
-The closing pair checks public areas, controlled doors, windows, shared equipment, printed output, locked storage, and designated shutdown items. Any exception is photographed only when policy permits and is logged.
+## Supply exception routing: trigger
 
-The final employee does not work alone in a restricted area when the local safety rule requires a closing pair.
+Page 14 defines the supply exception routing checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P14-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## 10.2 Administrative close
+## Supply exception routing: coordinated action
 
-The coordinator reconciles the handoff board, confirms that temporary access has expired, routes staged records, and records unresolved system or facility issues.
+The coordinator distinguishes supply exception routing from neighboring procedures and uses marker OPS410-14-B for the handoff. This section is identified as NSH-OPS-410-P14-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-The close record states `complete` or `complete with exception`. An exception includes its owner and the opening coordinator's required check.
+## Supply exception routing: evidence and handoff
 
-## 11. Training program - onboarding
+The evidence entry for supply exception routing retains source page 14, the active manual revision, and marker OPS410-14-C. This section is identified as NSH-OPS-410-P14-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Before independently coordinating a shift, a new operations coordinator completes manual orientation, observes one opening and one closing, practices a downtime declaration, and passes a records-handling check.
+## Clinic Operations Coordination Manual 2026 - 15
 
-The trainer records completion against specific revision 2026.4. Reading acknowledgment alone does not demonstrate the operational practice.
+## Vendor arrival coordination: trigger
 
-## 11.1 Training drills
+Page 15 defines the vendor arrival coordination checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P15-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Each site runs a quarterly tabletop drill alternating among delayed opening, administrative system downtime, facility closure, and multi-site communication. Drills use fictional data and designated test systems.
+## Vendor arrival coordination: coordinated action
 
-The observer records control completion, timing, unclear ownership, and job-aid gaps. A drill result is never presented as a real incident.
+The coordinator distinguishes vendor arrival coordination from neighboring procedures and uses marker OPS410-15-B for the handoff. This section is identified as NSH-OPS-410-P15-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-## 11.2 Competency and remediation
+## Vendor arrival coordination: evidence and handoff
 
-Competency requires correct role assignment, factual communication, controlled handoffs, escalation, and reconciled records. A missed critical control produces coaching and a repeated scenario within ten business days.
+The evidence entry for vendor arrival coordination retains source page 15, the active manual revision, and marker OPS410-15-C. This section is identified as NSH-OPS-410-P15-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Training records include trainer, learner role, scenario, manual revision, result, remediation, and approval. They do not contain unrelated employment notes.
+## Clinic Operations Coordination Manual 2026 - 16
 
-## 11.3 Annual refresh
+## Schedule disruption handling: trigger
 
-All operations coordinators complete an annual refresh and an additional briefing after a material manual change. Site leaders track upcoming expirations monthly.
+Page 16 defines the schedule disruption handling checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P16-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-A coordinator with expired training may assist but may not own opening, downtime, or closing until the refresh is recorded.
+## Schedule disruption handling: coordinated action
 
-## 12. Manual governance and synthesis
+The coordinator distinguishes schedule disruption handling from neighboring procedures and uses marker OPS410-16-B for the handoff. This section is identified as NSH-OPS-410-P16-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
 
-Operational readiness is a continuous chain: a documented opening establishes known conditions; named downtime roles preserve controlled service and reconciliation; closing transfers every exception; recurring drills prove that staff can execute those controls.
+## Schedule disruption handling: evidence and handoff
 
-Compliance samples opening, downtime, closing, and training records each quarter. Findings become owned improvements and, when approved, a versioned manual change rather than an untracked local workaround.
+The evidence entry for schedule disruption handling retains source page 16, the active manual revision, and marker OPS410-16-C. This section is identified as NSH-OPS-410-P16-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 17
+
+## Power interruption coordination: trigger
+
+Page 17 defines the power interruption coordination checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P17-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Power interruption coordination: coordinated action
+
+The coordinator distinguishes power interruption coordination from neighboring procedures and uses marker OPS410-17-B for the handoff. This section is identified as NSH-OPS-410-P17-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Power interruption coordination: evidence and handoff
+
+The evidence entry for power interruption coordination retains source page 17, the active manual revision, and marker OPS410-17-C. This section is identified as NSH-OPS-410-P17-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 18
+
+## Network interruption coordination: trigger
+
+Page 18 defines the network interruption coordination checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P18-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Network interruption coordination: coordinated action
+
+The coordinator distinguishes network interruption coordination from neighboring procedures and uses marker OPS410-18-B for the handoff. This section is identified as NSH-OPS-410-P18-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Network interruption coordination: evidence and handoff
+
+The evidence entry for network interruption coordination retains source page 18, the active manual revision, and marker OPS410-18-C. This section is identified as NSH-OPS-410-P18-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 19
+
+## Application availability checks: trigger
+
+Page 19 defines the application availability checks checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P19-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Application availability checks: coordinated action
+
+The coordinator distinguishes application availability checks from neighboring procedures and uses marker OPS410-19-B for the handoff. This section is identified as NSH-OPS-410-P19-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Application availability checks: evidence and handoff
+
+The evidence entry for application availability checks retains source page 19, the active manual revision, and marker OPS410-19-C. This section is identified as NSH-OPS-410-P19-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 20
+
+## Downtime confirmation: trigger
+
+Page 20 defines the downtime confirmation checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P20-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Downtime confirmation: coordinated action
+
+The coordinator distinguishes downtime confirmation from neighboring procedures and uses marker OPS410-20-B for the handoff. This section is identified as NSH-OPS-410-P20-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Downtime confirmation: evidence and handoff
+
+The evidence entry for downtime confirmation retains source page 20, the active manual revision, and marker OPS410-20-C. This section is identified as NSH-OPS-410-P20-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 21
+
+## Downtime kit custody: trigger
+
+Page 21 defines the downtime kit custody checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P21-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Downtime kit custody: coordinated action
+
+The coordinator distinguishes downtime kit custody from neighboring procedures and uses marker OPS410-21-B for the handoff. This section is identified as NSH-OPS-410-P21-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Downtime kit custody: evidence and handoff
+
+The evidence entry for downtime kit custody retains source page 21, the active manual revision, and marker OPS410-21-C. This section is identified as NSH-OPS-410-P21-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 22
+
+## EHR downtime activation: trigger
+
+After 8 minutes of confirmed EHR unavailability, open downtime kit DT-12, start OPS-DT-LOG, and post status every 15 minutes. This section is identified as NSH-OPS-410-P22-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## EHR downtime activation: coordinated action
+
+The coordinator distinguishes ehr downtime activation from neighboring procedures and uses marker OPS410-22-B for the handoff. This section is identified as NSH-OPS-410-P22-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## EHR downtime activation: evidence and handoff
+
+The evidence entry for ehr downtime activation retains source page 22, the active manual revision, and marker OPS410-22-C. This section is identified as NSH-OPS-410-P22-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 23
+
+## Fifteen-minute status log: trigger
+
+Page 23 defines the fifteen-minute status log checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P23-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Fifteen-minute status log: coordinated action
+
+The coordinator distinguishes fifteen-minute status log from neighboring procedures and uses marker OPS410-23-B for the handoff. This section is identified as NSH-OPS-410-P23-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Fifteen-minute status log: evidence and handoff
+
+The evidence entry for fifteen-minute status log retains source page 23, the active manual revision, and marker OPS410-23-C. This section is identified as NSH-OPS-410-P23-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 24
+
+## Recovery checkpoint: trigger
+
+Page 24 defines the recovery checkpoint checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P24-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Recovery checkpoint: coordinated action
+
+The coordinator distinguishes recovery checkpoint from neighboring procedures and uses marker OPS410-24-B for the handoff. This section is identified as NSH-OPS-410-P24-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Recovery checkpoint: evidence and handoff
+
+The evidence entry for recovery checkpoint retains source page 24, the active manual revision, and marker OPS410-24-C. This section is identified as NSH-OPS-410-P24-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 25
+
+## Post-downtime reconciliation: trigger
+
+Page 25 defines the post-downtime reconciliation checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P25-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Post-downtime reconciliation: coordinated action
+
+The coordinator distinguishes post-downtime reconciliation from neighboring procedures and uses marker OPS410-25-B for the handoff. This section is identified as NSH-OPS-410-P25-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Post-downtime reconciliation: evidence and handoff
+
+The evidence entry for post-downtime reconciliation retains source page 25, the active manual revision, and marker OPS410-25-C. This section is identified as NSH-OPS-410-P25-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 26
+
+## Facilities request intake: trigger
+
+Page 26 defines the facilities request intake checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P26-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Facilities request intake: coordinated action
+
+The coordinator distinguishes facilities request intake from neighboring procedures and uses marker OPS410-26-B for the handoff. This section is identified as NSH-OPS-410-P26-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Facilities request intake: evidence and handoff
+
+The evidence entry for facilities request intake retains source page 26, the active manual revision, and marker OPS410-26-C. This section is identified as NSH-OPS-410-P26-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 27
+
+## Environmental alarm routing: trigger
+
+Page 27 defines the environmental alarm routing checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P27-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Environmental alarm routing: coordinated action
+
+The coordinator distinguishes environmental alarm routing from neighboring procedures and uses marker OPS410-27-B for the handoff. This section is identified as NSH-OPS-410-P27-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Environmental alarm routing: evidence and handoff
+
+The evidence entry for environmental alarm routing retains source page 27, the active manual revision, and marker OPS410-27-C. This section is identified as NSH-OPS-410-P27-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 28
+
+## Badge-access disruption: trigger
+
+Page 28 defines the badge-access disruption checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P28-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Badge-access disruption: coordinated action
+
+The coordinator distinguishes badge-access disruption from neighboring procedures and uses marker OPS410-28-B for the handoff. This section is identified as NSH-OPS-410-P28-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Badge-access disruption: evidence and handoff
+
+The evidence entry for badge-access disruption retains source page 28, the active manual revision, and marker OPS410-28-C. This section is identified as NSH-OPS-410-P28-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 29
+
+## Elevator and access routing: trigger
+
+Page 29 defines the elevator and access routing checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P29-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Elevator and access routing: coordinated action
+
+The coordinator distinguishes elevator and access routing from neighboring procedures and uses marker OPS410-29-B for the handoff. This section is identified as NSH-OPS-410-P29-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Elevator and access routing: evidence and handoff
+
+The evidence entry for elevator and access routing retains source page 29, the active manual revision, and marker OPS410-29-C. This section is identified as NSH-OPS-410-P29-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 30
+
+## Water and utility events: trigger
+
+Page 30 defines the water and utility events checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P30-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Water and utility events: coordinated action
+
+The coordinator distinguishes water and utility events from neighboring procedures and uses marker OPS410-30-B for the handoff. This section is identified as NSH-OPS-410-P30-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Water and utility events: evidence and handoff
+
+The evidence entry for water and utility events retains source page 30, the active manual revision, and marker OPS410-30-C. This section is identified as NSH-OPS-410-P30-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 31
+
+## Building-management alerts: trigger
+
+Page 31 defines the building-management alerts checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P31-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Building-management alerts: coordinated action
+
+The coordinator distinguishes building-management alerts from neighboring procedures and uses marker OPS410-31-B for the handoff. This section is identified as NSH-OPS-410-P31-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Building-management alerts: evidence and handoff
+
+The evidence entry for building-management alerts retains source page 31, the active manual revision, and marker OPS410-31-C. This section is identified as NSH-OPS-410-P31-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 32
+
+## Maintenance SLA monitoring: trigger
+
+Page 32 defines the maintenance sla monitoring checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P32-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Maintenance SLA monitoring: coordinated action
+
+The coordinator distinguishes maintenance sla monitoring from neighboring procedures and uses marker OPS410-32-B for the handoff. This section is identified as NSH-OPS-410-P32-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Maintenance SLA monitoring: evidence and handoff
+
+The evidence entry for maintenance sla monitoring retains source page 32, the active manual revision, and marker OPS410-32-C. This section is identified as NSH-OPS-410-P32-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 33
+
+## Missed acknowledgment: trigger
+
+Page 33 defines the missed acknowledgment checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P33-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Missed acknowledgment: coordinated action
+
+The coordinator distinguishes missed acknowledgment from neighboring procedures and uses marker OPS410-33-B for the handoff. This section is identified as NSH-OPS-410-P33-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Missed acknowledgment: evidence and handoff
+
+The evidence entry for missed acknowledgment retains source page 33, the active manual revision, and marker OPS410-33-C. This section is identified as NSH-OPS-410-P33-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 34
+
+## Facilities escalation: trigger
+
+A BMS-E17 facilities alert that misses two 30-minute acknowledgments escalates to the Facilities Duty Lead under OPS-S2. This section is identified as NSH-OPS-410-P34-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Facilities escalation: coordinated action
+
+The coordinator distinguishes facilities escalation from neighboring procedures and uses marker OPS410-34-B for the handoff. This section is identified as NSH-OPS-410-P34-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Facilities escalation: evidence and handoff
+
+The evidence entry for facilities escalation retains source page 34, the active manual revision, and marker OPS410-34-C. This section is identified as NSH-OPS-410-P34-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 35
+
+## OPS severity matrix: trigger
+
+Page 35 defines the ops severity matrix checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P35-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## OPS severity matrix: coordinated action
+
+The coordinator distinguishes ops severity matrix from neighboring procedures and uses marker OPS410-35-B for the handoff. This section is identified as NSH-OPS-410-P35-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## OPS severity matrix: evidence and handoff
+
+The evidence entry for ops severity matrix retains source page 35, the active manual revision, and marker OPS410-35-C. This section is identified as NSH-OPS-410-P35-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 36
+
+## Executive update cadence: trigger
+
+Page 36 defines the executive update cadence checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P36-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Executive update cadence: coordinated action
+
+The coordinator distinguishes executive update cadence from neighboring procedures and uses marker OPS410-36-B for the handoff. This section is identified as NSH-OPS-410-P36-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Executive update cadence: evidence and handoff
+
+The evidence entry for executive update cadence retains source page 36, the active manual revision, and marker OPS410-36-C. This section is identified as NSH-OPS-410-P36-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 37
+
+## Shift-change continuity: trigger
+
+Page 37 defines the shift-change continuity checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P37-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Shift-change continuity: coordinated action
+
+The coordinator distinguishes shift-change continuity from neighboring procedures and uses marker OPS410-37-B for the handoff. This section is identified as NSH-OPS-410-P37-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Shift-change continuity: evidence and handoff
+
+The evidence entry for shift-change continuity retains source page 37, the active manual revision, and marker OPS410-37-C. This section is identified as NSH-OPS-410-P37-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 38
+
+## Evidence package assembly: trigger
+
+Page 38 defines the evidence package assembly checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P38-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Evidence package assembly: coordinated action
+
+The coordinator distinguishes evidence package assembly from neighboring procedures and uses marker OPS410-38-B for the handoff. This section is identified as NSH-OPS-410-P38-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Evidence package assembly: evidence and handoff
+
+The evidence entry for evidence package assembly retains source page 38, the active manual revision, and marker OPS410-38-C. This section is identified as NSH-OPS-410-P38-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 39
+
+## Monthly readiness review: trigger
+
+Page 39 defines the monthly readiness review checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P39-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Monthly readiness review: coordinated action
+
+The coordinator distinguishes monthly readiness review from neighboring procedures and uses marker OPS410-39-B for the handoff. This section is identified as NSH-OPS-410-P39-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Monthly readiness review: evidence and handoff
+
+The evidence entry for monthly readiness review retains source page 39, the active manual revision, and marker OPS410-39-C. This section is identified as NSH-OPS-410-P39-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 40
+
+## New-coordinator onboarding: trigger
+
+Page 40 defines the new-coordinator onboarding checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P40-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## New-coordinator onboarding: coordinated action
+
+The coordinator distinguishes new-coordinator onboarding from neighboring procedures and uses marker OPS410-40-B for the handoff. This section is identified as NSH-OPS-410-P40-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## New-coordinator onboarding: evidence and handoff
+
+The evidence entry for new-coordinator onboarding retains source page 40, the active manual revision, and marker OPS410-40-C. This section is identified as NSH-OPS-410-P40-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 41
+
+## Quarterly operations drill: trigger
+
+Every coordinator completes quarterly drill TRN-OPS-9 and attaches the evidence export to the monthly readiness review. This section is identified as NSH-OPS-410-P41-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Quarterly operations drill: coordinated action
+
+The coordinator distinguishes quarterly operations drill from neighboring procedures and uses marker OPS410-41-B for the handoff. This section is identified as NSH-OPS-410-P41-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Quarterly operations drill: evidence and handoff
+
+The evidence entry for quarterly operations drill retains source page 41, the active manual revision, and marker OPS410-41-C. This section is identified as NSH-OPS-410-P41-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 42
+
+## Training evidence retention: trigger
+
+Page 42 defines the training evidence retention checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P42-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Training evidence retention: coordinated action
+
+The coordinator distinguishes training evidence retention from neighboring procedures and uses marker OPS410-42-B for the handoff. This section is identified as NSH-OPS-410-P42-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Training evidence retention: evidence and handoff
+
+The evidence entry for training evidence retention retains source page 42, the active manual revision, and marker OPS410-42-C. This section is identified as NSH-OPS-410-P42-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 43
+
+## Exception review: trigger
+
+Page 43 defines the exception review checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P43-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Exception review: coordinated action
+
+The coordinator distinguishes exception review from neighboring procedures and uses marker OPS410-43-B for the handoff. This section is identified as NSH-OPS-410-P43-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Exception review: evidence and handoff
+
+The evidence entry for exception review retains source page 43, the active manual revision, and marker OPS410-43-C. This section is identified as NSH-OPS-410-P43-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 44
+
+## End-of-event handoff: trigger
+
+Page 44 defines the end-of-event handoff checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P44-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## End-of-event handoff: coordinated action
+
+The coordinator distinguishes end-of-event handoff from neighboring procedures and uses marker OPS410-44-B for the handoff. This section is identified as NSH-OPS-410-P44-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## End-of-event handoff: evidence and handoff
+
+The evidence entry for end-of-event handoff retains source page 44, the active manual revision, and marker OPS410-44-C. This section is identified as NSH-OPS-410-P44-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Clinic Operations Coordination Manual 2026 - 45
+
+## Closeout and improvement log: trigger
+
+Within 2 business days of restoration, the site lead reconciles OPS-DT-LOG, closes OPS-INC-3, and records one improvement owner. This section is identified as NSH-OPS-410-P45-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Closeout and improvement log: coordinated action
+
+The coordinator distinguishes closeout and improvement log from neighboring procedures and uses marker OPS410-45-B for the handoff. This section is identified as NSH-OPS-410-P45-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.
+
+## Closeout and improvement log: evidence and handoff
+
+The evidence entry for closeout and improvement log retains source page 45, the active manual revision, and marker OPS410-45-C. This section is identified as NSH-OPS-410-P45-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.

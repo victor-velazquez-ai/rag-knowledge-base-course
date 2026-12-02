@@ -1,18 +1,18 @@
 {
   "chunker": "Docling HybridChunker",
   "command": "uv run --frozen python -m rag_course.demos.rag_2_3 --capture-dir artifacts/captures/rag-2-3",
-  "commit": "uncommitted",
-  "corpus_hash": "1dfd465c080872b1ef341f38c51aff7069f64d2ecda649b3c109873c08253a9e",
+  "commit": "a0a655aaf9f08c85cc60cac87c4cc09e682f07c1",
+  "corpus_hash": "dd82329f397d286b491bf30a730281ee99e764411f7444ebb3761416a1d5ca25",
   "database": null,
   "dirty": true,
-  "duration_seconds": 0.226333,
-  "eval_hash": "d799dc65e8ffdeab878caead558aae92e41910178a9fa5d214dfb617a836fc26",
+  "duration_seconds": 1.141036,
+  "eval_hash": "de9476828718035e0b53d8d0d53eb3406774c9c09deba22fd1efd889d14558f6",
   "key_values": {
-    "chunk_count": 87,
-    "manual_chunk_a": "northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000",
-    "manual_chunk_b": "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+    "chunk_count": 785,
+    "manual_chunk_a": "northstar-health:NSH-OPS-410:2026.1:d037fb71a45d:0000",
+    "manual_chunk_b": "northstar-health:NSH-OPS-410:2026.1:46da5aa26d9c:0134",
     "stable_rerun": true,
-    "table_chunk": "northstar-health:NSH-COMP-310:2026.3:43fadd73fff8:0003"
+    "table_chunk": "northstar-health:NSH-COMP-320:2026.1:b6d1ddc47966:0009"
   },
   "lesson_id": "rag-2-3",
   "max_tokens": 450,
@@ -35,6 +35,6 @@
   },
   "provider": "none",
   "schema_version": 1,
-  "timestamp_utc": "2026-12-02T05:14:06.642653+00:00",
+  "timestamp_utc": "2026-12-02T06:07:01.231326+00:00",
   "tokenizer": "tiktoken:cl100k_base"
 }

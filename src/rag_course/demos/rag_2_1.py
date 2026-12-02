@@ -10,18 +10,20 @@ from docling_core.types.doc import DoclingDocument
 
 from rag_course.capture import write_capture_package
 from rag_course.cli import demo_parser
-from rag_course.config import PROJECT_ROOT
+from rag_course.config import DATA_ROOT, PROJECT_ROOT
 from rag_course.demos._group1 import (
     frozen_demo_command,
     load_json,
     nested_scalar,
     resolve_document_json,
+    validate_docling_benchmark,
 )
 from rag_course.manifests import canonical_json_bytes, sha256_bytes, sha256_file
 
 LESSON_ID = "rag-2-1"
 BENCHMARK = PROJECT_ROOT / "artifacts" / "benchmarks" / "docling-cold-parse.json"
-DOCUMENT_ID = "NSH-COMP-310"
+DOCUMENT_ID = "NSH-COMP-320"
+CORPUS_MANIFEST = DATA_ROOT / "corpus-manifest.json"
 
 
 def benchmark_entry(benchmark: dict[str, Any]) -> dict[str, Any]:
@@ -33,6 +35,23 @@ def benchmark_entry(benchmark: dict[str, Any]) -> dict[str, Any]:
         )
     except StopIteration:
         raise ValueError(f"El benchmark frío no contiene {DOCUMENT_ID}.") from None
+
+
+def cold_parse_seconds(benchmark: dict[str, Any]) -> float:
+    recorded = benchmark.get("total_wall_seconds")
+    if recorded is not None:
+        return round(float(recorded), 3)
+    entries = benchmark.get("pdfs", [])
+    if not entries:
+        raise ValueError("El benchmark frío no contiene PDFs.")
+    return round(sum(float(entry["wall_seconds"]) for entry in entries), 3)
+
+
+def peak_rss_mb(benchmark: dict[str, Any]) -> float:
+    entries = benchmark.get("pdfs", [])
+    if not entries:
+        raise ValueError("El benchmark frío no contiene PDFs.")
+    return round(max(float(entry["peak_rss_mb"]) for entry in entries), 3)
 
 
 def inspect_cached_document(
@@ -82,12 +101,12 @@ def _integer(benchmark: dict[str, Any], *names: str) -> int | None:
 def render(result: dict[str, Any], benchmark: dict[str, Any]) -> str:
     return (
         "RAG 2.1 | DoclingDocument canónico (sin segundo parse frío)\n"
-        "parse frío registrado: "
-        f"{_number(benchmark, 'parse_seconds', 'duration_seconds', 'elapsed_seconds')} s\n"
-        f"pico RSS registrado: {_number(benchmark, 'peak_rss_mb')} MiB\n"
+        f"PDFs del parse frío v2: {len(benchmark.get('pdfs', []))}\n"
+        f"tiempo total registrado: {cold_parse_seconds(benchmark)} s\n"
+        f"pico RSS registrado: {peak_rss_mb(benchmark)} MiB\n"
         "bytes de modelos registrados: "
         f"{_integer(benchmark, 'model_artifact_bytes', 'model_bytes', 'artifact_bytes')}\n"
-        f"páginas: {result['pages']} | tablas: {result['tables']}\n"
+        f"documento: {DOCUMENT_ID} | páginas: {result['pages']} | tablas: {result['tables']}\n"
         f"SHA-256 vs benchmark: {str(result['benchmark_hash_matches']).lower()} "
         f"({result['document_json_sha256'][:12]})\n"
         f"hash tras recarga: {str(result['reload_hash_matches']).lower()} "
@@ -102,12 +121,16 @@ def main() -> None:
     args = parser.parse_args()
     started = time.perf_counter()
     benchmark = load_json(args.benchmark)
+    validate_docling_benchmark(benchmark, corpus_manifest=CORPUS_MANIFEST)
     focused_benchmark = {**benchmark, "pdfs": [benchmark_entry(benchmark)]}
     document_path = resolve_document_json(
-        benchmark, project_root=PROJECT_ROOT, explicit=args.document_json
+        focused_benchmark,
+        project_root=PROJECT_ROOT,
+        explicit=args.document_json,
+        document_id=DOCUMENT_ID,
     )
     result, _ = inspect_cached_document(focused_benchmark, document_path)
-    stdout = render(result, focused_benchmark)
+    stdout = render(result, benchmark)
     write_capture_package(
         LESSON_ID,
         command=frozen_demo_command(LESSON_ID, args.capture_dir),
@@ -118,14 +141,12 @@ def main() -> None:
         provider="none",
         duration_seconds=time.perf_counter() - started,
         key_values={
-            "cold_parse_seconds": _number(
-                focused_benchmark, "parse_seconds", "duration_seconds", "elapsed_seconds"
-            ),
-            "peak_rss_mb": _number(focused_benchmark, "peak_rss_mb"),
+            "cold_parse_pdf_count": len(benchmark.get("pdfs", [])),
+            "cold_parse_total_seconds": cold_parse_seconds(benchmark),
+            "peak_rss_mb": peak_rss_mb(benchmark),
             "model_artifact_bytes": _integer(
-                focused_benchmark, "model_artifact_bytes", "model_bytes", "artifact_bytes"
+                benchmark, "model_artifact_bytes", "model_bytes", "artifact_bytes"
             ),
-            "pages": result["pages"],
             "reload_hash_matches": result["reload_hash_matches"],
         },
         artifacts={

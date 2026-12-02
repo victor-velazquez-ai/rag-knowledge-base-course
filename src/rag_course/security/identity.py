@@ -6,7 +6,18 @@ from collections.abc import Iterable, Mapping
 from dataclasses import dataclass
 
 KNOWN_TENANTS = frozenset({"northstar-health", "pinebridge-care"})
-KNOWN_ROLES = frozenset({"employee", "clinical_ops", "compliance", "it_admin"})
+KNOWN_ROLES = frozenset(
+    {
+        "employee",
+        "clinical_ops",
+        "compliance",
+        "it_admin",
+        "facilities",
+        "procurement",
+        "finance",
+        "trainer",
+    }
+)
 
 
 @dataclass(frozen=True)

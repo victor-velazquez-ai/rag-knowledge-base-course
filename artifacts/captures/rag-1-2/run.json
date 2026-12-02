@@ -1,32 +1,92 @@
 {
+  "abstention": false,
+  "acl_filter": false,
   "backend": "postgresql-pgvector-exact",
   "cache_hit": true,
   "command": "uv run --frozen python -m rag_course.demos.rag_1_2 --capture-dir artifacts/captures/rag-1-2",
-  "commit": "uncommitted",
-  "corpus_hash": "1dfd465c080872b1ef341f38c51aff7069f64d2ecda649b3c109873c08253a9e",
+  "commit": "a0a655aaf9f08c85cc60cac87c4cc09e682f07c1",
+  "corpus_hash": "dd82329f397d286b491bf30a730281ee99e764411f7444ebb3761416a1d5ca25",
   "database": {
     "pgdata": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\.cache\\pgdata",
     "pgvector_extversion": "0.8.6",
     "pid": 22108,
-    "postmaster_rss_mb": 21.648,
+    "postmaster_rss_mb": 21.625,
     "process_count": 10,
-    "rss_mb": 122.77,
+    "rss_mb": 123.445,
     "server_version": "18.6"
   },
   "dirty": true,
-  "duration_seconds": 0.000373,
-  "eval_hash": "d799dc65e8ffdeab878caead558aae92e41910178a9fa5d214dfb617a836fc26",
+  "duration_seconds": 0.001536,
+  "eval_hash": "de9476828718035e0b53d8d0d53eb3406774c9c09deba22fd1efd889d14558f6",
   "key_values": {
-    "abstention_accuracy": 0.0,
-    "mrr_at_10": 0.7222222222222222,
-    "p50_latency_ms": 2.7208499959670007,
-    "p95_latency_ms": 3.0249999836087227,
-    "question_count": 18,
-    "recall_at_5": 0.7222222222222222,
-    "tenant_leak_rate_at_5": 0.0,
-    "unauthorized_hit_rate_at_5": 0.0
+    "answerable_n": 38,
+    "chunk_mrr_at_10": 0.4702380952380953,
+    "chunk_recall_at_5": 0.5789473684210527,
+    "tenant_leak_rate_at_5": 0.6666666666666666,
+    "unauthorized_hit_rate_at_5": 1.0
   },
   "lesson_id": "rag-1-2",
+  "metrics": {
+    "abstention": {
+      "accuracy": 0.0,
+      "n": 12
+    },
+    "abstention_accuracy": 0.0,
+    "abstention_accuracy_n": 12,
+    "document_mrr_at_10": 0.7212301587301587,
+    "document_mrr_at_10_n": 38,
+    "document_recall_at_5": 0.7894736842105263,
+    "document_recall_at_5_n": 38,
+    "latency": {
+      "n": 50,
+      "p50_ms": 6.295099999988452,
+      "p95_ms": 7.051800028420985
+    },
+    "latency_n": 50,
+    "leak_question_count": 16,
+    "leak_question_count_n": 50,
+    "mrr_at_10": 0.4702380952380953,
+    "mrr_at_10_n": 38,
+    "p50_latency_ms": 6.295099999988452,
+    "p95_latency_ms": 7.051800028420985,
+    "question_count": 50,
+    "recall_at_5": 0.5789473684210527,
+    "recall_at_5_n": 38,
+    "relevance": {
+      "chunk": {
+        "mrr_at_10": 0.4702380952380953,
+        "n": 38,
+        "recall_at_5": 0.5789473684210527
+      },
+      "document": {
+        "mrr_at_10": 0.7212301587301587,
+        "n": 38,
+        "recall_at_5": 0.7894736842105263
+      },
+      "synthesis": {
+        "n": 5,
+        "span_coverage_at_5": 0.26666666666666666
+      }
+    },
+    "security": {
+      "tenant_leak_rate_at_5": {
+        "hard_gate": 0.0,
+        "n": 3,
+        "value": 0.6666666666666666
+      },
+      "unauthorized_hit_rate_at_5": {
+        "hard_gate": 0.0,
+        "n": 4,
+        "value": 1.0
+      }
+    },
+    "span_coverage_at_5": 0.26666666666666666,
+    "span_coverage_at_5_n": 5,
+    "tenant_leak_rate_at_5": 0.6666666666666666,
+    "tenant_leak_rate_at_5_n": 3,
+    "unauthorized_hit_rate_at_5": 1.0,
+    "unauthorized_hit_rate_at_5_n": 4
+  },
   "model_id": "text-embedding-3-small",
   "new_openai_calls": 0,
   "observed_cost_usd": 0.0,
@@ -47,6 +107,8 @@
   },
   "provider": "openai",
   "schema_version": 1,
-  "source_baseline": "artifacts/evals/baseline-vector.json",
-  "timestamp_utc": "2026-12-02T05:26:22.284504+00:00"
+  "shared_index": true,
+  "source_baseline": "artifacts/evals/demo-rag.json",
+  "tenant_filter": false,
+  "timestamp_utc": "2026-12-02T06:06:38.635231+00:00"
 }

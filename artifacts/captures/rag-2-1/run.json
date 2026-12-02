@@ -1,17 +1,17 @@
 {
   "cold_parse_repeated": false,
   "command": "uv run --frozen python -m rag_course.demos.rag_2_1 --capture-dir artifacts/captures/rag-2-1",
-  "commit": "uncommitted",
-  "corpus_hash": "1dfd465c080872b1ef341f38c51aff7069f64d2ecda649b3c109873c08253a9e",
+  "commit": "a0a655aaf9f08c85cc60cac87c4cc09e682f07c1",
+  "corpus_hash": "dd82329f397d286b491bf30a730281ee99e764411f7444ebb3761416a1d5ca25",
   "database": null,
   "dirty": true,
-  "duration_seconds": 0.011982,
-  "eval_hash": "d799dc65e8ffdeab878caead558aae92e41910178a9fa5d214dfb617a836fc26",
+  "duration_seconds": 0.014544,
+  "eval_hash": "de9476828718035e0b53d8d0d53eb3406774c9c09deba22fd1efd889d14558f6",
   "key_values": {
-    "cold_parse_seconds": 16.18,
+    "cold_parse_pdf_count": 44,
+    "cold_parse_total_seconds": 540.228,
     "model_artifact_bytes": 701224301,
-    "pages": 7,
-    "peak_rss_mb": 1116.676,
+    "peak_rss_mb": 1188.078,
     "reload_hash_matches": true
   },
   "lesson_id": "rag-2-1",
@@ -33,6 +33,6 @@
   },
   "provider": "none",
   "schema_version": 1,
-  "source_document_json": "artifacts/docling/NSH-COMP-310.json",
-  "timestamp_utc": "2026-12-02T05:13:47.048740+00:00"
+  "source_document_json": "artifacts/docling/NSH-COMP-320.json",
+  "timestamp_utc": "2026-12-02T06:06:44.321041+00:00"
 }

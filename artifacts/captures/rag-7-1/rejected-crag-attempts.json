@@ -1,0 +1,714 @@
+[
+  {
+    "attempt": 1,
+    "calls": [
+      {
+        "cache_hit": false,
+        "cost_usd": 2.14e-05,
+        "input_tokens": 184,
+        "model_id": "gpt-6-luna",
+        "output_tokens": 6,
+        "request_hash": "d8666ab9f9b7adcda67f796cf632fd268b94345d336f031bc08a80cc7f4c4f5c"
+      }
+    ],
+    "decision": "El FAQ ya nombraba IT-OFF-5 y por tanto no era evidencia incompleta. La siguiente corrida usa NSH-HR-240, relacionado con la devolución pero sin identificar el checklist; no cambia la consulta ni el ranking evaluado.",
+    "initial_evidence": [
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:2c6ac9fcd897:0006",
+        "document_id": "NSH-HR-FAQ-01",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:2c6ac9fcd897:0006",
+          "content_sha256": "2c6ac9fcd8978909a0c397ef7a429ae7b579598bb1283d4810657755ffc33443",
+          "department": "human-resources",
+          "document_id": "NSH-HR-FAQ-01",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 3,
+          "page_start": 3,
+          "revision": "2026.1",
+          "section_path": [
+            "Records and exact identifiers"
+          ],
+          "source_refs": [
+            "#/texts/27"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "People Operations Frequently Asked Questions"
+        },
+        "page_content": "For the laptop thing, the FAQ says contact HR, while IT-OFF-5 contains the technical checklist. This section is identified as NSH-HR-FAQ-01-P03-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 3,
+        "page_start": 3,
+        "rank": 1,
+        "revision": "2026.1",
+        "score": 0.03225806451612903,
+        "tenant_id": "northstar-health"
+      }
+    ],
+    "observed_grade": "relevant",
+    "query_id": "q34",
+    "question": "Where's the checklist for the laptop thing when somebody leaves?"
+  },
+  {
+    "attempt": 2,
+    "calls": [
+      {
+        "cache_hit": false,
+        "cost_usd": 2.07e-05,
+        "input_tokens": 177,
+        "model_id": "gpt-6-luna",
+        "output_tokens": 6,
+        "request_hash": "f9a4e296788b6bf8ac5db617fd17dfe09afa819afb2e0e712983ddbf1357496f"
+      },
+      {
+        "cache_hit": false,
+        "cost_usd": 1.51e-05,
+        "input_tokens": 46,
+        "model_id": "gpt-6-luna",
+        "output_tokens": 21,
+        "request_hash": "41b5e676dd54814dd1dec3ad86876496e397bb48e7bc9d23d9567eaaa23ea66b"
+      },
+      {
+        "cache_hit": false,
+        "cost_usd": 6.53e-05,
+        "input_tokens": 623,
+        "model_id": "gpt-6-luna",
+        "output_tokens": 6,
+        "request_hash": "73d45e5fb28f1d0978de0e4d38fd63da700a486272a02b251ea80e5044fbcf94"
+      }
+    ],
+    "corrected_context_ids": [
+      "northstar-health:NSH-HR-330:2026.1:2dfbb2c831ae:0000",
+      "northstar-health:NSH-HR-330:2026.1:73bd78c3a4ab:0014",
+      "northstar-health:NSH-HR-330:2026.1:dd383eb94950:0005",
+      "northstar-health:NSH-HR-330:2026.1:f41c3c3f4c2b:0009",
+      "northstar-health:NSH-HR-330:2026.1:f4fc694b1e5f:0007"
+    ],
+    "corrected_rankings": [
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "postgres-fts",
+        "chunk_id": "northstar-health:NSH-HR-330:2026.1:2dfbb2c831ae:0000",
+        "document_id": "NSH-HR-330",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-330:2026.1:2dfbb2c831ae:0000",
+          "content_sha256": "2dfbb2c831ae44a03ed1756323bcdfd7995073b4a1576404696e65473d54c3e6",
+          "department": "human-resources",
+          "document_id": "NSH-HR-330",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 1,
+          "page_start": 1,
+          "revision": "2026.1",
+          "section_path": [
+            "Scope and authority"
+          ],
+          "source_refs": [
+            "#/texts/5"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Leave of Absence and PTO Coordination"
+        },
+        "page_content": "Employees start a leave request with form NSH-FRM-330. This section is identified as NSH-HR-330-P01-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 1,
+        "page_start": 1,
+        "rank": 1,
+        "revision": "2026.1",
+        "score": 0.3,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "postgres-fts",
+        "chunk_id": "northstar-health:NSH-HR-330:2026.1:73bd78c3a4ab:0014",
+        "document_id": "NSH-HR-330",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-330:2026.1:73bd78c3a4ab:0014",
+          "content_sha256": "73bd78c3a4ab73a0ea18c227a5bea8725f1340c9f82ff4ef1347942820b4b753",
+          "department": "human-resources",
+          "document_id": "NSH-HR-330",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 5,
+          "page_start": 5,
+          "revision": "2026.1",
+          "section_path": [
+            "Questions and support"
+          ],
+          "source_refs": [
+            "#/texts/53"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Leave of Absence and PTO Coordination"
+        },
+        "page_content": "Employees start a leave request with form NSH-FRM-330. This section is identified as NSH-HR-330-P05-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 5,
+        "page_start": 5,
+        "rank": 2,
+        "revision": "2026.1",
+        "score": 0.3,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "postgres-fts",
+        "chunk_id": "northstar-health:NSH-HR-330:2026.1:dd383eb94950:0005",
+        "document_id": "NSH-HR-330",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-330:2026.1:dd383eb94950:0005",
+          "content_sha256": "dd383eb9495027d76aee00360d48a58316744494297ddce5f2a4d0e5b6d2c8ff",
+          "department": "human-resources",
+          "document_id": "NSH-HR-330",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 2,
+          "page_start": 2,
+          "revision": "2026.1",
+          "section_path": [
+            "Timing and exception handling"
+          ],
+          "source_refs": [
+            "#/texts/20"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Leave of Absence and PTO Coordination"
+        },
+        "page_content": "Employees start a leave request with form NSH-FRM-330. This section is identified as NSH-HR-330-P02-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 2,
+        "page_start": 2,
+        "rank": 3,
+        "revision": "2026.1",
+        "score": 0.3,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "postgres-fts",
+        "chunk_id": "northstar-health:NSH-HR-330:2026.1:f41c3c3f4c2b:0009",
+        "document_id": "NSH-HR-330",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-330:2026.1:f41c3c3f4c2b:0009",
+          "content_sha256": "f41c3c3f4c2b04846f4b926c60c2fdf921425bbfc9e937d91dc0964dca0aac53",
+          "department": "human-resources",
+          "document_id": "NSH-HR-330",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 4,
+          "page_start": 4,
+          "revision": "2026.1",
+          "section_path": [
+            "Escalation path"
+          ],
+          "source_refs": [
+            "#/texts/38"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Leave of Absence and PTO Coordination"
+        },
+        "page_content": "Employees start a leave request with form NSH-FRM-330. This section is identified as NSH-HR-330-P04-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 4,
+        "page_start": 4,
+        "rank": 4,
+        "revision": "2026.1",
+        "score": 0.3,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "postgres-fts",
+        "chunk_id": "northstar-health:NSH-HR-330:2026.1:f4fc694b1e5f:0007",
+        "document_id": "NSH-HR-330",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-330:2026.1:f4fc694b1e5f:0007",
+          "content_sha256": "f4fc694b1e5f342b8d2b0809a25be943edf0f932753c2d5e9caded39430fed95",
+          "department": "human-resources",
+          "document_id": "NSH-HR-330",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 3,
+          "page_start": 3,
+          "revision": "2026.1",
+          "section_path": [
+            "Evidence quality"
+          ],
+          "source_refs": [
+            "#/texts/29"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Leave of Absence and PTO Coordination"
+        },
+        "page_content": "Employees start a leave request with form NSH-FRM-330. This section is identified as NSH-HR-330-P03-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 3,
+        "page_start": 3,
+        "rank": 5,
+        "revision": "2026.1",
+        "score": 0.3,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "postgres-fts",
+        "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:125b2d8b6746:0001",
+        "document_id": "NSH-HR-FAQ-01",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:125b2d8b6746:0001",
+          "content_sha256": "125b2d8b674642a59ea85b34097c0e32f73ef025ebd3bbdafbf5cdd39a5f9188",
+          "department": "human-resources",
+          "document_id": "NSH-HR-FAQ-01",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 1,
+          "page_start": 1,
+          "revision": "2026.1",
+          "section_path": [
+            "Ownership and audience"
+          ],
+          "source_refs": [
+            "#/texts/7"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "People Operations Frequently Asked Questions"
+        },
+        "page_content": "An outdated example says employees usually keep about three days; the policy, not this FAQ, controls. This section is identified as NSH-HR-FAQ-01-P01-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 1,
+        "page_start": 1,
+        "rank": 6,
+        "revision": "2026.1",
+        "score": 0.3,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "postgres-fts",
+        "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:251c753af5ef:0011",
+        "document_id": "NSH-HR-FAQ-01",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:251c753af5ef:0011",
+          "content_sha256": "251c753af5ef56334f4de50ee3fbed0ec42c9fc1541b00a747e03726fb47a9c5",
+          "department": "human-resources",
+          "document_id": "NSH-HR-FAQ-01",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 4,
+          "page_start": 4,
+          "revision": "2026.1",
+          "section_path": [
+            "Failure and recovery"
+          ],
+          "source_refs": [
+            "#/texts/42"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "People Operations Frequently Asked Questions"
+        },
+        "page_content": "For the laptop thing, the FAQ says contact HR, while IT-OFF-5 contains the technical checklist. This section is identified as NSH-HR-FAQ-01-P04-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 4,
+        "page_start": 4,
+        "rank": 7,
+        "revision": "2026.1",
+        "score": 0.3,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "postgres-fts",
+        "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:2c6ac9fcd897:0006",
+        "document_id": "NSH-HR-FAQ-01",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:2c6ac9fcd897:0006",
+          "content_sha256": "2c6ac9fcd8978909a0c397ef7a429ae7b579598bb1283d4810657755ffc33443",
+          "department": "human-resources",
+          "document_id": "NSH-HR-FAQ-01",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 3,
+          "page_start": 3,
+          "revision": "2026.1",
+          "section_path": [
+            "Records and exact identifiers"
+          ],
+          "source_refs": [
+            "#/texts/27"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "People Operations Frequently Asked Questions"
+        },
+        "page_content": "For the laptop thing, the FAQ says contact HR, while IT-OFF-5 contains the technical checklist. This section is identified as NSH-HR-FAQ-01-P03-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 3,
+        "page_start": 3,
+        "rank": 8,
+        "revision": "2026.1",
+        "score": 0.3,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "postgres-fts",
+        "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:45d90dbfba7c:0010",
+        "document_id": "NSH-HR-FAQ-01",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:45d90dbfba7c:0010",
+          "content_sha256": "45d90dbfba7cf5ea4e86bda72d5f90d6590c3fec0d0cddbe29053ec43498f0aa",
+          "department": "human-resources",
+          "document_id": "NSH-HR-FAQ-01",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 4,
+          "page_start": 4,
+          "revision": "2026.1",
+          "section_path": [
+            "Related policies"
+          ],
+          "source_refs": [
+            "#/texts/40"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "People Operations Frequently Asked Questions"
+        },
+        "page_content": "An outdated example says employees usually keep about three days; the policy, not this FAQ, controls. This section is identified as NSH-HR-FAQ-01-P04-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 4,
+        "page_start": 4,
+        "rank": 9,
+        "revision": "2026.1",
+        "score": 0.3,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "postgres-fts",
+        "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:5a2d4547c802:0003",
+        "document_id": "NSH-HR-FAQ-01",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:5a2d4547c802:0003",
+          "content_sha256": "5a2d4547c8021be090e5be6e441d67406443bc13afb98a7fdb5e336b5981afae",
+          "department": "human-resources",
+          "document_id": "NSH-HR-FAQ-01",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 2,
+          "page_start": 2,
+          "revision": "2026.1",
+          "section_path": [
+            "Controlling requirement"
+          ],
+          "source_refs": [
+            "#/texts/16"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "People Operations Frequently Asked Questions"
+        },
+        "page_content": "An outdated example says employees usually keep about three days; the policy, not this FAQ, controls. This section is identified as NSH-HR-FAQ-01-P02-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 2,
+        "page_start": 2,
+        "rank": 10,
+        "revision": "2026.1",
+        "score": 0.3,
+        "tenant_id": "northstar-health"
+      }
+    ],
+    "decision": "La reescritura sin las pistas del pasaje confundió employee leaves con leave request. La corrida final entrega al rewriter la evidencia incompleta y conserva los diez resultados autorizados para la segunda evaluación.",
+    "initial_evidence": [
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "rrf(pgvector-exact,postgres-fts)",
+        "chunk_id": "northstar-health:NSH-HR-240:2026.1:23a8e543ab66:0012",
+        "document_id": "NSH-HR-240",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-240:2026.1:23a8e543ab66:0012",
+          "content_sha256": "23a8e543ab66a35b49d3a938a29395ddc09f8d4533af4defe233ae66c67e4047",
+          "department": "human-resources",
+          "document_id": "NSH-HR-240",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "page_end": 5,
+          "page_start": 5,
+          "revision": "2026.1",
+          "section_path": [
+            "Training and acknowledgment"
+          ],
+          "source_refs": [
+            "#/texts/49"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Employee Offboarding Standard"
+        },
+        "page_content": "Company laptops and badges are due to the designated return desk within 5 business days. This section is identified as NSH-HR-240-P05-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_end": 5,
+        "page_start": 5,
+        "rank": 3,
+        "revision": "2026.1",
+        "score": 0.031024531024531024,
+        "tenant_id": "northstar-health"
+      }
+    ],
+    "observed_corrected_grade": "irrelevant",
+    "observed_initial_grade": "ambiguous",
+    "query_id": "q34",
+    "rewrite": "Find the internal checklist or policy for handling a laptop when an employee leaves the organization."
+  }
+]

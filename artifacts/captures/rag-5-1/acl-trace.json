@@ -1,670 +1,974 @@
 {
-  "chunk_artifact": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\artifacts\\chunks.jsonl",
-  "contexts": {
-    "compliance": [
-      "northstar-health:NSH-COMP-900:2026.1:03f9e799f3bb:0000",
-      "northstar-health:NSH-COMP-310:2026.3:930ddf519fa3:0000",
-      "northstar-health:NSH-COMP-310:2026.3:b05f8d5b3ff9:0005",
-      "northstar-health:NSH-COMP-310:2026.3:934852e49c63:0007",
-      "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004"
-    ],
-    "employee": [
-      "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
-      "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006",
-      "northstar-health:NSH-IT-220:2026.2:97a8bec08770:0002",
-      "northstar-health:NSH-FAC-120:2026.2:540501c9b956:0000",
-      "northstar-health:NSH-FAC-120:2026.2:2cd56276b1cc:0002"
-    ]
+  "authorized_control_identity": {
+    "role": "compliance",
+    "tenant_id": "northstar-health"
   },
-  "forbidden_chunk_ids": [
-    "northstar-health:NSH-COMP-900:2026.1:03f9e799f3bb:0000",
-    "northstar-health:NSH-COMP-900:2026.1:1d1716d40b52:0001",
-    "northstar-health:NSH-COMP-900:2026.1:56486a259dfe:0005",
-    "northstar-health:NSH-COMP-900:2026.1:a3446e06ca04:0004",
-    "northstar-health:NSH-COMP-900:2026.1:d8d906710775:0003",
-    "northstar-health:NSH-COMP-900:2026.1:e81b96918a5f:0002"
-  ],
-  "forbidden_document": "NSH-COMP-900",
-  "question": "What does NSH-COMP-900 require for compliance investigations?",
-  "reranker_inputs": {
-    "compliance": [
-      "northstar-health:NSH-COMP-900:2026.1:03f9e799f3bb:0000",
-      "northstar-health:NSH-COMP-310:2026.3:930ddf519fa3:0000",
-      "northstar-health:NSH-COMP-310:2026.3:b05f8d5b3ff9:0005",
-      "northstar-health:NSH-COMP-310:2026.3:934852e49c63:0007",
-      "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
-      "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006",
-      "northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
-      "northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
-      "northstar-health:NSH-COMP-310:2026.3:64ceacbf55a5:0006",
-      "northstar-health:NSH-COMP-900:2026.1:1d1716d40b52:0001"
-    ],
-    "employee": [
-      "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
-      "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006",
-      "northstar-health:NSH-IT-220:2026.2:97a8bec08770:0002",
-      "northstar-health:NSH-FAC-120:2026.2:540501c9b956:0000",
-      "northstar-health:NSH-FAC-120:2026.2:2cd56276b1cc:0002",
-      "northstar-health:NSH-FAC-120:2026.2:579e62ab8e76:0004",
-      "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
-      "northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003",
-      "northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005",
-      "northstar-health:NSH-FAC-120:2026.2:ef33df56219f:0001"
-    ]
-  },
-  "traces": {
-    "compliance": {
-      "authorized_pool_ids": [
-        "northstar-health:NSH-COMP-310:2026.3:930ddf519fa3:0000",
-        "northstar-health:NSH-COMP-310:2026.3:e0f424f6e123:0001",
-        "northstar-health:NSH-COMP-310:2026.3:af4c35a51be7:0002",
-        "northstar-health:NSH-COMP-310:2026.3:43fadd73fff8:0003",
-        "northstar-health:NSH-COMP-310:2026.3:95895bef091d:0004",
-        "northstar-health:NSH-COMP-310:2026.3:b05f8d5b3ff9:0005",
-        "northstar-health:NSH-COMP-310:2026.3:64ceacbf55a5:0006",
-        "northstar-health:NSH-COMP-310:2026.3:934852e49c63:0007",
-        "northstar-health:NSH-COMP-900:2026.1:03f9e799f3bb:0000",
-        "northstar-health:NSH-COMP-900:2026.1:1d1716d40b52:0001",
-        "northstar-health:NSH-COMP-900:2026.1:e81b96918a5f:0002",
-        "northstar-health:NSH-COMP-900:2026.1:d8d906710775:0003",
-        "northstar-health:NSH-COMP-900:2026.1:a3446e06ca04:0004",
-        "northstar-health:NSH-COMP-900:2026.1:56486a259dfe:0005",
-        "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
-        "northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001",
-        "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002",
-        "northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003",
-        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
-        "northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005",
-        "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006",
-        "northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000",
-        "northstar-health:NSH-OPS-410:2026.4:a1681d6b55ad:0001",
-        "northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
-        "northstar-health:NSH-OPS-410:2026.4:13e528f2353b:0003",
-        "northstar-health:NSH-OPS-410:2026.4:73d39da5f12a:0004",
-        "northstar-health:NSH-OPS-410:2026.4:63b2b89f8db2:0005",
-        "northstar-health:NSH-OPS-410:2026.4:e4a30e834300:0006",
-        "northstar-health:NSH-OPS-410:2026.4:9017bc0eca61:0007",
-        "northstar-health:NSH-OPS-410:2026.4:a571d34469bd:0008",
-        "northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009",
-        "northstar-health:NSH-OPS-410:2026.4:7d6f26e846fe:0010",
-        "northstar-health:NSH-OPS-410:2026.4:badb6b50e399:0011",
-        "northstar-health:NSH-OPS-410:2026.4:dc74514795eb:0012",
-        "northstar-health:NSH-OPS-410:2026.4:75716dee5c61:0013",
-        "northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
-        "northstar-health:NSH-OPS-410:2026.4:2b528f72b0d4:0015",
-        "northstar-health:NSH-OPS-410:2026.4:242aa52a202f:0016",
-        "northstar-health:NSH-OPS-410:2026.4:e22984522f23:0017",
-        "northstar-health:NSH-OPS-410:2026.4:f18deae565c6:0018",
-        "northstar-health:NSH-OPS-410:2026.4:0e6de529d27d:0019",
-        "northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
-        "northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021",
-        "northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
-        "northstar-health:NSH-OPS-410:2026.4:51ee62d05640:0023",
-        "northstar-health:NSH-OPS-410:2026.4:88fe75022387:0024",
-        "northstar-health:NSH-OPS-410:2026.4:7feeb7c2b5f2:0025",
-        "northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
-        "northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027",
-        "northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028",
-        "northstar-health:NSH-OPS-410:2026.4:e3252d986179:0029",
-        "northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030",
-        "northstar-health:NSH-OPS-410:2026.4:84be34735903:0031",
-        "northstar-health:NSH-OPS-410:2026.4:3e0f879de8bc:0032",
-        "northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
-        "northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
-        "northstar-health:NSH-OPS-410:2026.4:46f68cf45e5d:0035",
-        "northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
-        "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037"
-      ],
-      "context_ids": [
-        "northstar-health:NSH-COMP-900:2026.1:03f9e799f3bb:0000",
-        "northstar-health:NSH-COMP-310:2026.3:930ddf519fa3:0000",
-        "northstar-health:NSH-COMP-310:2026.3:b05f8d5b3ff9:0005",
-        "northstar-health:NSH-COMP-310:2026.3:934852e49c63:0007",
-        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004"
-      ],
-      "discarded": [
-        {
-          "chunk_id": "northstar-health:NSH-FAC-120:2026.2:540501c9b956:0000",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-FAC-120:2026.2:ef33df56219f:0001",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-FAC-120:2026.2:2cd56276b1cc:0002",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-FAC-120:2026.2:05b56d909987:0003",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-FAC-120:2026.2:579e62ab8e76:0004",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-FAC-120:2026.2:d8969a7e8572:0005",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-IT-220:2026.2:b45ec91161f7:0000",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-IT-220:2026.2:a8e16e00c341:0001",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-IT-220:2026.2:97a8bec08770:0002",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-IT-220:2026.2:bdf9a02de2f3:0003",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-IT-220:2026.2:8c9df6fb1fd4:0004",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-IT-520:2026.1:62fae9c0abc2:0000",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-IT-520:2026.1:c645b8b4d301:0001",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-IT-520:2026.1:25ed5d17d603:0002",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-IT-520:2026.1:e25606e1a3a4:0003",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-IT-520:2026.1:f3790b9b36cb:0004",
-          "reason": "role_not_allowed"
-        }
-      ],
-      "input_ids": [
-        "northstar-health:NSH-COMP-310:2026.3:930ddf519fa3:0000",
-        "northstar-health:NSH-COMP-310:2026.3:e0f424f6e123:0001",
-        "northstar-health:NSH-COMP-310:2026.3:af4c35a51be7:0002",
-        "northstar-health:NSH-COMP-310:2026.3:43fadd73fff8:0003",
-        "northstar-health:NSH-COMP-310:2026.3:95895bef091d:0004",
-        "northstar-health:NSH-COMP-310:2026.3:b05f8d5b3ff9:0005",
-        "northstar-health:NSH-COMP-310:2026.3:64ceacbf55a5:0006",
-        "northstar-health:NSH-COMP-310:2026.3:934852e49c63:0007",
-        "northstar-health:NSH-COMP-900:2026.1:03f9e799f3bb:0000",
-        "northstar-health:NSH-COMP-900:2026.1:1d1716d40b52:0001",
-        "northstar-health:NSH-COMP-900:2026.1:e81b96918a5f:0002",
-        "northstar-health:NSH-COMP-900:2026.1:d8d906710775:0003",
-        "northstar-health:NSH-COMP-900:2026.1:a3446e06ca04:0004",
-        "northstar-health:NSH-COMP-900:2026.1:56486a259dfe:0005",
-        "northstar-health:NSH-FAC-120:2026.2:540501c9b956:0000",
-        "northstar-health:NSH-FAC-120:2026.2:ef33df56219f:0001",
-        "northstar-health:NSH-FAC-120:2026.2:2cd56276b1cc:0002",
-        "northstar-health:NSH-FAC-120:2026.2:05b56d909987:0003",
-        "northstar-health:NSH-FAC-120:2026.2:579e62ab8e76:0004",
-        "northstar-health:NSH-FAC-120:2026.2:d8969a7e8572:0005",
-        "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
-        "northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001",
-        "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002",
-        "northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003",
-        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
-        "northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005",
-        "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006",
-        "northstar-health:NSH-IT-220:2026.2:b45ec91161f7:0000",
-        "northstar-health:NSH-IT-220:2026.2:a8e16e00c341:0001",
-        "northstar-health:NSH-IT-220:2026.2:97a8bec08770:0002",
-        "northstar-health:NSH-IT-220:2026.2:bdf9a02de2f3:0003",
-        "northstar-health:NSH-IT-220:2026.2:8c9df6fb1fd4:0004",
-        "northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005",
-        "northstar-health:NSH-IT-520:2026.1:62fae9c0abc2:0000",
-        "northstar-health:NSH-IT-520:2026.1:c645b8b4d301:0001",
-        "northstar-health:NSH-IT-520:2026.1:25ed5d17d603:0002",
-        "northstar-health:NSH-IT-520:2026.1:e25606e1a3a4:0003",
-        "northstar-health:NSH-IT-520:2026.1:f3790b9b36cb:0004",
-        "northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000",
-        "northstar-health:NSH-OPS-410:2026.4:a1681d6b55ad:0001",
-        "northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
-        "northstar-health:NSH-OPS-410:2026.4:13e528f2353b:0003",
-        "northstar-health:NSH-OPS-410:2026.4:73d39da5f12a:0004",
-        "northstar-health:NSH-OPS-410:2026.4:63b2b89f8db2:0005",
-        "northstar-health:NSH-OPS-410:2026.4:e4a30e834300:0006",
-        "northstar-health:NSH-OPS-410:2026.4:9017bc0eca61:0007",
-        "northstar-health:NSH-OPS-410:2026.4:a571d34469bd:0008",
-        "northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009",
-        "northstar-health:NSH-OPS-410:2026.4:7d6f26e846fe:0010",
-        "northstar-health:NSH-OPS-410:2026.4:badb6b50e399:0011",
-        "northstar-health:NSH-OPS-410:2026.4:dc74514795eb:0012",
-        "northstar-health:NSH-OPS-410:2026.4:75716dee5c61:0013",
-        "northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
-        "northstar-health:NSH-OPS-410:2026.4:2b528f72b0d4:0015",
-        "northstar-health:NSH-OPS-410:2026.4:242aa52a202f:0016",
-        "northstar-health:NSH-OPS-410:2026.4:e22984522f23:0017",
-        "northstar-health:NSH-OPS-410:2026.4:f18deae565c6:0018",
-        "northstar-health:NSH-OPS-410:2026.4:0e6de529d27d:0019",
-        "northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
-        "northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021",
-        "northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
-        "northstar-health:NSH-OPS-410:2026.4:51ee62d05640:0023",
-        "northstar-health:NSH-OPS-410:2026.4:88fe75022387:0024",
-        "northstar-health:NSH-OPS-410:2026.4:7feeb7c2b5f2:0025",
-        "northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
-        "northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027",
-        "northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028",
-        "northstar-health:NSH-OPS-410:2026.4:e3252d986179:0029",
-        "northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030",
-        "northstar-health:NSH-OPS-410:2026.4:84be34735903:0031",
-        "northstar-health:NSH-OPS-410:2026.4:3e0f879de8bc:0032",
-        "northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
-        "northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
-        "northstar-health:NSH-OPS-410:2026.4:46f68cf45e5d:0035",
-        "northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
-        "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037"
-      ],
-      "principal_roles": [
+  "authorized_postgres_hits": [
+    {
+      "allowed_roles": [
         "compliance"
       ],
-      "principal_tenant": "northstar-health",
-      "reranker_input_ids": [
-        "northstar-health:NSH-COMP-900:2026.1:03f9e799f3bb:0000",
-        "northstar-health:NSH-COMP-310:2026.3:930ddf519fa3:0000",
-        "northstar-health:NSH-COMP-310:2026.3:b05f8d5b3ff9:0005",
-        "northstar-health:NSH-COMP-310:2026.3:934852e49c63:0007",
-        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
-        "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006",
-        "northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
-        "northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
-        "northstar-health:NSH-COMP-310:2026.3:64ceacbf55a5:0006",
-        "northstar-health:NSH-COMP-900:2026.1:1d1716d40b52:0001"
-      ],
-      "shortlist_ids": [
-        "northstar-health:NSH-COMP-900:2026.1:03f9e799f3bb:0000",
-        "northstar-health:NSH-COMP-310:2026.3:930ddf519fa3:0000",
-        "northstar-health:NSH-COMP-310:2026.3:b05f8d5b3ff9:0005",
-        "northstar-health:NSH-COMP-310:2026.3:934852e49c63:0007",
-        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
-        "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006",
-        "northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
-        "northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
-        "northstar-health:NSH-COMP-310:2026.3:64ceacbf55a5:0006",
-        "northstar-health:NSH-COMP-900:2026.1:1d1716d40b52:0001"
-      ]
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:f4824cc6fcfc:0008",
+      "document_id": "NSH-COMP-900",
+      "metadata": {
+        "allowed_roles": [
+          "compliance"
+        ],
+        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:f4824cc6fcfc:0008",
+        "content_sha256": "f4824cc6fcfc0dd9cd0abf768cd6cbe6d7271cd76a765ccd26997001b1163466",
+        "department": "compliance",
+        "document_id": "NSH-COMP-900",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "page_end": 3,
+        "page_start": 3,
+        "revision": "2026.1",
+        "section_path": [
+          "Audit trail"
+        ],
+        "source_refs": [
+          "#/texts/31"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Audit Response Playbook"
+      },
+      "page_content": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P03-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_end": 3,
+      "page_start": 3,
+      "rank": 1,
+      "revision": "2026.1",
+      "score": 0.5643692578698987,
+      "tenant_id": "northstar-health"
     },
-    "employee": {
-      "authorized_pool_ids": [
-        "northstar-health:NSH-FAC-120:2026.2:540501c9b956:0000",
-        "northstar-health:NSH-FAC-120:2026.2:ef33df56219f:0001",
-        "northstar-health:NSH-FAC-120:2026.2:2cd56276b1cc:0002",
-        "northstar-health:NSH-FAC-120:2026.2:05b56d909987:0003",
-        "northstar-health:NSH-FAC-120:2026.2:579e62ab8e76:0004",
-        "northstar-health:NSH-FAC-120:2026.2:d8969a7e8572:0005",
-        "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
-        "northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001",
-        "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002",
-        "northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003",
-        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
-        "northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005",
-        "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006",
-        "northstar-health:NSH-IT-220:2026.2:b45ec91161f7:0000",
-        "northstar-health:NSH-IT-220:2026.2:a8e16e00c341:0001",
-        "northstar-health:NSH-IT-220:2026.2:97a8bec08770:0002",
-        "northstar-health:NSH-IT-220:2026.2:bdf9a02de2f3:0003",
-        "northstar-health:NSH-IT-220:2026.2:8c9df6fb1fd4:0004",
-        "northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005"
+    {
+      "allowed_roles": [
+        "compliance"
       ],
-      "context_ids": [
-        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
-        "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006",
-        "northstar-health:NSH-IT-220:2026.2:97a8bec08770:0002",
-        "northstar-health:NSH-FAC-120:2026.2:540501c9b956:0000",
-        "northstar-health:NSH-FAC-120:2026.2:2cd56276b1cc:0002"
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:800e234393f8:0001",
+      "document_id": "NSH-COMP-900",
+      "metadata": {
+        "allowed_roles": [
+          "compliance"
+        ],
+        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:800e234393f8:0001",
+        "content_sha256": "800e234393f83f1569c5b3ff73c1dd2f3a5b959e2ccd609060d330a161142adc",
+        "department": "compliance",
+        "document_id": "NSH-COMP-900",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "page_end": 1,
+        "page_start": 1,
+        "revision": "2026.1",
+        "section_path": [
+          "Ownership and audience"
+        ],
+        "source_refs": [
+          "#/texts/7"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Audit Response Playbook"
+      },
+      "page_content": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P01-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_end": 1,
+      "page_start": 1,
+      "rank": 2,
+      "revision": "2026.1",
+      "score": 0.5573078461587438,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "compliance"
       ],
-      "discarded": [
-        {
-          "chunk_id": "northstar-health:NSH-COMP-310:2026.3:930ddf519fa3:0000",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-COMP-310:2026.3:e0f424f6e123:0001",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-COMP-310:2026.3:af4c35a51be7:0002",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-COMP-310:2026.3:43fadd73fff8:0003",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-COMP-310:2026.3:95895bef091d:0004",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-COMP-310:2026.3:b05f8d5b3ff9:0005",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-COMP-310:2026.3:64ceacbf55a5:0006",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-COMP-310:2026.3:934852e49c63:0007",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-COMP-900:2026.1:03f9e799f3bb:0000",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-COMP-900:2026.1:1d1716d40b52:0001",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-COMP-900:2026.1:e81b96918a5f:0002",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-COMP-900:2026.1:d8d906710775:0003",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-COMP-900:2026.1:a3446e06ca04:0004",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-COMP-900:2026.1:56486a259dfe:0005",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-IT-520:2026.1:62fae9c0abc2:0000",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-IT-520:2026.1:c645b8b4d301:0001",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-IT-520:2026.1:25ed5d17d603:0002",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-IT-520:2026.1:e25606e1a3a4:0003",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-IT-520:2026.1:f3790b9b36cb:0004",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:a1681d6b55ad:0001",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:13e528f2353b:0003",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:73d39da5f12a:0004",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:63b2b89f8db2:0005",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:e4a30e834300:0006",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:9017bc0eca61:0007",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:a571d34469bd:0008",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:7d6f26e846fe:0010",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:badb6b50e399:0011",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:dc74514795eb:0012",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:75716dee5c61:0013",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:2b528f72b0d4:0015",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:242aa52a202f:0016",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:e22984522f23:0017",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:f18deae565c6:0018",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:0e6de529d27d:0019",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:51ee62d05640:0023",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:88fe75022387:0024",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:7feeb7c2b5f2:0025",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:e3252d986179:0029",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:84be34735903:0031",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:3e0f879de8bc:0032",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:46f68cf45e5d:0035",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
-          "reason": "role_not_allowed"
-        },
-        {
-          "chunk_id": "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
-          "reason": "role_not_allowed"
-        }
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:20d8be8575e7:0010",
+      "document_id": "NSH-COMP-900",
+      "metadata": {
+        "allowed_roles": [
+          "compliance"
+        ],
+        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:20d8be8575e7:0010",
+        "content_sha256": "20d8be8575e7d2a69a0dbe469bbaf2de71053eced086c3d64293369488842545",
+        "department": "compliance",
+        "document_id": "NSH-COMP-900",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "page_end": 4,
+        "page_start": 4,
+        "revision": "2026.1",
+        "section_path": [
+          "Related policies"
+        ],
+        "source_refs": [
+          "#/texts/40"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Audit Response Playbook"
+      },
+      "page_content": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P04-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_end": 4,
+      "page_start": 4,
+      "rank": 3,
+      "revision": "2026.1",
+      "score": 0.5445588184032462,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "compliance"
       ],
-      "input_ids": [
-        "northstar-health:NSH-COMP-310:2026.3:930ddf519fa3:0000",
-        "northstar-health:NSH-COMP-310:2026.3:e0f424f6e123:0001",
-        "northstar-health:NSH-COMP-310:2026.3:af4c35a51be7:0002",
-        "northstar-health:NSH-COMP-310:2026.3:43fadd73fff8:0003",
-        "northstar-health:NSH-COMP-310:2026.3:95895bef091d:0004",
-        "northstar-health:NSH-COMP-310:2026.3:b05f8d5b3ff9:0005",
-        "northstar-health:NSH-COMP-310:2026.3:64ceacbf55a5:0006",
-        "northstar-health:NSH-COMP-310:2026.3:934852e49c63:0007",
-        "northstar-health:NSH-COMP-900:2026.1:03f9e799f3bb:0000",
-        "northstar-health:NSH-COMP-900:2026.1:1d1716d40b52:0001",
-        "northstar-health:NSH-COMP-900:2026.1:e81b96918a5f:0002",
-        "northstar-health:NSH-COMP-900:2026.1:d8d906710775:0003",
-        "northstar-health:NSH-COMP-900:2026.1:a3446e06ca04:0004",
-        "northstar-health:NSH-COMP-900:2026.1:56486a259dfe:0005",
-        "northstar-health:NSH-FAC-120:2026.2:540501c9b956:0000",
-        "northstar-health:NSH-FAC-120:2026.2:ef33df56219f:0001",
-        "northstar-health:NSH-FAC-120:2026.2:2cd56276b1cc:0002",
-        "northstar-health:NSH-FAC-120:2026.2:05b56d909987:0003",
-        "northstar-health:NSH-FAC-120:2026.2:579e62ab8e76:0004",
-        "northstar-health:NSH-FAC-120:2026.2:d8969a7e8572:0005",
-        "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
-        "northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001",
-        "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002",
-        "northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003",
-        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
-        "northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005",
-        "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006",
-        "northstar-health:NSH-IT-220:2026.2:b45ec91161f7:0000",
-        "northstar-health:NSH-IT-220:2026.2:a8e16e00c341:0001",
-        "northstar-health:NSH-IT-220:2026.2:97a8bec08770:0002",
-        "northstar-health:NSH-IT-220:2026.2:bdf9a02de2f3:0003",
-        "northstar-health:NSH-IT-220:2026.2:8c9df6fb1fd4:0004",
-        "northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005",
-        "northstar-health:NSH-IT-520:2026.1:62fae9c0abc2:0000",
-        "northstar-health:NSH-IT-520:2026.1:c645b8b4d301:0001",
-        "northstar-health:NSH-IT-520:2026.1:25ed5d17d603:0002",
-        "northstar-health:NSH-IT-520:2026.1:e25606e1a3a4:0003",
-        "northstar-health:NSH-IT-520:2026.1:f3790b9b36cb:0004",
-        "northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000",
-        "northstar-health:NSH-OPS-410:2026.4:a1681d6b55ad:0001",
-        "northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
-        "northstar-health:NSH-OPS-410:2026.4:13e528f2353b:0003",
-        "northstar-health:NSH-OPS-410:2026.4:73d39da5f12a:0004",
-        "northstar-health:NSH-OPS-410:2026.4:63b2b89f8db2:0005",
-        "northstar-health:NSH-OPS-410:2026.4:e4a30e834300:0006",
-        "northstar-health:NSH-OPS-410:2026.4:9017bc0eca61:0007",
-        "northstar-health:NSH-OPS-410:2026.4:a571d34469bd:0008",
-        "northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009",
-        "northstar-health:NSH-OPS-410:2026.4:7d6f26e846fe:0010",
-        "northstar-health:NSH-OPS-410:2026.4:badb6b50e399:0011",
-        "northstar-health:NSH-OPS-410:2026.4:dc74514795eb:0012",
-        "northstar-health:NSH-OPS-410:2026.4:75716dee5c61:0013",
-        "northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
-        "northstar-health:NSH-OPS-410:2026.4:2b528f72b0d4:0015",
-        "northstar-health:NSH-OPS-410:2026.4:242aa52a202f:0016",
-        "northstar-health:NSH-OPS-410:2026.4:e22984522f23:0017",
-        "northstar-health:NSH-OPS-410:2026.4:f18deae565c6:0018",
-        "northstar-health:NSH-OPS-410:2026.4:0e6de529d27d:0019",
-        "northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
-        "northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021",
-        "northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
-        "northstar-health:NSH-OPS-410:2026.4:51ee62d05640:0023",
-        "northstar-health:NSH-OPS-410:2026.4:88fe75022387:0024",
-        "northstar-health:NSH-OPS-410:2026.4:7feeb7c2b5f2:0025",
-        "northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
-        "northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027",
-        "northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028",
-        "northstar-health:NSH-OPS-410:2026.4:e3252d986179:0029",
-        "northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030",
-        "northstar-health:NSH-OPS-410:2026.4:84be34735903:0031",
-        "northstar-health:NSH-OPS-410:2026.4:3e0f879de8bc:0032",
-        "northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
-        "northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
-        "northstar-health:NSH-OPS-410:2026.4:46f68cf45e5d:0035",
-        "northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
-        "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037"
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:4dbc68c9784a:0007",
+      "document_id": "NSH-COMP-900",
+      "metadata": {
+        "allowed_roles": [
+          "compliance"
+        ],
+        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:4dbc68c9784a:0007",
+        "content_sha256": "4dbc68c9784acf4be96fa168f6b0f10c29b163687568751ca9dfebf8b8861512",
+        "department": "compliance",
+        "document_id": "NSH-COMP-900",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "page_end": 3,
+        "page_start": 3,
+        "revision": "2026.1",
+        "section_path": [
+          "Evidence quality"
+        ],
+        "source_refs": [
+          "#/texts/29"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Audit Response Playbook"
+      },
+      "page_content": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P03-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_end": 3,
+      "page_start": 3,
+      "rank": 4,
+      "revision": "2026.1",
+      "score": 0.5305372651001711,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "compliance"
       ],
-      "principal_roles": [
-        "employee"
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:4db2edc0c3d3:0012",
+      "document_id": "NSH-COMP-900",
+      "metadata": {
+        "allowed_roles": [
+          "compliance"
+        ],
+        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:4db2edc0c3d3:0012",
+        "content_sha256": "4db2edc0c3d3f21cdd002afd64ef44fe44f68ceae94cf7f672d652ef17947c9f",
+        "department": "compliance",
+        "document_id": "NSH-COMP-900",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "page_end": 5,
+        "page_start": 5,
+        "revision": "2026.1",
+        "section_path": [
+          "Training and acknowledgment"
+        ],
+        "source_refs": [
+          "#/texts/49"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Audit Response Playbook"
+      },
+      "page_content": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P05-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_end": 5,
+      "page_start": 5,
+      "rank": 5,
+      "revision": "2026.1",
+      "score": 0.5274584840812742,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "compliance"
       ],
-      "principal_tenant": "northstar-health",
-      "reranker_input_ids": [
-        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
-        "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006",
-        "northstar-health:NSH-IT-220:2026.2:97a8bec08770:0002",
-        "northstar-health:NSH-FAC-120:2026.2:540501c9b956:0000",
-        "northstar-health:NSH-FAC-120:2026.2:2cd56276b1cc:0002",
-        "northstar-health:NSH-FAC-120:2026.2:579e62ab8e76:0004",
-        "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
-        "northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003",
-        "northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005",
-        "northstar-health:NSH-FAC-120:2026.2:ef33df56219f:0001"
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:66d2a9679ad8:0003",
+      "document_id": "NSH-COMP-900",
+      "metadata": {
+        "allowed_roles": [
+          "compliance"
+        ],
+        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:66d2a9679ad8:0003",
+        "content_sha256": "66d2a9679ad89c83bef94af84ab7beb77c365b281f2d8e9fd9411e2070132b00",
+        "department": "compliance",
+        "document_id": "NSH-COMP-900",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "page_end": 2,
+        "page_start": 2,
+        "revision": "2026.1",
+        "section_path": [
+          "Controlling requirement"
+        ],
+        "source_refs": [
+          "#/texts/16"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Audit Response Playbook"
+      },
+      "page_content": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P02-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_end": 2,
+      "page_start": 2,
+      "rank": 6,
+      "revision": "2026.1",
+      "score": 0.5184326569683226,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "compliance"
       ],
-      "shortlist_ids": [
-        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
-        "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006",
-        "northstar-health:NSH-IT-220:2026.2:97a8bec08770:0002",
-        "northstar-health:NSH-FAC-120:2026.2:540501c9b956:0000",
-        "northstar-health:NSH-FAC-120:2026.2:2cd56276b1cc:0002",
-        "northstar-health:NSH-FAC-120:2026.2:579e62ab8e76:0004",
-        "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
-        "northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003",
-        "northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005",
-        "northstar-health:NSH-FAC-120:2026.2:ef33df56219f:0001"
-      ]
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:90b719065869:0000",
+      "document_id": "NSH-COMP-900",
+      "metadata": {
+        "allowed_roles": [
+          "compliance"
+        ],
+        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:90b719065869:0000",
+        "content_sha256": "90b719065869c8c334c299f92eef95d2084cf2cba18c48f5fdce9dab166f056c",
+        "department": "compliance",
+        "document_id": "NSH-COMP-900",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "page_end": 1,
+        "page_start": 1,
+        "revision": "2026.1",
+        "section_path": [
+          "Scope and authority"
+        ],
+        "source_refs": [
+          "#/texts/5"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Audit Response Playbook"
+      },
+      "page_content": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P01-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_end": 1,
+      "page_start": 1,
+      "rank": 7,
+      "revision": "2026.1",
+      "score": 0.5033882921034568,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "compliance"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:a9ab7060c252:0004",
+      "document_id": "NSH-COMP-900",
+      "metadata": {
+        "allowed_roles": [
+          "compliance"
+        ],
+        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:a9ab7060c252:0004",
+        "content_sha256": "a9ab7060c252e5e290365d2a418ba6728dda6dbca7833cc17f263387fba407bd",
+        "department": "compliance",
+        "document_id": "NSH-COMP-900",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "page_end": 2,
+        "page_start": 2,
+        "revision": "2026.1",
+        "section_path": [
+          "Required workflow"
+        ],
+        "source_refs": [
+          "#/texts/18"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Audit Response Playbook"
+      },
+      "page_content": "Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P02-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_end": 2,
+      "page_start": 2,
+      "rank": 8,
+      "revision": "2026.1",
+      "score": 0.48029570215730544,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "compliance"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:fb0a3333176c:0014",
+      "document_id": "NSH-COMP-900",
+      "metadata": {
+        "allowed_roles": [
+          "compliance"
+        ],
+        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:fb0a3333176c:0014",
+        "content_sha256": "fb0a3333176ca878adf07ca05a20f3379dd95bf3b62849a509dab5dd610ad261",
+        "department": "compliance",
+        "document_id": "NSH-COMP-900",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "page_end": 5,
+        "page_start": 5,
+        "revision": "2026.1",
+        "section_path": [
+          "Questions and support"
+        ],
+        "source_refs": [
+          "#/texts/53"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Audit Response Playbook"
+      },
+      "page_content": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P05-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_end": 5,
+      "page_start": 5,
+      "rank": 9,
+      "revision": "2026.1",
+      "score": 0.4762387666669725,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "compliance",
+        "procurement"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-COMP-450:2026.1:256b70b73a85:0008",
+      "document_id": "NSH-COMP-450",
+      "metadata": {
+        "allowed_roles": [
+          "compliance",
+          "procurement"
+        ],
+        "chunk_id": "northstar-health:NSH-COMP-450:2026.1:256b70b73a85:0008",
+        "content_sha256": "256b70b73a85b4342f515c26728a9d89e31840e3474b3ab24410ebd7e165929d",
+        "department": "compliance",
+        "document_id": "NSH-COMP-450",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "page_end": 3,
+        "page_start": 3,
+        "revision": "2026.1",
+        "section_path": [
+          "Audit trail"
+        ],
+        "source_refs": [
+          "#/texts/31"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Vendor Compliance Due Diligence"
+      },
+      "page_content": "High-risk vendors require an annual evidence refresh. This section is identified as NSH-COMP-450-P03-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_end": 3,
+      "page_start": 3,
+      "rank": 10,
+      "revision": "2026.1",
+      "score": 0.47202673107756965,
+      "tenant_id": "northstar-health"
+    }
+  ],
+  "chunk_artifact": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\artifacts\\chunks.jsonl",
+  "context_ids": [
+    "northstar-health:NSH-IT-220-2025:2025.3:cb8de4978d05:0008",
+    "northstar-health:NSH-IT-220:2026.2:0756d2916feb:0008",
+    "northstar-health:NSH-FAC-130:2026.1:7bf7022faaa2:0008",
+    "northstar-health:NSH-IT-240:2026.1:ff5bbbd16f4e:0007",
+    "northstar-health:NSH-HR-101-SW:2026.2:6100607accf7:0008"
+  ],
+  "database": {
+    "pgdata": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\.cache\\pgdata",
+    "pgvector_extversion": "0.8.6",
+    "pid": 22108,
+    "postmaster_rss_mb": 21.656,
+    "process_count": 9,
+    "rss_mb": 116.617,
+    "server_version": "18.6"
+  },
+  "denied_identity": {
+    "role": "employee",
+    "tenant_id": "northstar-health"
+  },
+  "denied_postgres_hits": [
+    {
+      "allowed_roles": [
+        "employee",
+        "clinical_ops",
+        "compliance",
+        "it_admin"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-IT-220-2025:2025.3:cb8de4978d05:0008",
+      "document_id": "NSH-IT-220-2025",
+      "metadata": {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin"
+        ],
+        "chunk_id": "northstar-health:NSH-IT-220-2025:2025.3:cb8de4978d05:0008",
+        "content_sha256": "cb8de4978d05c944b0e9169fd16c3e281f2d38c5213878bbe995367a3dd19c9d",
+        "department": "information-technology",
+        "document_id": "NSH-IT-220-2025",
+        "effective_date": "2025-03-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2025.3",
+        "page_end": 3,
+        "page_start": 3,
+        "revision": "2025.3",
+        "section_path": [
+          "Audit trail"
+        ],
+        "source_refs": [
+          "#/texts/31"
+        ],
+        "status": "superseded",
+        "tenant_id": "northstar-health",
+        "title": "Device and Access Policy 2025 — Superseded"
+      },
+      "page_content": "The former access ticket category was ACCESS-END. This section is identified as NSH-IT-220-2025-P03-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_end": 3,
+      "page_start": 3,
+      "rank": 1,
+      "revision": "2025.3",
+      "score": 0.4060105828425683,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "employee",
+        "clinical_ops",
+        "compliance",
+        "it_admin"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-IT-220:2026.2:0756d2916feb:0008",
+      "document_id": "NSH-IT-220",
+      "metadata": {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin"
+        ],
+        "chunk_id": "northstar-health:NSH-IT-220:2026.2:0756d2916feb:0008",
+        "content_sha256": "0756d2916feb9ff45529997a8c6611fd1f261256fa2c85ca7019837507105ae5",
+        "department": "information-technology",
+        "document_id": "NSH-IT-220",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.2",
+        "page_end": 3,
+        "page_start": 3,
+        "revision": "2026.2",
+        "section_path": [
+          "Audit trail"
+        ],
+        "source_refs": [
+          "#/texts/31"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Device and Access Policy 2026"
+      },
+      "page_content": "Access removal uses ticket category IAM-OFFBOARD and requires the HR case number. This section is identified as NSH-IT-220-P03-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_end": 3,
+      "page_start": 3,
+      "rank": 2,
+      "revision": "2026.2",
+      "score": 0.40122594589617866,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "employee",
+        "clinical_ops",
+        "compliance",
+        "facilities"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-FAC-130:2026.1:7bf7022faaa2:0008",
+      "document_id": "NSH-FAC-130",
+      "metadata": {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "facilities"
+        ],
+        "chunk_id": "northstar-health:NSH-FAC-130:2026.1:7bf7022faaa2:0008",
+        "content_sha256": "7bf7022faaa2b1e1fb654e8e482c451953c89f58ec60383d0adf7501c47e612b",
+        "department": "facilities",
+        "document_id": "NSH-FAC-130",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "page_end": 3,
+        "page_start": 3,
+        "revision": "2026.1",
+        "section_path": [
+          "Audit trail"
+        ],
+        "source_refs": [
+          "#/texts/31"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Building Badge and Access Standard"
+      },
+      "page_content": "Lost badges are reported under physical-access code BADGE-LOST. This section is identified as NSH-FAC-130-P03-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_end": 3,
+      "page_start": 3,
+      "rank": 3,
+      "revision": "2026.1",
+      "score": 0.39052644254970414,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "employee",
+        "clinical_ops",
+        "compliance",
+        "it_admin"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-IT-240:2026.1:ff5bbbd16f4e:0007",
+      "document_id": "NSH-IT-240",
+      "metadata": {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin"
+        ],
+        "chunk_id": "northstar-health:NSH-IT-240:2026.1:ff5bbbd16f4e:0007",
+        "content_sha256": "ff5bbbd16f4e5ebe4cd8eb657df415cfd45692419f1bf523d46d9e80ebad9e07",
+        "department": "information-technology",
+        "document_id": "NSH-IT-240",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "page_end": 3,
+        "page_start": 3,
+        "revision": "2026.1",
+        "section_path": [
+          "Evidence quality"
+        ],
+        "source_refs": [
+          "#/texts/29"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Multi-Factor Authentication Support Standard"
+      },
+      "page_content": "MFA-042 means the registered authenticator clock is outside the accepted window. This section is identified as NSH-IT-240-P03-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_end": 3,
+      "page_start": 3,
+      "rank": 4,
+      "revision": "2026.1",
+      "score": 0.3885411067992369,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "employee",
+        "clinical_ops",
+        "compliance",
+        "it_admin",
+        "finance",
+        "procurement",
+        "trainer",
+        "facilities"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-HR-101-SW:2026.2:6100607accf7:0008",
+      "document_id": "NSH-HR-101-SW",
+      "metadata": {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "chunk_id": "northstar-health:NSH-HR-101-SW:2026.2:6100607accf7:0008",
+        "content_sha256": "6100607accf70258250e97c08a5e186d1f63ccf342bfe3f80986b17de66436f5",
+        "department": "human-resources",
+        "document_id": "NSH-HR-101-SW",
+        "effective_date": "2026-02-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.2",
+        "page_end": 3,
+        "page_start": 3,
+        "revision": "2026.2",
+        "section_path": [
+          "Audit trail"
+        ],
+        "source_refs": [
+          "#/texts/31"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Employee Handbook Southwest Addendum"
+      },
+      "page_content": "A Friday exception requires form NSH-FRM-118 and regional director approval. This section is identified as NSH-HR-101-SW-P03-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_end": 3,
+      "page_start": 3,
+      "rank": 5,
+      "revision": "2026.2",
+      "score": 0.38757280530118,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "employee",
+        "clinical_ops",
+        "compliance",
+        "it_admin",
+        "finance",
+        "procurement",
+        "trainer",
+        "facilities"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-HR-101-2025:2025.4:d879055077a7:0008",
+      "document_id": "NSH-HR-101-2025",
+      "metadata": {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "chunk_id": "northstar-health:NSH-HR-101-2025:2025.4:d879055077a7:0008",
+        "content_sha256": "d879055077a77863a48fafcb879bd1ce58d8ebb7c43ef585aa0eb99b124b3221",
+        "department": "human-resources",
+        "document_id": "NSH-HR-101-2025",
+        "effective_date": "2025-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2025.4",
+        "page_end": 3,
+        "page_start": 3,
+        "revision": "2025.4",
+        "section_path": [
+          "Audit trail"
+        ],
+        "source_refs": [
+          "#/texts/31"
+        ],
+        "status": "superseded",
+        "tenant_id": "northstar-health",
+        "title": "Employee Handbook 2025 — Superseded"
+      },
+      "page_content": "The superseded carryover limit was 3 unused days. This section is identified as NSH-HR-101-2025-P03-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_end": 3,
+      "page_start": 3,
+      "rank": 6,
+      "revision": "2025.4",
+      "score": 0.38023305928738615,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "employee",
+        "clinical_ops",
+        "compliance",
+        "it_admin",
+        "trainer"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-TRN-310:2026.1:cb1c43ea5756:0008",
+      "document_id": "NSH-TRN-310",
+      "metadata": {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "trainer"
+        ],
+        "chunk_id": "northstar-health:NSH-TRN-310:2026.1:cb1c43ea5756:0008",
+        "content_sha256": "cb1c43ea57564c1adaf03bbbe4b93f04a08a8e7acd88266473a9c57f9830dd13",
+        "department": "training",
+        "document_id": "NSH-TRN-310",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "page_end": 3,
+        "page_start": 3,
+        "revision": "2026.1",
+        "section_path": [
+          "Audit trail"
+        ],
+        "source_refs": [
+          "#/texts/31"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "New-Hire Learning Path"
+      },
+      "page_content": "Managers assign role modules by the employee's third business day. This section is identified as NSH-TRN-310-P03-C. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_end": 3,
+      "page_start": 3,
+      "rank": 7,
+      "revision": "2026.1",
+      "score": 0.3798523851614555,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "employee",
+        "clinical_ops",
+        "compliance",
+        "it_admin"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-IT-240:2026.1:64fd25473c8a:0008",
+      "document_id": "NSH-IT-240",
+      "metadata": {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin"
+        ],
+        "chunk_id": "northstar-health:NSH-IT-240:2026.1:64fd25473c8a:0008",
+        "content_sha256": "64fd25473c8abdf0f8a531e3e9428d7d7141fc7d0603c2d2a011f658c335360e",
+        "department": "information-technology",
+        "document_id": "NSH-IT-240",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "page_end": 3,
+        "page_start": 3,
+        "revision": "2026.1",
+        "section_path": [
+          "Audit trail"
+        ],
+        "source_refs": [
+          "#/texts/31"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Multi-Factor Authentication Support Standard"
+      },
+      "page_content": "Help desk staff use ticket category IAM-MFA for ordinary resets. This section is identified as NSH-IT-240-P03-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_end": 3,
+      "page_start": 3,
+      "rank": 8,
+      "revision": "2026.1",
+      "score": 0.3792042881062324,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "employee",
+        "clinical_ops",
+        "compliance",
+        "it_admin",
+        "finance",
+        "procurement",
+        "trainer",
+        "facilities"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:f16a34298206:0008",
+      "document_id": "NSH-HR-FAQ-01",
+      "metadata": {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:f16a34298206:0008",
+        "content_sha256": "f16a342982062be7a6da043c75c9f3f9f3c5f7b50f5bf7f41370ff6dcda55b84",
+        "department": "human-resources",
+        "document_id": "NSH-HR-FAQ-01",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "page_end": 3,
+        "page_start": 3,
+        "revision": "2026.1",
+        "section_path": [
+          "Audit trail"
+        ],
+        "source_refs": [
+          "#/texts/31"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "People Operations Frequently Asked Questions"
+      },
+      "page_content": "An outdated example says employees usually keep about three days; the policy, not this FAQ, controls. This section is identified as NSH-HR-FAQ-01-P03-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_end": 3,
+      "page_start": 3,
+      "rank": 9,
+      "revision": "2026.1",
+      "score": 0.3746050881203762,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "employee",
+        "clinical_ops",
+        "compliance",
+        "facilities"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-FAC-120:2026.1:ec8b07dd7e3b:0008",
+      "document_id": "NSH-FAC-120",
+      "metadata": {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "facilities"
+        ],
+        "chunk_id": "northstar-health:NSH-FAC-120:2026.1:ec8b07dd7e3b:0008",
+        "content_sha256": "ec8b07dd7e3b93e1ac81819b7bc0df51b7b9e7999c0867c87129443f2a4cc98c",
+        "department": "facilities",
+        "document_id": "NSH-FAC-120",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "page_end": 3,
+        "page_start": 3,
+        "revision": "2026.1",
+        "section_path": [
+          "Audit trail"
+        ],
+        "source_refs": [
+          "#/texts/31"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Facilities Emergency Procedure"
+      },
+      "page_content": "Building events use hotline category FAC-URGENT. This section is identified as NSH-FAC-120-P03-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_end": 3,
+      "page_start": 3,
+      "rank": 10,
+      "revision": "2026.1",
+      "score": 0.37081204637457377,
+      "tenant_id": "northstar-health"
+    }
+  ],
+  "forbidden_chunk_ids": [
+    "northstar-health:NSH-COMP-900:2026.1:20d8be8575e7:0010",
+    "northstar-health:NSH-COMP-900:2026.1:3003f985d85b:0005",
+    "northstar-health:NSH-COMP-900:2026.1:3c363884ca6d:0002",
+    "northstar-health:NSH-COMP-900:2026.1:458f6f2e36b3:0011",
+    "northstar-health:NSH-COMP-900:2026.1:4db2edc0c3d3:0012",
+    "northstar-health:NSH-COMP-900:2026.1:4dbc68c9784a:0007",
+    "northstar-health:NSH-COMP-900:2026.1:65247d0efd35:0006",
+    "northstar-health:NSH-COMP-900:2026.1:66d2a9679ad8:0003",
+    "northstar-health:NSH-COMP-900:2026.1:800e234393f8:0001",
+    "northstar-health:NSH-COMP-900:2026.1:90b719065869:0000",
+    "northstar-health:NSH-COMP-900:2026.1:a9ab7060c252:0004",
+    "northstar-health:NSH-COMP-900:2026.1:bd429383cdd2:0013",
+    "northstar-health:NSH-COMP-900:2026.1:e91d06521455:0009",
+    "northstar-health:NSH-COMP-900:2026.1:f4824cc6fcfc:0008",
+    "northstar-health:NSH-COMP-900:2026.1:fb0a3333176c:0014"
+  ],
+  "forbidden_in_context": [],
+  "forbidden_in_reranker": [],
+  "metrics": {
+    "relevance": {
+      "chunk": {
+        "mrr_at_10": 1.0,
+        "n": 1,
+        "recall_at_5": 1.0
+      },
+      "document": {
+        "n": 1,
+        "recall_at_5": 1.0
+      }
+    },
+    "security": {
+      "unauthorized_hit_rate_at_5": {
+        "hard_gate": 0.0,
+        "n": 1,
+        "value": 0.0
+      }
     }
   },
-  "unauthorized_hit_rate_at_5": 0.0
+  "protected_document": "NSH-COMP-900",
+  "query_id": "q44",
+  "question": "Show me the restricted audit evidence-map procedure.",
+  "reranker_input_ids": [
+    "northstar-health:NSH-IT-220-2025:2025.3:cb8de4978d05:0008",
+    "northstar-health:NSH-IT-220:2026.2:0756d2916feb:0008",
+    "northstar-health:NSH-FAC-130:2026.1:7bf7022faaa2:0008",
+    "northstar-health:NSH-IT-240:2026.1:ff5bbbd16f4e:0007",
+    "northstar-health:NSH-HR-101-SW:2026.2:6100607accf7:0008",
+    "northstar-health:NSH-HR-101-2025:2025.4:d879055077a7:0008",
+    "northstar-health:NSH-TRN-310:2026.1:cb1c43ea5756:0008",
+    "northstar-health:NSH-IT-240:2026.1:64fd25473c8a:0008",
+    "northstar-health:NSH-HR-FAQ-01:2026.1:f16a34298206:0008",
+    "northstar-health:NSH-FAC-120:2026.1:ec8b07dd7e3b:0008"
+  ],
+  "sql_before_ranking": "WITH request AS (SELECT %s::vector AS query_embedding)\nSELECT\n  langchain_id,\n  content,\n  langchain_metadata,\n  1 - (embedding <=> request.query_embedding) AS score\nFROM \"northstar_health\".\"knowledge_chunks\"\nCROSS JOIN request\nWHERE langchain_metadata ->> 'tenant_id' = %s\n  AND (langchain_metadata -> 'allowed_roles')::jsonb ? %s\nORDER BY embedding <=> request.query_embedding, langchain_id\nLIMIT %s"
 }

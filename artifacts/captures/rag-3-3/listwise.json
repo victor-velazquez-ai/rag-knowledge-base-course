@@ -1,112 +1,1956 @@
 {
-  "trials": [
+  "cases": [
     {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003279,
+          "request_hash": "a4430b2b6f6bb2c73d7446bbd02f1192e534eb87e31b9153600d63f2076b80a9"
+        }
+      ],
       "cache_hit": true,
-      "cost_usd": 0.0002624,
-      "input_tokens": 1129,
-      "latency_ms": 2449.669,
-      "ledger_latency_ms": 2480.733,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-HR-101:2026.1:423f285d9109:0007",
+        "northstar-health:NSH-HR-101-2025:2025.4:9129dfe2a9aa:0014",
+        "northstar-health:NSH-HR-101:2026.1:20719ef5da4c:0009",
+        "northstar-health:NSH-HR-101:2026.1:a57d719ed281:0000",
+        "northstar-health:NSH-HR-101-2025:2025.4:932bda7699b3:0007",
+        "northstar-health:NSH-HR-101:2026.1:9fd927823f01:0005",
+        "northstar-health:NSH-HR-101-2025:2025.4:2d568f83fb4a:0000",
+        "northstar-health:NSH-HR-101-2025:2025.4:47bbaac9132f:0005",
+        "northstar-health:NSH-HR-101:2026.1:bd51e50b304d:0014",
+        "northstar-health:NSH-HR-101-2025:2025.4:8d09bac9ddab:0009"
+      ],
+      "cost_usd": 0.0003279,
+      "input_tokens": 1689,
       "model_id": "gpt-6-luna",
-      "mrr_at_10": 1.0,
-      "mrr_delta": 0.0,
-      "order": [
-        "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002",
-        "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
-        "northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001",
-        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
-        "northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003",
-        "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006",
-        "northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005",
-        "northstar-health:NSH-IT-220:2026.2:b45ec91161f7:0000",
-        "northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005",
-        "northstar-health:NSH-IT-220:2026.2:bdf9a02de2f3:0003"
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-HR-101:2026.1:a57d719ed281:0000",
+        "northstar-health:NSH-HR-101:2026.1:9fd927823f01:0005",
+        "northstar-health:NSH-HR-101:2026.1:423f285d9109:0007",
+        "northstar-health:NSH-HR-101:2026.1:20719ef5da4c:0009",
+        "northstar-health:NSH-HR-101:2026.1:bd51e50b304d:0014",
+        "northstar-health:NSH-HR-101-2025:2025.4:2d568f83fb4a:0000",
+        "northstar-health:NSH-HR-101-2025:2025.4:47bbaac9132f:0005",
+        "northstar-health:NSH-HR-101-2025:2025.4:932bda7699b3:0007",
+        "northstar-health:NSH-HR-101-2025:2025.4:8d09bac9ddab:0009",
+        "northstar-health:NSH-HR-101-2025:2025.4:9129dfe2a9aa:0014"
+      ],
+      "output_tokens": 318,
+      "query_id": "q01",
+      "rationale": "Los fragmentos de la política vigente indican 18 días de PTO; los históricos sobre la asignación supersedida de 15 días son menos relevantes.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_002925936dba4d50006b0fb5b2a88c87d1917f3c0b01dfec75",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-HR-101:2026.1:a57d719ed281:0000\",\"northstar-health:NSH-HR-101:2026.1:9fd927823f01:0005\",\"northstar-health:NSH-HR-101:2026.1:423f285d9109:0007\",\"northstar-health:NSH-HR-101:2026.1:20719ef5da4c:0009\",\"northstar-health:NSH-HR-101:2026.1:bd51e50b304d:0014\",\"northstar-health:NSH-HR-101-2025:2025.4:2d568f83fb4a:0000\",\"northstar-health:NSH-HR-101-2025:2025.4:47bbaac9132f:0005\",\"northstar-health:NSH-HR-101-2025:2025.4:932bda7699b3:0007\",\"northstar-health:NSH-HR-101-2025:2025.4:8d09bac9ddab:0009\",\"northstar-health:NSH-HR-101-2025:2025.4:9129dfe2a9aa:0014\"],\"rationale\":\"Los fragmentos de la política vigente indican 18 días de PTO; los históricos sobre la asignación supersedida de 15 días son menos relevantes.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "a4430b2b6f6bb2c73d7446bbd02f1192e534eb87e31b9153600d63f2076b80a9"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003256,
+          "request_hash": "9e7628c27819e5ad6db38574ca51bf59b6b58a18e00476d75feecf3d0012b096"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-HR-240:2026.1:23a8e543ab66:0012",
+        "northstar-health:NSH-HR-101-2025:2025.4:1f997504be53:0013",
+        "northstar-health:NSH-HR-240:2026.1:8b145ded0428:0001",
+        "northstar-health:NSH-HR-101-2025:2025.4:4b5087250a90:0006",
+        "northstar-health:NSH-HR-240:2026.1:9c3a78129694:0010",
+        "northstar-health:NSH-HR-101-2025:2025.4:aba7ef17bf31:0011",
+        "northstar-health:NSH-HR-240:2026.1:586447cdc92b:0008",
+        "northstar-health:NSH-HR-101-2025:2025.4:be273c2a9c47:0002",
+        "northstar-health:NSH-IT-220:2026.2:23f2806c7f83:0005",
+        "northstar-health:NSH-HR-101-2025:2025.4:f439363201ba:0004"
+      ],
+      "cost_usd": 0.0003256,
+      "input_tokens": 1691,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-IT-220:2026.2:23f2806c7f83:0005",
+        "northstar-health:NSH-HR-240:2026.1:23a8e543ab66:0012",
+        "northstar-health:NSH-HR-240:2026.1:8b145ded0428:0001",
+        "northstar-health:NSH-HR-240:2026.1:9c3a78129694:0010",
+        "northstar-health:NSH-HR-240:2026.1:586447cdc92b:0008",
+        "northstar-health:NSH-HR-101-2025:2025.4:1f997504be53:0013",
+        "northstar-health:NSH-HR-101-2025:2025.4:4b5087250a90:0006",
+        "northstar-health:NSH-HR-101-2025:2025.4:aba7ef17bf31:0011",
+        "northstar-health:NSH-HR-101-2025:2025.4:be273c2a9c47:0002",
+        "northstar-health:NSH-HR-101-2025:2025.4:f439363201ba:0004"
+      ],
+      "output_tokens": 313,
+      "query_id": "q02",
+      "rationale": "The separation-specific device-return rule is most directly relevant; HR laptop-return passages reinforce the same five-business-day deadline, while remote-work passages are unrelated.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_0a53aa9a3c61993c006b0fb5b5a20087d19eacb678586f9099",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-IT-220:2026.2:23f2806c7f83:0005\",\"northstar-health:NSH-HR-240:2026.1:23a8e543ab66:0012\",\"northstar-health:NSH-HR-240:2026.1:8b145ded0428:0001\",\"northstar-health:NSH-HR-240:2026.1:9c3a78129694:0010\",\"northstar-health:NSH-HR-240:2026.1:586447cdc92b:0008\",\"northstar-health:NSH-HR-101-2025:2025.4:1f997504be53:0013\",\"northstar-health:NSH-HR-101-2025:2025.4:4b5087250a90:0006\",\"northstar-health:NSH-HR-101-2025:2025.4:aba7ef17bf31:0011\",\"northstar-health:NSH-HR-101-2025:2025.4:be273c2a9c47:0002\",\"northstar-health:NSH-HR-101-2025:2025.4:f439363201ba:0004\"],\"rationale\":\"The separation-specific device-return rule is most directly relevant; HR laptop-return passages reinforce the same five-business-day deadline, while remote-work passages are unrelated.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "9e7628c27819e5ad6db38574ca51bf59b6b58a18e00476d75feecf3d0012b096"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.000301,
+          "request_hash": "0734204adda0f46448a992c0388fc60d223c26de2bb9792b3226f87875a127eb"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-FAC-120:2026.1:3104480ae93c:0014",
+        "northstar-health:NSH-FAC-120:2026.1:b2c1eb54a9cb:0007",
+        "northstar-health:NSH-FAC-120:2026.1:e015afefd459:0005",
+        "northstar-health:NSH-FAC-120:2026.1:bf69eb306e67:0000",
+        "northstar-health:NSH-FAC-120:2026.1:e300cdc75b04:0009",
+        "northstar-health:NSH-FAC-120:2026.1:06452157e80f:0001",
+        "northstar-health:NSH-FAC-120:2026.1:23cec2802110:0010",
+        "northstar-health:NSH-FAC-120:2026.1:2bcfa24e2e2d:0003",
+        "northstar-health:NSH-FAC-120:2026.1:1acca1770807:0002",
+        "northstar-health:NSH-FAC-120:2026.1:20adb16705e6:0011"
+      ],
+      "cost_usd": 0.000301,
+      "input_tokens": 1600,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-FAC-120:2026.1:3104480ae93c:0014",
+        "northstar-health:NSH-FAC-120:2026.1:b2c1eb54a9cb:0007",
+        "northstar-health:NSH-FAC-120:2026.1:e015afefd459:0005",
+        "northstar-health:NSH-FAC-120:2026.1:bf69eb306e67:0000",
+        "northstar-health:NSH-FAC-120:2026.1:e300cdc75b04:0009",
+        "northstar-health:NSH-FAC-120:2026.1:06452157e80f:0001",
+        "northstar-health:NSH-FAC-120:2026.1:23cec2802110:0010",
+        "northstar-health:NSH-FAC-120:2026.1:2bcfa24e2e2d:0003",
+        "northstar-health:NSH-FAC-120:2026.1:1acca1770807:0002",
+        "northstar-health:NSH-FAC-120:2026.1:20adb16705e6:0011"
+      ],
+      "output_tokens": 282,
+      "query_id": "q03",
+      "rationale": "Los pasajes que definen FAC-RED y las acciones correspondientes son los más relevantes.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_0a66ab46cd351efd006b0fb5b837c487d1b971b3b21e02ff9f",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-FAC-120:2026.1:3104480ae93c:0014\",\"northstar-health:NSH-FAC-120:2026.1:b2c1eb54a9cb:0007\",\"northstar-health:NSH-FAC-120:2026.1:e015afefd459:0005\",\"northstar-health:NSH-FAC-120:2026.1:bf69eb306e67:0000\",\"northstar-health:NSH-FAC-120:2026.1:e300cdc75b04:0009\",\"northstar-health:NSH-FAC-120:2026.1:06452157e80f:0001\",\"northstar-health:NSH-FAC-120:2026.1:23cec2802110:0010\",\"northstar-health:NSH-FAC-120:2026.1:2bcfa24e2e2d:0003\",\"northstar-health:NSH-FAC-120:2026.1:1acca1770807:0002\",\"northstar-health:NSH-FAC-120:2026.1:20adb16705e6:0011\"],\"rationale\":\"Los pasajes que definen FAC-RED y las acciones correspondientes son los más relevantes.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "0734204adda0f46448a992c0388fc60d223c26de2bb9792b3226f87875a127eb"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003184,
+          "request_hash": "c806fe467158aad128713f53d079acca3a26f75c5bcd0899814577ac4fe08e14"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-OPS-410:2026.1:580a0eeb67ef:0063",
+        "northstar-health:NSH-OPS-440:2026.1:0c094daf9e65:0014",
+        "northstar-health:NSH-OPS-440:2026.1:15bb9675dd51:0005",
+        "northstar-health:NSH-OPS-410:2026.1:c406f41cb4e0:0062",
+        "northstar-health:NSH-OPS-410:2026.1:01c8e8693833:0060",
+        "northstar-health:NSH-OPS-440:2026.1:8b336da0bef8:0000",
+        "northstar-health:NSH-OPS-440:2026.1:47502e697aee:0007",
+        "northstar-health:NSH-OPS-410:2026.1:f210f11dd521:0061",
+        "northstar-health:NSH-OPS-440:2026.1:923cd80b552b:0009",
+        "northstar-health:NSH-OPS-410:2026.1:9ce8106db2ae:0006"
+      ],
+      "cost_usd": 0.0003184,
+      "input_tokens": 1724,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-OPS-410:2026.1:580a0eeb67ef:0063",
+        "northstar-health:NSH-OPS-440:2026.1:0c094daf9e65:0014",
+        "northstar-health:NSH-OPS-440:2026.1:15bb9675dd51:0005",
+        "northstar-health:NSH-OPS-440:2026.1:8b336da0bef8:0000",
+        "northstar-health:NSH-OPS-440:2026.1:47502e697aee:0007",
+        "northstar-health:NSH-OPS-440:2026.1:923cd80b552b:0009",
+        "northstar-health:NSH-OPS-410:2026.1:c406f41cb4e0:0062",
+        "northstar-health:NSH-OPS-410:2026.1:01c8e8693833:0060",
+        "northstar-health:NSH-OPS-410:2026.1:f210f11dd521:0061",
+        "northstar-health:NSH-OPS-410:2026.1:9ce8106db2ae:0006"
+      ],
+      "output_tokens": 292,
+      "query_id": "q04",
+      "rationale": "Los pasajes que indican abrir el kit tras 8 minutos de indisponibilidad confirmada son los más relevantes.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_0f2ad9a7f15bea1d006b0fb5bb57ec87d1a35d97844b12a11f",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-OPS-410:2026.1:580a0eeb67ef:0063\",\"northstar-health:NSH-OPS-440:2026.1:0c094daf9e65:0014\",\"northstar-health:NSH-OPS-440:2026.1:15bb9675dd51:0005\",\"northstar-health:NSH-OPS-440:2026.1:8b336da0bef8:0000\",\"northstar-health:NSH-OPS-440:2026.1:47502e697aee:0007\",\"northstar-health:NSH-OPS-440:2026.1:923cd80b552b:0009\",\"northstar-health:NSH-OPS-410:2026.1:c406f41cb4e0:0062\",\"northstar-health:NSH-OPS-410:2026.1:01c8e8693833:0060\",\"northstar-health:NSH-OPS-410:2026.1:f210f11dd521:0061\",\"northstar-health:NSH-OPS-410:2026.1:9ce8106db2ae:0006\"],\"rationale\":\"Los pasajes que indican abrir el kit tras 8 minutos de indisponibilidad confirmada son los más relevantes.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "c806fe467158aad128713f53d079acca3a26f75c5bcd0899814577ac4fe08e14"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003114,
+          "request_hash": "994347ef9d8c2fbdbedb961977eba72efca1c63a848d6ccde3704c2d99a8ecae"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-PROC-110:2026.1:10a8ea436d51:0014",
+        "northstar-health:NSH-PROC-110:2026.1:b3d2a2d21201:0000",
+        "northstar-health:NSH-PROC-110:2026.1:36c084a332a9:0009",
+        "northstar-health:NSH-PROC-110:2026.1:98699bd224a7:0007",
+        "northstar-health:NSH-PROC-110:2026.1:f018ebda68a5:0005",
+        "northstar-health:NSH-PROC-110:2026.1:58e17b42bfc8:0012",
+        "northstar-health:NSH-COMP-450:2026.1:651e183ee87f:0004",
+        "northstar-health:NSH-PROC-110:2026.1:b82852374d47:0003",
+        "northstar-health:NSH-PROC-110:2026.1:4cd4b97b2f5c:0010",
+        "northstar-health:NSH-PROC-110:2026.1:90db81a19cf4:0001"
+      ],
+      "cost_usd": 0.0003114,
+      "input_tokens": 1619,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-PROC-110:2026.1:b3d2a2d21201:0000",
+        "northstar-health:NSH-PROC-110:2026.1:36c084a332a9:0009",
+        "northstar-health:NSH-PROC-110:2026.1:98699bd224a7:0007",
+        "northstar-health:NSH-PROC-110:2026.1:f018ebda68a5:0005",
+        "northstar-health:NSH-PROC-110:2026.1:10a8ea436d51:0014",
+        "northstar-health:NSH-COMP-450:2026.1:651e183ee87f:0004",
+        "northstar-health:NSH-PROC-110:2026.1:90db81a19cf4:0001",
+        "northstar-health:NSH-PROC-110:2026.1:b82852374d47:0003",
+        "northstar-health:NSH-PROC-110:2026.1:4cd4b97b2f5c:0010",
+        "northstar-health:NSH-PROC-110:2026.1:58e17b42bfc8:0012"
       ],
       "output_tokens": 299,
-      "rationale": "The first passage directly states full-time employees receive 18 PTO days per calendar year; the remaining passages are progressively less relevant.",
+      "query_id": "q05",
+      "rationale": "The passages stating that new vendors start in VEN-NEW directly address onboarding; compliance and activation conditions are relevant follow-up details.",
       "raw_content": [
         {
           "annotations": [],
-          "id": "msg_0ef73e2f2d83cab7006b0fa8a18bd487d1b103a90a2a3dd711",
+          "id": "msg_0c49461e04566e1a006b0fb5bd885887d1bf6dd7f78ca9034a",
           "phase": "final_answer",
-          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002\",\"northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000\",\"northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001\",\"northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004\",\"northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003\",\"northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006\",\"northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005\",\"northstar-health:NSH-IT-220:2026.2:b45ec91161f7:0000\",\"northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005\",\"northstar-health:NSH-IT-220:2026.2:bdf9a02de2f3:0003\"],\"rationale\":\"The first passage directly states full-time employees receive 18 PTO days per calendar year; the remaining passages are progressively less relevant.\"}",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-PROC-110:2026.1:b3d2a2d21201:0000\",\"northstar-health:NSH-PROC-110:2026.1:36c084a332a9:0009\",\"northstar-health:NSH-PROC-110:2026.1:98699bd224a7:0007\",\"northstar-health:NSH-PROC-110:2026.1:f018ebda68a5:0005\",\"northstar-health:NSH-PROC-110:2026.1:10a8ea436d51:0014\",\"northstar-health:NSH-COMP-450:2026.1:651e183ee87f:0004\",\"northstar-health:NSH-PROC-110:2026.1:90db81a19cf4:0001\",\"northstar-health:NSH-PROC-110:2026.1:b82852374d47:0003\",\"northstar-health:NSH-PROC-110:2026.1:4cd4b97b2f5c:0010\",\"northstar-health:NSH-PROC-110:2026.1:58e17b42bfc8:0012\"],\"rationale\":\"The passages stating that new vendors start in VEN-NEW directly address onboarding; compliance and activation conditions are relevant follow-up details.\"}",
           "type": "text"
         }
       ],
-      "replayed_from_valid_capture": true,
-      "request_hash": "72d2b759f5c43263329598311dae1fdec39a8a12f76e1e4c8063b4d7d87e4ed8",
-      "trial": 1
+      "request_hash": "994347ef9d8c2fbdbedb961977eba72efca1c63a848d6ccde3704c2d99a8ecae"
     },
     {
-      "cache_hit": true,
-      "cost_usd": 0.0002634,
-      "input_tokens": 1129,
-      "latency_ms": 0.551,
-      "ledger_latency_ms": 2468.175,
-      "model_id": "gpt-6-luna",
-      "mrr_at_10": 1.0,
-      "mrr_delta": 0.0,
-      "order": [
-        "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002",
-        "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
-        "northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001",
-        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
-        "northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003",
-        "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006",
-        "northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005",
-        "northstar-health:NSH-IT-220:2026.2:b45ec91161f7:0000",
-        "northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005",
-        "northstar-health:NSH-IT-220:2026.2:bdf9a02de2f3:0003"
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.000318,
+          "request_hash": "58b3825b97479faee523d31c1416f6233caa88ea699b3708f0be4d74b33e2391"
+        }
       ],
-      "output_tokens": 301,
-      "rationale": "The first passage directly states that full-time employees receive 18 PTO days per calendar year; the rest provide little or no relevant detail.",
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-TRN-110:2026.1:0c4ada24775b:0005",
+        "northstar-health:NSH-TRN-110:2026.1:46dacb376fa8:0001",
+        "northstar-health:NSH-TRN-110:2026.1:8cf5fd2d4364:0000",
+        "northstar-health:NSH-TRN-110:2026.1:99d8dd40909d:0010",
+        "northstar-health:NSH-TRN-110:2026.1:79378eda0b3f:0009",
+        "northstar-health:NSH-HR-240:2026.1:23a8e543ab66:0012",
+        "northstar-health:NSH-TRN-110:2026.1:ce34e45eebda:0003",
+        "northstar-health:NSH-HR-240:2026.1:2a80f08995ee:0003",
+        "northstar-health:NSH-TRN-110:2026.1:d837d44cc120:0014",
+        "northstar-health:NSH-HR-240:2026.1:586447cdc92b:0008"
+      ],
+      "cost_usd": 0.000318,
+      "input_tokens": 1635,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-TRN-110:2026.1:46dacb376fa8:0001",
+        "northstar-health:NSH-TRN-110:2026.1:99d8dd40909d:0010",
+        "northstar-health:NSH-TRN-110:2026.1:ce34e45eebda:0003",
+        "northstar-health:NSH-TRN-110:2026.1:0c4ada24775b:0005",
+        "northstar-health:NSH-TRN-110:2026.1:8cf5fd2d4364:0000",
+        "northstar-health:NSH-TRN-110:2026.1:79378eda0b3f:0009",
+        "northstar-health:NSH-TRN-110:2026.1:d837d44cc120:0014",
+        "northstar-health:NSH-HR-240:2026.1:23a8e543ab66:0012",
+        "northstar-health:NSH-HR-240:2026.1:2a80f08995ee:0003",
+        "northstar-health:NSH-HR-240:2026.1:586447cdc92b:0008"
+      ],
+      "output_tokens": 309,
+      "query_id": "q06",
+      "rationale": "The new-employee course completion deadline is stated directly in the NSH-TRN-110 passages; the others are about annual training or unrelated equipment returns.",
       "raw_content": [
         {
           "annotations": [],
-          "id": "msg_0bae017656032e93006b0fa8a40df887d1920d19234ea079c2",
+          "id": "msg_07c7bb075998e362006b0fb5c0296887d18d2de00554222882",
           "phase": "final_answer",
-          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002\",\"northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000\",\"northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001\",\"northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004\",\"northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003\",\"northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006\",\"northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005\",\"northstar-health:NSH-IT-220:2026.2:b45ec91161f7:0000\",\"northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005\",\"northstar-health:NSH-IT-220:2026.2:bdf9a02de2f3:0003\"],\"rationale\":\"The first passage directly states that full-time employees receive 18 PTO days per calendar year; the rest provide little or no relevant detail.\"}",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-TRN-110:2026.1:46dacb376fa8:0001\",\"northstar-health:NSH-TRN-110:2026.1:99d8dd40909d:0010\",\"northstar-health:NSH-TRN-110:2026.1:ce34e45eebda:0003\",\"northstar-health:NSH-TRN-110:2026.1:0c4ada24775b:0005\",\"northstar-health:NSH-TRN-110:2026.1:8cf5fd2d4364:0000\",\"northstar-health:NSH-TRN-110:2026.1:79378eda0b3f:0009\",\"northstar-health:NSH-TRN-110:2026.1:d837d44cc120:0014\",\"northstar-health:NSH-HR-240:2026.1:23a8e543ab66:0012\",\"northstar-health:NSH-HR-240:2026.1:2a80f08995ee:0003\",\"northstar-health:NSH-HR-240:2026.1:586447cdc92b:0008\"],\"rationale\":\"The new-employee course completion deadline is stated directly in the NSH-TRN-110 passages; the others are about annual training or unrelated equipment returns.\"}",
           "type": "text"
         }
       ],
-      "replayed_from_valid_capture": true,
-      "request_hash": "2ba92ef4eec8d9f55729088ad036c552380c52d917468c4939cacda120d9d5eb",
-      "trial": 2
+      "request_hash": "58b3825b97479faee523d31c1416f6233caa88ea699b3708f0be4d74b33e2391"
     },
     {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003113,
+          "request_hash": "31137164c34f975c574cc839d8c0bd69b6adb6fbb592424e5fb40ca77768c58c"
+        }
+      ],
       "cache_hit": true,
-      "cost_usd": 0.0002629,
-      "input_tokens": 1129,
-      "latency_ms": 0.438,
-      "ledger_latency_ms": 2079.581,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-FAC-130:2026.1:49b272c915b3:0012",
+        "northstar-health:NSH-FAC-130:2026.1:f7bff3f2f305:0010",
+        "northstar-health:NSH-FAC-130:2026.1:ed61a0ccef7d:0001",
+        "northstar-health:NSH-FAC-130:2026.1:863d2c00b67b:0003",
+        "northstar-health:NSH-FAC-130:2026.1:7bf7022faaa2:0008",
+        "northstar-health:NSH-FAC-130:2026.1:b9422a22f954:0007",
+        "northstar-health:NSH-FAC-130:2026.1:f97bc83e6eb9:0014",
+        "northstar-health:NSH-FAC-130:2026.1:618383ce1a33:0005",
+        "northstar-health:NSH-FAC-130:2026.1:2d2d3e4782f2:0009",
+        "northstar-health:NSH-HR-240:2026.1:9c3a78129694:0010"
+      ],
+      "cost_usd": 0.0003113,
+      "input_tokens": 1623,
       "model_id": "gpt-6-luna",
-      "mrr_at_10": 1.0,
-      "mrr_delta": 0.0,
-      "order": [
-        "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002",
-        "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
-        "northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001",
-        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
-        "northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003",
-        "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006",
-        "northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005",
-        "northstar-health:NSH-IT-220:2026.2:b45ec91161f7:0000",
-        "northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005",
-        "northstar-health:NSH-IT-220:2026.2:bdf9a02de2f3:0003"
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-FAC-130:2026.1:b9422a22f954:0007",
+        "northstar-health:NSH-FAC-130:2026.1:f97bc83e6eb9:0014",
+        "northstar-health:NSH-FAC-130:2026.1:618383ce1a33:0005",
+        "northstar-health:NSH-FAC-130:2026.1:2d2d3e4782f2:0009",
+        "northstar-health:NSH-FAC-130:2026.1:49b272c915b3:0012",
+        "northstar-health:NSH-FAC-130:2026.1:f7bff3f2f305:0010",
+        "northstar-health:NSH-FAC-130:2026.1:ed61a0ccef7d:0001",
+        "northstar-health:NSH-FAC-130:2026.1:863d2c00b67b:0003",
+        "northstar-health:NSH-FAC-130:2026.1:7bf7022faaa2:0008",
+        "northstar-health:NSH-HR-240:2026.1:9c3a78129694:0010"
+      ],
+      "output_tokens": 298,
+      "query_id": "q07",
+      "rationale": "The replacement badge passages specify the required form, and lost-badge reporting passages are next most relevant.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_029f0dd07e1dff4b006b0fb5c31e8c87d1ad51ea04f76c87fe",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-FAC-130:2026.1:b9422a22f954:0007\",\"northstar-health:NSH-FAC-130:2026.1:f97bc83e6eb9:0014\",\"northstar-health:NSH-FAC-130:2026.1:618383ce1a33:0005\",\"northstar-health:NSH-FAC-130:2026.1:2d2d3e4782f2:0009\",\"northstar-health:NSH-FAC-130:2026.1:49b272c915b3:0012\",\"northstar-health:NSH-FAC-130:2026.1:f7bff3f2f305:0010\",\"northstar-health:NSH-FAC-130:2026.1:ed61a0ccef7d:0001\",\"northstar-health:NSH-FAC-130:2026.1:863d2c00b67b:0003\",\"northstar-health:NSH-FAC-130:2026.1:7bf7022faaa2:0008\",\"northstar-health:NSH-HR-240:2026.1:9c3a78129694:0010\"],\"rationale\":\"The replacement badge passages specify the required form, and lost-badge reporting passages are next most relevant.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "31137164c34f975c574cc839d8c0bd69b6adb6fbb592424e5fb40ca77768c58c"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003203,
+          "request_hash": "cf47635fd04248e37ebc32617185dc9e53295d7da5e877aa6c776f10b8f39ba8"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-PROC-220:2026.1:a2e821a88dad:0009",
+        "northstar-health:NSH-FIN-210:2026.2:a304930b130b:0001",
+        "northstar-health:NSH-FIN-210:2026.2:776112e4b0ac:0014",
+        "northstar-health:NSH-FIN-210:2026.2:2e9c15b79e2f:0007",
+        "northstar-health:NSH-FIN-210:2026.2:9427c20bcc82:0000",
+        "northstar-health:NSH-FIN-210:2026.2:d44fb7516fbf:0010",
+        "northstar-health:NSH-FIN-210:2026.2:6afe9d68ba4a:0005",
+        "northstar-health:NSH-FIN-210:2026.2:65f3c1c11c47:0012",
+        "northstar-health:NSH-FIN-210:2026.2:7005e8f05567:0009",
+        "northstar-health:NSH-FIN-210:2026.2:aad321b911d9:0003"
+      ],
+      "cost_usd": 0.0003203,
+      "input_tokens": 1693,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-PROC-220:2026.1:a2e821a88dad:0009",
+        "northstar-health:NSH-FIN-210:2026.2:776112e4b0ac:0014",
+        "northstar-health:NSH-FIN-210:2026.2:2e9c15b79e2f:0007",
+        "northstar-health:NSH-FIN-210:2026.2:9427c20bcc82:0000",
+        "northstar-health:NSH-FIN-210:2026.2:6afe9d68ba4a:0005",
+        "northstar-health:NSH-FIN-210:2026.2:7005e8f05567:0009",
+        "northstar-health:NSH-FIN-210:2026.2:a304930b130b:0001",
+        "northstar-health:NSH-FIN-210:2026.2:d44fb7516fbf:0010",
+        "northstar-health:NSH-FIN-210:2026.2:65f3c1c11c47:0012",
+        "northstar-health:NSH-FIN-210:2026.2:aad321b911d9:0003"
+      ],
+      "output_tokens": 302,
+      "query_id": "q08",
+      "rationale": "The standard-buy approval threshold directly identifies the department manager for a USD 4,000 purchase; the remaining passages are duplicates or less relevant.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_0a4bed5139b260a4006b0fb5c5698887d187ff456883294db2",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-PROC-220:2026.1:a2e821a88dad:0009\",\"northstar-health:NSH-FIN-210:2026.2:776112e4b0ac:0014\",\"northstar-health:NSH-FIN-210:2026.2:2e9c15b79e2f:0007\",\"northstar-health:NSH-FIN-210:2026.2:9427c20bcc82:0000\",\"northstar-health:NSH-FIN-210:2026.2:6afe9d68ba4a:0005\",\"northstar-health:NSH-FIN-210:2026.2:7005e8f05567:0009\",\"northstar-health:NSH-FIN-210:2026.2:a304930b130b:0001\",\"northstar-health:NSH-FIN-210:2026.2:d44fb7516fbf:0010\",\"northstar-health:NSH-FIN-210:2026.2:65f3c1c11c47:0012\",\"northstar-health:NSH-FIN-210:2026.2:aad321b911d9:0003\"],\"rationale\":\"The standard-buy approval threshold directly identifies the department manager for a USD 4,000 purchase; the remaining passages are duplicates or less relevant.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "cf47635fd04248e37ebc32617185dc9e53295d7da5e877aa6c776f10b8f39ba8"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.000321,
+          "request_hash": "1de797dd2599afa04c60ebfea27438d0cbe87aad59ab286061bebceed885b23c"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-COMP-310:2026.2:460b2b5a288a:0005",
+        "northstar-health:NSH-COMP-310:2026.2:1255d6677db5:0007",
+        "northstar-health:NSH-COMP-310:2026.2:ae694eb0b5eb:0000",
+        "northstar-health:NSH-COMP-310:2026.2:3e88440bcff4:0014",
+        "northstar-health:NSH-COMP-310:2026.2:f3953863412d:0009",
+        "northstar-health:NSH-COMP-310-2025:2025.2:1e928c9f2b49:0009",
+        "northstar-health:NSH-COMP-310-2025:2025.2:ca7ff9c8e90c:0005",
+        "northstar-health:NSH-OPS-410:2026.1:d73ae1d420ee:0024",
+        "northstar-health:NSH-COMP-310-2025:2025.2:14b69935eb8e:0003",
+        "northstar-health:NSH-COMP-310-2025:2025.2:ea3ca1c4ceae:0014"
+      ],
+      "cost_usd": 0.000321,
+      "input_tokens": 1645,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-COMP-310:2026.2:460b2b5a288a:0005",
+        "northstar-health:NSH-COMP-310:2026.2:1255d6677db5:0007",
+        "northstar-health:NSH-COMP-310:2026.2:ae694eb0b5eb:0000",
+        "northstar-health:NSH-COMP-310:2026.2:3e88440bcff4:0014",
+        "northstar-health:NSH-COMP-310:2026.2:f3953863412d:0009",
+        "northstar-health:NSH-COMP-310-2025:2025.2:1e928c9f2b49:0009",
+        "northstar-health:NSH-COMP-310-2025:2025.2:ca7ff9c8e90c:0005",
+        "northstar-health:NSH-COMP-310-2025:2025.2:ea3ca1c4ceae:0014",
+        "northstar-health:NSH-OPS-410:2026.1:d73ae1d420ee:0024",
+        "northstar-health:NSH-COMP-310-2025:2025.2:14b69935eb8e:0003"
+      ],
+      "output_tokens": 313,
+      "query_id": "q09",
+      "rationale": "The active policy states the report is due within 24 hours; superseded deadlines and unrelated operational details are less relevant.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_0196fbf62a3cf3a1006b0fb5c7fc6087d19be4f7819361a592",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-COMP-310:2026.2:460b2b5a288a:0005\",\"northstar-health:NSH-COMP-310:2026.2:1255d6677db5:0007\",\"northstar-health:NSH-COMP-310:2026.2:ae694eb0b5eb:0000\",\"northstar-health:NSH-COMP-310:2026.2:3e88440bcff4:0014\",\"northstar-health:NSH-COMP-310:2026.2:f3953863412d:0009\",\"northstar-health:NSH-COMP-310-2025:2025.2:1e928c9f2b49:0009\",\"northstar-health:NSH-COMP-310-2025:2025.2:ca7ff9c8e90c:0005\",\"northstar-health:NSH-COMP-310-2025:2025.2:ea3ca1c4ceae:0014\",\"northstar-health:NSH-OPS-410:2026.1:d73ae1d420ee:0024\",\"northstar-health:NSH-COMP-310-2025:2025.2:14b69935eb8e:0003\"],\"rationale\":\"The active policy states the report is due within 24 hours; superseded deadlines and unrelated operational details are less relevant.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "1de797dd2599afa04c60ebfea27438d0cbe87aad59ab286061bebceed885b23c"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003128,
+          "request_hash": "650ce36331cd9e56d37d13838d1fd4c74a9d5c24566fa57eb6943b0e460583ec"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-HR-101:2026.1:20719ef5da4c:0009",
+        "northstar-health:NSH-HR-101:2026.1:9fd927823f01:0005",
+        "northstar-health:NSH-HR-101:2026.1:423f285d9109:0007",
+        "northstar-health:NSH-HR-101:2026.1:bd51e50b304d:0014",
+        "northstar-health:NSH-HR-101:2026.1:a57d719ed281:0000",
+        "northstar-health:NSH-HR-330:2026.1:14f8509c8e9f:0012",
+        "northstar-health:NSH-HR-330:2026.1:4de7cb1af4bd:0010",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:88b05b893516:0005",
+        "northstar-health:NSH-IT-220:2026.2:23f2806c7f83:0005",
+        "northstar-health:NSH-HR-330:2026.1:182a8f97fad9:0008"
+      ],
+      "cost_usd": 0.0003128,
+      "input_tokens": 1658,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-HR-330:2026.1:14f8509c8e9f:0012",
+        "northstar-health:NSH-HR-330:2026.1:4de7cb1af4bd:0010",
+        "northstar-health:NSH-HR-330:2026.1:182a8f97fad9:0008",
+        "northstar-health:NSH-HR-101:2026.1:20719ef5da4c:0009",
+        "northstar-health:NSH-HR-101:2026.1:9fd927823f01:0005",
+        "northstar-health:NSH-HR-101:2026.1:423f285d9109:0007",
+        "northstar-health:NSH-HR-101:2026.1:bd51e50b304d:0014",
+        "northstar-health:NSH-HR-101:2026.1:a57d719ed281:0000",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:88b05b893516:0005",
+        "northstar-health:NSH-IT-220:2026.2:23f2806c7f83:0005"
+      ],
+      "output_tokens": 294,
+      "query_id": "q10",
+      "rationale": "LOA is time away distinct from vacation/PTO, so its policy passages are most relevant.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_03feb7f747c7e527006b0fb5ca83b087d1a70c94c5278aa221",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-HR-330:2026.1:14f8509c8e9f:0012\",\"northstar-health:NSH-HR-330:2026.1:4de7cb1af4bd:0010\",\"northstar-health:NSH-HR-330:2026.1:182a8f97fad9:0008\",\"northstar-health:NSH-HR-101:2026.1:20719ef5da4c:0009\",\"northstar-health:NSH-HR-101:2026.1:9fd927823f01:0005\",\"northstar-health:NSH-HR-101:2026.1:423f285d9109:0007\",\"northstar-health:NSH-HR-101:2026.1:bd51e50b304d:0014\",\"northstar-health:NSH-HR-101:2026.1:a57d719ed281:0000\",\"northstar-health:NSH-HR-FAQ-01:2026.1:88b05b893516:0005\",\"northstar-health:NSH-IT-220:2026.2:23f2806c7f83:0005\"],\"rationale\":\"LOA is time away distinct from vacation/PTO, so its policy passages are most relevant.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "650ce36331cd9e56d37d13838d1fd4c74a9d5c24566fa57eb6943b0e460583ec"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003053,
+          "request_hash": "b0380e65275dd17cb50170dd172df41eb8d003645f90b5bc2571b0758732dd3f"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-IT-240:2026.1:123814f7860e:0000",
+        "northstar-health:NSH-IT-240:2026.1:06e0205c9eeb:0014",
+        "northstar-health:NSH-IT-240:2026.1:ff5bbbd16f4e:0007",
+        "northstar-health:NSH-IT-240:2026.1:3fba454fb732:0005",
+        "northstar-health:NSH-IT-240:2026.1:ac158117abad:0009",
+        "northstar-health:NSH-FAC-120:2026.1:3104480ae93c:0014",
+        "northstar-health:NSH-FAC-120:2026.1:bf69eb306e67:0000",
+        "northstar-health:NSH-FAC-120:2026.1:b2c1eb54a9cb:0007",
+        "northstar-health:NSH-FAC-120:2026.1:e015afefd459:0005",
+        "northstar-health:NSH-FAC-120:2026.1:e300cdc75b04:0009"
+      ],
+      "cost_usd": 0.0003053,
+      "input_tokens": 1633,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-IT-240:2026.1:123814f7860e:0000",
+        "northstar-health:NSH-IT-240:2026.1:06e0205c9eeb:0014",
+        "northstar-health:NSH-IT-240:2026.1:ff5bbbd16f4e:0007",
+        "northstar-health:NSH-IT-240:2026.1:3fba454fb732:0005",
+        "northstar-health:NSH-IT-240:2026.1:ac158117abad:0009",
+        "northstar-health:NSH-FAC-120:2026.1:3104480ae93c:0014",
+        "northstar-health:NSH-FAC-120:2026.1:bf69eb306e67:0000",
+        "northstar-health:NSH-FAC-120:2026.1:b2c1eb54a9cb:0007",
+        "northstar-health:NSH-FAC-120:2026.1:e015afefd459:0005",
+        "northstar-health:NSH-FAC-120:2026.1:e300cdc75b04:0009"
+      ],
+      "output_tokens": 284,
+      "query_id": "q11",
+      "rationale": "Los cinco primeros pasajes definen MFA-042; los demás tratan un código distinto.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_01b241c6008bfe48006b0fb5cd156087d182e91b48c56e409b",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-IT-240:2026.1:123814f7860e:0000\",\"northstar-health:NSH-IT-240:2026.1:06e0205c9eeb:0014\",\"northstar-health:NSH-IT-240:2026.1:ff5bbbd16f4e:0007\",\"northstar-health:NSH-IT-240:2026.1:3fba454fb732:0005\",\"northstar-health:NSH-IT-240:2026.1:ac158117abad:0009\",\"northstar-health:NSH-FAC-120:2026.1:3104480ae93c:0014\",\"northstar-health:NSH-FAC-120:2026.1:bf69eb306e67:0000\",\"northstar-health:NSH-FAC-120:2026.1:b2c1eb54a9cb:0007\",\"northstar-health:NSH-FAC-120:2026.1:e015afefd459:0005\",\"northstar-health:NSH-FAC-120:2026.1:e300cdc75b04:0009\"],\"rationale\":\"Los cinco primeros pasajes definen MFA-042; los demás tratan un código distinto.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "b0380e65275dd17cb50170dd172df41eb8d003645f90b5bc2571b0758732dd3f"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003137,
+          "request_hash": "fa6abb3ead76c20bbc643490acdc47545f0c95cc68f951fb944e9f8100b068fc"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-IT-520:2026.1:27f1fc023e85:0009",
+        "northstar-health:NSH-IT-520:2026.1:98725b48a485:0000",
+        "northstar-health:NSH-IT-520:2026.1:7e69d4699341:0014",
+        "northstar-health:NSH-IT-520:2026.1:3dbfa84e3ab0:0007",
+        "northstar-health:NSH-IT-520:2026.1:679ccdbe2417:0005",
+        "northstar-health:NSH-OPS-470:2026.1:c59d05022e16:0012",
+        "northstar-health:NSH-OPS-470:2026.1:0b83754e388f:0004",
+        "northstar-health:NSH-IT-520:2026.1:7ffc8c05865c:0001",
+        "northstar-health:NSH-TRN-310:2026.1:d92269584248:0011",
+        "northstar-health:NSH-IT-240:2026.1:aeb81d7c6eda:0011"
+      ],
+      "cost_usd": 0.0003137,
+      "input_tokens": 1642,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-IT-520:2026.1:98725b48a485:0000",
+        "northstar-health:NSH-IT-520:2026.1:27f1fc023e85:0009",
+        "northstar-health:NSH-IT-520:2026.1:3dbfa84e3ab0:0007",
+        "northstar-health:NSH-IT-520:2026.1:679ccdbe2417:0005",
+        "northstar-health:NSH-IT-520:2026.1:7e69d4699341:0014",
+        "northstar-health:NSH-IT-520:2026.1:7ffc8c05865c:0001",
+        "northstar-health:NSH-IT-240:2026.1:aeb81d7c6eda:0011",
+        "northstar-health:NSH-OPS-470:2026.1:0b83754e388f:0004",
+        "northstar-health:NSH-OPS-470:2026.1:c59d05022e16:0012",
+        "northstar-health:NSH-TRN-310:2026.1:d92269584248:0011"
+      ],
+      "output_tokens": 299,
+      "query_id": "q12",
+      "rationale": "The NSH-IT-520 passages directly identify privileged recovery as starting with SEC-PRIV-7; the remaining passages are less directly relevant.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_081f6b72b17393b2006b0fb5cf586087d19b9bad63678f4db9",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-IT-520:2026.1:98725b48a485:0000\",\"northstar-health:NSH-IT-520:2026.1:27f1fc023e85:0009\",\"northstar-health:NSH-IT-520:2026.1:3dbfa84e3ab0:0007\",\"northstar-health:NSH-IT-520:2026.1:679ccdbe2417:0005\",\"northstar-health:NSH-IT-520:2026.1:7e69d4699341:0014\",\"northstar-health:NSH-IT-520:2026.1:7ffc8c05865c:0001\",\"northstar-health:NSH-IT-240:2026.1:aeb81d7c6eda:0011\",\"northstar-health:NSH-OPS-470:2026.1:0b83754e388f:0004\",\"northstar-health:NSH-OPS-470:2026.1:c59d05022e16:0012\",\"northstar-health:NSH-TRN-310:2026.1:d92269584248:0011\"],\"rationale\":\"The NSH-IT-520 passages directly identify privileged recovery as starting with SEC-PRIV-7; the remaining passages are less directly relevant.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "fa6abb3ead76c20bbc643490acdc47545f0c95cc68f951fb944e9f8100b068fc"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003147,
+          "request_hash": "632069669cb3df5709c4f8bb46c87629dbd410ec784ad9ff4ed94a0ffa3be5fc"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-FAQ-001:2026.1:067bf7de2154:0000",
+        "northstar-health:NSH-FAQ-001:2026.1:1928e5f1ad63:0007",
+        "northstar-health:NSH-FAQ-001:2026.1:95d220c4cfed:0014",
+        "northstar-health:NSH-FAQ-001:2026.1:1c9122033a53:0009",
+        "northstar-health:NSH-FAQ-001:2026.1:161de942d7ec:0005",
+        "northstar-health:NSH-COMP-310:2026.2:03fc4177a5ac:0008",
+        "northstar-health:NSH-COMP-310:2026.2:0e776551881b:0010",
+        "northstar-health:NSH-COMP-310:2026.2:a1076f7f6e80:0001",
+        "northstar-health:NSH-COMP-310:2026.2:caf954f2d58b:0012",
+        "northstar-health:NSH-PROC-110:2026.1:58e17b42bfc8:0012"
+      ],
+      "cost_usd": 0.0003147,
+      "input_tokens": 1657,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-COMP-310:2026.2:03fc4177a5ac:0008",
+        "northstar-health:NSH-COMP-310:2026.2:0e776551881b:0010",
+        "northstar-health:NSH-COMP-310:2026.2:a1076f7f6e80:0001",
+        "northstar-health:NSH-COMP-310:2026.2:caf954f2d58b:0012",
+        "northstar-health:NSH-FAQ-001:2026.1:067bf7de2154:0000",
+        "northstar-health:NSH-FAQ-001:2026.1:1928e5f1ad63:0007",
+        "northstar-health:NSH-FAQ-001:2026.1:95d220c4cfed:0014",
+        "northstar-health:NSH-FAQ-001:2026.1:1c9122033a53:0009",
+        "northstar-health:NSH-FAQ-001:2026.1:161de942d7ec:0005",
+        "northstar-health:NSH-PROC-110:2026.1:58e17b42bfc8:0012"
+      ],
+      "output_tokens": 298,
+      "query_id": "q13",
+      "rationale": "The compliance policy identifies NSH-FRM-310 as the controlling report, while the FAQ calls it an incident form.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_099a81e9bbb43a65006b0fb5d202f887d19f5ad74c51cef81d",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-COMP-310:2026.2:03fc4177a5ac:0008\",\"northstar-health:NSH-COMP-310:2026.2:0e776551881b:0010\",\"northstar-health:NSH-COMP-310:2026.2:a1076f7f6e80:0001\",\"northstar-health:NSH-COMP-310:2026.2:caf954f2d58b:0012\",\"northstar-health:NSH-FAQ-001:2026.1:067bf7de2154:0000\",\"northstar-health:NSH-FAQ-001:2026.1:1928e5f1ad63:0007\",\"northstar-health:NSH-FAQ-001:2026.1:95d220c4cfed:0014\",\"northstar-health:NSH-FAQ-001:2026.1:1c9122033a53:0009\",\"northstar-health:NSH-FAQ-001:2026.1:161de942d7ec:0005\",\"northstar-health:NSH-PROC-110:2026.1:58e17b42bfc8:0012\"],\"rationale\":\"The compliance policy identifies NSH-FRM-310 as the controlling report, while the FAQ calls it an incident form.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "632069669cb3df5709c4f8bb46c87629dbd410ec784ad9ff4ed94a0ffa3be5fc"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003129,
+          "request_hash": "93c882647b9b79ae1448dc47abaf9bf24c8af435a1673767427c0cf90dac8549"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-FAC-210:2026.1:16dc001a4a04:0014",
+        "northstar-health:NSH-FAC-210:2026.1:cb9ff4ab87ae:0007",
+        "northstar-health:NSH-FAC-210:2026.1:2c9373ed4275:0005",
+        "northstar-health:NSH-FAC-210:2026.1:4e6de0648970:0009",
+        "northstar-health:NSH-FAC-210:2026.1:fe3af6c5ad8d:0000",
+        "northstar-health:NSH-OPS-470:2026.1:cedced050f8e:0009",
+        "northstar-health:NSH-FAC-130:2026.1:f97bc83e6eb9:0014",
+        "northstar-health:NSH-OPS-470:2026.1:001ca34f19a6:0014",
+        "northstar-health:NSH-FAC-130:2026.1:2d2d3e4782f2:0009",
+        "northstar-health:NSH-FAC-130:2026.1:ed61a0ccef7d:0001"
+      ],
+      "cost_usd": 0.0003129,
+      "input_tokens": 1649,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-FAC-210:2026.1:fe3af6c5ad8d:0000",
+        "northstar-health:NSH-FAC-210:2026.1:2c9373ed4275:0005",
+        "northstar-health:NSH-FAC-210:2026.1:4e6de0648970:0009",
+        "northstar-health:NSH-FAC-210:2026.1:cb9ff4ab87ae:0007",
+        "northstar-health:NSH-FAC-210:2026.1:16dc001a4a04:0014",
+        "northstar-health:NSH-OPS-470:2026.1:cedced050f8e:0009",
+        "northstar-health:NSH-OPS-470:2026.1:001ca34f19a6:0014",
+        "northstar-health:NSH-FAC-130:2026.1:f97bc83e6eb9:0014",
+        "northstar-health:NSH-FAC-130:2026.1:2d2d3e4782f2:0009",
+        "northstar-health:NSH-FAC-130:2026.1:ed61a0ccef7d:0001"
+      ],
+      "output_tokens": 296,
+      "query_id": "q14",
+      "rationale": "The first five passages directly define BMS-E17; the remaining passages are unrelated.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_0a75d9940bb5acaa006b0fb5d47e1c87d199ca295ecdaa9a0d",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-FAC-210:2026.1:fe3af6c5ad8d:0000\",\"northstar-health:NSH-FAC-210:2026.1:2c9373ed4275:0005\",\"northstar-health:NSH-FAC-210:2026.1:4e6de0648970:0009\",\"northstar-health:NSH-FAC-210:2026.1:cb9ff4ab87ae:0007\",\"northstar-health:NSH-FAC-210:2026.1:16dc001a4a04:0014\",\"northstar-health:NSH-OPS-470:2026.1:cedced050f8e:0009\",\"northstar-health:NSH-OPS-470:2026.1:001ca34f19a6:0014\",\"northstar-health:NSH-FAC-130:2026.1:f97bc83e6eb9:0014\",\"northstar-health:NSH-FAC-130:2026.1:2d2d3e4782f2:0009\",\"northstar-health:NSH-FAC-130:2026.1:ed61a0ccef7d:0001\"],\"rationale\":\"The first five passages directly define BMS-E17; the remaining passages are unrelated.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "93c882647b9b79ae1448dc47abaf9bf24c8af435a1673767427c0cf90dac8549"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003073,
+          "request_hash": "d658cff284a3a1ba9e8b7098f0f94320d0b9266274ac899004b58018d3638845"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-PROC-110:2026.1:e187e29330f9:0004",
+        "northstar-health:NSH-PROC-110:2026.1:3c56f25345a8:0002",
+        "northstar-health:NSH-PROC-110:2026.1:dd3f82c3859f:0011",
+        "northstar-health:NSH-PROC-110:2026.1:706eebc116f6:0013",
+        "northstar-health:NSH-PROC-110:2026.1:d168c7700f75:0006",
+        "northstar-health:NSH-PROC-110:2026.1:36c084a332a9:0009",
+        "northstar-health:NSH-PROC-110:2026.1:98699bd224a7:0007",
+        "northstar-health:NSH-PROC-110:2026.1:b3d2a2d21201:0000",
+        "northstar-health:NSH-PROC-110:2026.1:10a8ea436d51:0014",
+        "northstar-health:NSH-COMP-450:2026.1:ce003dd3a410:0013"
+      ],
+      "cost_usd": 0.0003073,
+      "input_tokens": 1608,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-PROC-110:2026.1:e187e29330f9:0004",
+        "northstar-health:NSH-PROC-110:2026.1:3c56f25345a8:0002",
+        "northstar-health:NSH-PROC-110:2026.1:dd3f82c3859f:0011",
+        "northstar-health:NSH-PROC-110:2026.1:706eebc116f6:0013",
+        "northstar-health:NSH-PROC-110:2026.1:d168c7700f75:0006",
+        "northstar-health:NSH-PROC-110:2026.1:36c084a332a9:0009",
+        "northstar-health:NSH-PROC-110:2026.1:98699bd224a7:0007",
+        "northstar-health:NSH-PROC-110:2026.1:b3d2a2d21201:0000",
+        "northstar-health:NSH-PROC-110:2026.1:10a8ea436d51:0014",
+        "northstar-health:NSH-COMP-450:2026.1:ce003dd3a410:0013"
+      ],
+      "output_tokens": 293,
+      "query_id": "q15",
+      "rationale": "Los cinco primeros pasajes indican directamente que VEN-DUP-2 va a revisión de datos maestros.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_0b3e421e091bc6f1006b0fb5d6b62887d182061ccbcb03bebf",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-PROC-110:2026.1:e187e29330f9:0004\",\"northstar-health:NSH-PROC-110:2026.1:3c56f25345a8:0002\",\"northstar-health:NSH-PROC-110:2026.1:dd3f82c3859f:0011\",\"northstar-health:NSH-PROC-110:2026.1:706eebc116f6:0013\",\"northstar-health:NSH-PROC-110:2026.1:d168c7700f75:0006\",\"northstar-health:NSH-PROC-110:2026.1:36c084a332a9:0009\",\"northstar-health:NSH-PROC-110:2026.1:98699bd224a7:0007\",\"northstar-health:NSH-PROC-110:2026.1:b3d2a2d21201:0000\",\"northstar-health:NSH-PROC-110:2026.1:10a8ea436d51:0014\",\"northstar-health:NSH-COMP-450:2026.1:ce003dd3a410:0013\"],\"rationale\":\"Los cinco primeros pasajes indican directamente que VEN-DUP-2 va a revisión de datos maestros.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "d658cff284a3a1ba9e8b7098f0f94320d0b9266274ac899004b58018d3638845"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003229,
+          "request_hash": "a03f118a7877bfc81aab5ed1c772e8a3c37baeb1e2471234532b4cd514084fe6"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-TRN-110:2026.1:96735e8be6b9:0006",
+        "northstar-health:NSH-TRN-110:2026.1:186be11619b3:0002",
+        "northstar-health:NSH-TRN-110:2026.1:9fde01239fe4:0004",
+        "northstar-health:NSH-TRN-110:2026.1:9aa9294e8626:0013",
+        "northstar-health:NSH-TRN-110:2026.1:a5d347ca59e6:0011",
+        "northstar-health:NSH-TRN-310:2026.1:ae01050b5193:0006",
+        "northstar-health:NSH-TRN-310:2026.1:0f474f9aec75:0004",
+        "northstar-health:NSH-TRN-210:2026.1:55f57df81f15:0012",
+        "northstar-health:NSH-TRN-210:2026.1:3edb1cd05cb5:0010",
+        "northstar-health:NSH-TRN-310:2026.1:ad924038726c:0012"
+      ],
+      "cost_usd": 0.0003229,
+      "input_tokens": 1654,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-TRN-110:2026.1:96735e8be6b9:0006",
+        "northstar-health:NSH-TRN-110:2026.1:186be11619b3:0002",
+        "northstar-health:NSH-TRN-110:2026.1:9fde01239fe4:0004",
+        "northstar-health:NSH-TRN-110:2026.1:9aa9294e8626:0013",
+        "northstar-health:NSH-TRN-110:2026.1:a5d347ca59e6:0011",
+        "northstar-health:NSH-TRN-310:2026.1:ae01050b5193:0006",
+        "northstar-health:NSH-TRN-310:2026.1:0f474f9aec75:0004",
+        "northstar-health:NSH-TRN-210:2026.1:55f57df81f15:0012",
+        "northstar-health:NSH-TRN-210:2026.1:3edb1cd05cb5:0010",
+        "northstar-health:NSH-TRN-310:2026.1:ad924038726c:0012"
+      ],
+      "output_tokens": 315,
+      "query_id": "q16",
+      "rationale": "Los cinco primeros pasajes indican explícitamente que una simulación fallida asigna TRN-PHISH-2; los demás tratan de otros módulos o procesos.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_017f6ff81d792d20006b0fb5d9008887d1acc659f971d87497",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-TRN-110:2026.1:96735e8be6b9:0006\",\"northstar-health:NSH-TRN-110:2026.1:186be11619b3:0002\",\"northstar-health:NSH-TRN-110:2026.1:9fde01239fe4:0004\",\"northstar-health:NSH-TRN-110:2026.1:9aa9294e8626:0013\",\"northstar-health:NSH-TRN-110:2026.1:a5d347ca59e6:0011\",\"northstar-health:NSH-TRN-310:2026.1:ae01050b5193:0006\",\"northstar-health:NSH-TRN-310:2026.1:0f474f9aec75:0004\",\"northstar-health:NSH-TRN-210:2026.1:55f57df81f15:0012\",\"northstar-health:NSH-TRN-210:2026.1:3edb1cd05cb5:0010\",\"northstar-health:NSH-TRN-310:2026.1:ad924038726c:0012\"],\"rationale\":\"Los cinco primeros pasajes indican explícitamente que una simulación fallida asigna TRN-PHISH-2; los demás tratan de otros módulos o procesos.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "a03f118a7877bfc81aab5ed1c772e8a3c37baeb1e2471234532b4cd514084fe6"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003142,
+          "request_hash": "dd3fdd838305d9d9beb20b016e51452276c37ae286fe97888941d846a60fcd07"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-COMP-320:2026.1:b6d1ddc47966:0009",
+        "northstar-health:NSH-COMP-320:2026.1:3f7743497c79:0001",
+        "northstar-health:NSH-COMP-320:2026.1:082aa597919c:0011",
+        "northstar-health:NSH-COMP-320:2026.1:bd83bb25fead:0008",
+        "northstar-health:NSH-COMP-320:2026.1:54664135b4a8:0003",
+        "northstar-health:NSH-COMP-320:2026.1:849566165df2:0013",
+        "northstar-health:NSH-IT-310:2026.1:0dc3ae922c7f:0005",
+        "northstar-health:NSH-IT-220-2025:2025.3:25f0c602d8e9:0010",
+        "northstar-health:NSH-FAQ-001:2026.1:ebcca522d6ec:0008",
+        "northstar-health:NSH-IT-220-2025:2025.3:3194cc56f9e9:0012"
+      ],
+      "cost_usd": 0.0003142,
+      "input_tokens": 1627,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-COMP-320:2026.1:b6d1ddc47966:0009",
+        "northstar-health:NSH-COMP-320:2026.1:3f7743497c79:0001",
+        "northstar-health:NSH-COMP-320:2026.1:082aa597919c:0011",
+        "northstar-health:NSH-COMP-320:2026.1:bd83bb25fead:0008",
+        "northstar-health:NSH-COMP-320:2026.1:54664135b4a8:0003",
+        "northstar-health:NSH-COMP-320:2026.1:849566165df2:0013",
+        "northstar-health:NSH-IT-310:2026.1:0dc3ae922c7f:0005",
+        "northstar-health:NSH-IT-220-2025:2025.3:25f0c602d8e9:0010",
+        "northstar-health:NSH-FAQ-001:2026.1:ebcca522d6ec:0008",
+        "northstar-health:NSH-IT-220-2025:2025.3:3194cc56f9e9:0012"
+      ],
+      "output_tokens": 303,
+      "query_id": "q17",
+      "rationale": "The first passage directly states that SEC-LOG security access logs are retained for 7 years; the others are less relevant.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_072fb9b5cf49895f006b0fb5db71b487d192817cd4983b1bc3",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-COMP-320:2026.1:b6d1ddc47966:0009\",\"northstar-health:NSH-COMP-320:2026.1:3f7743497c79:0001\",\"northstar-health:NSH-COMP-320:2026.1:082aa597919c:0011\",\"northstar-health:NSH-COMP-320:2026.1:bd83bb25fead:0008\",\"northstar-health:NSH-COMP-320:2026.1:54664135b4a8:0003\",\"northstar-health:NSH-COMP-320:2026.1:849566165df2:0013\",\"northstar-health:NSH-IT-310:2026.1:0dc3ae922c7f:0005\",\"northstar-health:NSH-IT-220-2025:2025.3:25f0c602d8e9:0010\",\"northstar-health:NSH-FAQ-001:2026.1:ebcca522d6ec:0008\",\"northstar-health:NSH-IT-220-2025:2025.3:3194cc56f9e9:0012\"],\"rationale\":\"The first passage directly states that SEC-LOG security access logs are retained for 7 years; the others are less relevant.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "dd3fdd838305d9d9beb20b016e51452276c37ae286fe97888941d846a60fcd07"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003128,
+          "request_hash": "4cbeeb79d46eeab84746cc82cc3ed398839841942202c5cb8bb5ef4900e36551"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-COMP-320:2026.1:b6d1ddc47966:0009",
+        "northstar-health:NSH-COMP-320:2026.1:65a497b5b366:0015",
+        "northstar-health:NSH-COMP-320:2026.1:79c9c82c7d42:0006",
+        "northstar-health:NSH-COMP-320:2026.1:10e4100fea1b:0014",
+        "northstar-health:NSH-COMP-320:2026.1:43aea03bf53a:0000",
+        "northstar-health:NSH-COMP-320:2026.1:263e2153b4c2:0007",
+        "northstar-health:NSH-COMP-320:2026.1:7f02ef02b8aa:0012",
+        "northstar-health:NSH-COMP-320:2026.1:b0d575988327:0004",
+        "northstar-health:NSH-COMP-320:2026.1:98b4a7e4b501:0010",
+        "northstar-health:NSH-COMP-320:2026.1:ddc4db41fd9e:0005"
+      ],
+      "cost_usd": 0.0003128,
+      "input_tokens": 1613,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-COMP-320:2026.1:b6d1ddc47966:0009",
+        "northstar-health:NSH-COMP-320:2026.1:79c9c82c7d42:0006",
+        "northstar-health:NSH-COMP-320:2026.1:10e4100fea1b:0014",
+        "northstar-health:NSH-COMP-320:2026.1:7f02ef02b8aa:0012",
+        "northstar-health:NSH-COMP-320:2026.1:b0d575988327:0004",
+        "northstar-health:NSH-COMP-320:2026.1:263e2153b4c2:0007",
+        "northstar-health:NSH-COMP-320:2026.1:98b4a7e4b501:0010",
+        "northstar-health:NSH-COMP-320:2026.1:ddc4db41fd9e:0005",
+        "northstar-health:NSH-COMP-320:2026.1:65a497b5b366:0015",
+        "northstar-health:NSH-COMP-320:2026.1:43aea03bf53a:0000"
+      ],
+      "output_tokens": 303,
+      "query_id": "q18",
+      "rationale": "The retention row identifies Vendor due diligence (VEN-DD) as owned by Compliance; passages naming its class are next most relevant.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_033fe1a4e49848eb006b0fb5dda96c87d181ee8fde1d813f26",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-COMP-320:2026.1:b6d1ddc47966:0009\",\"northstar-health:NSH-COMP-320:2026.1:79c9c82c7d42:0006\",\"northstar-health:NSH-COMP-320:2026.1:10e4100fea1b:0014\",\"northstar-health:NSH-COMP-320:2026.1:7f02ef02b8aa:0012\",\"northstar-health:NSH-COMP-320:2026.1:b0d575988327:0004\",\"northstar-health:NSH-COMP-320:2026.1:263e2153b4c2:0007\",\"northstar-health:NSH-COMP-320:2026.1:98b4a7e4b501:0010\",\"northstar-health:NSH-COMP-320:2026.1:ddc4db41fd9e:0005\",\"northstar-health:NSH-COMP-320:2026.1:65a497b5b366:0015\",\"northstar-health:NSH-COMP-320:2026.1:43aea03bf53a:0000\"],\"rationale\":\"The retention row identifies Vendor due diligence (VEN-DD) as owned by Compliance; passages naming its class are next most relevant.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "4cbeeb79d46eeab84746cc82cc3ed398839841942202c5cb8bb5ef4900e36551"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003183,
+          "request_hash": "54deeba60600977c66ad6ca058bddc22fb75af6ad3277500f630a5f03e2e3733"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-COMP-320:2026.1:b6d1ddc47966:0009",
+        "northstar-health:NSH-TRN-110:2026.1:46dacb376fa8:0001",
+        "northstar-health:NSH-OPS-410:2026.1:81c5e9f3ff7d:0123",
+        "northstar-health:NSH-TRN-110:2026.1:e6f772af8491:0012",
+        "northstar-health:NSH-COMP-320:2026.1:263e2153b4c2:0007",
+        "northstar-health:NSH-TRN-110:2026.1:ce34e45eebda:0003",
+        "northstar-health:NSH-COMP-320:2026.1:43aea03bf53a:0000",
+        "northstar-health:NSH-TRN-310:2026.1:ae01050b5193:0006",
+        "northstar-health:NSH-COMP-320:2026.1:65a497b5b366:0015",
+        "northstar-health:NSH-TRN-110:2026.1:c7429281db25:0008"
+      ],
+      "cost_usd": 0.0003183,
+      "input_tokens": 1633,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-COMP-320:2026.1:b6d1ddc47966:0009",
+        "northstar-health:NSH-COMP-320:2026.1:263e2153b4c2:0007",
+        "northstar-health:NSH-COMP-320:2026.1:43aea03bf53a:0000",
+        "northstar-health:NSH-COMP-320:2026.1:65a497b5b366:0015",
+        "northstar-health:NSH-OPS-410:2026.1:81c5e9f3ff7d:0123",
+        "northstar-health:NSH-TRN-110:2026.1:46dacb376fa8:0001",
+        "northstar-health:NSH-TRN-110:2026.1:e6f772af8491:0012",
+        "northstar-health:NSH-TRN-110:2026.1:ce34e45eebda:0003",
+        "northstar-health:NSH-TRN-110:2026.1:c7429281db25:0008",
+        "northstar-health:NSH-TRN-310:2026.1:ae01050b5193:0006"
+      ],
+      "output_tokens": 310,
+      "query_id": "q19",
+      "rationale": "El registro de la tabla indica directamente que la retención de Training completion es de 5 años; los demás fragmentos son contexto o tratan plazos distintos.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_02b2cae7ce743717006b0fb5e0085887d1ac5a7369014cf83a",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-COMP-320:2026.1:b6d1ddc47966:0009\",\"northstar-health:NSH-COMP-320:2026.1:263e2153b4c2:0007\",\"northstar-health:NSH-COMP-320:2026.1:43aea03bf53a:0000\",\"northstar-health:NSH-COMP-320:2026.1:65a497b5b366:0015\",\"northstar-health:NSH-OPS-410:2026.1:81c5e9f3ff7d:0123\",\"northstar-health:NSH-TRN-110:2026.1:46dacb376fa8:0001\",\"northstar-health:NSH-TRN-110:2026.1:e6f772af8491:0012\",\"northstar-health:NSH-TRN-110:2026.1:ce34e45eebda:0003\",\"northstar-health:NSH-TRN-110:2026.1:c7429281db25:0008\",\"northstar-health:NSH-TRN-310:2026.1:ae01050b5193:0006\"],\"rationale\":\"El registro de la tabla indica directamente que la retención de Training completion es de 5 años; los demás fragmentos son contexto o tratan plazos distintos.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "54deeba60600977c66ad6ca058bddc22fb75af6ad3277500f630a5f03e2e3733"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003238,
+          "request_hash": "fbe07c0331c537ab3c7de26fe3f356685d5cab49fd3cc970191f292f30319227"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-PROC-220:2026.1:a2e821a88dad:0009",
+        "northstar-health:NSH-FIN-210:2026.2:2e9c15b79e2f:0007",
+        "northstar-health:NSH-FIN-210:2026.2:9427c20bcc82:0000",
+        "northstar-health:NSH-FIN-210:2026.2:776112e4b0ac:0014",
+        "northstar-health:NSH-FIN-210:2026.2:7005e8f05567:0009",
+        "northstar-health:NSH-FIN-210:2026.2:65f3c1c11c47:0012",
+        "northstar-health:NSH-FIN-210:2026.2:6afe9d68ba4a:0005",
+        "northstar-health:NSH-FIN-210:2026.2:aad321b911d9:0003",
+        "northstar-health:NSH-FIN-210:2026.2:a304930b130b:0001",
+        "northstar-health:NSH-FIN-210:2026.2:691ae5b48464:0008"
+      ],
+      "cost_usd": 0.0003238,
+      "input_tokens": 1698,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-PROC-220:2026.1:a2e821a88dad:0009",
+        "northstar-health:NSH-FIN-210:2026.2:2e9c15b79e2f:0007",
+        "northstar-health:NSH-FIN-210:2026.2:9427c20bcc82:0000",
+        "northstar-health:NSH-FIN-210:2026.2:776112e4b0ac:0014",
+        "northstar-health:NSH-FIN-210:2026.2:7005e8f05567:0009",
+        "northstar-health:NSH-FIN-210:2026.2:65f3c1c11c47:0012",
+        "northstar-health:NSH-FIN-210:2026.2:6afe9d68ba4a:0005",
+        "northstar-health:NSH-FIN-210:2026.2:aad321b911d9:0003",
+        "northstar-health:NSH-FIN-210:2026.2:a304930b130b:0001",
+        "northstar-health:NSH-FIN-210:2026.2:691ae5b48464:0008"
+      ],
+      "output_tokens": 308,
+      "query_id": "q20",
+      "rationale": "El pasaje de la política de compras indica directamente que el gerente de finanzas aprueba las compras estándar de USD 5,001 a USD 25,000.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_0ec6f9a755177c55006b0fb5e2682487d1a5e21039c609fe9c",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-PROC-220:2026.1:a2e821a88dad:0009\",\"northstar-health:NSH-FIN-210:2026.2:2e9c15b79e2f:0007\",\"northstar-health:NSH-FIN-210:2026.2:9427c20bcc82:0000\",\"northstar-health:NSH-FIN-210:2026.2:776112e4b0ac:0014\",\"northstar-health:NSH-FIN-210:2026.2:7005e8f05567:0009\",\"northstar-health:NSH-FIN-210:2026.2:65f3c1c11c47:0012\",\"northstar-health:NSH-FIN-210:2026.2:6afe9d68ba4a:0005\",\"northstar-health:NSH-FIN-210:2026.2:aad321b911d9:0003\",\"northstar-health:NSH-FIN-210:2026.2:a304930b130b:0001\",\"northstar-health:NSH-FIN-210:2026.2:691ae5b48464:0008\"],\"rationale\":\"El pasaje de la política de compras indica directamente que el gerente de finanzas aprueba las compras estándar de USD 5,001 a USD 25,000.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "fbe07c0331c537ab3c7de26fe3f356685d5cab49fd3cc970191f292f30319227"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003139,
+          "request_hash": "f185d91916b50de6c7bb50885893bd8bcf38ee8f9b1860d1106537d780167094"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-OPS-460:2026.1:7a3161da4b5c:0013",
+        "northstar-health:NSH-OPS-460:2026.1:fce8fe55a13f:0011",
+        "northstar-health:NSH-OPS-460:2026.1:c3e405bd9a69:0009",
+        "northstar-health:NSH-OPS-460:2026.1:db42e7d6dbc9:0003",
+        "northstar-health:NSH-OPS-460:2026.1:af96d6391e74:0004",
+        "northstar-health:NSH-OPS-460:2026.1:51e05bdb8c56:0008",
+        "northstar-health:NSH-OPS-460:2026.1:9232745bf062:0012",
+        "northstar-health:NSH-OPS-460:2026.1:aea214418cbf:0001",
+        "northstar-health:NSH-OPS-460:2026.1:1efc64e6cadc:0014",
+        "northstar-health:NSH-OPS-460:2026.1:a12b0d14853d:0006"
+      ],
+      "cost_usd": 0.0003139,
+      "input_tokens": 1659,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-OPS-460:2026.1:7a3161da4b5c:0013",
+        "northstar-health:NSH-OPS-460:2026.1:fce8fe55a13f:0011",
+        "northstar-health:NSH-OPS-460:2026.1:c3e405bd9a69:0009",
+        "northstar-health:NSH-OPS-460:2026.1:db42e7d6dbc9:0003",
+        "northstar-health:NSH-OPS-460:2026.1:51e05bdb8c56:0008",
+        "northstar-health:NSH-OPS-460:2026.1:aea214418cbf:0001",
+        "northstar-health:NSH-OPS-460:2026.1:af96d6391e74:0004",
+        "northstar-health:NSH-OPS-460:2026.1:9232745bf062:0012",
+        "northstar-health:NSH-OPS-460:2026.1:1efc64e6cadc:0014",
+        "northstar-health:NSH-OPS-460:2026.1:a12b0d14853d:0006"
+      ],
+      "output_tokens": 296,
+      "query_id": "q21",
+      "rationale": "Los pasajes más relevantes indican que la cobertura primaria de la semana 3 corresponde al Facilities Duty Lead.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_0d3dfd980e568161006b0fb5e4b53c87d1a005cc6123dba52a",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-OPS-460:2026.1:7a3161da4b5c:0013\",\"northstar-health:NSH-OPS-460:2026.1:fce8fe55a13f:0011\",\"northstar-health:NSH-OPS-460:2026.1:c3e405bd9a69:0009\",\"northstar-health:NSH-OPS-460:2026.1:db42e7d6dbc9:0003\",\"northstar-health:NSH-OPS-460:2026.1:51e05bdb8c56:0008\",\"northstar-health:NSH-OPS-460:2026.1:aea214418cbf:0001\",\"northstar-health:NSH-OPS-460:2026.1:af96d6391e74:0004\",\"northstar-health:NSH-OPS-460:2026.1:9232745bf062:0012\",\"northstar-health:NSH-OPS-460:2026.1:1efc64e6cadc:0014\",\"northstar-health:NSH-OPS-460:2026.1:a12b0d14853d:0006\"],\"rationale\":\"Los pasajes más relevantes indican que la cobertura primaria de la semana 3 corresponde al Facilities Duty Lead.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "f185d91916b50de6c7bb50885893bd8bcf38ee8f9b1860d1106537d780167094"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003146,
+          "request_hash": "e377e553db967f79f8f3c4432169740d1cb41593020b10f6e12381dbda29dc49"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-OPS-470:2026.1:5bb6b575b46f:0013",
+        "northstar-health:NSH-OPS-470:2026.1:a4a42668fdc3:0011",
+        "northstar-health:NSH-OPS-470:2026.1:5e677d00b18f:0003",
+        "northstar-health:NSH-OPS-470:2026.1:cedced050f8e:0009",
+        "northstar-health:NSH-OPS-470:2026.1:cf18333dcd0b:0001",
+        "northstar-health:NSH-OPS-410:2026.1:bf6d121f19eb:0099",
+        "northstar-health:NSH-OPS-470:2026.1:5d32a8d95035:0008",
+        "northstar-health:NSH-OPS-470:2026.1:604151958b34:0007",
+        "northstar-health:NSH-OPS-470:2026.1:8c4391efacef:0015",
+        "northstar-health:NSH-OPS-470:2026.1:3f8dc4ac8d30:0000"
+      ],
+      "cost_usd": 0.0003146,
+      "input_tokens": 1676,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-OPS-470:2026.1:cedced050f8e:0009",
+        "northstar-health:NSH-OPS-470:2026.1:5bb6b575b46f:0013",
+        "northstar-health:NSH-OPS-470:2026.1:a4a42668fdc3:0011",
+        "northstar-health:NSH-OPS-470:2026.1:5e677d00b18f:0003",
+        "northstar-health:NSH-OPS-470:2026.1:cf18333dcd0b:0001",
+        "northstar-health:NSH-OPS-470:2026.1:5d32a8d95035:0008",
+        "northstar-health:NSH-OPS-410:2026.1:bf6d121f19eb:0099",
+        "northstar-health:NSH-OPS-470:2026.1:604151958b34:0007",
+        "northstar-health:NSH-OPS-470:2026.1:8c4391efacef:0015",
+        "northstar-health:NSH-OPS-470:2026.1:3f8dc4ac8d30:0000"
+      ],
+      "output_tokens": 294,
+      "query_id": "q22",
+      "rationale": "The policy specifies OPS-S2 acknowledgment within 30 minutes; unrelated severity details rank lower.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_0da0e6faa5c14189006b0fb5e76ac887d189b96710b25ea609",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-OPS-470:2026.1:cedced050f8e:0009\",\"northstar-health:NSH-OPS-470:2026.1:5bb6b575b46f:0013\",\"northstar-health:NSH-OPS-470:2026.1:a4a42668fdc3:0011\",\"northstar-health:NSH-OPS-470:2026.1:5e677d00b18f:0003\",\"northstar-health:NSH-OPS-470:2026.1:cf18333dcd0b:0001\",\"northstar-health:NSH-OPS-470:2026.1:5d32a8d95035:0008\",\"northstar-health:NSH-OPS-410:2026.1:bf6d121f19eb:0099\",\"northstar-health:NSH-OPS-470:2026.1:604151958b34:0007\",\"northstar-health:NSH-OPS-470:2026.1:8c4391efacef:0015\",\"northstar-health:NSH-OPS-470:2026.1:3f8dc4ac8d30:0000\"],\"rationale\":\"The policy specifies OPS-S2 acknowledgment within 30 minutes; unrelated severity details rank lower.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "e377e553db967f79f8f3c4432169740d1cb41593020b10f6e12381dbda29dc49"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003239,
+          "request_hash": "0e19907459d1d412b5cdc9876867ba0f0e162e1c0593c1aa6d377489b493c311"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-HR-101:2026.1:20719ef5da4c:0009",
+        "northstar-health:NSH-HR-101:2026.1:a57d719ed281:0000",
+        "northstar-health:NSH-HR-101:2026.1:9fd927823f01:0005",
+        "northstar-health:NSH-HR-101:2026.1:9c75e9e4f906:0008",
+        "northstar-health:NSH-HR-101:2026.1:423f285d9109:0007",
+        "northstar-health:NSH-HR-101:2026.1:ff5c819d0bd8:0012",
+        "northstar-health:NSH-HR-101-2025:2025.4:2d568f83fb4a:0000",
+        "northstar-health:NSH-HR-101:2026.1:f5dd0bbaded6:0001",
+        "northstar-health:NSH-HR-101-2025:2025.4:47bbaac9132f:0005",
+        "northstar-health:NSH-HR-101:2026.1:f40f34846f86:0010"
+      ],
+      "cost_usd": 0.0003239,
+      "input_tokens": 1684,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-HR-101:2026.1:20719ef5da4c:0009",
+        "northstar-health:NSH-HR-101:2026.1:a57d719ed281:0000",
+        "northstar-health:NSH-HR-101:2026.1:9fd927823f01:0005",
+        "northstar-health:NSH-HR-101:2026.1:423f285d9109:0007",
+        "northstar-health:NSH-HR-101-2025:2025.4:2d568f83fb4a:0000",
+        "northstar-health:NSH-HR-101-2025:2025.4:47bbaac9132f:0005",
+        "northstar-health:NSH-HR-101:2026.1:9c75e9e4f906:0008",
+        "northstar-health:NSH-HR-101:2026.1:ff5c819d0bd8:0012",
+        "northstar-health:NSH-HR-101:2026.1:f5dd0bbaded6:0001",
+        "northstar-health:NSH-HR-101:2026.1:f40f34846f86:0010"
+      ],
+      "output_tokens": 311,
+      "query_id": "q23",
+      "rationale": "The active 2026 policy says 18 PTO days; 15 days appears only in superseded 2025 material, while the other passages address carryover.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_02e58ffd1c1c4500006b0fb5e9ff9887d1a85d127a0c4d84c3",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-HR-101:2026.1:20719ef5da4c:0009\",\"northstar-health:NSH-HR-101:2026.1:a57d719ed281:0000\",\"northstar-health:NSH-HR-101:2026.1:9fd927823f01:0005\",\"northstar-health:NSH-HR-101:2026.1:423f285d9109:0007\",\"northstar-health:NSH-HR-101-2025:2025.4:2d568f83fb4a:0000\",\"northstar-health:NSH-HR-101-2025:2025.4:47bbaac9132f:0005\",\"northstar-health:NSH-HR-101:2026.1:9c75e9e4f906:0008\",\"northstar-health:NSH-HR-101:2026.1:ff5c819d0bd8:0012\",\"northstar-health:NSH-HR-101:2026.1:f5dd0bbaded6:0001\",\"northstar-health:NSH-HR-101:2026.1:f40f34846f86:0010\"],\"rationale\":\"The active 2026 policy says 18 PTO days; 15 days appears only in superseded 2025 material, while the other passages address carryover.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "0e19907459d1d412b5cdc9876867ba0f0e162e1c0593c1aa6d377489b493c311"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003243,
+          "request_hash": "3953cfb8e7d43de3e609fd415cb23f4f06bbb61b7ee8692af1d1a9ad8747540f"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-HR-101:2026.1:86ae382803d7:0004",
+        "northstar-health:NSH-HR-101:2026.1:896cc8a88472:0013",
+        "northstar-health:NSH-HR-101:2026.1:47e497bd9e37:0011",
+        "northstar-health:NSH-HR-101-2025:2025.4:1f997504be53:0013",
+        "northstar-health:NSH-HR-101:2026.1:b75bca22285b:0006",
+        "northstar-health:NSH-HR-101-2025:2025.4:f439363201ba:0004",
+        "northstar-health:NSH-HR-101-2025:2025.4:4b5087250a90:0006",
+        "northstar-health:NSH-HR-101-2025:2025.4:aba7ef17bf31:0011",
+        "northstar-health:NSH-HR-101:2026.1:3817cb4722ab:0002",
+        "northstar-health:NSH-HR-101-SW:2026.2:ca44d77b55da:0014"
+      ],
+      "cost_usd": 0.0003243,
+      "input_tokens": 1698,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-HR-101:2026.1:86ae382803d7:0004",
+        "northstar-health:NSH-HR-101:2026.1:896cc8a88472:0013",
+        "northstar-health:NSH-HR-101:2026.1:47e497bd9e37:0011",
+        "northstar-health:NSH-HR-101:2026.1:b75bca22285b:0006",
+        "northstar-health:NSH-HR-101:2026.1:3817cb4722ab:0002",
+        "northstar-health:NSH-HR-101-2025:2025.4:1f997504be53:0013",
+        "northstar-health:NSH-HR-101-2025:2025.4:f439363201ba:0004",
+        "northstar-health:NSH-HR-101-2025:2025.4:4b5087250a90:0006",
+        "northstar-health:NSH-HR-101-2025:2025.4:aba7ef17bf31:0011",
+        "northstar-health:NSH-HR-101-SW:2026.2:ca44d77b55da:0014"
+      ],
+      "output_tokens": 309,
+      "query_id": "q24",
+      "rationale": "The current handbook allows up to three remote days; the older two-day limit is superseded, and the Southwest addendum is excluded by the question.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_063763b9e4c1b797006b0fb5eca62c87d1b4e4eae363ed8ac6",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-HR-101:2026.1:86ae382803d7:0004\",\"northstar-health:NSH-HR-101:2026.1:896cc8a88472:0013\",\"northstar-health:NSH-HR-101:2026.1:47e497bd9e37:0011\",\"northstar-health:NSH-HR-101:2026.1:b75bca22285b:0006\",\"northstar-health:NSH-HR-101:2026.1:3817cb4722ab:0002\",\"northstar-health:NSH-HR-101-2025:2025.4:1f997504be53:0013\",\"northstar-health:NSH-HR-101-2025:2025.4:f439363201ba:0004\",\"northstar-health:NSH-HR-101-2025:2025.4:4b5087250a90:0006\",\"northstar-health:NSH-HR-101-2025:2025.4:aba7ef17bf31:0011\",\"northstar-health:NSH-HR-101-SW:2026.2:ca44d77b55da:0014\"],\"rationale\":\"The current handbook allows up to three remote days; the older two-day limit is superseded, and the Southwest addendum is excluded by the question.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "3953cfb8e7d43de3e609fd415cb23f4f06bbb61b7ee8692af1d1a9ad8747540f"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003296,
+          "request_hash": "8ac10b099b8fa9f7fbec906e8e1a757be1fc7fc4104747956c3abfec84c3e1c3"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-HR-101-SW:2026.2:adeb7a1ec074:0005",
+        "northstar-health:NSH-HR-101-SW:2026.2:ca44d77b55da:0014",
+        "northstar-health:NSH-HR-101-SW:2026.2:e27792a0fb81:0000",
+        "northstar-health:NSH-HR-101-SW:2026.2:d0053bd87119:0009",
+        "northstar-health:NSH-HR-101-SW:2026.2:e2dca821e9f9:0007",
+        "northstar-health:NSH-HR-101:2026.1:86ae382803d7:0004",
+        "northstar-health:NSH-HR-101-2025:2025.4:1f997504be53:0013",
+        "northstar-health:NSH-HR-101-SW:2026.2:842e416a64dd:0010",
+        "northstar-health:NSH-HR-101-2025:2025.4:4b5087250a90:0006",
+        "northstar-health:NSH-HR-101:2026.1:47e497bd9e37:0011"
+      ],
+      "cost_usd": 0.0003296,
+      "input_tokens": 1726,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-HR-101-SW:2026.2:842e416a64dd:0010",
+        "northstar-health:NSH-HR-101-SW:2026.2:adeb7a1ec074:0005",
+        "northstar-health:NSH-HR-101-SW:2026.2:ca44d77b55da:0014",
+        "northstar-health:NSH-HR-101-SW:2026.2:e27792a0fb81:0000",
+        "northstar-health:NSH-HR-101-SW:2026.2:d0053bd87119:0009",
+        "northstar-health:NSH-HR-101-SW:2026.2:e2dca821e9f9:0007",
+        "northstar-health:NSH-HR-101:2026.1:86ae382803d7:0004",
+        "northstar-health:NSH-HR-101:2026.1:47e497bd9e37:0011",
+        "northstar-health:NSH-HR-101-2025:2025.4:1f997504be53:0013",
+        "northstar-health:NSH-HR-101-2025:2025.4:4b5087250a90:0006"
+      ],
+      "output_tokens": 314,
+      "query_id": "q25",
+      "rationale": "Southwest Friday onsite requirements and the exception form/approval are most directly relevant; general remote limits and superseded policies are less relevant.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_0eaa75dd455adced006b0fb5ef1ce887d1b357fb1fadf9b2a6",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-HR-101-SW:2026.2:842e416a64dd:0010\",\"northstar-health:NSH-HR-101-SW:2026.2:adeb7a1ec074:0005\",\"northstar-health:NSH-HR-101-SW:2026.2:ca44d77b55da:0014\",\"northstar-health:NSH-HR-101-SW:2026.2:e27792a0fb81:0000\",\"northstar-health:NSH-HR-101-SW:2026.2:d0053bd87119:0009\",\"northstar-health:NSH-HR-101-SW:2026.2:e2dca821e9f9:0007\",\"northstar-health:NSH-HR-101:2026.1:86ae382803d7:0004\",\"northstar-health:NSH-HR-101:2026.1:47e497bd9e37:0011\",\"northstar-health:NSH-HR-101-2025:2025.4:1f997504be53:0013\",\"northstar-health:NSH-HR-101-2025:2025.4:4b5087250a90:0006\"],\"rationale\":\"Southwest Friday onsite requirements and the exception form/approval are most directly relevant; general remote limits and superseded policies are less relevant.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "8ac10b099b8fa9f7fbec906e8e1a757be1fc7fc4104747956c3abfec84c3e1c3"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003276,
+          "request_hash": "6942642988604b227bdb1d036d0f64201979cc7b36d8388881c2b7ac1c804ba6"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-FAQ-001:2026.1:18e6f7df13b9:0010",
+        "northstar-health:NSH-IT-220-2025:2025.3:81029819acdd:0007",
+        "northstar-health:NSH-IT-220-2025:2025.3:3fdbf947f911:0014",
+        "northstar-health:NSH-IT-220-2025:2025.3:3081b3313930:0005",
+        "northstar-health:NSH-IT-220-2025:2025.3:e0c45c9d22bb:0000",
+        "northstar-health:NSH-FAQ-001:2026.1:9f49982d39cb:0001",
+        "northstar-health:NSH-IT-220-2025:2025.3:9132e0016ee9:0009",
+        "northstar-health:NSH-FAQ-001:2026.1:1e5fea186d54:0003",
+        "northstar-health:NSH-FAQ-001:2026.1:348097275bfe:0012",
+        "northstar-health:NSH-FAQ-001:2026.1:ebcca522d6ec:0008"
+      ],
+      "cost_usd": 0.0003276,
+      "input_tokens": 1731,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-FAQ-001:2026.1:18e6f7df13b9:0010",
+        "northstar-health:NSH-FAQ-001:2026.1:9f49982d39cb:0001",
+        "northstar-health:NSH-IT-220-2025:2025.3:81029819acdd:0007",
+        "northstar-health:NSH-IT-220-2025:2025.3:3fdbf947f911:0014",
+        "northstar-health:NSH-IT-220-2025:2025.3:3081b3313930:0005",
+        "northstar-health:NSH-IT-220-2025:2025.3:e0c45c9d22bb:0000",
+        "northstar-health:NSH-IT-220-2025:2025.3:9132e0016ee9:0009",
+        "northstar-health:NSH-FAQ-001:2026.1:1e5fea186d54:0003",
+        "northstar-health:NSH-FAQ-001:2026.1:348097275bfe:0012",
+        "northstar-health:NSH-FAQ-001:2026.1:ebcca522d6ec:0008"
+      ],
+      "output_tokens": 309,
+      "query_id": "q26",
+      "rationale": "Current FAQ says the controlling return deadline is 5 business days; the ten-day passages describe a superseded window.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_07ed9b9269a7bda8006b0fb5f183f087d1826d075d61eacdde",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-FAQ-001:2026.1:18e6f7df13b9:0010\",\"northstar-health:NSH-FAQ-001:2026.1:9f49982d39cb:0001\",\"northstar-health:NSH-IT-220-2025:2025.3:81029819acdd:0007\",\"northstar-health:NSH-IT-220-2025:2025.3:3fdbf947f911:0014\",\"northstar-health:NSH-IT-220-2025:2025.3:3081b3313930:0005\",\"northstar-health:NSH-IT-220-2025:2025.3:e0c45c9d22bb:0000\",\"northstar-health:NSH-IT-220-2025:2025.3:9132e0016ee9:0009\",\"northstar-health:NSH-FAQ-001:2026.1:1e5fea186d54:0003\",\"northstar-health:NSH-FAQ-001:2026.1:348097275bfe:0012\",\"northstar-health:NSH-FAQ-001:2026.1:ebcca522d6ec:0008\"],\"rationale\":\"Current FAQ says the controlling return deadline is 5 business days; the ten-day passages describe a superseded window.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "6942642988604b227bdb1d036d0f64201979cc7b36d8388881c2b7ac1c804ba6"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003376,
+          "request_hash": "a7942a74fe1bc95bf337d0a52999d9a2f2292a49e9497d208d7de018741326bc"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-COMP-310-2025:2025.2:ea3ca1c4ceae:0014",
+        "northstar-health:NSH-COMP-310-2025:2025.2:1e928c9f2b49:0009",
+        "northstar-health:NSH-COMP-310-2025:2025.2:ca7ff9c8e90c:0005",
+        "northstar-health:NSH-COMP-310-2025:2025.2:2e03e12b18cf:0007",
+        "northstar-health:NSH-COMP-310-2025:2025.2:a6eab082bc40:0000",
+        "northstar-health:NSH-OPS-430:2026.1:2389e6ef7063:0003",
+        "northstar-health:NSH-OPS-430:2026.1:cc3cd2c9a191:0010",
+        "northstar-health:NSH-OPS-430:2026.1:efc8c9c3f948:0001",
+        "northstar-health:NSH-OPS-430:2026.1:50e4ac80cae1:0012",
+        "northstar-health:NSH-OPS-430:2026.1:81e777dfab50:0008"
+      ],
+      "cost_usd": 0.0003376,
+      "input_tokens": 1681,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-OPS-430:2026.1:2389e6ef7063:0003",
+        "northstar-health:NSH-OPS-430:2026.1:cc3cd2c9a191:0010",
+        "northstar-health:NSH-OPS-430:2026.1:efc8c9c3f948:0001",
+        "northstar-health:NSH-OPS-430:2026.1:50e4ac80cae1:0012",
+        "northstar-health:NSH-OPS-430:2026.1:81e777dfab50:0008",
+        "northstar-health:NSH-COMP-310-2025:2025.2:ea3ca1c4ceae:0014",
+        "northstar-health:NSH-COMP-310-2025:2025.2:1e928c9f2b49:0009",
+        "northstar-health:NSH-COMP-310-2025:2025.2:ca7ff9c8e90c:0005",
+        "northstar-health:NSH-COMP-310-2025:2025.2:2e03e12b18cf:0007",
+        "northstar-health:NSH-COMP-310-2025:2025.2:a6eab082bc40:0000"
+      ],
+      "output_tokens": 339,
+      "query_id": "q27",
+      "rationale": "Los pasajes de NSH-OPS-430 indican que el plazo vigente es de 24 horas; los de NSH-COMP-310-2025 describen 48 horas como plazo sustituido.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_054f4ca10d56c980006b0fb5f40e9c87d1a86f040ef0e1e74c",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-OPS-430:2026.1:2389e6ef7063:0003\",\"northstar-health:NSH-OPS-430:2026.1:cc3cd2c9a191:0010\",\"northstar-health:NSH-OPS-430:2026.1:efc8c9c3f948:0001\",\"northstar-health:NSH-OPS-430:2026.1:50e4ac80cae1:0012\",\"northstar-health:NSH-OPS-430:2026.1:81e777dfab50:0008\",\"northstar-health:NSH-COMP-310-2025:2025.2:ea3ca1c4ceae:0014\",\"northstar-health:NSH-COMP-310-2025:2025.2:1e928c9f2b49:0009\",\"northstar-health:NSH-COMP-310-2025:2025.2:ca7ff9c8e90c:0005\",\"northstar-health:NSH-COMP-310-2025:2025.2:2e03e12b18cf:0007\",\"northstar-health:NSH-COMP-310-2025:2025.2:a6eab082bc40:0000\"],\"rationale\":\"Los pasajes de NSH-OPS-430 indican que el plazo vigente es de 24 horas; los de NSH-COMP-310-2025 describen 48 horas como plazo sustituido.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "a7942a74fe1bc95bf337d0a52999d9a2f2292a49e9497d208d7de018741326bc"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003321,
+          "request_hash": "c319665f312fc76e374e9530837be6afb5fb977962d25551d975a901b3b7c59b"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-PROC-220:2026.1:a2e821a88dad:0009",
+        "northstar-health:NSH-FIN-210:2026.2:2e9c15b79e2f:0007",
+        "northstar-health:NSH-FIN-210:2026.2:9427c20bcc82:0000",
+        "northstar-health:NSH-FIN-210:2026.2:776112e4b0ac:0014",
+        "northstar-health:NSH-FIN-210:2026.2:6afe9d68ba4a:0005",
+        "northstar-health:NSH-FIN-210:2026.2:7005e8f05567:0009",
+        "northstar-health:NSH-FIN-210-2025:2025.1:6eda2acdeb17:0014",
+        "northstar-health:NSH-FIN-210-2025:2025.1:825f6e41b7aa:0000",
+        "northstar-health:NSH-FIN-210-2025:2025.1:f682c8bfd3f0:0007",
+        "northstar-health:NSH-FIN-210-2025:2025.1:3a54449b4723:0009"
+      ],
+      "cost_usd": 0.0003321,
+      "input_tokens": 1726,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-FIN-210:2026.2:2e9c15b79e2f:0007",
+        "northstar-health:NSH-FIN-210:2026.2:9427c20bcc82:0000",
+        "northstar-health:NSH-FIN-210:2026.2:776112e4b0ac:0014",
+        "northstar-health:NSH-FIN-210:2026.2:6afe9d68ba4a:0005",
+        "northstar-health:NSH-FIN-210:2026.2:7005e8f05567:0009",
+        "northstar-health:NSH-PROC-220:2026.1:a2e821a88dad:0009",
+        "northstar-health:NSH-FIN-210-2025:2025.1:6eda2acdeb17:0014",
+        "northstar-health:NSH-FIN-210-2025:2025.1:825f6e41b7aa:0000",
+        "northstar-health:NSH-FIN-210-2025:2025.1:f682c8bfd3f0:0007",
+        "northstar-health:NSH-FIN-210-2025:2025.1:3a54449b4723:0009"
+      ],
+      "output_tokens": 319,
+      "query_id": "q28",
+      "rationale": "The current 2026 policy directly states the manager limit is USD 5,000; older passages describe the superseded USD 3,000 limit.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_05c7d2a88328ffb7006b0fb5f6863487d1bbcbd5757bb8b77f",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-FIN-210:2026.2:2e9c15b79e2f:0007\",\"northstar-health:NSH-FIN-210:2026.2:9427c20bcc82:0000\",\"northstar-health:NSH-FIN-210:2026.2:776112e4b0ac:0014\",\"northstar-health:NSH-FIN-210:2026.2:6afe9d68ba4a:0005\",\"northstar-health:NSH-FIN-210:2026.2:7005e8f05567:0009\",\"northstar-health:NSH-PROC-220:2026.1:a2e821a88dad:0009\",\"northstar-health:NSH-FIN-210-2025:2025.1:6eda2acdeb17:0014\",\"northstar-health:NSH-FIN-210-2025:2025.1:825f6e41b7aa:0000\",\"northstar-health:NSH-FIN-210-2025:2025.1:f682c8bfd3f0:0007\",\"northstar-health:NSH-FIN-210-2025:2025.1:3a54449b4723:0009\"],\"rationale\":\"The current 2026 policy directly states the manager limit is USD 5,000; older passages describe the superseded USD 3,000 limit.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "c319665f312fc76e374e9530837be6afb5fb977962d25551d975a901b3b7c59b"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003254,
+          "request_hash": "dbd9847c3986cded645c641ef5f1eed52746abd456dba31d23663f445760332a"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-OPS-410:2026.1:580a0eeb67ef:0063",
+        "northstar-health:NSH-OPS-440:2026.1:47502e697aee:0007",
+        "northstar-health:NSH-OPS-410:2026.1:9ce8106db2ae:0006",
+        "northstar-health:NSH-OPS-440:2026.1:15bb9675dd51:0005",
+        "northstar-health:NSH-OPS-440:2026.1:0c094daf9e65:0014",
+        "northstar-health:NSH-OPS-440:2026.1:8b336da0bef8:0000",
+        "northstar-health:NSH-OPS-430:2026.1:6dd3a97f43de:0007",
+        "northstar-health:NSH-OPS-430:2026.1:87b4f2e8eab4:0005",
+        "northstar-health:NSH-OPS-430:2026.1:a57a664be2f5:0000",
+        "northstar-health:NSH-OPS-410:2026.1:719348837edc:0132"
+      ],
+      "cost_usd": 0.0003254,
+      "input_tokens": 1729,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-OPS-410:2026.1:9ce8106db2ae:0006",
+        "northstar-health:NSH-OPS-410:2026.1:580a0eeb67ef:0063",
+        "northstar-health:NSH-OPS-440:2026.1:47502e697aee:0007",
+        "northstar-health:NSH-OPS-440:2026.1:15bb9675dd51:0005",
+        "northstar-health:NSH-OPS-440:2026.1:0c094daf9e65:0014",
+        "northstar-health:NSH-OPS-440:2026.1:8b336da0bef8:0000",
+        "northstar-health:NSH-OPS-430:2026.1:a57a664be2f5:0000",
+        "northstar-health:NSH-OPS-430:2026.1:87b4f2e8eab4:0005",
+        "northstar-health:NSH-OPS-430:2026.1:6dd3a97f43de:0007",
+        "northstar-health:NSH-OPS-410:2026.1:719348837edc:0132"
+      ],
+      "output_tokens": 305,
+      "query_id": "q29",
+      "rationale": "Reúne el checkpoint de apertura, la respuesta inicial y completa ante la caída del EHR, y el cierre y mejora posteriores a la restauración.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_0b385b630df5a6e9006b0fb5f922cc87d1a889ddd09f3baa79",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-OPS-410:2026.1:9ce8106db2ae:0006\",\"northstar-health:NSH-OPS-410:2026.1:580a0eeb67ef:0063\",\"northstar-health:NSH-OPS-440:2026.1:47502e697aee:0007\",\"northstar-health:NSH-OPS-440:2026.1:15bb9675dd51:0005\",\"northstar-health:NSH-OPS-440:2026.1:0c094daf9e65:0014\",\"northstar-health:NSH-OPS-440:2026.1:8b336da0bef8:0000\",\"northstar-health:NSH-OPS-430:2026.1:a57a664be2f5:0000\",\"northstar-health:NSH-OPS-430:2026.1:87b4f2e8eab4:0005\",\"northstar-health:NSH-OPS-430:2026.1:6dd3a97f43de:0007\",\"northstar-health:NSH-OPS-410:2026.1:719348837edc:0132\"],\"rationale\":\"Reúne el checkpoint de apertura, la respuesta inicial y completa ante la caída del EHR, y el cierre y mejora posteriores a la restauración.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "dbd9847c3986cded645c641ef5f1eed52746abd456dba31d23663f445760332a"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003211,
+          "request_hash": "1dbe0348d9249e4540a33c4d5f74236b3cb344306435f9809f17381bbcb30e34"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-OPS-410:2026.1:2c2ff6ff10b2:0091",
+        "northstar-health:NSH-OPS-410:2026.1:452e29b14447:0121",
+        "northstar-health:NSH-OPS-410:2026.1:51388c6d96d4:0025",
+        "northstar-health:NSH-OPS-410:2026.1:b1b9e33045d1:0120",
+        "northstar-health:NSH-OPS-410:2026.1:49671ff2afa6:0092",
+        "northstar-health:NSH-OPS-470:2026.1:cedced050f8e:0009",
+        "northstar-health:NSH-OPS-410:2026.1:d73ae1d420ee:0024",
+        "northstar-health:NSH-OPS-410:2026.1:ac6b74bfa19e:0090",
+        "northstar-health:NSH-OPS-410:2026.1:2059deeddf9e:0122",
+        "northstar-health:NSH-TRN-210:2026.1:cf1ea54d5241:0013"
+      ],
+      "cost_usd": 0.0003211,
+      "input_tokens": 1741,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-OPS-410:2026.1:51388c6d96d4:0025",
+        "northstar-health:NSH-OPS-410:2026.1:d73ae1d420ee:0024",
+        "northstar-health:NSH-OPS-410:2026.1:ac6b74bfa19e:0090",
+        "northstar-health:NSH-OPS-410:2026.1:2c2ff6ff10b2:0091",
+        "northstar-health:NSH-OPS-410:2026.1:49671ff2afa6:0092",
+        "northstar-health:NSH-OPS-410:2026.1:452e29b14447:0121",
+        "northstar-health:NSH-OPS-410:2026.1:b1b9e33045d1:0120",
+        "northstar-health:NSH-OPS-410:2026.1:2059deeddf9e:0122",
+        "northstar-health:NSH-TRN-210:2026.1:cf1ea54d5241:0013",
+        "northstar-health:NSH-OPS-470:2026.1:cedced050f8e:0009"
+      ],
+      "output_tokens": 294,
+      "query_id": "q30",
+      "rationale": "Incident intake, building-management alert handling, and quarterly drill passages directly match the requested connection.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_08abde65abc0b2b5006b0fb5fb829c87d1bb79563cd2fc4018",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-OPS-410:2026.1:51388c6d96d4:0025\",\"northstar-health:NSH-OPS-410:2026.1:d73ae1d420ee:0024\",\"northstar-health:NSH-OPS-410:2026.1:ac6b74bfa19e:0090\",\"northstar-health:NSH-OPS-410:2026.1:2c2ff6ff10b2:0091\",\"northstar-health:NSH-OPS-410:2026.1:49671ff2afa6:0092\",\"northstar-health:NSH-OPS-410:2026.1:452e29b14447:0121\",\"northstar-health:NSH-OPS-410:2026.1:b1b9e33045d1:0120\",\"northstar-health:NSH-OPS-410:2026.1:2059deeddf9e:0122\",\"northstar-health:NSH-TRN-210:2026.1:cf1ea54d5241:0013\",\"northstar-health:NSH-OPS-470:2026.1:cedced050f8e:0009\"],\"rationale\":\"Incident intake, building-management alert handling, and quarterly drill passages directly match the requested connection.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "1dbe0348d9249e4540a33c4d5f74236b3cb344306435f9809f17381bbcb30e34"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003241,
+          "request_hash": "9f4aa128d1d2d45b0aef8c0622efdecaf0e709c5b037fc318dbb8bd225823e51"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-OPS-410:2026.1:b37129907d63:0110",
+        "northstar-health:NSH-OPS-410:2026.1:9ae0790dc619:0131",
+        "northstar-health:NSH-OPS-410:2026.1:898b616f3fe2:0065",
+        "northstar-health:NSH-OPS-410:2026.1:a6f177a86aad:0059",
+        "northstar-health:NSH-OPS-410:2026.1:2c69b2868007:0108",
+        "northstar-health:NSH-OPS-410:2026.1:d8fa30a8816d:0050",
+        "northstar-health:NSH-OPS-410:2026.1:fe31208caacb:0109",
+        "northstar-health:NSH-OPS-410:2026.1:39a406666a24:0113",
+        "northstar-health:NSH-OPS-410:2026.1:8f5d21020b0a:0053",
+        "northstar-health:NSH-OPS-410:2026.1:46da5aa26d9c:0134"
+      ],
+      "cost_usd": 0.0003241,
+      "input_tokens": 1751,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-OPS-410:2026.1:898b616f3fe2:0065",
+        "northstar-health:NSH-OPS-410:2026.1:a6f177a86aad:0059",
+        "northstar-health:NSH-OPS-410:2026.1:2c69b2868007:0108",
+        "northstar-health:NSH-OPS-410:2026.1:fe31208caacb:0109",
+        "northstar-health:NSH-OPS-410:2026.1:b37129907d63:0110",
+        "northstar-health:NSH-OPS-410:2026.1:39a406666a24:0113",
+        "northstar-health:NSH-OPS-410:2026.1:9ae0790dc619:0131",
+        "northstar-health:NSH-OPS-410:2026.1:46da5aa26d9c:0134",
+        "northstar-health:NSH-OPS-410:2026.1:d8fa30a8816d:0050",
+        "northstar-health:NSH-OPS-410:2026.1:8f5d21020b0a:0053"
+      ],
+      "output_tokens": 298,
+      "query_id": "q31",
+      "rationale": "Activation, shift-change, evidence assembly, end-of-event handoff, and closeout entries most directly track continuity across the outage lifecycle.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_0454e52cc8169414006b0fb5ff2b1087d19bf594f9df079bc9",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-OPS-410:2026.1:898b616f3fe2:0065\",\"northstar-health:NSH-OPS-410:2026.1:a6f177a86aad:0059\",\"northstar-health:NSH-OPS-410:2026.1:2c69b2868007:0108\",\"northstar-health:NSH-OPS-410:2026.1:fe31208caacb:0109\",\"northstar-health:NSH-OPS-410:2026.1:b37129907d63:0110\",\"northstar-health:NSH-OPS-410:2026.1:39a406666a24:0113\",\"northstar-health:NSH-OPS-410:2026.1:9ae0790dc619:0131\",\"northstar-health:NSH-OPS-410:2026.1:46da5aa26d9c:0134\",\"northstar-health:NSH-OPS-410:2026.1:d8fa30a8816d:0050\",\"northstar-health:NSH-OPS-410:2026.1:8f5d21020b0a:0053\"],\"rationale\":\"Activation, shift-change, evidence assembly, end-of-event handoff, and closeout entries most directly track continuity across the outage lifecycle.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "9f4aa128d1d2d45b0aef8c0622efdecaf0e709c5b037fc318dbb8bd225823e51"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003203,
+          "request_hash": "8873f93039a91d1ed1a75d903fa887b6261419548dc59a6349415d63e004730a",
+          "validation_error": "El ranking listwise no conserva exactamente el shortlist."
+        },
+        {
+          "attempt": 2,
+          "cache_hit": true,
+          "cost_usd": 0.0003512,
+          "request_hash": "28559ef8569641edd04fc698f892caea88bbab0d7b67d3192ae9c068fb4852e9"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-OPS-410:2026.1:283ba47dca7c:0111",
+        "northstar-health:NSH-OPS-410:2026.1:01c8e8693833:0060",
+        "northstar-health:NSH-OPS-410:2026.1:39a406666a24:0113",
+        "northstar-health:NSH-OPS-410:2026.1:a6f177a86aad:0059",
+        "northstar-health:NSH-OPS-410:2026.1:45d6a02255e8:0072",
+        "northstar-health:NSH-OPS-410:2026.1:3eed4cda7bf9:0057",
+        "northstar-health:NSH-OPS-410:2026.1:898b616f3fe2:0065",
+        "northstar-health:NSH-OPS-410:2026.1:c406f41cb4e0:0062",
+        "northstar-health:NSH-OPS-410:2026.1:46da5aa26d9c:0134",
+        "northstar-health:NSH-OPS-410:2026.1:13c28c1512b7:0112"
+      ],
+      "cost_usd": 0.0006715,
+      "input_tokens": 2012,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-OPS-410:2026.1:898b616f3fe2:0065",
+        "northstar-health:NSH-OPS-410:2026.1:3eed4cda7bf9:0057",
+        "northstar-health:NSH-OPS-410:2026.1:a6f177a86aad:0059",
+        "northstar-health:NSH-OPS-410:2026.1:01c8e8693833:0060",
+        "northstar-health:NSH-OPS-410:2026.1:c406f41cb4e0:0062",
+        "northstar-health:NSH-OPS-410:2026.1:283ba47dca7c:0111",
+        "northstar-health:NSH-OPS-410:2026.1:13c28c1512b7:0112",
+        "northstar-health:NSH-OPS-410:2026.1:39a406666a24:0113",
+        "northstar-health:NSH-OPS-410:2026.1:45d6a02255e8:0072",
+        "northstar-health:NSH-OPS-410:2026.1:46da5aa26d9c:0134"
       ],
       "output_tokens": 300,
-      "rationale": "The first passage directly states full-time employees receive 18 PTO days per calendar year; the rest provide little or no relevant context.",
+      "query_id": "q32",
+      "rationale": "The sequence follows activation and confirmation through custody, evidence package handoff and assembly, reconciliation, and closeout improvement log.",
       "raw_content": [
         {
           "annotations": [],
-          "id": "msg_03185efba4b65b5b006b0fa8a6327887d1a3a35d04a1076d9d",
+          "id": "msg_0eda0cefebfd7e99006b0fb777055487d1bee1785efd359006",
           "phase": "final_answer",
-          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002\",\"northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000\",\"northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001\",\"northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004\",\"northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003\",\"northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006\",\"northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005\",\"northstar-health:NSH-IT-220:2026.2:b45ec91161f7:0000\",\"northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005\",\"northstar-health:NSH-IT-220:2026.2:bdf9a02de2f3:0003\"],\"rationale\":\"The first passage directly states full-time employees receive 18 PTO days per calendar year; the rest provide little or no relevant context.\"}",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-OPS-410:2026.1:898b616f3fe2:0065\",\"northstar-health:NSH-OPS-410:2026.1:3eed4cda7bf9:0057\",\"northstar-health:NSH-OPS-410:2026.1:a6f177a86aad:0059\",\"northstar-health:NSH-OPS-410:2026.1:01c8e8693833:0060\",\"northstar-health:NSH-OPS-410:2026.1:c406f41cb4e0:0062\",\"northstar-health:NSH-OPS-410:2026.1:283ba47dca7c:0111\",\"northstar-health:NSH-OPS-410:2026.1:13c28c1512b7:0112\",\"northstar-health:NSH-OPS-410:2026.1:39a406666a24:0113\",\"northstar-health:NSH-OPS-410:2026.1:45d6a02255e8:0072\",\"northstar-health:NSH-OPS-410:2026.1:46da5aa26d9c:0134\"],\"rationale\":\"The sequence follows activation and confirmation through custody, evidence package handoff and assembly, reconciliation, and closeout improvement log.\"}",
           "type": "text"
         }
       ],
-      "replayed_from_valid_capture": true,
-      "request_hash": "7d5526f452ff5bb377a1dc7dee84382b637f597846dfd3faaeccab922afdabc0",
-      "trial": 3
+      "request_hash": "28559ef8569641edd04fc698f892caea88bbab0d7b67d3192ae9c068fb4852e9"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003166,
+          "request_hash": "4cf6dd43aa832105517ab37855a1fccd5ad5af33a37a0d11bfe12f77ca2fcdb7",
+          "validation_error": "El ranking listwise no conserva exactamente el shortlist."
+        },
+        {
+          "attempt": 2,
+          "cache_hit": true,
+          "cost_usd": 0.0003468,
+          "request_hash": "3c2539ac978e12cfae976cbe7248fd8c3ea239d3d8f7cd818ce98758e2f38474"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-OPS-410:2026.1:73126b496e8f:0119",
+        "northstar-health:NSH-OPS-410:2026.1:ecbc0713ded0:0125",
+        "northstar-health:NSH-OPS-410:2026.1:2059deeddf9e:0122",
+        "northstar-health:NSH-OPS-410:2026.1:89bc8bcc2426:0124",
+        "northstar-health:NSH-OPS-410:2026.1:9379c41ff3af:0117",
+        "northstar-health:NSH-OPS-410:2026.1:197c177aa240:0044",
+        "northstar-health:NSH-OPS-410:2026.1:c795a1536735:0118",
+        "northstar-health:NSH-OPS-410:2026.1:39a406666a24:0113",
+        "northstar-health:NSH-OPS-410:2026.1:b1b9e33045d1:0120",
+        "northstar-health:NSH-OPS-410:2026.1:47b28f8b0339:0038"
+      ],
+      "cost_usd": 0.0006634,
+      "input_tokens": 2028,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-OPS-410:2026.1:9379c41ff3af:0117",
+        "northstar-health:NSH-OPS-410:2026.1:c795a1536735:0118",
+        "northstar-health:NSH-OPS-410:2026.1:b1b9e33045d1:0120",
+        "northstar-health:NSH-OPS-410:2026.1:2059deeddf9e:0122",
+        "northstar-health:NSH-OPS-410:2026.1:73126b496e8f:0119",
+        "northstar-health:NSH-OPS-410:2026.1:ecbc0713ded0:0125",
+        "northstar-health:NSH-OPS-410:2026.1:89bc8bcc2426:0124",
+        "northstar-health:NSH-OPS-410:2026.1:39a406666a24:0113",
+        "northstar-health:NSH-OPS-410:2026.1:47b28f8b0339:0038",
+        "northstar-health:NSH-OPS-410:2026.1:197c177aa240:0044"
+      ],
+      "output_tokens": 288,
+      "query_id": "q33",
+      "rationale": "Onboarding, recurring coordinator drills, and their evidence-retention procedures most directly address the question.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_097eda17a8bbca4b006b0fb77b79d087d1883aec508bd843e9",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-OPS-410:2026.1:9379c41ff3af:0117\",\"northstar-health:NSH-OPS-410:2026.1:c795a1536735:0118\",\"northstar-health:NSH-OPS-410:2026.1:b1b9e33045d1:0120\",\"northstar-health:NSH-OPS-410:2026.1:2059deeddf9e:0122\",\"northstar-health:NSH-OPS-410:2026.1:73126b496e8f:0119\",\"northstar-health:NSH-OPS-410:2026.1:ecbc0713ded0:0125\",\"northstar-health:NSH-OPS-410:2026.1:89bc8bcc2426:0124\",\"northstar-health:NSH-OPS-410:2026.1:39a406666a24:0113\",\"northstar-health:NSH-OPS-410:2026.1:47b28f8b0339:0038\",\"northstar-health:NSH-OPS-410:2026.1:197c177aa240:0044\"],\"rationale\":\"Onboarding, recurring coordinator drills, and their evidence-retention procedures most directly address the question.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "3c2539ac978e12cfae976cbe7248fd8c3ea239d3d8f7cd818ce98758e2f38474"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003279,
+          "request_hash": "b7849165c22bee91a355a62d9a31ee3a86a946d1bac9abe2b0dcba0af79bd556"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-HR-FAQ-01:2026.1:2c6ac9fcd897:0006",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:251c753af5ef:0011",
+        "northstar-health:NSH-HR-240:2026.1:23a8e543ab66:0012",
+        "northstar-health:NSH-HR-240:2026.1:8b145ded0428:0001",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:5f583ad321e9:0013",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:99b40af0b832:0004",
+        "northstar-health:NSH-HR-240:2026.1:9c3a78129694:0010",
+        "northstar-health:NSH-HR-240:2026.1:586447cdc92b:0008",
+        "northstar-health:NSH-HR-240:2026.1:2a80f08995ee:0003",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:7c75103eb1db:0002"
+      ],
+      "cost_usd": 0.0003279,
+      "input_tokens": 1724,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-HR-FAQ-01:2026.1:2c6ac9fcd897:0006",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:251c753af5ef:0011",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:5f583ad321e9:0013",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:99b40af0b832:0004",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:7c75103eb1db:0002",
+        "northstar-health:NSH-HR-240:2026.1:23a8e543ab66:0012",
+        "northstar-health:NSH-HR-240:2026.1:8b145ded0428:0001",
+        "northstar-health:NSH-HR-240:2026.1:9c3a78129694:0010",
+        "northstar-health:NSH-HR-240:2026.1:586447cdc92b:0008",
+        "northstar-health:NSH-HR-240:2026.1:2a80f08995ee:0003"
+      ],
+      "output_tokens": 311,
+      "query_id": "q34",
+      "rationale": "The FAQ passages directly identify IT-OFF-5 as the location of the technical checklist; the HR policy passages only describe laptop and badge return timing.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_02a377df76545b78006b0fb77dbf8087d1b3d1e1475b614aaf",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-HR-FAQ-01:2026.1:2c6ac9fcd897:0006\",\"northstar-health:NSH-HR-FAQ-01:2026.1:251c753af5ef:0011\",\"northstar-health:NSH-HR-FAQ-01:2026.1:5f583ad321e9:0013\",\"northstar-health:NSH-HR-FAQ-01:2026.1:99b40af0b832:0004\",\"northstar-health:NSH-HR-FAQ-01:2026.1:7c75103eb1db:0002\",\"northstar-health:NSH-HR-240:2026.1:23a8e543ab66:0012\",\"northstar-health:NSH-HR-240:2026.1:8b145ded0428:0001\",\"northstar-health:NSH-HR-240:2026.1:9c3a78129694:0010\",\"northstar-health:NSH-HR-240:2026.1:586447cdc92b:0008\",\"northstar-health:NSH-HR-240:2026.1:2a80f08995ee:0003\"],\"rationale\":\"The FAQ passages directly identify IT-OFF-5 as the location of the technical checklist; the HR policy passages only describe laptop and badge return timing.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "b7849165c22bee91a355a62d9a31ee3a86a946d1bac9abe2b0dcba0af79bd556"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003236,
+          "request_hash": "2a0f958c7d6a9fa06b86a79c5ae3e95ea43c573dbfe9512e5c57cf8418477622"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-IT-240:2026.1:ac158117abad:0009",
+        "northstar-health:NSH-IT-220-2025:2025.3:25f0c602d8e9:0010",
+        "northstar-health:NSH-IT-240:2026.1:06e0205c9eeb:0014",
+        "northstar-health:NSH-IT-220-2025:2025.3:3194cc56f9e9:0012",
+        "northstar-health:NSH-IT-230:2026.1:13b391369f39:0009",
+        "northstar-health:NSH-IT-220-2025:2025.3:4ff9a5ac0529:0001",
+        "northstar-health:NSH-IT-230:2026.1:12ee2277f3a2:0005",
+        "northstar-health:NSH-IT-220-2025:2025.3:cb8de4978d05:0008",
+        "northstar-health:NSH-IT-230:2026.1:76d28c01b041:0014",
+        "northstar-health:NSH-IT-220-2025:2025.3:f58e6d730729:0003"
+      ],
+      "cost_usd": 0.0003236,
+      "input_tokens": 1666,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-IT-240:2026.1:ac158117abad:0009",
+        "northstar-health:NSH-IT-240:2026.1:06e0205c9eeb:0014",
+        "northstar-health:NSH-IT-220-2025:2025.3:25f0c602d8e9:0010",
+        "northstar-health:NSH-IT-220-2025:2025.3:3194cc56f9e9:0012",
+        "northstar-health:NSH-IT-220-2025:2025.3:4ff9a5ac0529:0001",
+        "northstar-health:NSH-IT-220-2025:2025.3:cb8de4978d05:0008",
+        "northstar-health:NSH-IT-220-2025:2025.3:f58e6d730729:0003",
+        "northstar-health:NSH-IT-230:2026.1:13b391369f39:0009",
+        "northstar-health:NSH-IT-230:2026.1:12ee2277f3a2:0005",
+        "northstar-health:NSH-IT-230:2026.1:76d28c01b041:0014"
+      ],
+      "output_tokens": 314,
+      "query_id": "q35",
+      "rationale": "Los pasajes sobre MFA-042 son los más pertinentes al problema de acceso durante el segundo paso de inicio de sesión.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_0e53ce9f5bfb1a28006b0fb7802a3087d1b2c7d0f4742cb414",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-IT-240:2026.1:ac158117abad:0009\",\"northstar-health:NSH-IT-240:2026.1:06e0205c9eeb:0014\",\"northstar-health:NSH-IT-220-2025:2025.3:25f0c602d8e9:0010\",\"northstar-health:NSH-IT-220-2025:2025.3:3194cc56f9e9:0012\",\"northstar-health:NSH-IT-220-2025:2025.3:4ff9a5ac0529:0001\",\"northstar-health:NSH-IT-220-2025:2025.3:cb8de4978d05:0008\",\"northstar-health:NSH-IT-220-2025:2025.3:f58e6d730729:0003\",\"northstar-health:NSH-IT-230:2026.1:13b391369f39:0009\",\"northstar-health:NSH-IT-230:2026.1:12ee2277f3a2:0005\",\"northstar-health:NSH-IT-230:2026.1:76d28c01b041:0014\"],\"rationale\":\"Los pasajes sobre MFA-042 son los más pertinentes al problema de acceso durante el segundo paso de inicio de sesión.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "2a0f958c7d6a9fa06b86a79c5ae3e95ea43c573dbfe9512e5c57cf8418477622"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003131,
+          "request_hash": "da0e7c0b8ad81b4e66942041d4ed9a5d4612b6d318ebac1c0fac864ba30dc05b"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-TRN-110:2026.1:e6f772af8491:0012",
+        "northstar-health:NSH-TRN-110:2026.1:99d8dd40909d:0010",
+        "northstar-health:NSH-TRN-110:2026.1:46dacb376fa8:0001",
+        "northstar-health:NSH-TRN-110:2026.1:c7429281db25:0008",
+        "northstar-health:NSH-FAQ-001:2026.1:26c6096994fe:0004",
+        "northstar-health:NSH-TRN-310:2026.1:4f3a0bfeca43:0014",
+        "northstar-health:NSH-FAQ-001:2026.1:31df4fbfaf51:0011",
+        "northstar-health:NSH-TRN-310:2026.1:b0f666cf51ac:0000",
+        "northstar-health:NSH-FAQ-001:2026.1:4ba68ba30f5a:0002",
+        "northstar-health:NSH-TRN-310:2026.1:4edbd297f2e9:0007"
+      ],
+      "cost_usd": 0.0003131,
+      "input_tokens": 1641,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-TRN-310:2026.1:b0f666cf51ac:0000",
+        "northstar-health:NSH-TRN-310:2026.1:4f3a0bfeca43:0014",
+        "northstar-health:NSH-TRN-310:2026.1:4edbd297f2e9:0007",
+        "northstar-health:NSH-FAQ-001:2026.1:4ba68ba30f5a:0002",
+        "northstar-health:NSH-FAQ-001:2026.1:26c6096994fe:0004",
+        "northstar-health:NSH-FAQ-001:2026.1:31df4fbfaf51:0011",
+        "northstar-health:NSH-TRN-110:2026.1:46dacb376fa8:0001",
+        "northstar-health:NSH-TRN-110:2026.1:c7429281db25:0008",
+        "northstar-health:NSH-TRN-110:2026.1:99d8dd40909d:0010",
+        "northstar-health:NSH-TRN-110:2026.1:e6f772af8491:0012"
+      ],
+      "output_tokens": 298,
+      "query_id": "q36",
+      "rationale": "The passages naming the new-hire learning portal directly answer the question: it is LEARN-HUB.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_0741e10e1ebc8789006b0fb78294a087d19158d304941adae5",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-TRN-310:2026.1:b0f666cf51ac:0000\",\"northstar-health:NSH-TRN-310:2026.1:4f3a0bfeca43:0014\",\"northstar-health:NSH-TRN-310:2026.1:4edbd297f2e9:0007\",\"northstar-health:NSH-FAQ-001:2026.1:4ba68ba30f5a:0002\",\"northstar-health:NSH-FAQ-001:2026.1:26c6096994fe:0004\",\"northstar-health:NSH-FAQ-001:2026.1:31df4fbfaf51:0011\",\"northstar-health:NSH-TRN-110:2026.1:46dacb376fa8:0001\",\"northstar-health:NSH-TRN-110:2026.1:c7429281db25:0008\",\"northstar-health:NSH-TRN-110:2026.1:99d8dd40909d:0010\",\"northstar-health:NSH-TRN-110:2026.1:e6f772af8491:0012\"],\"rationale\":\"The passages naming the new-hire learning portal directly answer the question: it is LEARN-HUB.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "da0e7c0b8ad81b4e66942041d4ed9a5d4612b6d318ebac1c0fac864ba30dc05b"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003222,
+          "request_hash": "ae7628d523f4f63c71fc7de1341d2ed3554a9947cebed56e3c8a889d4c5a939d"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-COMP-310-2025:2025.2:ca7ff9c8e90c:0005",
+        "northstar-health:NSH-COMP-320:2026.1:b6d1ddc47966:0009",
+        "northstar-health:NSH-COMP-310:2026.2:460b2b5a288a:0005",
+        "northstar-health:NSH-COMP-320:2026.1:10e4100fea1b:0014",
+        "northstar-health:NSH-COMP-310-2025:2025.2:1e928c9f2b49:0009",
+        "northstar-health:NSH-COMP-320:2026.1:79c9c82c7d42:0006",
+        "northstar-health:NSH-OPS-410:2026.1:d73ae1d420ee:0024",
+        "northstar-health:NSH-COMP-320:2026.1:7f02ef02b8aa:0012",
+        "northstar-health:NSH-COMP-310-2025:2025.2:2e03e12b18cf:0007",
+        "northstar-health:NSH-COMP-320:2026.1:b0d575988327:0004"
+      ],
+      "cost_usd": 0.0003222,
+      "input_tokens": 1642,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-COMP-310:2026.2:460b2b5a288a:0005",
+        "northstar-health:NSH-COMP-310-2025:2025.2:ca7ff9c8e90c:0005",
+        "northstar-health:NSH-COMP-310-2025:2025.2:1e928c9f2b49:0009",
+        "northstar-health:NSH-COMP-310-2025:2025.2:2e03e12b18cf:0007",
+        "northstar-health:NSH-OPS-410:2026.1:d73ae1d420ee:0024",
+        "northstar-health:NSH-COMP-320:2026.1:b6d1ddc47966:0009",
+        "northstar-health:NSH-COMP-320:2026.1:10e4100fea1b:0014",
+        "northstar-health:NSH-COMP-320:2026.1:79c9c82c7d42:0006",
+        "northstar-health:NSH-COMP-320:2026.1:7f02ef02b8aa:0012",
+        "northstar-health:NSH-COMP-320:2026.1:b0d575988327:0004"
+      ],
+      "output_tokens": 316,
+      "query_id": "q37",
+      "rationale": "The active policy directly states that operational incidents requiring compliance review are due within 24 hours; the remaining passages are superseded or unrelated.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_09c4594481b44b57006b0fb7857ac087d1af4bdc338f88a60b",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-COMP-310:2026.2:460b2b5a288a:0005\",\"northstar-health:NSH-COMP-310-2025:2025.2:ca7ff9c8e90c:0005\",\"northstar-health:NSH-COMP-310-2025:2025.2:1e928c9f2b49:0009\",\"northstar-health:NSH-COMP-310-2025:2025.2:2e03e12b18cf:0007\",\"northstar-health:NSH-OPS-410:2026.1:d73ae1d420ee:0024\",\"northstar-health:NSH-COMP-320:2026.1:b6d1ddc47966:0009\",\"northstar-health:NSH-COMP-320:2026.1:10e4100fea1b:0014\",\"northstar-health:NSH-COMP-320:2026.1:79c9c82c7d42:0006\",\"northstar-health:NSH-COMP-320:2026.1:7f02ef02b8aa:0012\",\"northstar-health:NSH-COMP-320:2026.1:b0d575988327:0004\"],\"rationale\":\"The active policy directly states that operational incidents requiring compliance review are due within 24 hours; the remaining passages are superseded or unrelated.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "ae7628d523f4f63c71fc7de1341d2ed3554a9947cebed56e3c8a889d4c5a939d"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cache_hit": true,
+          "cost_usd": 0.0003203,
+          "request_hash": "29c4f2d400ed3ff96b311a05421e3789f03ad23fbb1abf6a12450944cd3b673b"
+        }
+      ],
+      "cache_hit": true,
+      "candidate_chunk_ids": [
+        "northstar-health:NSH-OPS-460:2026.1:af96d6391e74:0004",
+        "northstar-health:NSH-FAQ-001:2026.1:067bf7de2154:0000",
+        "northstar-health:NSH-OPS-460:2026.1:c3e405bd9a69:0009",
+        "northstar-health:NSH-FAQ-001:2026.1:161de942d7ec:0005",
+        "northstar-health:NSH-OPS-460:2026.1:fce8fe55a13f:0011",
+        "northstar-health:NSH-FAQ-001:2026.1:18e6f7df13b9:0010",
+        "northstar-health:NSH-OPS-460:2026.1:7a3161da4b5c:0013",
+        "northstar-health:NSH-FAQ-001:2026.1:1928e5f1ad63:0007",
+        "northstar-health:NSH-OPS-460:2026.1:1efc64e6cadc:0014",
+        "northstar-health:NSH-FAQ-001:2026.1:1c9122033a53:0009"
+      ],
+      "cost_usd": 0.0003203,
+      "input_tokens": 1693,
+      "model_id": "gpt-6-luna",
+      "ordered_chunk_ids": [
+        "northstar-health:NSH-OPS-460:2026.1:fce8fe55a13f:0011",
+        "northstar-health:NSH-OPS-460:2026.1:7a3161da4b5c:0013",
+        "northstar-health:NSH-OPS-460:2026.1:c3e405bd9a69:0009",
+        "northstar-health:NSH-OPS-460:2026.1:af96d6391e74:0004",
+        "northstar-health:NSH-OPS-460:2026.1:1efc64e6cadc:0014",
+        "northstar-health:NSH-FAQ-001:2026.1:067bf7de2154:0000",
+        "northstar-health:NSH-FAQ-001:2026.1:161de942d7ec:0005",
+        "northstar-health:NSH-FAQ-001:2026.1:18e6f7df13b9:0010",
+        "northstar-health:NSH-FAQ-001:2026.1:1928e5f1ad63:0007",
+        "northstar-health:NSH-FAQ-001:2026.1:1c9122033a53:0009"
+      ],
+      "output_tokens": 302,
+      "query_id": "q38",
+      "rationale": "Week-three coverage passages directly identify the primary on-call role; the rotation table also lists week three primary and backup functions.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_02309fe053072f99006b0fb787ecdc87d1a870bf7c1301a103",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-OPS-460:2026.1:fce8fe55a13f:0011\",\"northstar-health:NSH-OPS-460:2026.1:7a3161da4b5c:0013\",\"northstar-health:NSH-OPS-460:2026.1:c3e405bd9a69:0009\",\"northstar-health:NSH-OPS-460:2026.1:af96d6391e74:0004\",\"northstar-health:NSH-OPS-460:2026.1:1efc64e6cadc:0014\",\"northstar-health:NSH-FAQ-001:2026.1:067bf7de2154:0000\",\"northstar-health:NSH-FAQ-001:2026.1:161de942d7ec:0005\",\"northstar-health:NSH-FAQ-001:2026.1:18e6f7df13b9:0010\",\"northstar-health:NSH-FAQ-001:2026.1:1928e5f1ad63:0007\",\"northstar-health:NSH-FAQ-001:2026.1:1c9122033a53:0009\"],\"rationale\":\"Week-three coverage passages directly identify the primary on-call role; the rotation table also lists week three primary and backup functions.\"}",
+          "type": "text"
+        }
+      ],
+      "request_hash": "29c4f2d400ed3ff96b311a05421e3789f03ad23fbb1abf6a12450944cd3b673b"
     }
   ]
 }

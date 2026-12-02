@@ -1,25 +1,27 @@
 {
-  "command": "uv run --frozen python -m rag_course.demos.rag_5_3 --offline --capture-dir artifacts/captures/rag-5-3",
-  "commit": "uncommitted",
-  "corpus_hash": "1dfd465c080872b1ef341f38c51aff7069f64d2ecda649b3c109873c08253a9e",
+  "command": "uv run --frozen python -m rag_course.demos.rag_5_3 --capture-dir artifacts/captures/rag-5-3",
+  "commit": "a0a655aaf9f08c85cc60cac87c4cc09e682f07c1",
+  "corpus_hash": "dd82329f397d286b491bf30a730281ee99e764411f7444ebb3761416a1d5ca25",
   "database": {
     "pgdata": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\.cache\\pgdata",
     "pgvector_extversion": "0.8.6",
     "pid": 22108,
-    "postmaster_rss_mb": 21.664,
+    "postmaster_rss_mb": 21.656,
     "process_count": 9,
-    "rss_mb": 109.633,
+    "rss_mb": 116.629,
     "server_version": "18.6"
   },
   "dirty": true,
-  "documented_failure": false,
-  "duration_seconds": 0.365337,
+  "duration_seconds": 0.861529,
   "embedding_cache_only": true,
-  "eval_hash": "d799dc65e8ffdeab878caead558aae92e41910178a9fa5d214dfb617a836fc26",
+  "eval_hash": "de9476828718035e0b53d8d0d53eb3406774c9c09deba22fd1efd889d14558f6",
   "key_values": {
     "active_after_resume": "2026.3",
     "active_revisions": 1,
-    "base_rows_reconciled": 87,
+    "backend": "postgres",
+    "base_rows_reconciled": 785,
+    "chunk_validation_n": 2,
+    "chunk_validation_pass_rate": 1.0,
     "mixed_revision_chunks": 0,
     "new_openai_calls": 0,
     "orphan_ids": 0,
@@ -46,5 +48,5 @@
   },
   "provider": "openai",
   "schema_version": 1,
-  "timestamp_utc": "2026-12-02T05:29:02.097304+00:00"
+  "timestamp_utc": "2026-12-02T06:06:55.745854+00:00"
 }

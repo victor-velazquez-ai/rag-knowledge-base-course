@@ -1,17 +1,37 @@
 {
+  "authorization": "sql-prefilter-tenant-and-role",
   "command": "uv run --frozen python -m rag_course.demos.rag_3_4 --capture-dir artifacts\\captures\\rag-3-4 --provider openai",
-  "commit": "uncommitted",
-  "corpus_hash": "1dfd465c080872b1ef341f38c51aff7069f64d2ecda649b3c109873c08253a9e",
-  "database": null,
+  "commit": "a0a655aaf9f08c85cc60cac87c4cc09e682f07c1",
+  "corpus_hash": "dd82329f397d286b491bf30a730281ee99e764411f7444ebb3761416a1d5ca25",
+  "database": {
+    "pgdata": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\.cache\\pgdata",
+    "pgvector_extversion": "0.8.6",
+    "pid": 22108,
+    "postmaster_rss_mb": 21.656,
+    "process_count": 10,
+    "row_count": 785,
+    "rss_mb": 139.773,
+    "server_version": "18.6",
+    "tables": {
+      "northstar_health.knowledge_chunks": 634,
+      "pinebridge_care.knowledge_chunks": 151
+    }
+  },
   "dirty": true,
-  "duration_seconds": 5.859302,
-  "eval_hash": "d799dc65e8ffdeab878caead558aae92e41910178a9fa5d214dfb617a836fc26",
+  "duration_seconds": 21.382525,
+  "eval_hash": "de9476828718035e0b53d8d0d53eb3406774c9c09deba22fd1efd889d14558f6",
   "key_values": {
-    "improved_cases": 0,
+    "after_document_mrr_at_10": 0.7769736842105263,
+    "after_mrr_at_10": 0.5791979949874687,
+    "ambiguous_n": 5,
+    "before_document_mrr_at_10": 0.7748538011695906,
+    "before_mrr_at_10": 0.5774436090225564,
+    "improved_cases": 1,
     "max_rewrite_rounds": 1,
-    "mrr_at_10": 0.6666666666666666,
-    "non_improved_cases": 2,
-    "openai_cost_usd": 6.848e-05
+    "mrr_at_10_n": 38,
+    "mrr_delta": 0.0017543859649122862,
+    "non_improved_cases": 4,
+    "openai_cost_usd": 0.00016986
   },
   "lesson_id": "rag-3-4",
   "model_id": "gpt-6-luna",
@@ -32,8 +52,8 @@
   },
   "provider": "openai",
   "reranker_model_id": "Xenova/ms-marco-MiniLM-L-6-v2",
-  "retrieval_backend": "numpy-exact-cache",
-  "rewrite_stage_isolated_from_backend_change": true,
+  "retrieval_backend": "postgresql-pgvector-fts-rrf",
+  "rewrite_scope": "frozen-ambiguous-questions-only",
   "schema_version": 1,
-  "timestamp_utc": "2026-12-02T05:31:44.468771+00:00"
+  "timestamp_utc": "2026-12-02T06:17:59.517716+00:00"
 }

@@ -1,98 +1,104 @@
 {
   "comparison": {
-    "first_count": 87,
+    "first_count": 785,
     "same_ids": true,
     "same_page_content": true,
-    "second_count": 87
+    "second_count": 785
   },
   "manual_chunks": [
     {
-      "chunk_id": "northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000",
-      "embed_text": "Clinic Operations Manual\nThis fictional manual coordinates administrative and facility operations across Northstar sites. It contains no clinical decision rules, treatment instructions, patient stories, or patient data.",
+      "chunk_id": "northstar-health:NSH-OPS-410:2026.1:d037fb71a45d:0000",
+      "embed_text": "Purpose and safe scope: trigger\nPage 1 defines the purpose and safe scope checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P01-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
       "metadata": {
         "allowed_roles": [
           "clinical_ops",
           "compliance"
         ],
-        "chunk_id": "northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000",
-        "content_sha256": "1845b798cd08d65aeb1e106495e11adc4032300657aaaf7c27a5104d02dde107",
+        "chunk_id": "northstar-health:NSH-OPS-410:2026.1:d037fb71a45d:0000",
+        "content_sha256": "d037fb71a45d99af8e7695210ef3a401a802289f0a6cc0f97fa1b51056d8d3f2",
+        "department": "clinical-operations",
         "document_id": "NSH-OPS-410",
+        "effective_date": "2026-01-01",
         "fictional": true,
         "kind": "text",
-        "knowledge_version": "2026-06-01",
+        "knowledge_version": "2026.1",
         "page_end": 1,
         "page_start": 1,
-        "revision": "2026.4",
+        "revision": "2026.1",
         "section_path": [
-          "Clinic Operations Manual"
+          "Purpose and safe scope: trigger"
         ],
         "source_refs": [
-          "#/texts/4"
+          "#/texts/5"
         ],
+        "status": "active",
         "tenant_id": "northstar-health",
-        "title": "Clinic Operations Manual"
+        "title": "Clinic Operations Coordination Manual 2026"
       },
-      "page_content": "This fictional manual coordinates administrative and facility operations across Northstar sites. It contains no clinical decision rules, treatment instructions, patient stories, or patient data."
+      "page_content": "Page 1 defines the purpose and safe scope checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P01-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
     },
     {
-      "chunk_id": "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
-      "embed_text": "12. Manual governance and synthesis\nOperational readiness is a continuous chain: a documented opening establishes known conditions; named downtime roles preserve controlled service and reconciliation; closing transfers every exception; recurring drills prove that staff can execute those controls.\nCompliance samples opening, downtime, closing, and training records each quarter. Findings become owned improvements and, when approved, a versioned manual change rather than an untracked local workaround.",
+      "chunk_id": "northstar-health:NSH-OPS-410:2026.1:46da5aa26d9c:0134",
+      "embed_text": "Closeout and improvement log: evidence and handoff\nThe evidence entry for closeout and improvement log retains source page 45, the active manual revision, and marker OPS410-45-C. This section is identified as NSH-OPS-410-P45-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
       "metadata": {
         "allowed_roles": [
           "clinical_ops",
           "compliance"
         ],
-        "chunk_id": "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
-        "content_sha256": "95b977069856ca44b787243028b5498eb7795a448a686c9256346b53974c355a",
+        "chunk_id": "northstar-health:NSH-OPS-410:2026.1:46da5aa26d9c:0134",
+        "content_sha256": "46da5aa26d9c9613dd3dd3ccda82cb3ea1db078c5ff8fe3d303f94c8c131d81d",
+        "department": "clinical-operations",
         "document_id": "NSH-OPS-410",
+        "effective_date": "2026-01-01",
         "fictional": true,
         "kind": "text",
-        "knowledge_version": "2026-06-01",
-        "page_end": 36,
-        "page_start": 36,
-        "revision": "2026.4",
+        "knowledge_version": "2026.1",
+        "page_end": 45,
+        "page_start": 45,
+        "revision": "2026.1",
         "section_path": [
-          "12. Manual governance and synthesis"
+          "Closeout and improvement log: evidence and handoff"
         ],
         "source_refs": [
-          "#/texts/253",
-          "#/texts/254"
+          "#/texts/493"
         ],
+        "status": "active",
         "tenant_id": "northstar-health",
-        "title": "Clinic Operations Manual"
+        "title": "Clinic Operations Coordination Manual 2026"
       },
-      "page_content": "Operational readiness is a continuous chain: a documented opening establishes known conditions; named downtime roles preserve controlled service and reconciliation; closing transfers every exception; recurring drills prove that staff can execute those controls.\nCompliance samples opening, downtime, closing, and training records each quarter. Findings become owned improvements and, when approved, a versioned manual change rather than an untracked local workaround."
+      "page_content": "The evidence entry for closeout and improvement log retains source page 45, the active manual revision, and marker OPS410-45-C. This section is identified as NSH-OPS-410-P45-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
     }
   ],
   "max_tokens": 450,
   "table_chunk": {
-    "chunk_id": "northstar-health:NSH-COMP-310:2026.3:43fadd73fff8:0003",
-    "embed_text": "Reporting and retention schedule\nThe table is the controlling schedule. Deadlines run from the time the operations desk validates the initial report.\nCritical, Notify within = 30 minutes. Critical, Retain = 7 years. Critical, Operational criteria = Multi-site outage, confirmed restricted-data exposure, or regulator contact. High, Notify within = 4 hours. High, Retain = 5 years. High, Operational criteria = One-site outage over 60 minutes or repeated control failure. Standard, Notify within = 1 business day. Standard, Retain = 3 years. Standard, Operational criteria = Contained process deviation with documented recovery. Advisory, Notify within = 3 business days. Advisory, Retain = 1 year. Advisory, Operational criteria = Near miss or observation with no operational impact",
+    "chunk_id": "northstar-health:NSH-COMP-320:2026.1:b6d1ddc47966:0009",
+    "embed_text": "Controlling table\nSecurity access logs, Code = SEC-LOG. Security access logs, Retention = 7 years. Security access logs, Owner = Information Security. Vendor due diligence, Code = VEN-DD. Vendor due diligence, Retention = 6 years. Vendor due diligence, Owner = Compliance. Facilities work orders, Code = FAC-WO. Facilities work orders, Retention = 3 years. Facilities work orders, Owner = Facilities. Training completion, Code = TRN-COMP. Training completion, Retention = 5 years. Training completion, Owner = Training",
     "metadata": {
       "allowed_roles": [
-        "clinical_ops",
         "compliance"
       ],
-      "chunk_id": "northstar-health:NSH-COMP-310:2026.3:43fadd73fff8:0003",
-      "content_sha256": "43fadd73fff8145a072e44a9010d5e5642b84e10c643bf603efe468c92bae6b4",
-      "document_id": "NSH-COMP-310",
+      "chunk_id": "northstar-health:NSH-COMP-320:2026.1:b6d1ddc47966:0009",
+      "content_sha256": "b6d1ddc479668122e978eadfdd75c049b145ba24da4c4e4297e5cee8f826675f",
+      "department": "compliance",
+      "document_id": "NSH-COMP-320",
+      "effective_date": "2026-01-01",
       "fictional": true,
       "kind": "table",
-      "knowledge_version": "2026-04-10",
+      "knowledge_version": "2026.1",
       "page_end": 3,
       "page_start": 3,
-      "revision": "2026.3",
+      "revision": "2026.1",
       "section_path": [
-        "Reporting and retention schedule"
+        "Controlling table"
       ],
       "source_refs": [
-        "#/texts/19",
         "#/tables/0"
       ],
+      "status": "active",
       "tenant_id": "northstar-health",
-      "title": "Incident Reporting and Retention"
+      "title": "Records Retention Schedule"
     },
-    "page_content": "The table is the controlling schedule. Deadlines run from the time the operations desk validates the initial report.\nCritical, Notify within = 30 minutes. Critical, Retain = 7 years. Critical, Operational criteria = Multi-site outage, confirmed restricted-data exposure, or regulator contact. High, Notify within = 4 hours. High, Retain = 5 years. High, Operational criteria = One-site outage over 60 minutes or repeated control failure. Standard, Notify within = 1 business day. Standard, Retain = 3 years. Standard, Operational criteria = Contained process deviation with documented recovery. Advisory, Notify within = 3 business days. Advisory, Retain = 1 year. Advisory, Operational criteria = Near miss or observation with no operational impact"
+    "page_content": "Security access logs, Code = SEC-LOG. Security access logs, Retention = 7 years. Security access logs, Owner = Information Security. Vendor due diligence, Code = VEN-DD. Vendor due diligence, Retention = 6 years. Vendor due diligence, Owner = Compliance. Facilities work orders, Code = FAC-WO. Facilities work orders, Retention = 3 years. Facilities work orders, Owner = Facilities. Training completion, Code = TRN-COMP. Training completion, Retention = 5 years. Training completion, Owner = Training"
   },
   "tokenizer": "tiktoken:cl100k_base"
 }

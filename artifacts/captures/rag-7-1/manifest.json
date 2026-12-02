@@ -6,24 +6,34 @@
       "sha256": "b8073c8a63c19d8a587e789c47b99d9fded9f9ac36419b29240e0706c181ad95"
     },
     {
-      "bytes": 2583,
+      "bytes": 69169,
       "path": "crag-routes.json",
-      "sha256": "2942520c6bc1b0c4931b1d4d0675f7e6eb9bbf753121ef6a49c1f30e22fc036d"
+      "sha256": "bd61822f1b1e5f37b02f61c7d8b8549867b85ce7b8c0b0cf6426e29ec3d59aa8"
+    },
+    {
+      "bytes": 4973,
+      "path": "eval.json",
+      "sha256": "5317563e5a4a90e9c8974d98507e421a09ebd44cb306c4dfe09c465ca83f33ca"
     },
     {
       "bytes": 127,
       "path": "graph-snapshot.json",
-      "sha256": "4afbb57a4c9dc34237163acfdf30bc9638efb378dc0347d534681d61bb892039"
+      "sha256": "4845eca182e091437d715cfd1f797545c92d13ec408906e5005967399f2a9012"
     },
     {
-      "bytes": 1127,
+      "bytes": 1123,
       "path": "openai-calls.json",
-      "sha256": "df3fdf9be07058323090a86ef5e9b3d70093e47de68d128a1ca5b6eebec4dd6e"
+      "sha256": "5ba1bc7f9747a7ecd5a63a21ce4c885e47359e033bff986304dfe4d3f1772360"
     },
     {
-      "bytes": 1167,
+      "bytes": 28967,
+      "path": "rejected-crag-attempts.json",
+      "sha256": "f43d2a220c315bee50e2d0ee97681eda2aa3d20212989283e0e2848ecf8e0b50"
+    },
+    {
+      "bytes": 1793,
       "path": "run.json",
-      "sha256": "9ccf7ad3d49ef38d8eb81fcbccff2cb097e4f4fe287b69f2467c12ae3572b305"
+      "sha256": "cee2d4ad654ffcf7711dcb064f99d74c51a8ec1ba4bdc928a3749c1705b5fb2f"
     },
     {
       "bytes": 0,
@@ -31,16 +41,16 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "bytes": 312,
+      "bytes": 545,
       "path": "stdout.ansi",
-      "sha256": "05137d949640fcd8a69162bbead9ffb64cc835aaa222cd497776acf9ece4f969"
+      "sha256": "c897f7386dd58a0440d1f5836bf930b023b0528b3f9f51653744a47f5fe5d455"
     },
     {
-      "bytes": 277,
+      "bytes": 492,
       "path": "stdout.txt",
-      "sha256": "f4f14652fbdb4f86bd3a128e8006b6585d604800dac14a3ccb62d4681929ae5d"
+      "sha256": "6a5128a9855928c21f3f7dfe85fb44e0dac15a4b38a518baa05ab01e6b4f42db"
     }
   ],
-  "package_sha256": "ebce2bc9ad3195a6b1c357f495b17356f205120a74d589ea82c6ee41f97eb28f",
+  "package_sha256": "b9b2709229e72e8d7cee4fc5ea6001fdca2c9dc6ab64584903e0bacc16be77dd",
   "schema_version": 1
 }

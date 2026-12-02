@@ -15,7 +15,7 @@ from sklearn.cluster import AgglomerativeClustering
 from rag_course.budget import budgeted_openai_chat, budgeted_openai_embeddings
 from rag_course.manifests import sha256_text
 
-PROMPT_VERSION = "raptor-summary-v1"
+PROMPT_VERSION = "raptor-summary-v2"
 
 
 class SourcePage(BaseModel):
@@ -225,7 +225,7 @@ def _content_text(content: object) -> str:
 
 
 def openai_summarizer(
-    children: Sequence[RaptorNode], level: int, *, lesson_cap_usd: float = 0.08
+    children: Sequence[RaptorNode], level: int, *, lesson_cap_usd: float = 0.10
 ) -> SummaryResult:
     """Resume un cluster por el ledger compartido; su request queda cacheado."""
     sources = [
@@ -270,7 +270,7 @@ def openai_summarizer(
 
 
 def openai_summary_embeddings(
-    texts: Sequence[str], *, lesson_cap_usd: float = 0.08
+    texts: Sequence[str], *, lesson_cap_usd: float = 0.10
 ) -> list[list[float]]:
     result = budgeted_openai_embeddings(
         texts,

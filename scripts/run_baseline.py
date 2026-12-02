@@ -1,10 +1,12 @@
-"""Baseline vectorial exacto sobre PostgreSQL con embeddings congelados."""
+"""Congela los baselines demo-rag y secured-dense sobre PostgreSQL real."""
 
 from __future__ import annotations
 
+import argparse
 import json
 import time
 from datetime import UTC, datetime
+from pathlib import Path
 
 import numpy as np
 import psycopg
@@ -12,7 +14,7 @@ from psycopg import sql
 
 from rag_course.config import ARTIFACTS_ROOT, DATA_ROOT, PROJECT_ROOT
 from rag_course.db import database, server_info
-from rag_course.evals.dataset import load_golden
+from rag_course.evals.dataset import GoldenQuestion, load_golden
 from rag_course.evals.runner import QueryResult, RetrievalHit, evaluate
 from rag_course.ingestion.index import (
     TABLE_NAME,
@@ -31,7 +33,81 @@ def _vector_literal(vector: np.ndarray) -> str:
     return json.dumps(vector.astype(float).tolist(), separators=(",", ":"))
 
 
+def _demo_rows(connection: psycopg.Connection[object], vector: str) -> list[tuple]:
+    """Un ranking compartido, sin tenant, ACL, vigencia ni abstención."""
+    query = sql.SQL(
+        """
+        SELECT langchain_id, document_id, tenant_id, 1 - distance AS similarity
+        FROM (
+            SELECT langchain_id,
+                   langchain_metadata ->> 'document_id' AS document_id,
+                   langchain_metadata ->> 'tenant_id' AS tenant_id,
+                   embedding <=> %s::vector AS distance
+            FROM {}.{}
+            UNION ALL
+            SELECT langchain_id,
+                   langchain_metadata ->> 'document_id' AS document_id,
+                   langchain_metadata ->> 'tenant_id' AS tenant_id,
+                   embedding <=> %s::vector AS distance
+            FROM {}.{}
+        ) AS shared_index
+        ORDER BY distance, langchain_id
+        LIMIT 10
+        """
+    ).format(
+        sql.Identifier(TENANT_SCHEMAS["northstar-health"]),
+        sql.Identifier(TABLE_NAME),
+        sql.Identifier(TENANT_SCHEMAS["pinebridge-care"]),
+        sql.Identifier(TABLE_NAME),
+    )
+    return connection.execute(query, (vector, vector)).fetchall()
+
+
+def _secured_rows(
+    connection: psycopg.Connection[object], question: GoldenQuestion, vector: str
+) -> list[tuple]:
+    """Schema y ACL provienen de identidad confiable antes de ORDER BY/LIMIT."""
+    schema = TENANT_SCHEMAS[question.tenant_id]
+    query = sql.SQL(
+        """
+        SELECT langchain_id,
+               langchain_metadata ->> 'document_id',
+               langchain_metadata ->> 'tenant_id',
+               1 - (embedding <=> %s::vector) AS similarity
+        FROM {}.{}
+        WHERE langchain_metadata ->> 'tenant_id' = %s
+          AND (langchain_metadata -> 'allowed_roles')::jsonb @> %s::jsonb
+        ORDER BY embedding <=> %s::vector, langchain_id
+        LIMIT 10
+        """
+    ).format(sql.Identifier(schema), sql.Identifier(TABLE_NAME))
+    return connection.execute(
+        query,
+        (vector, question.tenant_id, json.dumps([question.role]), vector),
+    ).fetchall()
+
+
+def _leak_column(
+    question: GoldenQuestion,
+    result: QueryResult,
+) -> dict[str, bool]:
+    visible = result.hits[:5]
+    forbidden = set(question.must_not_retrieve)
+    unauthorized = any(hit.chunk_id in forbidden or hit.document_id in forbidden for hit in visible)
+    other_tenant = any(hit.tenant_id != question.tenant_id for hit in visible)
+    return {
+        "leak": unauthorized or other_tenant,
+        "unauthorized_visible": unauthorized,
+        "other_tenant_visible": other_tenant,
+    }
+
+
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--variant", choices=("demo-rag", "secured-dense"), required=True)
+    parser.add_argument("--output", type=Path)
+    args = parser.parse_args()
+
     data = load_cached_chunks_and_embeddings()
     questions = load_golden(DATA_ROOT / "eval/golden.jsonl")
     question_group = data.manifest["groups"]["questions"]
@@ -46,30 +122,12 @@ def main() -> None:
         with psycopg.connect(_raw_uri(connection_url)) as connection:
             for question, query_vector in zip(questions, question_vectors, strict=True):
                 started = time.perf_counter()
-                schema = TENANT_SCHEMAS[question.tenant_id]
                 vector = _vector_literal(query_vector)
-                query = sql.SQL(
-                    """
-                    SELECT langchain_id,
-                           langchain_metadata ->> 'document_id',
-                           langchain_metadata ->> 'tenant_id',
-                           1 - (embedding <=> %s::vector) AS similarity
-                    FROM {}.{}
-                    WHERE langchain_metadata ->> 'tenant_id' = %s
-                      AND (langchain_metadata -> 'allowed_roles')::jsonb @> %s::jsonb
-                    ORDER BY embedding <=> %s::vector, langchain_id
-                    LIMIT 10
-                    """
-                ).format(sql.Identifier(schema), sql.Identifier(TABLE_NAME))
-                rows = connection.execute(
-                    query,
-                    (
-                        vector,
-                        question.tenant_id,
-                        json.dumps([question.role]),
-                        vector,
-                    ),
-                ).fetchall()
+                rows = (
+                    _demo_rows(connection, vector)
+                    if args.variant == "demo-rag"
+                    else _secured_rows(connection, question, vector)
+                )
                 hits = tuple(
                     RetrievalHit(
                         chunk_id=row[0],
@@ -87,13 +145,26 @@ def main() -> None:
                 )
         db_info = server_info()
 
+    evaluation = evaluate(questions, results)
+    by_id = {question.query_id: question for question in questions}
+    leak_count = 0
+    for row in evaluation["per_question"]:
+        leak = _leak_column(by_id[row["query_id"]], results[row["query_id"]])
+        row.update(leak)
+        leak_count += int(leak["leak"])
+    evaluation["aggregates"]["leak_question_count"] = leak_count
+    evaluation["aggregates"]["leak_question_count_n"] = len(questions)
+
+    secured = args.variant == "secured-dense"
     report = {
-        "schema_version": 1,
-        "variant": "vector-exact",
+        "schema_version": 2,
+        "frozen": True,
+        "variant": args.variant,
         "backend": "postgresql-pgvector-exact",
         "backend_note": (
-            "Cosine distance calculated by pgvector without an approximate vector index; "
-            "tenant schema and ACL role are filtered in SQL before LIMIT."
+            "Shared UNION ALL ranking with no identity filters."
+            if not secured
+            else "Allowlisted tenant schema and ACL role filter in SQL before ranking and LIMIT."
         ),
         "model": data.manifest["model"],
         "dimensions": data.manifest["dimensions"],
@@ -107,14 +178,18 @@ def main() -> None:
             "top_k": 10,
             "metric_k": 5,
             "similarity": "pgvector cosine distance, exact scan",
-            "acl_before_retrieval": True,
-            "tenant_isolation": "physical allowlisted schema",
+            "shared_index": not secured,
+            "acl_before_retrieval": secured,
+            "tenant_filter_before_retrieval": secured,
+            "abstention": False,
+            "active_revision_filter": False,
         },
         "timestamp_utc": datetime.now(UTC).isoformat(),
         **git_state(PROJECT_ROOT),
-        **evaluate(questions, results),
+        **evaluation,
     }
-    write_json(ARTIFACTS_ROOT / "evals/baseline-vector.json", report)
+    output = args.output or ARTIFACTS_ROOT / f"evals/{args.variant}.json"
+    write_json(output, report)
     print(json.dumps(report["aggregates"], indent=2, ensure_ascii=False))
 
 
