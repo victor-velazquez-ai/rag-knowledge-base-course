@@ -8,6 +8,7 @@ import pytest
 from langchain_core.documents import Document
 
 from rag_course.demos._group2_support import CourseChunk
+from rag_course.demos.rag_3_3 import _format_vocabulary_probe, _vocabulary_probe
 from rag_course.retrieval.cross_encoder_sanity_v3 import select_sanity_pairs
 from rag_course.retrieval.models import RetrievalCandidate
 from rag_course.retrieval.rerank import (
@@ -109,6 +110,47 @@ def test_cross_encoder_sanity_usa_query_con_page_content_y_expone_scores() -> No
         [gold, unrelated],
         encoder=PairEncoder(),
     ) == [7.25, -4.5]
+
+
+def test_vocabulary_probe_formatea_tres_frases_con_fake_determinista() -> None:
+    class DeterministicProbeEncoder:
+        scores = {
+            "Frozen eval wording": (-11.1, -11.4),
+            "How many paid time off days do full-time employees receive per year?": (8.5, -11.3),
+            "how many PTO days per year": (5.8, -11.2),
+        }
+
+        def rerank(self, query: str, documents: list[str]) -> tuple[float, float]:
+            assert documents == ["Gold PTO passage", "Unrelated FAC-RED passage"]
+            return self.scores[query]
+
+    sanity = {
+        "cases": [
+            {
+                "query_id": "q01",
+                "question": "Frozen eval wording",
+                "gold_chunk_id": "gold-q01",
+                "gold_passage": "Gold PTO passage",
+                "unrelated_chunk_id": "unrelated-fac-red",
+                "unrelated_document_id": "NSH-FAC-120",
+                "unrelated_passage": "Unrelated FAC-RED passage",
+            }
+        ]
+    }
+
+    probe = _vocabulary_probe(DeterministicProbeEncoder(), sanity)
+
+    assert [row["phrasing_label"] for row in probe["phrasings"]] == [
+        "frozen_eval",
+        "policy_wording_probe",
+        "acronym_wording_probe",
+    ]
+    assert _format_vocabulary_probe(probe) == [
+        "sonda de vocabulario (no es parte del eval)",
+        "  frozen_eval gold_raw=-11.100000 unrelated_raw=-11.400000 margin=+0.300000",
+        "  policy_wording_probe gold_raw=+8.500000 unrelated_raw=-11.300000 margin=+19.800000",
+        "  acronym_wording_probe gold_raw=+5.800000 unrelated_raw=-11.200000 margin=+17.000000",
+    ]
 
 
 def test_listwise_exige_exactamente_el_shortlist() -> None:

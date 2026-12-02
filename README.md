@@ -68,7 +68,7 @@ un lock entre procesos. El primer arranque dentro del sandbox de grabación fue
 rechazado por Windows con el error 87; el servidor se inició fuera del sandbox
 y el helper reutilizó ese mismo PID, sin abrir Docker ni un segundo Postgres.
 Las capturas finales miden PostgreSQL 18.6, pgvector 0.8.6 y un pico agregado de
-155.086 MiB durante la reconciliación de 785 filas.
+174.027 MiB durante la reconciliación de 799 filas.
 
 ## Ejecutar los demos
 
@@ -128,7 +128,7 @@ código distinto de cero si alguna lección no terminó.
 
 Los 44 documentos editables (34 Northstar y 10 Pinebridge) están en
 `data/sources/`; sus PDFs incluyen el banner de ficción en cada página y en los
-metadatos. El backbone congelado contiene 260 páginas, 785 chunks y 50 preguntas
+metadatos. El backbone congelado contiene 260 páginas, 799 chunks y 50 preguntas
 gold. Una sola solicitud OpenAI produjo los embeddings del corpus, las preguntas
 y los dos chunks de la revisión staged `2026.3`.
 

@@ -39,6 +39,10 @@ LISTWISE_PASSAGE_CHARS = 1400
 HARDWARE_FOOTPRINT_PATH = Path("artifacts/benchmarks/cross-encoder-12-v3.json")
 SANITY_PATH = Path("artifacts/benchmarks/cross-encoder-sanity-v3.json")
 
+# Display-only vocabulary probes. These are not eval questions.
+POLICY_WORDING_PROBE = "How many paid time off days do full-time employees receive per year?"
+ACRONYM_WORDING_PROBE = "how many PTO days per year"
+
 
 def _as_candidate(hit: RankedHit) -> RetrievalCandidate:
     return RetrievalCandidate(
@@ -120,6 +124,50 @@ def _load_sanity_check() -> dict[str, Any]:
     if report.get("pair_count") != 3 or not report.get("all_separated"):
         raise ValueError("La sanity check debe separar los tres pares gold/unrelated.")
     return report
+
+
+def _vocabulary_probe(encoder: Any, sanity: dict[str, Any]) -> dict[str, Any]:
+    q01 = next(case for case in sanity["cases"] if case["query_id"] == "q01")
+    if q01["unrelated_document_id"] != "NSH-FAC-120":
+        raise ValueError("La sonda de vocabulario requiere el pasaje FAC-RED predeclarado.")
+    phrasings = (
+        ("frozen_eval", str(q01["question"])),
+        ("policy_wording_probe", POLICY_WORDING_PROBE),
+        ("acronym_wording_probe", ACRONYM_WORDING_PROBE),
+    )
+    passages = [str(q01["gold_passage"]), str(q01["unrelated_passage"])]
+    rows = []
+    for label, query in phrasings:
+        scores = [float(score) for score in encoder.rerank(query, passages)]
+        if len(scores) != 2:
+            raise RuntimeError("La sonda esperaba exactamente dos scores del cross-encoder.")
+        rows.append(
+            {
+                "phrasing_label": label,
+                "query": query,
+                "gold_score": scores[0],
+                "unrelated_score": scores[1],
+                "margin": scores[0] - scores[1],
+            }
+        )
+    return {
+        "note": "Display-only vocabulary probe; not part of eval metrics.",
+        "model_id": MODEL_ID,
+        "input_contract": "query-vs-page_content-passage",
+        "gold_chunk_id": q01["gold_chunk_id"],
+        "unrelated_chunk_id": q01["unrelated_chunk_id"],
+        "phrasings": rows,
+    }
+
+
+def _format_vocabulary_probe(probe: dict[str, Any]) -> list[str]:
+    lines = ["sonda de vocabulario (no es parte del eval)"]
+    for row in probe["phrasings"]:
+        lines.append(
+            f"  {row['phrasing_label']} gold_raw={row['gold_score']:+.6f} "
+            f"unrelated_raw={row['unrelated_score']:+.6f} margin={row['margin']:+.6f}"
+        )
+    return lines
 
 
 def _ordered_hits(hits: list[RankedHit], order: list[str]) -> list[RankedHit]:
@@ -245,6 +293,7 @@ def main() -> None:
         threads=2,
         providers=["CPUExecutionProvider"],
     )
+    vocabulary_probe = _vocabulary_probe(encoder, sanity)
 
     with database() as uri, psycopg.connect(raw_psycopg_uri(uri)) as connection:
         hybrid_by_id = {
@@ -320,6 +369,7 @@ def main() -> None:
             )
             for case in sanity["cases"]
         ],
+        *_format_vocabulary_probe(vocabulary_probe),
         (
             f"quality_shortlist={QUALITY_SHORTLIST_K} "
             "backend=PostgreSQL pgvector + FTS + RRF; mismo pool para ambos rerankers"
@@ -357,6 +407,7 @@ def main() -> None:
             "benchmark_reused": True,
             "sanity_pairs_n": sanity["pair_count"],
             "sanity_separated_n": sanity["separated_count"],
+            "vocabulary_probe_phrasings_n": len(vocabulary_probe["phrasings"]),
             "benchmark_candidate_count": BENCHMARK_SHORTLIST_K,
             "warm_p95_ms": footprint["warm_p95_ms"],
             "incremental_peak_rss_mb": footprint["incremental_peak_rss_mb"],
@@ -381,6 +432,7 @@ def main() -> None:
             },
             "memory.json": footprint,
             "cross-encoder-sanity-v3.json": SANITY_PATH,
+            "vocabulary-probe.json": vocabulary_probe,
             "listwise.json": {"cases": listwise_cases},
             "eval.json": cross_report,
             "listwise-eval.json": listwise_report,

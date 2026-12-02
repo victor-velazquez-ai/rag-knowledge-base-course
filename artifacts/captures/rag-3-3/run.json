@@ -1,7 +1,7 @@
 {
   "authorization": "sql-prefilter-tenant-and-role",
   "command": "uv run --frozen python -m rag_course.demos.rag_3_3 --capture-dir artifacts\\captures\\rag-3-3 --provider openai",
-  "commit": "842cdd79e4f1f546f4fd254c92fa3e74998f6caa",
+  "commit": "4270612f291870728b8e5383cde5981fd7911acf",
   "corpus_hash": "c40b45bd9344075dd0ff9b0ad95c29257030135d27f486aef5b90b4242024e53",
   "cross_encoder_input": "query-vs-page_content-passage",
   "database": {
@@ -11,7 +11,7 @@
     "postmaster_rss_mb": 21.574,
     "process_count": 10,
     "row_count": 799,
-    "rss_mb": 143.789,
+    "rss_mb": 143.914,
     "server_version": "18.6",
     "tables": {
       "northstar_health.knowledge_chunks": 618,
@@ -19,7 +19,7 @@
     }
   },
   "dirty": true,
-  "duration_seconds": 35.137267,
+  "duration_seconds": 36.351509,
   "eval_hash": "c773b5e11da2fb1de2728111eb07dd723f1ead3d1b2f4b3d935b91b120630bed",
   "hardware_measurement_reused": true,
   "key_values": {
@@ -37,6 +37,7 @@
     "listwise_mrr_at_10_n": 38,
     "sanity_pairs_n": 3,
     "sanity_separated_n": 3,
+    "vocabulary_probe_phrasings_n": 3,
     "warm_p95_ms": 175.208
   },
   "lesson_id": "rag-3-3",
@@ -64,5 +65,5 @@
   "retrieval_backend": "postgresql-pgvector-fts-rrf",
   "sanity_check": "three-predeclared-gold-vs-unrelated-pairs",
   "schema_version": 1,
-  "timestamp_utc": "2026-12-02T07:39:52.426472+00:00"
+  "timestamp_utc": "2026-12-02T07:47:52.906899+00:00"
 }

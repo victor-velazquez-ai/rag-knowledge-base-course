@@ -1,0 +1,30 @@
+{
+  "gold_chunk_id": "northstar-health:NSH-HR-101:2026.1:ce16a9b73b2f:0001",
+  "input_contract": "query-vs-page_content-passage",
+  "model_id": "Xenova/ms-marco-MiniLM-L-6-v2",
+  "note": "Display-only vocabulary probe; not part of eval metrics.",
+  "phrasings": [
+    {
+      "gold_score": -11.140036582946777,
+      "margin": 0.08914470672607422,
+      "phrasing_label": "frozen_eval",
+      "query": "How much vacation do I get in a normal year?",
+      "unrelated_score": -11.229181289672852
+    },
+    {
+      "gold_score": 8.517057418823242,
+      "margin": 19.74110984802246,
+      "phrasing_label": "policy_wording_probe",
+      "query": "How many paid time off days do full-time employees receive per year?",
+      "unrelated_score": -11.224052429199219
+    },
+    {
+      "gold_score": 5.82023811340332,
+      "margin": 17.041444778442383,
+      "phrasing_label": "acronym_wording_probe",
+      "query": "how many PTO days per year",
+      "unrelated_score": -11.221206665039062
+    }
+  ],
+  "unrelated_chunk_id": "northstar-health:NSH-FAC-120:2026.1:07c35d5a65c8:0002"
+}

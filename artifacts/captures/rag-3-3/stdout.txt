@@ -3,6 +3,10 @@ sanity_v3=query vs page_content passage text; gold_separated=3/3
   q01 gold_raw=-11.140037 unrelated_raw=-11.229181 margin=+0.089145
   q02 gold_raw=-10.350378 unrelated_raw=-11.312067 margin=+0.961689
   q03 gold_raw=2.689816 unrelated_raw=-11.159217 margin=+13.849033
+sonda de vocabulario (no es parte del eval)
+  frozen_eval gold_raw=-11.140037 unrelated_raw=-11.229181 margin=+0.089145
+  policy_wording_probe gold_raw=+8.517057 unrelated_raw=-11.224052 margin=+19.741110
+  acronym_wording_probe gold_raw=+5.820238 unrelated_raw=-11.221207 margin=+17.041445
 quality_shortlist=10 backend=PostgreSQL pgvector + FTS + RRF; mismo pool para ambos rerankers
 hardware_benchmark=v3 premeasured; shortlist contract=12 candidates; warm_p95_ms=175.208 incremental_peak_rss_mb=320.766
 db=18.6 pgvector=0.8.6
