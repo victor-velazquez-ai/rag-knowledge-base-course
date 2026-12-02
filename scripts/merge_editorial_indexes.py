@@ -1,4 +1,4 @@
-"""Fusiona los tres handoffs editoriales v2 en el INDEX final."""
+"""Fusiona los tres handoffs editoriales v3 en el INDEX final."""
 
 from __future__ import annotations
 
@@ -13,7 +13,7 @@ def main() -> None:
     sections = [path.read_text(encoding="utf-8").strip() for path in sources]
     payload = "\n\n---\n\n".join(
         [
-            "# Índice editorial final v2 — RAG avanzado\n\n"
+            "# Índice editorial final v3 — RAG avanzado\n\n"
             "Fusión mecánica de `INDEX-g1.md`, `INDEX-g2.md` e `INDEX-g3.md`. "
             "Las cifras provienen de los paquetes validados bajo `artifacts/captures/`.",
             *sections,

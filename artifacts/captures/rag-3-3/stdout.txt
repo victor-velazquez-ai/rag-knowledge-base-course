@@ -1,30 +1,34 @@
 Xenova/ms-marco-MiniLM-L-6-v2 · cross-encoder reranker (CPU)
+sanity_v3=query vs page_content passage text; gold_separated=3/3
+  q01 gold_raw=-11.140037 unrelated_raw=-11.229181 margin=+0.089145
+  q02 gold_raw=-10.350378 unrelated_raw=-11.312067 margin=+0.961689
+  q03 gold_raw=2.689816 unrelated_raw=-11.159217 margin=+13.849033
 quality_shortlist=10 backend=PostgreSQL pgvector + FTS + RRF; mismo pool para ambos rerankers
-hardware_benchmark=reused; shortlist contract unchanged at 12 candidates; warm_p95_ms=67.922 incremental_peak_rss_mb=185.785
+hardware_benchmark=v3 premeasured; shortlist contract=12 candidates; warm_p95_ms=175.208 incremental_peak_rss_mb=320.766
 db=18.6 pgvector=0.8.6
 query_id=q01 pregunta=How much vacation do I get in a normal year?
 before: hybrid PostgreSQL
-  01 northstar-health:NSH-HR-101:2026.1:423f285d9109:0007 dense=0.40108 fts=0.10000 rrf=0.031319
-  02 northstar-health:NSH-HR-101-2025:2025.4:9129dfe2a9aa:0014 dense=0.37291 fts=0.10000 rrf=0.030777
-  03 northstar-health:NSH-HR-101:2026.1:20719ef5da4c:0009 dense=0.38211 fts=0.10000 rrf=0.030536
-  04 northstar-health:NSH-HR-101:2026.1:a57d719ed281:0000 dense=0.39961 fts=0.10000 rrf=0.030415
-  05 northstar-health:NSH-HR-101-2025:2025.4:932bda7699b3:0007 dense=0.37265 fts=0.10000 rrf=0.030310
-  06 northstar-health:NSH-HR-101:2026.1:9fd927823f01:0005 dense=0.38677 fts=0.10000 rrf=0.030118
-  07 northstar-health:NSH-HR-101-2025:2025.4:2d568f83fb4a:0000 fts=0.10000 rrf=0.016393
-  08 northstar-health:NSH-HR-101-2025:2025.4:47bbaac9132f:0005 fts=0.10000 rrf=0.016129
-  09 northstar-health:NSH-HR-101:2026.1:bd51e50b304d:0014 dense=0.39165 rrf=0.015873
-  10 northstar-health:NSH-HR-101-2025:2025.4:8d09bac9ddab:0009 fts=0.10000 rrf=0.015873
+  01 northstar-health:NSH-HR-101-2025:2025.4:bd2cd0fd532b:0004 dense=0.42722 fts=0.30000 rrf=0.032522
+  02 northstar-health:NSH-HR-FAQ-01:2026.1:36dbb8b8c1ff:0000 dense=0.44889 fts=0.20000 rrf=0.031778
+  03 northstar-health:NSH-HR-101:2026.1:89ed2e2e2e5f:0004 dense=0.39659 fts=0.30000 rrf=0.031281
+  04 northstar-health:NSH-HR-FAQ-01:2026.1:300d71f87228:0002 dense=0.41894 rrf=0.015873
+  05 northstar-health:NSH-HR-330:2026.1:1ae2368986d8:0006 fts=0.20000 rrf=0.015873
+  06 northstar-health:NSH-HR-FAQ-01:2026.1:b83dede11c13:0003 dense=0.40680 rrf=0.015625
+  07 northstar-health:NSH-HR-330:2026.1:edf7acfd0150:0004 fts=0.20000 rrf=0.015625
+  08 northstar-health:NSH-HR-FAQ-01:2026.1:b57da07d3a84:0001 dense=0.40664 rrf=0.015385
+  09 northstar-health:NSH-FAC-120:2026.1:f661008c1d84:0008 fts=0.10000 rrf=0.015152
+  10 northstar-health:NSH-HR-FAQ-01:2026.1:39c3ea5bbcaf:0007 dense=0.39222 rrf=0.014925
 after: cross-encoder
-  01 northstar-health:NSH-HR-101:2026.1:423f285d9109:0007 dense=0.40108 fts=0.10000 rrf=0.031319 rerank=-10.93129
-  02 northstar-health:NSH-HR-101:2026.1:9fd927823f01:0005 dense=0.38677 fts=0.10000 rrf=0.030118 rerank=-10.93184
-  03 northstar-health:NSH-HR-101:2026.1:bd51e50b304d:0014 dense=0.39165 rrf=0.015873 rerank=-10.93188
-  04 northstar-health:NSH-HR-101:2026.1:a57d719ed281:0000 dense=0.39961 fts=0.10000 rrf=0.030415 rerank=-10.94020
-  05 northstar-health:NSH-HR-101:2026.1:20719ef5da4c:0009 dense=0.38211 fts=0.10000 rrf=0.030536 rerank=-10.94625
-  06 northstar-health:NSH-HR-101-2025:2025.4:47bbaac9132f:0005 fts=0.10000 rrf=0.016129 rerank=-11.22752
-  07 northstar-health:NSH-HR-101-2025:2025.4:9129dfe2a9aa:0014 dense=0.37291 fts=0.10000 rrf=0.030777 rerank=-11.22761
-  08 northstar-health:NSH-HR-101-2025:2025.4:932bda7699b3:0007 dense=0.37265 fts=0.10000 rrf=0.030310 rerank=-11.22988
-  09 northstar-health:NSH-HR-101-2025:2025.4:8d09bac9ddab:0009 fts=0.10000 rrf=0.015873 rerank=-11.23185
-  10 northstar-health:NSH-HR-101-2025:2025.4:2d568f83fb4a:0000 fts=0.10000 rrf=0.016393 rerank=-11.23505
-chunk_MRR@10 cross_encoder=0.577444 listwise=0.754386 delta=+0.176942 n=38
-document_secondary_MRR@10 cross_encoder=0.774854 listwise=0.894737 n=38
-v2_listwise_ledger_cost_usd=0.0128298000
+  01 northstar-health:NSH-HR-101-2025:2025.4:bd2cd0fd532b:0004 dense=0.42722 fts=0.30000 rrf=0.032522 rerank=-6.76658
+  02 northstar-health:NSH-HR-330:2026.1:1ae2368986d8:0006 fts=0.20000 rrf=0.015873 rerank=-10.67637
+  03 northstar-health:NSH-HR-FAQ-01:2026.1:36dbb8b8c1ff:0000 dense=0.44889 fts=0.20000 rrf=0.031778 rerank=-11.00824
+  04 northstar-health:NSH-HR-101:2026.1:89ed2e2e2e5f:0004 dense=0.39659 fts=0.30000 rrf=0.031281 rerank=-11.13786
+  05 northstar-health:NSH-HR-FAQ-01:2026.1:39c3ea5bbcaf:0007 dense=0.39222 rrf=0.014925 rerank=-11.14993
+  06 northstar-health:NSH-HR-330:2026.1:edf7acfd0150:0004 fts=0.20000 rrf=0.015625 rerank=-11.19176
+  07 northstar-health:NSH-HR-FAQ-01:2026.1:b83dede11c13:0003 dense=0.40680 rrf=0.015625 rerank=-11.22182
+  08 northstar-health:NSH-FAC-120:2026.1:f661008c1d84:0008 fts=0.10000 rrf=0.015152 rerank=-11.22445
+  09 northstar-health:NSH-HR-FAQ-01:2026.1:b57da07d3a84:0001 dense=0.40664 rrf=0.015385 rerank=-11.23439
+  10 northstar-health:NSH-HR-FAQ-01:2026.1:300d71f87228:0002 dense=0.41894 rrf=0.015873 rerank=-11.37445
+chunk_MRR@10 cross_encoder=0.452109 listwise=0.736842 delta=+0.284733 n=38
+document_secondary_MRR@10 cross_encoder=0.797619 listwise=0.855263 n=38
+listwise_ledger_cost_usd=0.0150390000

@@ -22,6 +22,7 @@ from ._group2_postgres import (
 from ._group2_runtime import (
     capture,
     evaluate_rows,
+    guarded_capture,
     hit_json,
     print_ranking,
 )
@@ -39,10 +40,9 @@ def _gold_chunks(row: dict[str, Any]) -> set[str]:
 
 
 def _examples(
-    connection: Any,
     rows: list[dict[str, Any]],
-    embeddings: dict[str, list[float]],
 ) -> list[dict[str, Any]]:
+    """Elige por categoría y orden congelados, antes de observar rankings."""
     exact_rows = [
         row
         for row in rows
@@ -52,29 +52,9 @@ def _examples(
             or _EXACT_CATEGORY.search(str(row["category"]).casefold())
         )
     ]
-    code = None
-    best_score: tuple[bool, float, float] | None = None
-    for row in exact_rows:
-        rankings = hybrid_postgres_rank(
-            connection,
-            row,
-            embeddings[str(row["query_id"])],
-        )
-        gold = _gold_chunks(row)
-        dense_recall = recall_at_k(gold, [hit.chunk_id for hit in rankings["dense"]], 5)
-        hybrid_recall = recall_at_k(gold, [hit.chunk_id for hit in rankings["rrf"]], 5)
-        score = (
-            dense_recall == 0.0,
-            hybrid_recall - dense_recall,
-            hybrid_recall,
-        )
-        if best_score is None or score > best_score:
-            code = row
-            best_score = score
-    if code is None:
-        raise ValueError("El gold v2 no contiene preguntas de código/form ID.")
-    if best_score is None or not best_score[0]:
-        raise ValueError("El gold v2 no contiene un ejemplo de código donde dense falle en @5.")
+    if not exact_rows:
+        raise ValueError("El gold no contiene preguntas de código/form ID.")
+    code = exact_rows[0]
     semantic = next(
         row
         for row in rows
@@ -88,6 +68,7 @@ def _examples(
     return [semantic, code]
 
 
+@guarded_capture(LESSON_ID)
 def main() -> None:
     args = demo_parser(LESSON_ID).parse_args()
     started = time.perf_counter()
@@ -103,7 +84,7 @@ def main() -> None:
         "prefiltro=tenant_id + allowed_roles dentro de ambas consultas SQL",
     ]
     with database() as uri, psycopg.connect(raw_psycopg_uri(uri)) as connection:
-        for row in _examples(connection, questions, embeddings):
+        for row in _examples(questions):
             rankings = hybrid_postgres_rank(
                 connection,
                 row,

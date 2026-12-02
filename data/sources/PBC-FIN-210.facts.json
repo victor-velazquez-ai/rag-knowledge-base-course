@@ -1,0 +1,32 @@
+[
+  {
+    "fact_id": "PBC-FIN-210-F01",
+    "statement": "A Pinebridge department manager may approve purchases up to USD 2,500.",
+    "value": "USD 2,500",
+    "section": "Core Rule"
+  },
+  {
+    "fact_id": "PBC-FIN-210-F02",
+    "statement": "Purchases from USD 2,501 through USD 15,000 require a Finance Manager.",
+    "value": "USD 2,501–15,000",
+    "section": "Controlling Table"
+  },
+  {
+    "fact_id": "PBC-FIN-210-F03",
+    "statement": "Purchases above USD 15,000 require Finance Director approval and Procurement review.",
+    "value": "Above USD 15,000",
+    "section": "Controlling Table"
+  },
+  {
+    "fact_id": "PBC-FIN-210-F04",
+    "statement": "The purchase approval record uses PBC-FRM-210.",
+    "value": "PBC-FRM-210",
+    "section": "Required Record"
+  },
+  {
+    "fact_id": "PBC-FIN-210-F05",
+    "statement": "The top approval band requires a Procurement second review.",
+    "value": "Procurement",
+    "section": "Controlling Table"
+  }
+]

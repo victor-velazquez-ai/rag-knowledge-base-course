@@ -1,6 +1,6 @@
 {
   "authorized_conflict": {
-    "answer": "El cambio de regla entre las revisiones 2026.2 y 2026.3 es la categoría de ticket para la remoción de acceso: pasa de IAM-OFFBOARD a IAM-OFFBOARD-V2. El requisito de número de caso de RR. HH. se mantiene como HR-OFF-24. Las dos revisiones contradicen la categoría de ticket vigente, por lo que se reporta como conflicto.",
+    "answer": "El cambio de regla verificable es la categoría de ticket: la revisión 2026.2 usa IAM-OFFBOARD y la 2026.3 usa IAM-OFFBOARD-V2. El requisito del caso de RRHH se mantiene en ambas (vinculación en 2026.2, número HR-OFF-24 en 2026.3). Las fuentes no contradicen directamente el requisito de RRHH, así que el estado 'conflict' se refiere al cambio de categoría entre revisiones.",
     "citation_report": {
       "citation_coverage": 1.0,
       "citation_validity": 1.0,
@@ -12,13 +12,13 @@
         "citations": [
           {
             "document_id": "NSH-IT-220",
-            "page": 1,
+            "page": 5,
             "ref": "S1",
             "revision": "2026.2",
-            "span_id": "northstar-health:NSH-IT-220:2026.2:0269009aa512:0001"
+            "span_id": "northstar-health:NSH-IT-220:2026.2:75a845e5b7ea:0015"
           }
         ],
-        "text": "La revisión 2026.2 exige la categoría de ticket IAM-OFFBOARD para la remoción de acceso.",
+        "text": "La revisión 2026.2 de NSH-IT-220 adoptó la categoría de ticket IAM-OFFBOARD y exige el enlace al caso de RRHH.",
         "verifiable": true
       },
       {
@@ -31,17 +31,17 @@
             "span_id": "northstar-health:NSH-IT-220:2026.3:ea619ae88bfd:0001"
           }
         ],
-        "text": "La revisión 2026.3 exige la categoría de ticket IAM-OFFBOARD-V2 para la remoción de acceso, en lugar de IAM-OFFBOARD.",
+        "text": "La revisión 2026.3 de NSH-IT-220 usa la categoría de ticket IAM-OFFBOARD-V2 y sigue exigiendo el número de caso HR-OFF-24.",
         "verifiable": true
       },
       {
         "citations": [
           {
             "document_id": "NSH-IT-220",
-            "page": 1,
+            "page": 5,
             "ref": "S1",
             "revision": "2026.2",
-            "span_id": "northstar-health:NSH-IT-220:2026.2:0269009aa512:0001"
+            "span_id": "northstar-health:NSH-IT-220:2026.2:75a845e5b7ea:0015"
           },
           {
             "document_id": "NSH-IT-220",
@@ -51,40 +51,7 @@
             "span_id": "northstar-health:NSH-IT-220:2026.3:ea619ae88bfd:0001"
           }
         ],
-        "text": "Existe un conflicto sobre la categoría de ticket de remoción de acceso: la revisión 2026.2 indica IAM-OFFBOARD y la revisión 2026.3 indica IAM-OFFBOARD-V2.",
-        "verifiable": true
-      },
-      {
-        "citations": [
-          {
-            "document_id": "NSH-IT-220",
-            "page": 1,
-            "ref": "S1",
-            "revision": "2026.2",
-            "span_id": "northstar-health:NSH-IT-220:2026.2:0269009aa512:0001"
-          },
-          {
-            "document_id": "NSH-IT-220",
-            "page": 2,
-            "ref": "S2",
-            "revision": "2026.3",
-            "span_id": "northstar-health:NSH-IT-220:2026.3:ea619ae88bfd:0001"
-          }
-        ],
-        "text": "El requisito de número de caso de RR. HH. no cambia entre revisiones: ambas exigen el número de caso, y la revisión 2026.3 especifica HR-OFF-24.",
-        "verifiable": true
-      },
-      {
-        "citations": [
-          {
-            "document_id": "NSH-IT-220",
-            "page": 2,
-            "ref": "S2",
-            "revision": "2026.3",
-            "span_id": "northstar-health:NSH-IT-220:2026.3:ea619ae88bfd:0001"
-          }
-        ],
-        "text": "La revisión 2026.3 se inserta y valida antes de retirar la revisión 2026.2.",
+        "text": "La regla que cambió entre las revisiones 2026.2 y 2026.3 es la categoría de ticket, que pasó de IAM-OFFBOARD a IAM-OFFBOARD-V2; el requisito del caso de RRHH no cambió.",
         "verifiable": true
       }
     ],

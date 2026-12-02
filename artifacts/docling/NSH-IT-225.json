@@ -4,7 +4,7 @@
   "name": "NSH-IT-225",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 4272638092715295681,
+    "binary_hash": 10124001780328444906,
     "filename": "NSH-IT-225.pdf"
   },
   "furniture": {
@@ -51,22 +51,7 @@
         "$ref": "#/texts/10"
       },
       {
-        "$ref": "#/texts/11"
-      },
-      {
-        "$ref": "#/texts/12"
-      },
-      {
-        "$ref": "#/texts/13"
-      },
-      {
-        "$ref": "#/texts/14"
-      },
-      {
-        "$ref": "#/texts/15"
-      },
-      {
-        "$ref": "#/texts/16"
+        "$ref": "#/groups/0"
       },
       {
         "$ref": "#/texts/17"
@@ -184,13 +169,180 @@
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/91"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/92"
+      },
+      {
+        "$ref": "#/texts/93"
+      },
+      {
+        "$ref": "#/texts/94"
+      },
+      {
+        "$ref": "#/texts/95"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/11"
+        },
+        {
+          "$ref": "#/texts/12"
+        },
+        {
+          "$ref": "#/texts/13"
+        },
+        {
+          "$ref": "#/texts/14"
+        },
+        {
+          "$ref": "#/texts/15"
+        },
+        {
+          "$ref": "#/texts/16"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/86"
+        },
+        {
+          "$ref": "#/texts/87"
+        },
+        {
+          "$ref": "#/texts/88"
+        },
+        {
+          "$ref": "#/texts/89"
+        },
+        {
+          "$ref": "#/texts/90"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -259,9 +411,9 @@
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -287,9 +439,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 716.37,
-            "r": 281.895,
-            "b": 702.495,
+            "t": 725.0120000000001,
+            "r": 266.558,
+            "b": 712.062,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -315,19 +467,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 704.499,
+            "r": 93.85049999999998,
+            "b": 694.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            7
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Purpose",
+      "text": "Purpose",
       "level": 1
     },
     {
@@ -343,19 +495,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 664.6856,
-            "r": 472.95200000000006,
-            "b": 591.3756,
+            "t": 684.9194,
+            "r": 461.8017999999996,
+            "b": 643.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            607
+            381
           ]
         }
       ],
-      "orig": "Checklist IT-OFF-5 confirms account disablement, key recovery, and device quarantine. This section is identified as NSH-IT-225-P01-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Checklist IT-OFF-5 confirms account disablement, key recovery, and device quarantine. This section is identified as NSH-IT-225-P01-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This checklist guides Information Technology through the technical closeout of a worker's access and assigned equipment. It is used after People Operations authorizes a separation and is designed to leave a traceable record of account disablement, credential recovery, device isolation, and follow-up ownership. It does not replace the employee-facing return process in NSH-IT-220.",
+      "text": "This checklist guides Information Technology through the technical closeout of a worker's access and assigned equipment. It is used after People Operations authorizes a separation and is designed to leave a traceable record of account disablement, credential recovery, device isolation, and follow-up ownership. It does not replace the employee-facing return process in NSH-IT-220."
     },
     {
       "self_ref": "#/texts/6",
@@ -370,19 +522,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
+            "t": 637.899,
+            "r": 179.03699999999995,
+            "b": 628.1865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            22
+            24
           ]
         }
       ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
+      "orig": "Authorization and access",
+      "text": "Authorization and access",
       "level": 1
     },
     {
@@ -398,50 +550,22 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 479.10679999999996,
-            "b": 481.2156,
+            "t": 618.3194,
+            "r": 468.0350999999995,
+            "b": 588.3218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            598
+            317
           ]
         }
       ],
-      "orig": "IT completes the checklist within 2 business days after receiving HR-OFF-24. This section is identified as NSH-IT-225-P01-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "IT completes the checklist within 2 business days after receiving HR-OFF-24. This section is identified as NSH-IT-225-P01-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Only IT administrators assigned to offboarding may execute or close this checklist. The source notice must come through the approved People Operations workflow. A manager's email may provide context but is not sufficient authorization to disable an account unless Information Security is directing urgent containment.",
+      "text": "Only IT administrators assigned to offboarding may execute or close this checklist. The source notice must come through the approved People Operations workflow. A manager's email may provide context but is not sufficient authorization to disable an account unless Information Security is directing urgent containment."
     },
     {
       "self_ref": "#/texts/8",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 1,
-          "bbox": {
-            "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            36
-          ]
-        }
-      ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/9",
       "parent": {
         "$ref": "#/body"
       },
@@ -453,22 +577,388 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 444.3656,
-            "r": 467.34,
-            "b": 371.05559999999997,
+            "t": 580.8793999999999,
+            "r": 460.6480999999996,
+            "b": 550.8819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            591
+            249
           ]
         }
       ],
-      "orig": "Physical return may remain open for 5 business days under NSH-IT-220. This section is identified as NSH-IT-225-P01-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Physical return may remain open for 5 business days under NSH-IT-220. This section is identified as NSH-IT-225-P01-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The working checklist is created from template IT-OFF-5. The template supplies required tasks and verification fields; the assigned administrator adds system-specific subtasks when the worker owns integrations, privileged roles, or shared resources.",
+      "text": "The working checklist is created from template IT-OFF-5. The template supplies required tasks and verification fields; the assigned administrator adds system-specific subtasks when the worker owns integrations, privileged roles, or shared resources."
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 545.019,
+            "r": 118.368,
+            "b": 535.3065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "Prerequisites",
+      "text": "Prerequisites",
+      "level": 1
     },
     {
       "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 525.4394,
+            "r": 234.64740000000015,
+            "b": 517.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            49
+          ]
+        }
+      ],
+      "orig": "Before beginning, confirm that the case contains:",
+      "text": "Before beginning, confirm that the case contains:"
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 510.31940000000003,
+            "r": 288.3401000000001,
+            "b": 502.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            64
+          ]
+        }
+      ],
+      "orig": "- the worker's unique directory identifier and assigned manager;",
+      "text": "the worker's unique directory identifier and assigned manager;",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 495.1994,
+            "r": 289.0705000000001,
+            "b": 487.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            65
+          ]
+        }
+      ],
+      "orig": "- the authorized last working date and time, including time zone;",
+      "text": "the authorized last working date and time, including time zone;",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 480.0794,
+            "r": 265.0669000000001,
+            "b": 472.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            54
+          ]
+        }
+      ],
+      "orig": "- an HR case reference and the linked event HR-OFF-24;",
+      "text": "an HR case reference and the linked event HR-OFF-24;",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 464.9594,
+            "r": 465.7359999999997,
+            "b": 457.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            112
+          ]
+        }
+      ],
+      "orig": "- an inventory of primary accounts, privileged identities, devices, security keys, and managed mobile equipment;",
+      "text": "an inventory of primary accounts, privileged identities, devices, security keys, and managed mobile equipment;",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 449.8394,
+            "r": 355.9602,
+            "b": 442.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            83
+          ]
+        }
+      ],
+      "orig": "- any preservation instruction or security case that changes ordinary handling; and",
+      "text": "any preservation instruction or security case that changes ordinary handling; and",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 434.7194,
+            "r": 336.5713999999999,
+            "b": 427.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            75
+          ]
+        }
+      ],
+      "orig": "- a manager-approved destination for business files and workflow ownership.",
+      "text": "a manager-approved destination for business files and workflow ownership.",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 419.5994,
+            "r": 472.25149999999945,
+            "b": 389.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            235
+          ]
+        }
+      ],
+      "orig": "If the identity is ambiguous, stop and ask People Operations to correct the case. Do not choose an account based only on a display name. If the time zone or closure time is absent, route the item back before scheduling automated tasks.",
+      "text": "If the identity is ambiguous, stop and ask People Operations to correct the case. Do not choose an account based only on a display name. If the time zone or closure time is absent, route the item back before scheduling automated tasks."
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 383.739,
+            "r": 86.259,
+            "b": 374.0265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        }
+      ],
+      "orig": "Timing",
+      "text": "Timing",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 364.1594,
+            "r": 465.2545999999997,
+            "b": 334.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            331
+          ]
+        }
+      ],
+      "orig": "IT completes the checklist within 2 business days after receiving HR-OFF-24. This operational period covers the technical tasks and their verification; it is not the former worker's equipment-return deadline. Tasks that must occur at the final working time may be scheduled in advance, provided their results are checked afterward.",
+      "text": "IT completes the checklist within 2 business days after receiving HR-OFF-24. This operational period covers the technical tasks and their verification; it is not the former worker's equipment-return deadline. Tasks that must occur at the final working time may be scheduled in advance, provided their results are checked afterward."
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 328.299,
+            "r": 153.95249999999996,
+            "b": 318.5865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Checklist ownership",
+      "text": "Checklist ownership",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 308.7194,
+            "r": 482.7841999999996,
+            "b": 278.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            317
+          ]
+        }
+      ],
+      "orig": "One administrator is the checklist owner even when several teams perform subtasks. The owner monitors due times, resolves failed automation, collects confirmations, and prevents closure while a required item is merely assigned. Each task records the operator, completion time, result, and supporting system reference.",
+      "text": "One administrator is the checklist owner even when several teams perform subtasks. The owner monitors due times, resolves failed automation, collects confirmations, and prevents closure while a required item is merely assigned. Each task records the operator, completion time, result, and supporting system reference."
+    },
+    {
+      "self_ref": "#/texts/22",
       "parent": {
         "$ref": "#/body"
       },
@@ -495,7 +985,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/23",
       "parent": {
         "$ref": "#/body"
       },
@@ -522,7 +1012,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/24",
       "parent": {
         "$ref": "#/body"
       },
@@ -549,7 +1039,7 @@
       "text": "NSH-IT-225"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/25",
       "parent": {
         "$ref": "#/body"
       },
@@ -576,7 +1066,7 @@
       "text": "Technical Offboarding Checklist"
     },
     {
-      "self_ref": "#/texts/14",
+      "self_ref": "#/texts/26",
       "parent": {
         "$ref": "#/body"
       },
@@ -588,9 +1078,9 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 313.575,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 296.126,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -604,7 +1094,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/15",
+      "self_ref": "#/texts/27",
       "parent": {
         "$ref": "#/body"
       },
@@ -616,23 +1106,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 198.882,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            23
+            30
           ]
         }
       ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
+      "orig": "Step 1 - Validate the identity",
+      "text": "Step 1 - Validate the identity",
       "level": 1
     },
     {
-      "self_ref": "#/texts/16",
+      "self_ref": "#/texts/28",
       "parent": {
         "$ref": "#/body"
       },
@@ -644,22 +1134,22 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 479.10679999999996,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 467.55369999999954,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            598
+            331
           ]
         }
       ],
-      "orig": "IT completes the checklist within 2 business days after receiving HR-OFF-24. This section is identified as NSH-IT-225-P02-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "IT completes the checklist within 2 business days after receiving HR-OFF-24. This section is identified as NSH-IT-225-P02-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Compare the directory identifier in HR-OFF-24 with the human-resources case, manager, work email, and asset assignments. Check for similarly named workers, secondary accounts, former names, and test identities. Record the validated identifier in IT-OFF-5; do not copy personal information that is not needed for the technical work.",
+      "text": "Compare the directory identifier in HR-OFF-24 with the human-resources case, manager, work email, and asset assignments. Check for similarly named workers, secondary accounts, former names, and test identities. Record the validated identifier in IT-OFF-5; do not copy personal information that is not needed for the technical work."
     },
     {
-      "self_ref": "#/texts/17",
+      "self_ref": "#/texts/29",
       "parent": {
         "$ref": "#/body"
       },
@@ -671,23 +1161,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
+            "t": 658.779,
+            "r": 227.49450000000002,
+            "b": 649.0665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            17
+            34
           ]
         }
       ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
+      "orig": "Step 2 - Establish the access plan",
+      "text": "Step 2 - Establish the access plan",
       "level": 1
     },
     {
-      "self_ref": "#/texts/18",
+      "self_ref": "#/texts/30",
       "parent": {
         "$ref": "#/body"
       },
@@ -699,22 +1189,49 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 466.834,
-            "b": 505.6956,
+            "t": 639.1994,
+            "r": 431.1332999999996,
+            "b": 598.0418999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            591
+            407
           ]
         }
       ],
-      "orig": "Physical return may remain open for 5 business days under NSH-IT-220. This section is identified as NSH-IT-225-P02-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Physical return may remain open for 5 business days under NSH-IT-220. This section is identified as NSH-IT-225-P02-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "List each interactive account, privileged identity, remote-access profile, application role, registered authenticator, and physical security key. Identify automation owned by the worker, including scheduled transfers, integration tokens, mailbox rules, and service credentials. A service account is reassigned or recovered under NSH-IT-520 rather than disabled as though it were the worker's ordinary login.",
+      "text": "List each interactive account, privileged identity, remote-access profile, application role, registered authenticator, and physical security key. Identify automation owned by the worker, including scheduled transfers, integration tokens, mailbox rules, and service credentials. A service account is reassigned or recovered under NSH-IT-520 rather than disabled as though it were the worker's ordinary login."
     },
     {
-      "self_ref": "#/texts/19",
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 590.5994,
+            "r": 464.3747999999996,
+            "b": 560.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            301
+          ]
+        }
+      ],
+      "orig": "Map every item to one of four outcomes: disable, remove entitlement, transfer ownership, or retain temporarily under approved monitoring. Any retention requires a named system owner, business reason, and expiration. An open-ended instruction to \"keep access just in case\" is not an acceptable outcome.",
+      "text": "Map every item to one of four outcomes: disable, remove entitlement, transfer ownership, or retain temporarily under approved monitoring. Any retention requires a named system owner, business reason, and expiration. An open-ended instruction to \"keep access just in case\" is not an acceptable outcome."
+    },
+    {
+      "self_ref": "#/texts/32",
       "parent": {
         "$ref": "#/body"
       },
@@ -726,9 +1243,146 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 228.53999999999996,
-            "b": 483.516,
+            "t": 554.739,
+            "r": 247.3185,
+            "b": 545.0265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "Step 3 - Execute account disablement",
+      "text": "Step 3 - Execute account disablement",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 535.1594,
+            "r": 471.74519999999967,
+            "b": 505.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            314
+          ]
+        }
+      ],
+      "orig": "At the authorized time, revoke active sessions and disable interactive sign-in. Remove virtual private network access, application entitlements, group memberships, and registered authentication methods according to system dependencies. Do not delete mailboxes, storage, or audit history during initial disablement.",
+      "text": "At the authorized time, revoke active sessions and disable interactive sign-in. Remove virtual private network access, application entitlements, group memberships, and registered authentication methods according to system dependencies. Do not delete mailboxes, storage, or audit history during initial disablement."
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 497.7194,
+            "r": 450.54699999999946,
+            "b": 467.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            311
+          ]
+        }
+      ],
+      "orig": "For an involuntary separation or a credible security concern, follow the restricted timing supplied by People Operations or Information Security. Avoid advance actions that could signal the event. If a task fails, capture the error, apply a safe manual control where available, and escalate to the system owner.",
+      "text": "For an involuntary separation or a credible security concern, follow the restricted timing supplied by People Operations or Information Security. Avoid advance actions that could signal the event. If a task fails, capture the error, apply a safe manual control where available, and escalate to the system owner."
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 461.859,
+            "r": 245.56500000000003,
+            "b": 452.1465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "Step 4 - Transfer business ownership",
+      "text": "Step 4 - Transfer business ownership",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 442.2794,
+            "r": 472.6747999999996,
+            "b": 401.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            351
+          ]
+        }
+      ],
+      "orig": "Move workflow queues, shared calendars, team folders, approval assignments, and application objects only to the destination approved by the manager. Preserve the original creator and activity history when the platform supports it. Do not give the manager direct access to material restricted by Compliance, People Operations, or an investigation hold.",
+      "text": "Move workflow queues, shared calendars, team folders, approval assignments, and application objects only to the destination approved by the manager. Preserve the original creator and activity history when the platform supports it. Do not give the manager direct access to material restricted by Compliance, People Operations, or an investigation hold."
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 395.259,
+            "r": 199.46999999999997,
+            "b": 385.54650000000004,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -737,12 +1391,12 @@
           ]
         }
       ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
+      "orig": "Step 5 - Verify account state",
+      "text": "Step 5 - Verify account state",
       "level": 1
     },
     {
-      "self_ref": "#/texts/20",
+      "self_ref": "#/texts/38",
       "parent": {
         "$ref": "#/body"
       },
@@ -754,22 +1408,22 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 472.95200000000006,
-            "b": 395.5356,
+            "t": 375.67940000000004,
+            "r": 453.7756999999996,
+            "b": 334.5219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            607
+            346
           ]
         }
       ],
-      "orig": "Checklist IT-OFF-5 confirms account disablement, key recovery, and device quarantine. This section is identified as NSH-IT-225-P02-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Checklist IT-OFF-5 confirms account disablement, key recovery, and device quarantine. This section is identified as NSH-IT-225-P02-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Attempt a controlled sign-in check or consult the platform's authoritative status view. Confirm that interactive access is blocked, active sessions are revoked, and high-risk entitlements are absent. Automated success messages are evidence of task execution, not proof of the final state. Record the verification source and time in the checklist.",
+      "text": "Attempt a controlled sign-in check or consult the platform's authoritative status view. Confirm that interactive access is blocked, active sessions are revoked, and high-risk entitlements are absent. Automated success messages are evidence of task execution, not proof of the final state. Record the verification source and time in the checklist."
     },
     {
-      "self_ref": "#/texts/21",
+      "self_ref": "#/texts/39",
       "parent": {
         "$ref": "#/body"
       },
@@ -796,7 +1450,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/40",
       "parent": {
         "$ref": "#/body"
       },
@@ -823,7 +1477,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/41",
       "parent": {
         "$ref": "#/body"
       },
@@ -850,7 +1504,7 @@
       "text": "NSH-IT-225"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/42",
       "parent": {
         "$ref": "#/body"
       },
@@ -877,7 +1531,7 @@
       "text": "Technical Offboarding Checklist"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/43",
       "parent": {
         "$ref": "#/body"
       },
@@ -889,9 +1543,9 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 313.575,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 296.126,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -905,7 +1559,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/26",
+      "self_ref": "#/texts/44",
       "parent": {
         "$ref": "#/body"
       },
@@ -917,23 +1571,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 264.2445,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            40
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "Step 6 - Recover keys and authenticators",
+      "text": "Step 6 - Recover keys and authenticators",
       "level": 1
     },
     {
-      "self_ref": "#/texts/27",
+      "self_ref": "#/texts/45",
       "parent": {
         "$ref": "#/body"
       },
@@ -945,22 +1599,49 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 466.834,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 453.72589999999974,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            591
+            370
           ]
         }
       ],
-      "orig": "Physical return may remain open for 5 business days under NSH-IT-220. This section is identified as NSH-IT-225-P03-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Physical return may remain open for 5 business days under NSH-IT-220. This section is identified as NSH-IT-225-P03-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Checklist IT-OFF-5 confirms account disablement, key recovery, and device quarantine. For key recovery, reconcile issued security keys, smart cards, hardware tokens, privileged vault assignments, and any physical media held for business continuity. A returned key is scanned by its inventory identifier and placed in secure intake; it must not be immediately reassigned.",
+      "text": "Checklist IT-OFF-5 confirms account disablement, key recovery, and device quarantine. For key recovery, reconcile issued security keys, smart cards, hardware tokens, privileged vault assignments, and any physical media held for business continuity. A returned key is scanned by its inventory identifier and placed in secure intake; it must not be immediately reassigned."
     },
     {
-      "self_ref": "#/texts/28",
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 450.9868999999996,
+            "b": 627.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            322
+          ]
+        }
+      ],
+      "orig": "If a physical authenticator is not returned, revoke its registration and mark it missing in the asset record. Lost building badges are referred to Facilities under BADGE-LOST and are not closed as an IT security key. Shared mechanical keys, cabinets, and controlled-room access follow the responsible facilities procedure.",
+      "text": "If a physical authenticator is not returned, revoke its registration and mark it missing in the asset record. Lost building badges are referred to Facilities under BADGE-LOST and are not closed as an IT security key. Shared mechanical keys, cabinets, and controlled-room access follow the responsible facilities procedure."
+    },
+    {
+      "self_ref": "#/texts/47",
       "parent": {
         "$ref": "#/body"
       },
@@ -972,23 +1653,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 146.544,
-            "b": 593.6759999999999,
+            "t": 621.3389999999999,
+            "r": 245.5755,
+            "b": 611.6265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            35
           ]
         }
       ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
+      "orig": "Step 7 - Quarantine managed devices",
+      "text": "Step 7 - Quarantine managed devices",
       "level": 1
     },
     {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/48",
       "parent": {
         "$ref": "#/body"
       },
@@ -1000,22 +1681,49 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 472.95200000000006,
-            "b": 505.6956,
+            "t": 601.7593999999999,
+            "r": 473.62929999999943,
+            "b": 560.6019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            607
+            380
           ]
         }
       ],
-      "orig": "Checklist IT-OFF-5 confirms account disablement, key recovery, and device quarantine. This section is identified as NSH-IT-225-P03-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Checklist IT-OFF-5 confirms account disablement, key recovery, and device quarantine. This section is identified as NSH-IT-225-P03-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Place returned laptops, tablets, and phones into the designated quarantine group before connecting them to a production network. Confirm that endpoint management can identify the device and that the asset tag matches the return record. Apply isolation through the management console if a device remains remote and Information Security or the asset owner has authorized the action.",
+      "text": "Place returned laptops, tablets, and phones into the designated quarantine group before connecting them to a production network. Confirm that endpoint management can identify the device and that the asset tag matches the return record. Apply isolation through the management console if a device remains remote and Information Security or the asset owner has authorized the action."
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 553.1594,
+            "r": 473.60439999999954,
+            "b": 523.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            279
+          ]
+        }
+      ],
+      "orig": "Do not wipe a device until preservation requirements have been checked. A legal, compliance, or security hold may require the equipment to remain powered off and sealed. If no hold exists, the standard reimage process may begin after intake verification and asset reconciliation.",
+      "text": "Do not wipe a device until preservation requirements have been checked. A legal, compliance, or security hold may require the equipment to remain powered off and sealed. If no hold exists, the standard reimage process may begin after intake verification and asset reconciliation."
+    },
+    {
+      "self_ref": "#/texts/50",
       "parent": {
         "$ref": "#/body"
       },
@@ -1027,23 +1735,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 107.84399999999998,
-            "b": 483.516,
+            "t": 517.299,
+            "r": 215.8185,
+            "b": 507.5865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            11
+            33
           ]
         }
       ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
+      "orig": "Step 8 - Reconcile the asset list",
+      "text": "Step 8 - Reconcile the asset list",
       "level": 1
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/51",
       "parent": {
         "$ref": "#/body"
       },
@@ -1055,22 +1763,104 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 479.6128,
-            "b": 395.5356,
+            "t": 497.7194,
+            "r": 487.4404999999998,
+            "b": 456.5619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            598
+            354
           ]
         }
       ],
-      "orig": "IT completes the checklist within 2 business days after receiving HR-OFF-24. This section is identified as NSH-IT-225-P03-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "IT completes the checklist within 2 business days after receiving HR-OFF-24. This section is identified as NSH-IT-225-P03-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Compare the People Operations notice, configuration-management record, device-management console, and packing list. Record each item as returned, in transit, missing, transferred with approval, or not applicable. Accessories without serial numbers-such as chargers and docks-are counted against the original assignment when that information is available.",
+      "text": "Compare the People Operations notice, configuration-management record, device-management console, and packing list. Record each item as returned, in transit, missing, transferred with approval, or not applicable. Accessories without serial numbers-such as chargers and docks-are counted against the original assignment when that information is available."
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 449.11940000000004,
+            "r": 480.9415999999996,
+            "b": 419.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            294
+          ]
+        }
+      ],
+      "orig": "Physical return may remain open for 5 business days under NSH-IT-220. IT-OFF-5 can therefore complete technical disablement before a shipment arrives, but it must retain a linked follow-up item for each outstanding device. Do not mark an asset returned based on a shipping-label creation event.",
+      "text": "Physical return may remain open for 5 business days under NSH-IT-220. IT-OFF-5 can therefore complete technical disablement before a shipment arrives, but it must retain a linked follow-up item for each outstanding device. Do not mark an asset returned based on a shipping-label creation event."
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 413.259,
+            "r": 270.07200000000006,
+            "b": 403.54650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            40
+          ]
+        }
+      ],
+      "orig": "Step 9 - Handle remote shipment evidence",
+      "text": "Step 9 - Handle remote shipment evidence",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 393.67940000000004,
+            "r": 454.2404999999996,
+            "b": 363.6819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            330
+          ]
+        }
+      ],
+      "orig": "Add the carrier, tracking number, shipment date, and expected intake site to the linked asset task. A carrier acceptance scan shows custody transfer to the carrier; delivery at the building does not prove IT intake. The receiving team scans the asset tag and updates condition before the item is cleared from the outstanding list.",
+      "text": "Add the carrier, tracking number, shipment date, and expected intake site to the linked asset task. A carrier acceptance scan shows custody transfer to the carrier; delivery at the building does not prove IT intake. The receiving team scans the asset tag and updates condition before the item is cleared from the outstanding list."
+    },
+    {
+      "self_ref": "#/texts/55",
       "parent": {
         "$ref": "#/body"
       },
@@ -1097,7 +1887,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/56",
       "parent": {
         "$ref": "#/body"
       },
@@ -1124,7 +1914,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/57",
       "parent": {
         "$ref": "#/body"
       },
@@ -1151,7 +1941,7 @@
       "text": "NSH-IT-225"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/58",
       "parent": {
         "$ref": "#/body"
       },
@@ -1178,7 +1968,7 @@
       "text": "Technical Offboarding Checklist"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/59",
       "parent": {
         "$ref": "#/body"
       },
@@ -1190,9 +1980,9 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 313.575,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 296.126,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1206,7 +1996,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/60",
       "parent": {
         "$ref": "#/body"
       },
@@ -1218,9 +2008,173 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 184.29749999999999,
+            "b": 715.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "Verification before closure",
+      "text": "Verification before closure",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 705.7994,
+            "r": 477.7709999999995,
+            "b": 664.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            355
+          ]
+        }
+      ],
+      "orig": "The checklist owner performs a final review after all due tasks have run. Verify that the primary directory account is disabled, remote sessions are revoked, registered authenticators are removed, privileged identities have a documented outcome, business-owned objects have an active owner, and device statuses agree across the asset and endpoint systems.",
+      "text": "The checklist owner performs a final review after all due tasks have run. Verify that the primary directory account is disabled, remote sessions are revoked, registered authenticators are removed, privileged identities have a documented outcome, business-owned objects have an active owner, and device statuses agree across the asset and endpoint systems."
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 468.4915999999997,
+            "b": 627.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            301
+          ]
+        }
+      ],
+      "orig": "For every exception, confirm a named owner, expiration, and follow-up ticket. Unresolved equipment may remain linked under the five-business-day return process, but missing access evidence prevents technical closure. Note the difference clearly so an asset shipment does not conceal an active account.",
+      "text": "For every exception, confirm a named owner, expiration, and follow-up ticket. Unresolved equipment may remain linked under the five-business-day return process, but missing access evidence prevents technical closure. Note the difference clearly so an asset shipment does not conceal an active account."
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 621.3389999999999,
+            "r": 183.70950000000002,
+            "b": 611.6265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "Failed or premature action",
+      "text": "Failed or premature action",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 601.7593999999999,
+            "r": 467.1552999999996,
+            "b": 560.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            370
+          ]
+        }
+      ],
+      "orig": "If the wrong account was disabled, immediately contact the Identity and Access Management duty lead. Validate the intended identity before re-enabling anything, review actions already taken, and notify the affected system owners. Restoring access requires the same authorization level as the original separation correction; a phone request from a coworker is not enough.",
+      "text": "If the wrong account was disabled, immediately contact the Identity and Access Management duty lead. Validate the intended identity before re-enabling anything, review actions already taken, and notify the affected system owners. Restoring access requires the same authorization level as the original separation correction; a phone request from a coworker is not enough."
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 553.1594,
+            "r": 464.3664999999996,
+            "b": 523.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            319
+          ]
+        }
+      ],
+      "orig": "If an account was disabled too early, preserve the audit record and correct the scheduled time only after People Operations confirms the change. Never alter logs to make an early action appear on time. If a device was wiped before a hold check, stop further handling and escalate to Compliance and Information Security.",
+      "text": "If an account was disabled too early, preserve the audit record and correct the scheduled time only after People Operations confirms the change. Never alter logs to make an early action appear on time. If a device was wiped before a hold check, stop further handling and escalate to Compliance and Information Security."
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 517.299,
+            "r": 125.94899999999998,
+            "b": 507.5865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1229,12 +2183,12 @@
           ]
         }
       ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
+      "orig": "Rollback limits",
+      "text": "Rollback limits",
       "level": 1
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/67",
       "parent": {
         "$ref": "#/body"
       },
@@ -1246,22 +2200,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 472.95200000000006,
-            "b": 615.8556,
+            "t": 497.7194,
+            "r": 472.2265999999997,
+            "b": 456.5619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            607
+            383
           ]
         }
       ],
-      "orig": "Checklist IT-OFF-5 confirms account disablement, key recovery, and device quarantine. This section is identified as NSH-IT-225-P04-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Checklist IT-OFF-5 confirms account disablement, key recovery, and device quarantine. This section is identified as NSH-IT-225-P04-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Offboarding is not rolled back as a single transaction. Each restored entitlement must be reapproved and checked for current business need. Re-enabling a directory account does not automatically restore application roles, tokens, security keys, or remote sessions. The checklist owner creates a separate access-restoration ticket and links it to the corrected People Operations case.",
+      "text": "Offboarding is not rolled back as a single transaction. Each restored entitlement must be reapproved and checked for current business need. Re-enabling a directory account does not automatically restore application roles, tokens, security keys, or remote sessions. The checklist owner creates a separate access-restoration ticket and links it to the corrected People Operations case."
     },
     {
-      "self_ref": "#/texts/39",
+      "self_ref": "#/texts/68",
       "parent": {
         "$ref": "#/body"
       },
@@ -1273,23 +2227,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
+            "t": 450.699,
+            "r": 104.36099999999998,
+            "b": 440.98650000000004,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            10
           ]
         }
       ],
-      "orig": "Related policies",
-      "text": "Related policies",
+      "orig": "Escalation",
+      "text": "Escalation",
       "level": 1
     },
     {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/69",
       "parent": {
         "$ref": "#/body"
       },
@@ -1301,50 +2255,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 479.10679999999996,
-            "b": 505.6956,
+            "t": 431.11940000000004,
+            "r": 444.98599999999976,
+            "b": 389.9619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            598
+            378
           ]
         }
       ],
-      "orig": "IT completes the checklist within 2 business days after receiving HR-OFF-24. This section is identified as NSH-IT-225-P04-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "IT completes the checklist within 2 business days after receiving HR-OFF-24. This section is identified as NSH-IT-225-P04-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Escalate identity conflicts, missing authority, or final-date discrepancies to People Operations. Route failed access controls and privileged-account concerns to the Information Security duty lead. Send preservation conflicts to Compliance. Carrier losses and equipment discrepancies go to the Asset Coordinator, while application-specific failures go to the named system owner.",
+      "text": "Escalate identity conflicts, missing authority, or final-date discrepancies to People Operations. Route failed access controls and privileged-account concerns to the Information Security duty lead. Send preservation conflicts to Compliance. Carrier losses and equipment discrepancies go to the Asset Coordinator, while application-specific failures go to the named system owner."
     },
     {
-      "self_ref": "#/texts/41",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            20
-          ]
-        }
-      ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/70",
       "parent": {
         "$ref": "#/body"
       },
@@ -1356,22 +2282,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 467.34,
-            "b": 395.5356,
+            "t": 382.5194,
+            "r": 462.5238999999996,
+            "b": 352.5219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            591
+            322
           ]
         }
       ],
-      "orig": "Physical return may remain open for 5 business days under NSH-IT-220. This section is identified as NSH-IT-225-P04-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Physical return may remain open for 5 business days under NSH-IT-220. This section is identified as NSH-IT-225-P04-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "An item receives urgent attention when interactive access remains possible after the authorized cutoff, a privileged credential lacks an owner, or a remote device cannot be isolated during an active security event. The checklist owner keeps the case open and records the compensating measure until the failure is resolved.",
+      "text": "An item receives urgent attention when interactive access remains possible after the authorized cutoff, a privileged credential lacks an owner, or a remote device cannot be isolated during an active security event. The checklist owner keeps the case open and records the compensating measure until the failure is resolved."
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/71",
       "parent": {
         "$ref": "#/body"
       },
@@ -1398,7 +2324,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/72",
       "parent": {
         "$ref": "#/body"
       },
@@ -1425,7 +2351,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/73",
       "parent": {
         "$ref": "#/body"
       },
@@ -1452,7 +2378,7 @@
       "text": "NSH-IT-225"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/74",
       "parent": {
         "$ref": "#/body"
       },
@@ -1479,7 +2405,7 @@
       "text": "Technical Offboarding Checklist"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/75",
       "parent": {
         "$ref": "#/body"
       },
@@ -1491,9 +2417,9 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 313.575,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 296.126,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1507,7 +2433,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/76",
       "parent": {
         "$ref": "#/body"
       },
@@ -1519,23 +2445,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 145.185,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            27
+            17
           ]
         }
       ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
+      "orig": "Completion record",
+      "text": "Completion record",
       "level": 1
     },
     {
-      "self_ref": "#/texts/49",
+      "self_ref": "#/texts/77",
       "parent": {
         "$ref": "#/body"
       },
@@ -1547,22 +2473,49 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 479.10679999999996,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 452.3397999999997,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            598
+            384
           ]
         }
       ],
-      "orig": "IT completes the checklist within 2 business days after receiving HR-OFF-24. This section is identified as NSH-IT-225-P05-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "IT completes the checklist within 2 business days after receiving HR-OFF-24. This section is identified as NSH-IT-225-P05-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Close IT-OFF-5 only after required technical tasks show a verified result. The completion record includes the People Operations event, directory identifier, authorized cutoff, actual disablement time, applications reviewed, authenticator disposition, device status, transfers, exceptions, and verifier. Links should point to source tickets rather than duplicating restricted contents.",
+      "text": "Close IT-OFF-5 only after required technical tasks show a verified result. The completion record includes the People Operations event, directory identifier, authorized cutoff, actual disablement time, applications reviewed, authenticator disposition, device status, transfers, exceptions, and verifier. Links should point to source tickets rather than duplicating restricted contents."
     },
     {
-      "self_ref": "#/texts/50",
+      "self_ref": "#/texts/78",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 474.04429999999945,
+            "b": 616.0418999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            345
+          ]
+        }
+      ],
+      "orig": "The checklist owner adds a short closeout note distinguishing completed access work from open asset recovery. If every account is secured but a laptop remains in transit, the note names the linked asset task and due date. If equipment is received but an application owner has not confirmed removal, technical closure waits for that confirmation.",
+      "text": "The checklist owner adds a short closeout note distinguishing completed access work from open asset recovery. If every account is secured but a laptop remains in transit, the note names the linked asset task and due date. If equipment is received but an application owner has not confirmed removal, technical closure waits for that confirmation."
+    },
+    {
+      "self_ref": "#/texts/79",
       "parent": {
         "$ref": "#/body"
       },
@@ -1574,23 +2527,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
+            "t": 610.179,
+            "r": 181.96650000000002,
+            "b": 600.4665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            14
+            26
           ]
         }
       ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
+      "orig": "Roles and responsibilities",
+      "text": "Roles and responsibilities",
       "level": 1
     },
     {
-      "self_ref": "#/texts/51",
+      "self_ref": "#/texts/80",
       "parent": {
         "$ref": "#/body"
       },
@@ -1602,22 +2555,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 466.834,
-            "b": 505.6956,
+            "t": 590.5994,
+            "r": 475.88689999999957,
+            "b": 549.4418999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            591
+            420
           ]
         }
       ],
-      "orig": "Physical return may remain open for 5 business days under NSH-IT-220. This section is identified as NSH-IT-225-P05-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Physical return may remain open for 5 business days under NSH-IT-220. This section is identified as NSH-IT-225-P05-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "People Operations issues HR-OFF-24 and corrects identity or timing errors. The assigned IT administrator owns the checklist. Identity and Access Management handles directory and authentication controls. Application owners remove platform roles and accept transferred objects. The Asset Coordinator manages return logistics and custody status. Information Security directs urgent containment and service-account recovery.",
+      "text": "People Operations issues HR-OFF-24 and corrects identity or timing errors. The assigned IT administrator owns the checklist. Identity and Access Management handles directory and authentication controls. Application owners remove platform roles and accept transferred objects. The Asset Coordinator manages return logistics and custody status. Information Security directs urgent containment and service-account recovery."
     },
     {
-      "self_ref": "#/texts/52",
+      "self_ref": "#/texts/81",
       "parent": {
         "$ref": "#/body"
       },
@@ -1629,23 +2582,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 183.19199999999995,
-            "b": 483.516,
+            "t": 543.579,
+            "r": 144.618,
+            "b": 533.8665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            21
+            17
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "Evidence handling",
+      "text": "Evidence handling",
       "level": 1
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/82",
       "parent": {
         "$ref": "#/body"
       },
@@ -1657,22 +2610,332 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 472.95200000000006,
-            "b": 395.5356,
+            "t": 523.9993999999999,
+            "r": 461.59429999999963,
+            "b": 494.00190000000003,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            607
+            286
           ]
         }
       ],
-      "orig": "Checklist IT-OFF-5 confirms account disablement, key recovery, and device quarantine. This section is identified as NSH-IT-225-P05-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Checklist IT-OFF-5 confirms account disablement, key recovery, and device quarantine. This section is identified as NSH-IT-225-P05-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Store task results, approvals, verification screenshots, system event references, and exception decisions in the approved case. Avoid exporting full access lists to local files. Screenshots should show the relevant state and timestamp without exposing unrelated user records or secrets.",
+      "text": "Store task results, approvals, verification screenshots, system event references, and exception decisions in the approved case. Avoid exporting full access lists to local files. Screenshots should show the relevant state and timestamp without exposing unrelated user records or secrets."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/83",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 486.55940000000004,
+            "r": 444.05639999999966,
+            "b": 456.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            274
+          ]
+        }
+      ],
+      "orig": "Checklist records follow the retention schedule applicable to access administration and separation work. A preservation instruction overrides routine disposal. Access to the checklist is limited to authorized IT administrators and other functions with an approved case need.",
+      "text": "Checklist records follow the retention schedule applicable to access administration and separation work. A preservation instruction overrides routine disposal. Access to the checklist is limited to authorized IT administrators and other functions with an approved case need."
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 449.11940000000004,
+            "r": 466.1758999999997,
+            "b": 430.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            209
+          ]
+        }
+      ],
+      "orig": "Quality reviewers compare timestamps and system states rather than relying on a generic completion mark. Any sampled discrepancy is linked to corrective follow-up without changing the original checklist entry.",
+      "text": "Quality reviewers compare timestamps and system states rather than relying on a generic completion mark. Any sampled discrepancy is linked to corrective follow-up without changing the original checklist entry."
+    },
+    {
+      "self_ref": "#/texts/85",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 424.419,
+            "r": 148.69199999999998,
+            "b": 414.7065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Related documents",
+      "text": "Related documents",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 404.8394,
+            "r": 224.46330000000012,
+            "b": 397.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "- NSH-IT-220, Device and Access Policy 2026",
+      "text": "NSH-IT-220, Device and Access Policy 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 389.7194,
+            "r": 241.52810000000014,
+            "b": 382.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            46
+          ]
+        }
+      ],
+      "orig": "- NSH-IT-520, Service Account Recovery Runbook",
+      "text": "NSH-IT-520, Service Account Recovery Runbook",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 374.5994,
+            "r": 242.00120000000013,
+            "b": 366.9219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            46
+          ]
+        }
+      ],
+      "orig": "- NSH-HR-240, Offboarding and Equipment Return",
+      "text": "NSH-HR-240, Offboarding and Equipment Return",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 359.4794,
+            "r": 231.84200000000013,
+            "b": 351.8019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            42
+          ]
+        }
+      ],
+      "orig": "- NSH-COMP-320, Records Retention Schedule",
+      "text": "NSH-COMP-320, Records Retention Schedule",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 344.3594,
+            "r": 254.92430000000013,
+            "b": 336.6819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            49
+          ]
+        }
+      ],
+      "orig": "- NSH-FAC-130, Building Badge and Access Standard",
+      "text": "NSH-FAC-130, Building Badge and Access Standard",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 330.81899999999996,
+            "r": 133.52999999999997,
+            "b": 321.1065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Revision history",
+      "text": "Revision history",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 273.159,
+            "r": 92.08649999999999,
+            "b": 263.4465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            7
+          ]
+        }
+      ],
+      "orig": "Support",
+      "text": "Support",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 253.57939999999996,
+            "r": 480.08669999999967,
+            "b": 223.58190000000002,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            274
+          ]
+        }
+      ],
+      "orig": "Questions about checklist execution go to the Identity and Access Management duty lead. Questions about physical returns go to the Asset Coordinator. The Director of Information Technology owns this checklist and approves material changes to its required verification steps.",
+      "text": "Questions about checklist execution go to the Identity and Access Management duty lead. Questions about physical returns go to the Asset Coordinator. The Director of Information Technology owns this checklist and approves material changes to its required verification steps."
+    },
+    {
+      "self_ref": "#/texts/94",
       "parent": {
         "$ref": "#/body"
       },
@@ -1699,7 +2962,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/95",
       "parent": {
         "$ref": "#/body"
       },
@@ -1727,7 +2990,290 @@
     }
   ],
   "pictures": [],
-  "tables": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.148826599121094,
+            "t": 306.3363342285156,
+            "r": 561.4337768554688,
+            "b": 269.81549072265625,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 491.553,
+              "r": 79.76100000000001,
+              "b": 497.5655,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 491.553,
+              "r": 263.6635,
+              "b": 497.5655,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 491.553,
+              "r": 421.52700000000004,
+              "b": 497.5655,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Summary",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 504.853,
+              "r": 74.71700000000001,
+              "b": 510.8655,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2026.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 504.853,
+              "r": 257.521,
+              "b": 510.8655,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2026-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 504.853,
+              "r": 543.272,
+              "b": 518.1655000000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Established IT-OFF-5, the HR-OFF-24 intake, and a two-business-day technical completion period.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 3,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 491.553,
+                "r": 79.76100000000001,
+                "b": 497.5655,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 491.553,
+                "r": 263.6635,
+                "b": 497.5655,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 491.553,
+                "r": 421.52700000000004,
+                "b": 497.5655,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Summary",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 504.853,
+                "r": 74.71700000000001,
+                "b": 510.8655,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2026.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 504.853,
+                "r": 257.521,
+                "b": 510.8655,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2026-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 504.853,
+                "r": 543.272,
+                "b": 518.1655000000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Established IT-OFF-5, the HR-OFF-24 intake, and a two-business-day technical completion period.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
   "key_value_items": [],
   "form_items": [],
   "pages": {

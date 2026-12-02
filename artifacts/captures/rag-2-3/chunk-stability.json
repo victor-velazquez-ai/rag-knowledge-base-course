@@ -1,104 +1,109 @@
 {
   "comparison": {
-    "first_count": 785,
+    "first_count": 799,
     "same_ids": true,
     "same_page_content": true,
-    "second_count": 785
+    "second_count": 799
   },
   "manual_chunks": [
     {
-      "chunk_id": "northstar-health:NSH-OPS-410:2026.1:d037fb71a45d:0000",
-      "embed_text": "Purpose and safe scope: trigger\nPage 1 defines the purpose and safe scope checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P01-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "chunk_id": "northstar-health:NSH-OPS-410:2026.1:0fad945da5b0:0000",
+      "embed_text": "Chapter 1 - Purpose and Operating Boundaries\nThis manual defines how Northstar Health site teams coordinate non-clinical operations. It covers opening and closing readiness, rooms and shared work areas, administrative systems, supplies, facilities, vendor access, staffing communications, downtime materials, and cross-functional disruptions. Intended readers are Clinic Operations Coordinators, Site Leads, Facilities and IT duty roles, Compliance staff, and managers supporting site continuity.\nNothing here directs clinical work, sets care priorities, or provides medical advice. Operational records must not contain patient names, record numbers, appointment details, or descriptions of care. When a business process uses controlled patient-related forms, the authorized function manages those forms; the operations coordinator manages only availability, custody, routing, and replenishment.",
       "metadata": {
         "allowed_roles": [
           "clinical_ops",
           "compliance"
         ],
-        "chunk_id": "northstar-health:NSH-OPS-410:2026.1:d037fb71a45d:0000",
-        "content_sha256": "d037fb71a45d99af8e7695210ef3a401a802289f0a6cc0f97fa1b51056d8d3f2",
+        "chunk_id": "northstar-health:NSH-OPS-410:2026.1:0fad945da5b0:0000",
+        "content_sha256": "0fad945da5b0dc5dd72d8dfee1de1b2efc770777a9a17ba694b1eb600053915b",
         "department": "clinical-operations",
         "document_id": "NSH-OPS-410",
         "effective_date": "2026-01-01",
         "fictional": true,
         "kind": "text",
         "knowledge_version": "2026.1",
+        "merged_section_count": 1,
         "page_end": 1,
         "page_start": 1,
         "revision": "2026.1",
         "section_path": [
-          "Purpose and safe scope: trigger"
+          "Chapter 1 - Purpose and Operating Boundaries"
         ],
         "source_refs": [
-          "#/texts/5"
+          "#/texts/5",
+          "#/texts/6"
         ],
         "status": "active",
         "tenant_id": "northstar-health",
         "title": "Clinic Operations Coordination Manual 2026"
       },
-      "page_content": "Page 1 defines the purpose and safe scope checkpoint and its evidence owner. This section is identified as NSH-OPS-410-P01-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "page_content": "This manual defines how Northstar Health site teams coordinate non-clinical operations. It covers opening and closing readiness, rooms and shared work areas, administrative systems, supplies, facilities, vendor access, staffing communications, downtime materials, and cross-functional disruptions. Intended readers are Clinic Operations Coordinators, Site Leads, Facilities and IT duty roles, Compliance staff, and managers supporting site continuity.\nNothing here directs clinical work, sets care priorities, or provides medical advice. Operational records must not contain patient names, record numbers, appointment details, or descriptions of care. When a business process uses controlled patient-related forms, the authorized function manages those forms; the operations coordinator manages only availability, custody, routing, and replenishment."
     },
     {
-      "chunk_id": "northstar-health:NSH-OPS-410:2026.1:46da5aa26d9c:0134",
-      "embed_text": "Closeout and improvement log: evidence and handoff\nThe evidence entry for closeout and improvement log retains source page 45, the active manual revision, and marker OPS410-45-C. This section is identified as NSH-OPS-410-P45-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "chunk_id": "northstar-health:NSH-OPS-410:2026.1:e151dcf8735c:0090",
+      "embed_text": "Revision History\n2026.1, Effective date = 2026-01-01. 2026.1, Summary = Issued the current coordination manual and integrated readiness, downtime, facilities, training, evidence, and closeout practices.",
       "metadata": {
         "allowed_roles": [
           "clinical_ops",
           "compliance"
         ],
-        "chunk_id": "northstar-health:NSH-OPS-410:2026.1:46da5aa26d9c:0134",
-        "content_sha256": "46da5aa26d9c9613dd3dd3ccda82cb3ea1db078c5ff8fe3d303f94c8c131d81d",
+        "chunk_id": "northstar-health:NSH-OPS-410:2026.1:e151dcf8735c:0090",
+        "content_sha256": "e151dcf8735c7c8f0384052e372f9b2047369ab3c64feac04f5afa6b680358e0",
         "department": "clinical-operations",
         "document_id": "NSH-OPS-410",
         "effective_date": "2026-01-01",
         "fictional": true,
-        "kind": "text",
+        "kind": "table",
         "knowledge_version": "2026.1",
+        "merged_section_count": 1,
         "page_end": 45,
         "page_start": 45,
         "revision": "2026.1",
         "section_path": [
-          "Closeout and improvement log: evidence and handoff"
+          "Revision History"
         ],
         "source_refs": [
-          "#/texts/493"
+          "#/tables/0"
         ],
         "status": "active",
         "tenant_id": "northstar-health",
         "title": "Clinic Operations Coordination Manual 2026"
       },
-      "page_content": "The evidence entry for closeout and improvement log retains source page 45, the active manual revision, and marker OPS410-45-C. This section is identified as NSH-OPS-410-P45-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "page_content": "2026.1, Effective date = 2026-01-01. 2026.1, Summary = Issued the current coordination manual and integrated readiness, downtime, facilities, training, evidence, and closeout practices."
     }
   ],
   "max_tokens": 450,
   "table_chunk": {
-    "chunk_id": "northstar-health:NSH-COMP-320:2026.1:b6d1ddc47966:0009",
-    "embed_text": "Controlling table\nSecurity access logs, Code = SEC-LOG. Security access logs, Retention = 7 years. Security access logs, Owner = Information Security. Vendor due diligence, Code = VEN-DD. Vendor due diligence, Retention = 6 years. Vendor due diligence, Owner = Compliance. Facilities work orders, Code = FAC-WO. Facilities work orders, Retention = 3 years. Facilities work orders, Owner = Facilities. Training completion, Code = TRN-COMP. Training completion, Retention = 5 years. Training completion, Owner = Training",
+    "chunk_id": "northstar-health:NSH-COMP-310-2025:2025.2:e7c236fff5ec:0015",
+    "embed_text": "Revision history\n2025.2, Effective date = 2025-02-01. 2025.2, Disposition = Used COMP-INC-8 and a 48-hour reporting period; superseded on 2026-01-01.. 2026.2, Effective date = 2026-01-01. 2026.2, Disposition = Current policy published as NSH-COMP-310.",
     "metadata": {
       "allowed_roles": [
+        "clinical_ops",
         "compliance"
       ],
-      "chunk_id": "northstar-health:NSH-COMP-320:2026.1:b6d1ddc47966:0009",
-      "content_sha256": "b6d1ddc479668122e978eadfdd75c049b145ba24da4c4e4297e5cee8f826675f",
+      "chunk_id": "northstar-health:NSH-COMP-310-2025:2025.2:e7c236fff5ec:0015",
+      "content_sha256": "e7c236fff5ec9f44aaf59a25acbbedc4678d9995ae003105dce4893262c156b8",
       "department": "compliance",
-      "document_id": "NSH-COMP-320",
-      "effective_date": "2026-01-01",
+      "document_id": "NSH-COMP-310-2025",
+      "effective_date": "2025-02-01",
       "fictional": true,
       "kind": "table",
-      "knowledge_version": "2026.1",
-      "page_end": 3,
-      "page_start": 3,
-      "revision": "2026.1",
+      "knowledge_version": "2025.2",
+      "merged_section_count": 1,
+      "page_end": 5,
+      "page_start": 5,
+      "revision": "2025.2",
       "section_path": [
-        "Controlling table"
+        "Revision history"
       ],
       "source_refs": [
         "#/tables/0"
       ],
-      "status": "active",
+      "status": "superseded",
       "tenant_id": "northstar-health",
-      "title": "Records Retention Schedule"
+      "title": "Incident Reporting and Notification 2025 — Superseded"
     },
-    "page_content": "Security access logs, Code = SEC-LOG. Security access logs, Retention = 7 years. Security access logs, Owner = Information Security. Vendor due diligence, Code = VEN-DD. Vendor due diligence, Retention = 6 years. Vendor due diligence, Owner = Compliance. Facilities work orders, Code = FAC-WO. Facilities work orders, Retention = 3 years. Facilities work orders, Owner = Facilities. Training completion, Code = TRN-COMP. Training completion, Retention = 5 years. Training completion, Owner = Training"
+    "page_content": "2025.2, Effective date = 2025-02-01. 2025.2, Disposition = Used COMP-INC-8 and a 48-hour reporting period; superseded on 2026-01-01.. 2026.2, Effective date = 2026-01-01. 2026.2, Disposition = Current policy published as NSH-COMP-310."
   },
   "tokenizer": "tiktoken:cl100k_base"
 }

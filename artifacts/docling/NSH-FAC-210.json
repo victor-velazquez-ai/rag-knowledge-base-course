@@ -4,7 +4,7 @@
   "name": "NSH-FAC-210",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 16274188685155342675,
+    "binary_hash": 17895329350906477793,
     "filename": "NSH-FAC-210.pdf"
   },
   "furniture": {
@@ -88,6 +88,9 @@
       },
       {
         "$ref": "#/texts/23"
+      },
+      {
+        "$ref": "#/tables/0"
       },
       {
         "$ref": "#/texts/24"
@@ -184,13 +187,189 @@
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/texts/87"
+      },
+      {
+        "$ref": "#/texts/88"
+      },
+      {
+        "$ref": "#/texts/89"
+      },
+      {
+        "$ref": "#/texts/90"
+      },
+      {
+        "$ref": "#/texts/91"
+      },
+      {
+        "$ref": "#/texts/92"
+      },
+      {
+        "$ref": "#/texts/93"
+      },
+      {
+        "$ref": "#/texts/94"
+      },
+      {
+        "$ref": "#/texts/95"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/100"
+      },
+      {
+        "$ref": "#/texts/101"
+      },
+      {
+        "$ref": "#/tables/1"
+      },
+      {
+        "$ref": "#/texts/102"
+      },
+      {
+        "$ref": "#/texts/103"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/60"
+        },
+        {
+          "$ref": "#/texts/61"
+        },
+        {
+          "$ref": "#/texts/62"
+        },
+        {
+          "$ref": "#/texts/63"
+        },
+        {
+          "$ref": "#/texts/64"
+        },
+        {
+          "$ref": "#/texts/65"
+        },
+        {
+          "$ref": "#/texts/66"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/96"
+        },
+        {
+          "$ref": "#/texts/97"
+        },
+        {
+          "$ref": "#/texts/98"
+        },
+        {
+          "$ref": "#/texts/99"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -253,15 +432,15 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "text",
+      "label": "section_header",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -271,7 +450,8 @@
         }
       ],
       "orig": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
-      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
+      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
+      "level": 1
     },
     {
       "self_ref": "#/texts/3",
@@ -286,9 +466,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 716.37,
-            "r": 315.26999999999987,
-            "b": 702.495,
+            "t": 725.0120000000001,
+            "r": 297.70799999999986,
+            "b": 712.062,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -314,19 +494,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 704.499,
+            "r": 93.85049999999998,
+            "b": 694.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            7
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Purpose",
+      "text": "Purpose",
       "level": 1
     },
     {
@@ -342,19 +522,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 664.6856,
-            "r": 466.3096,
-            "b": 591.3756,
+            "t": 684.9194,
+            "r": 453.75079999999963,
+            "b": 643.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            579
+            321
           ]
         }
       ],
-      "orig": "BMS-E17 identifies a building-management sensor communication fault. This section is identified as NSH-FAC-210-P01-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "BMS-E17 identifies a building-management sensor communication fault. This section is identified as NSH-FAC-210-P01-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This standard defines intake, priority, acknowledgment, dispatch, and escalation for Northstar Health building-maintenance requests. It helps Clinical Operations and Facilities coordinate rooms, utilities, supplies, vendors, and nonclinical downtime without confusing a service-level target with a guaranteed repair time.",
+      "text": "This standard defines intake, priority, acknowledgment, dispatch, and escalation for Northstar Health building-maintenance requests. It helps Clinical Operations and Facilities coordinate rooms, utilities, supplies, vendors, and nonclinical downtime without confusing a service-level target with a guaranteed repair time."
     },
     {
       "self_ref": "#/texts/6",
@@ -369,19 +549,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
+            "t": 637.899,
+            "r": 83.35049999999998,
+            "b": 628.1865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            22
+            5
           ]
         }
       ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
+      "orig": "Scope",
+      "text": "Scope",
       "level": 1
     },
     {
@@ -397,50 +577,22 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 466.3096,
-            "b": 481.2156,
+            "t": 618.3194,
+            "r": 457.42769999999973,
+            "b": 577.1619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            580
+            333
           ]
         }
       ],
-      "orig": "Priority-one facilities requests have a 30-minute acknowledgment SLA. This section is identified as NSH-FAC-210-P01-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Priority-one facilities requests have a 30-minute acknowledgment SLA. This section is identified as NSH-FAC-210-P01-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The standard applies to Facilities and clinical-operations coordinators submitting or managing building work at Northstar-controlled sites. It covers heating and cooling, electrical service, plumbing, doors, lighting, building-management alerts, minor repairs, housekeeping-related facility conditions, and other infrastructure work.",
+      "text": "The standard applies to Facilities and clinical-operations coordinators submitting or managing building work at Northstar-controlled sites. It covers heating and cooling, electrical service, plumbing, doors, lighting, building-management alerts, minor repairs, housekeeping-related facility conditions, and other infrastructure work."
     },
     {
       "self_ref": "#/texts/8",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 1,
-          "bbox": {
-            "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            36
-          ]
-        }
-      ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/9",
       "parent": {
         "$ref": "#/body"
       },
@@ -452,22 +604,268 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 444.3656,
-            "r": 481.63679999999977,
-            "b": 371.05559999999997,
+            "t": 569.7194,
+            "r": 475.41379999999975,
+            "b": 539.7219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            583
+            241
           ]
         }
       ],
-      "orig": "After two missed acknowledgments, escalation follows matrix NSH-OPS-470. This section is identified as NSH-FAC-210-P01-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "After two missed acknowledgments, escalation follows matrix NSH-OPS-470. This section is identified as NSH-FAC-210-P01-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Immediate building emergencies use NSH-FAC-120. Planned capital projects, landlord negotiations, and ordinary supply purchases follow their own processes. This document provides operational service levels and no medical or clinical guidance.",
+      "text": "Immediate building emergencies use NSH-FAC-120. Planned capital projects, landlord negotiations, and ordinary supply purchases follow their own processes. This document provides operational service levels and no medical or clinical guidance."
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 533.859,
+            "r": 106.09349999999998,
+            "b": 524.1465000000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Definitions",
+      "text": "Definitions",
+      "level": 1
     },
     {
       "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 514.2794,
+            "r": 486.0543999999996,
+            "b": 473.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            385
+          ]
+        }
+      ],
+      "orig": "Acknowledgment means Facilities has accepted the request, confirmed an owner, and communicated the next action. It is not the same as technician arrival or repair completion. Dispatch assigns a qualified internal technician or approved vendor. Restoration returns the service to acceptable use, sometimes through a temporary measure. Resolution completes repair and required follow-up.",
+      "text": "Acknowledgment means Facilities has accepted the request, confirmed an owner, and communicated the next action. It is not the same as technician arrival or repair completion. Dispatch assigns a qualified internal technician or approved vendor. Restoration returns the service to acceptable use, sometimes through a temporary measure. Resolution completes repair and required follow-up."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 467.259,
+            "r": 176.1495,
+            "b": 457.54650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "Priority-one service level",
+      "text": "Priority-one service level",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 447.67940000000004,
+            "r": 480.97479999999973,
+            "b": 417.6819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            312
+          ]
+        }
+      ],
+      "orig": "Priority-one facilities requests have a 30-minute acknowledgment SLA. The period begins when the request reaches the approved facilities intake channel with enough location and callback information for action. Acknowledgment states the assigned lead, immediate instruction, dispatch status, and next update time.",
+      "text": "Priority-one facilities requests have a 30-minute acknowledgment SLA. The period begins when the request reaches the approved facilities intake channel with enough location and callback information for action. Acknowledgment states the assigned lead, immediate instruction, dispatch status, and next update time."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 410.2394,
+            "r": 476.3516999999995,
+            "b": 380.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            237
+          ]
+        }
+      ],
+      "orig": "Priority one is used for a condition causing serious operational disruption or credible imminent building risk that is not already under the emergency procedure. The duty lead may activate FAC-RED if assessment shows the area must close.",
+      "text": "Priority one is used for a condition causing serious operational disruption or credible imminent building risk that is not already under the emergency procedure. The duty lead may activate FAC-RED if assessment shows the area must close."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 374.37899999999996,
+            "r": 237.9525,
+            "b": 364.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            32
+          ]
+        }
+      ],
+      "orig": "Building-management code BMS-E17",
+      "text": "Building-management code BMS-E17",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 354.7994,
+            "r": 474.05259999999976,
+            "b": 324.8019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            290
+          ]
+        }
+      ],
+      "orig": "BMS-E17 identifies a building-management sensor communication fault. It indicates that the building-management system is not receiving expected communication from a sensor or controller. The code does not, by itself, prove that temperature, airflow, or another physical condition is unsafe.",
+      "text": "BMS-E17 identifies a building-management sensor communication fault. It indicates that the building-management system is not receiving expected communication from a sensor or controller. The code does not, by itself, prove that temperature, airflow, or another physical condition is unsafe."
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 317.3594,
+            "r": 441.7821999999997,
+            "b": 287.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            265
+          ]
+        }
+      ],
+      "orig": "Facilities reviews the associated zone, last valid reading, related alarms, network or controller status, and observations from the site. Staff do not clear the code repeatedly without determining whether the sensor, communication path, or controller needs service.",
+      "text": "Facilities reviews the associated zone, last valid reading, related alarms, network or controller status, and observations from the site. Staff do not clear the code repeatedly without determining whether the sensor, communication path, or controller needs service."
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 279.9194,
+            "r": 453.76739999999967,
+            "b": 261.0819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            170
+          ]
+        }
+      ],
+      "orig": "Service levels are operational targets used for ownership and escalation. They do not authorize unsafe work, conceal a miss, or replace a vendor's contractual obligation.",
+      "text": "Service levels are operational targets used for ownership and escalation. They do not authorize unsafe work, conceal a miss, or replace a vendor's contractual obligation."
+    },
+    {
+      "self_ref": "#/texts/18",
       "parent": {
         "$ref": "#/body"
       },
@@ -494,7 +892,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/19",
       "parent": {
         "$ref": "#/body"
       },
@@ -521,7 +919,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/20",
       "parent": {
         "$ref": "#/body"
       },
@@ -548,7 +946,7 @@
       "text": "NSH-FAC-210"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/21",
       "parent": {
         "$ref": "#/body"
       },
@@ -575,7 +973,7 @@
       "text": "Building Maintenance Service Levels"
     },
     {
-      "self_ref": "#/texts/14",
+      "self_ref": "#/texts/22",
       "parent": {
         "$ref": "#/body"
       },
@@ -587,9 +985,9 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 346.9499999999999,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 327.27599999999984,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -603,7 +1001,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/15",
+      "self_ref": "#/texts/23",
       "parent": {
         "$ref": "#/body"
       },
@@ -615,23 +1013,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 123.03,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            23
+            15
           ]
         }
       ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
+      "orig": "Priority matrix",
+      "text": "Priority matrix",
       "level": 1
     },
     {
-      "self_ref": "#/texts/16",
+      "self_ref": "#/texts/24",
       "parent": {
         "$ref": "#/body"
       },
@@ -643,22 +1041,22 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 466.3096,
-            "b": 615.8556,
+            "t": 611.6393999999999,
+            "r": 456.9794999999996,
+            "b": 581.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            580
+            250
           ]
         }
       ],
-      "orig": "Priority-one facilities requests have a 30-minute acknowledgment SLA. This section is identified as NSH-FAC-210-P02-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Priority-one facilities requests have a 30-minute acknowledgment SLA. This section is identified as NSH-FAC-210-P02-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The duty lead assigns priority from observed operational impact, available alternatives, affected area, and risk of deterioration. Requesters provide facts and may describe urgency, but do not select a higher priority solely to obtain faster service.",
+      "text": "The duty lead assigns priority from observed operational impact, available alternatives, affected area, and risk of deterioration. Requesters provide facts and may describe urgency, but do not select a higher priority solely to obtain faster service."
     },
     {
-      "self_ref": "#/texts/17",
+      "self_ref": "#/texts/25",
       "parent": {
         "$ref": "#/body"
       },
@@ -670,23 +1068,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
+            "t": 575.779,
+            "r": 161.54399999999998,
+            "b": 566.0665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            17
+            21
           ]
         }
       ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
+      "orig": "Priority-one examples",
+      "text": "Priority-one examples",
       "level": 1
     },
     {
-      "self_ref": "#/texts/18",
+      "self_ref": "#/texts/26",
       "parent": {
         "$ref": "#/body"
       },
@@ -698,22 +1096,22 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 481.63679999999977,
-            "b": 505.6956,
+            "t": 556.1994,
+            "r": 464.84789999999964,
+            "b": 515.0418999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            583
+            338
           ]
         }
       ],
-      "orig": "After two missed acknowledgments, escalation follows matrix NSH-OPS-470. This section is identified as NSH-FAC-210-P02-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "After two missed acknowledgments, escalation follows matrix NSH-OPS-470. This section is identified as NSH-FAC-210-P02-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Examples may include loss of a required entrance with no practical alternate route, widespread utility degradation, a rapidly worsening leak outside an occupied zone, or failure of environmental controls affecting multiple operational rooms. A hazardous or unsafe condition is handled as an emergency rather than kept in the normal queue.",
+      "text": "Examples may include loss of a required entrance with no practical alternate route, widespread utility degradation, a rapidly worsening leak outside an occupied zone, or failure of environmental controls affecting multiple operational rooms. A hazardous or unsafe condition is handled as an emergency rather than kept in the normal queue."
     },
     {
-      "self_ref": "#/texts/19",
+      "self_ref": "#/texts/27",
       "parent": {
         "$ref": "#/body"
       },
@@ -725,23 +1123,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 228.53999999999996,
-            "b": 483.516,
+            "t": 509.179,
+            "r": 176.08650000000003,
+            "b": 499.4665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            25
           ]
         }
       ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
+      "orig": "Priority-two through four",
+      "text": "Priority-two through four",
       "level": 1
     },
     {
-      "self_ref": "#/texts/20",
+      "self_ref": "#/texts/28",
       "parent": {
         "$ref": "#/body"
       },
@@ -753,22 +1151,186 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 466.81559999999996,
-            "b": 395.5356,
+            "t": 489.5994,
+            "r": 478.6756999999996,
+            "b": 459.6019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            579
+            301
           ]
         }
       ],
-      "orig": "BMS-E17 identifies a building-management sensor communication fault. This section is identified as NSH-FAC-210-P02-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "BMS-E17 identifies a building-management sensor communication fault. This section is identified as NSH-FAC-210-P02-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "P2 applies where operations are materially impaired but can continue safely through a documented workaround. P3 covers localized faults with modest impact, such as a single noncritical fixture or room feature. P4 includes cosmetic damage and improvements that can be evaluated during routine planning.",
+      "text": "P2 applies where operations are materially impaired but can continue safely through a documented workaround. P3 covers localized faults with modest impact, such as a single noncritical fixture or room feature. P4 includes cosmetic damage and improvements that can be evaluated during routine planning."
     },
     {
-      "self_ref": "#/texts/21",
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 452.1594,
+            "r": 460.1832999999997,
+            "b": 422.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            239
+          ]
+        }
+      ],
+      "orig": "Several related low-priority requests may reveal a broader issue and be reclassified. Facilities links them and records the reason. Conversely, repair of an urgent symptom may reduce priority while a permanent correction remains scheduled.",
+      "text": "Several related low-priority requests may reveal a broader issue and be reclassified. Facilities links them and records the reason. Conversely, repair of an urgent symptom may reduce priority while a permanent correction remains scheduled."
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 416.299,
+            "r": 187.23749999999995,
+            "b": 406.5865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Service-level measurement",
+      "text": "Service-level measurement",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 396.7194,
+            "r": 454.6969999999996,
+            "b": 366.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            316
+          ]
+        }
+      ],
+      "orig": "The intake system records receipt, acknowledgment, dispatch, site arrival when relevant, restoration, and resolution. A clock may pause only for a documented reason defined in the service configuration, such as the requester's inability to provide required access. Vendor delay alone does not erase the elapsed time.",
+      "text": "The intake system records receipt, acknowledgment, dispatch, site arrival when relevant, restoration, and resolution. A clock may pause only for a documented reason defined in the service configuration, such as the requester's inability to provide required access. Vendor delay alone does not erase the elapsed time."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 359.2794,
+            "r": 467.60349999999954,
+            "b": 340.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            188
+          ]
+        }
+      ],
+      "orig": "Targets are measured from source timestamps. Staff should not close and reopen a request to reset the clock. A duplicate is linked to the original and retains the controlling receipt time.",
+      "text": "Targets are measured from source timestamps. Staff should not close and reopen a request to reset the clock. A duplicate is linked to the original and retains the controlling receipt time."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 334.579,
+            "r": 159.79049999999998,
+            "b": 324.86650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Planned maintenance",
+      "text": "Planned maintenance",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 314.99940000000004,
+            "r": 467.6200999999996,
+            "b": 285.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            265
+          ]
+        }
+      ],
+      "orig": "Work scheduled in advance uses the agreed maintenance window and communication plan rather than reactive acknowledgment targets. If a planned task causes unexpected operational impact, a separate reactive request is opened and prioritized from the actual condition.",
+      "text": "Work scheduled in advance uses the agreed maintenance window and communication plan rather than reactive acknowledgment targets. If a planned task causes unexpected operational impact, a separate reactive request is opened and prioritized from the actual condition."
+    },
+    {
+      "self_ref": "#/texts/35",
       "parent": {
         "$ref": "#/body"
       },
@@ -795,7 +1357,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/36",
       "parent": {
         "$ref": "#/body"
       },
@@ -822,7 +1384,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/37",
       "parent": {
         "$ref": "#/body"
       },
@@ -849,7 +1411,7 @@
       "text": "NSH-FAC-210"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/38",
       "parent": {
         "$ref": "#/body"
       },
@@ -876,7 +1438,7 @@
       "text": "Building Maintenance Service Levels"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/39",
       "parent": {
         "$ref": "#/body"
       },
@@ -888,9 +1450,9 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 346.9499999999999,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 327.27599999999984,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -904,7 +1466,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/26",
+      "self_ref": "#/texts/40",
       "parent": {
         "$ref": "#/body"
       },
@@ -916,23 +1478,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 126.52649999999997,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            14
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "Request intake",
+      "text": "Request intake",
       "level": 1
     },
     {
-      "self_ref": "#/texts/27",
+      "self_ref": "#/texts/41",
       "parent": {
         "$ref": "#/body"
       },
@@ -944,22 +1506,49 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 481.63679999999977,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 458.8635999999997,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            583
+            317
           ]
         }
       ],
-      "orig": "After two missed acknowledgments, escalation follows matrix NSH-OPS-470. This section is identified as NSH-FAC-210-P03-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "After two missed acknowledgments, escalation follows matrix NSH-OPS-470. This section is identified as NSH-FAC-210-P03-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The requester supplies the site, floor, room or equipment location, observed condition, discovery time, current operational effect, safe access instructions, and a callback role. Photographs may be added when they can be taken without entering a restricted or unsafe area. Avoid diagnosing equipment unless qualified.",
+      "text": "The requester supplies the site, floor, room or equipment location, observed condition, discovery time, current operational effect, safe access instructions, and a callback role. Photographs may be added when they can be taken without entering a restricted or unsafe area. Avoid diagnosing equipment unless qualified."
     },
     {
-      "self_ref": "#/texts/28",
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 668.3593999999999,
+            "r": 448.22299999999973,
+            "b": 638.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            311
+          ]
+        }
+      ],
+      "orig": "The intake coordinator checks for a duplicate, identifies the responsible building or landlord, assigns a provisional priority, and routes the request. Missing details are obtained promptly. An urgent request should not wait for optional photographs or an asset number when the location and condition are clear.",
+      "text": "The intake coordinator checks for a duplicate, identifies the responsible building or landlord, assigns a provisional priority, and routes the request. Missing details are obtained promptly. An urgent request should not wait for optional photographs or an asset number when the location and condition are clear."
+    },
+    {
+      "self_ref": "#/texts/43",
       "parent": {
         "$ref": "#/body"
       },
@@ -971,23 +1560,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 146.544,
-            "b": 593.6759999999999,
+            "t": 632.499,
+            "r": 138.7695,
+            "b": 622.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            14
           ]
         }
       ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
+      "orig": "Acknowledgment",
+      "text": "Acknowledgment",
       "level": 1
     },
     {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/44",
       "parent": {
         "$ref": "#/body"
       },
@@ -999,22 +1588,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 466.3096,
-            "b": 505.6956,
+            "t": 612.9194,
+            "r": 476.8164999999996,
+            "b": 582.9218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            579
+            323
           ]
         }
       ],
-      "orig": "BMS-E17 identifies a building-management sensor communication fault. This section is identified as NSH-FAC-210-P03-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "BMS-E17 identifies a building-management sensor communication fault. This section is identified as NSH-FAC-210-P03-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "An acceptable acknowledgment names the Facilities owner and provides an immediate instruction, dispatch status, next update target, and any access need. Automated receipt alone is not acknowledgment. If the request was misrouted, Facilities remains responsible for a warm handoff and informs the requester of the new owner.",
+      "text": "An acceptable acknowledgment names the Facilities owner and provides an immediate instruction, dispatch status, next update target, and any access need. Automated receipt alone is not acknowledgment. If the request was misrouted, Facilities remains responsible for a warm handoff and informs the requester of the new owner."
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/45",
       "parent": {
         "$ref": "#/body"
       },
@@ -1026,23 +1615,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 107.84399999999998,
-            "b": 483.516,
+            "t": 577.059,
+            "r": 180.80099999999993,
+            "b": 567.3465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            11
+            23
           ]
         }
       ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
+      "orig": "Dispatch and assessment",
+      "text": "Dispatch and assessment",
       "level": 1
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/46",
       "parent": {
         "$ref": "#/body"
       },
@@ -1054,22 +1643,213 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 466.81559999999996,
-            "b": 395.5356,
+            "t": 557.4793999999999,
+            "r": 457.4691999999996,
+            "b": 527.4819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            580
+            325
           ]
         }
       ],
-      "orig": "Priority-one facilities requests have a 30-minute acknowledgment SLA. This section is identified as NSH-FAC-210-P03-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Priority-one facilities requests have a 30-minute acknowledgment SLA. This section is identified as NSH-FAC-210-P03-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The duty lead selects a qualified technician, building engineer, landlord contact, or approved vendor. Dispatch information includes the observed condition and safe entry point without exposing unrelated restricted details. The responder checks in and records findings, actions, parts or vendor needs, and expected next step.",
+      "text": "The duty lead selects a qualified technician, building engineer, landlord contact, or approved vendor. Dispatch information includes the observed condition and safe entry point without exposing unrelated restricted details. The responder checks in and records findings, actions, parts or vendor needs, and expected next step."
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 520.0394,
+            "r": 449.15259999999944,
+            "b": 490.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            236
+          ]
+        }
+      ],
+      "orig": "Technicians do not perform work outside their authorization or bypass safety controls to meet an SLA. If the condition is more severe than reported, they stop, protect the area, and ask the duty lead to activate the emergency procedure.",
+      "text": "Technicians do not perform work outside their authorization or bypass safety controls to meet an SLA. If the condition is more severe than reported, they stop, protect the area, and ask the duty lead to activate the emergency procedure."
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 484.179,
+            "r": 185.442,
+            "b": 474.4665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "Restoration and resolution",
+      "text": "Restoration and resolution",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 464.5994,
+            "r": 448.2063999999997,
+            "b": 434.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            289
+          ]
+        }
+      ],
+      "orig": "A temporary restoration may reopen operations with limits, such as using an alternate room or isolating one fixture. The record describes the workaround, responsible monitor, expiration, and permanent repair plan. \"Operational\" is not a complete resolution when follow-up remains required.",
+      "text": "A temporary restoration may reopen operations with limits, such as using an alternate room or isolating one fixture. The record describes the workaround, responsible monitor, expiration, and permanent repair plan. \"Operational\" is not a complete resolution when follow-up remains required."
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 427.1594,
+            "r": 470.36739999999946,
+            "b": 397.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            272
+          ]
+        }
+      ],
+      "orig": "Resolution includes completed work, testing, cleanup, removal of temporary controls, requester communication, and closure evidence. When a part or landlord action remains outstanding, the work order stays open or transfers to a linked follow-up with transparent ownership.",
+      "text": "Resolution includes completed work, testing, cleanup, removal of temporary controls, requester communication, and closure evidence. When a part or landlord action remains outstanding, the work order stays open or transfers to a linked follow-up with transparent ownership."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 391.299,
+            "r": 132.3645,
+            "b": 381.5865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Update cadence",
+      "text": "Update cadence",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 371.7194,
+            "r": 471.30529999999953,
+            "b": 341.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            251
+          ]
+        }
+      ],
+      "orig": "P1 updates continue at the interval set by the duty lead until restoration or reclassification. P2 requests receive an update when assessment, scheduling, or expected restoration changes. P3 and P4 items show a clear assigned window or backlog status.",
+      "text": "P1 updates continue at the interval set by the duty lead until restoration or reclassification. P2 requests receive an update when assessment, scheduling, or expected restoration changes. P3 and P4 items show a clear assigned window or backlog status."
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 334.2794,
+            "r": 456.0415999999996,
+            "b": 315.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            167
+          ]
+        }
+      ],
+      "orig": "Requesters report material changes rather than opening duplicates. Facilities revises the priority when impact grows, a workaround fails, or new affected areas appear.",
+      "text": "Requesters report material changes rather than opening duplicates. Facilities revises the priority when impact grows, a workaround fails, or new affected areas appear."
+    },
+    {
+      "self_ref": "#/texts/54",
       "parent": {
         "$ref": "#/body"
       },
@@ -1096,7 +1876,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/55",
       "parent": {
         "$ref": "#/body"
       },
@@ -1123,7 +1903,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/56",
       "parent": {
         "$ref": "#/body"
       },
@@ -1150,7 +1930,7 @@
       "text": "NSH-FAC-210"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/57",
       "parent": {
         "$ref": "#/body"
       },
@@ -1177,7 +1957,7 @@
       "text": "Building Maintenance Service Levels"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/58",
       "parent": {
         "$ref": "#/body"
       },
@@ -1189,9 +1969,9 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 346.9499999999999,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 327.27599999999984,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1205,7 +1985,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/59",
       "parent": {
         "$ref": "#/body"
       },
@@ -1217,64 +1997,9 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            15
-          ]
-        }
-      ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/38",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 466.3096,
-            "b": 615.8556,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            579
-          ]
-        }
-      ],
-      "orig": "BMS-E17 identifies a building-management sensor communication fault. This section is identified as NSH-FAC-210-P04-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "BMS-E17 identifies a building-management sensor communication fault. This section is identified as NSH-FAC-210-P04-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/39",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
+            "t": 725.379,
+            "r": 146.94899999999998,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1283,12 +2008,215 @@
           ]
         }
       ],
-      "orig": "Related policies",
-      "text": "Related policies",
+      "orig": "BMS-E17 response",
+      "text": "BMS-E17 response",
       "level": 1
     },
     {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 705.7994,
+            "r": 369.7796999999998,
+            "b": 698.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            91
+          ]
+        }
+      ],
+      "orig": "1. Confirm the code, building, zone, sensor or controller identifier, and first alarm time.",
+      "text": "Confirm the code, building, zone, sensor or controller identifier, and first alarm time.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 690.6794,
+            "r": 324.59450000000004,
+            "b": 683.0019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            72
+          ]
+        }
+      ],
+      "orig": "2. Review the last valid reading and related building-management events.",
+      "text": "Review the last valid reading and related building-management events.",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 675.5594,
+            "r": 351.8267999999999,
+            "b": 667.8819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            83
+          ]
+        }
+      ],
+      "orig": "3. Contact the site for direct observations without asking staff to open equipment.",
+      "text": "Contact the site for direct observations without asking staff to open equipment.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 660.4394,
+            "r": 402.5480999999998,
+            "b": 652.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            92
+          ]
+        }
+      ],
+      "orig": "4. Check network, controller, power, and sensor communication status through approved tools.",
+      "text": "Check network, controller, power, and sensor communication status through approved tools.",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 645.3194,
+            "r": 436.6859999999997,
+            "b": 626.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            120
+          ]
+        }
+      ],
+      "orig": "5. Dispatch a qualified building technician or controls vendor when remote checks do not restore reliable communication.",
+      "text": "Dispatch a qualified building technician or controls vendor when remote checks do not restore reliable communication.",
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 619.0394,
+            "r": 382.24629999999996,
+            "b": 611.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            86
+          ]
+        }
+      ],
+      "orig": "6. Apply a documented monitoring or room-use measure while the reading is unavailable.",
+      "text": "Apply a documented monitoring or room-use measure while the reading is unavailable.",
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 603.9194,
+            "r": 367.94539999999984,
+            "b": 596.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            85
+          ]
+        }
+      ],
+      "orig": "7. Verify stable communication and plausible readings before clearing the work order.",
+      "text": "Verify stable communication and plausible readings before clearing the work order.",
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/67",
       "parent": {
         "$ref": "#/body"
       },
@@ -1300,22 +2228,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 466.3096,
-            "b": 505.6956,
+            "t": 588.7994,
+            "r": 440.84429999999986,
+            "b": 569.9618999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            580
+            213
           ]
         }
       ],
-      "orig": "Priority-one facilities requests have a 30-minute acknowledgment SLA. This section is identified as NSH-FAC-210-P04-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Priority-one facilities requests have a 30-minute acknowledgment SLA. This section is identified as NSH-FAC-210-P04-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Resetting the alert is not resolution if it returns or if the underlying device remains unreachable. Repeated faults are linked for trend review and may require controller, cabling, network, or sensor replacement.",
+      "text": "Resetting the alert is not resolution if it returns or if the underlying device remains unreachable. Repeated faults are linked for trend review and may require controller, cabling, network, or sensor replacement."
     },
     {
-      "self_ref": "#/texts/41",
+      "self_ref": "#/texts/68",
       "parent": {
         "$ref": "#/body"
       },
@@ -1327,23 +2255,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
+            "t": 564.0989999999999,
+            "r": 229.815,
+            "b": 554.3865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            20
+            32
           ]
         }
       ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
+      "orig": "Missed acknowledgment escalation",
+      "text": "Missed acknowledgment escalation",
       "level": 1
     },
     {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/69",
       "parent": {
         "$ref": "#/body"
       },
@@ -1355,22 +2283,241 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 481.63679999999977,
-            "b": 395.5356,
+            "t": 544.5193999999999,
+            "r": 452.80459999999965,
+            "b": 514.5219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            583
+            318
           ]
         }
       ],
-      "orig": "After two missed acknowledgments, escalation follows matrix NSH-OPS-470. This section is identified as NSH-FAC-210-P04-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "After two missed acknowledgments, escalation follows matrix NSH-OPS-470. This section is identified as NSH-FAC-210-P04-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "After two missed acknowledgments, escalation follows matrix NSH-OPS-470. The escalation uses the actual facilities priority and includes the work-order number, receipt times, attempted contacts, operational effect, current safeguard, and requested decision. Staff do not create a new request to conceal earlier misses.",
+      "text": "After two missed acknowledgments, escalation follows matrix NSH-OPS-470. The escalation uses the actual facilities priority and includes the work-order number, receipt times, attempted contacts, operational effect, current safeguard, and requested decision. Staff do not create a new request to conceal earlier misses."
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 507.0794,
+            "r": 470.37569999999965,
+            "b": 488.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            225
+          ]
+        }
+      ],
+      "orig": "The escalation matrix identifies the next operational leadership route. It does not replace emergency activation when conditions become unsafe. Facilities continues to seek a qualified responder while the escalation proceeds.",
+      "text": "The escalation matrix identifies the next operational leadership route. It does not replace emergency activation when conditions become unsafe. Facilities continues to seek a qualified responder while the escalation proceeds."
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 482.37899999999996,
+            "r": 226.8855,
+            "b": 472.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            32
+          ]
+        }
+      ],
+      "orig": "Vendor and landlord dependencies",
+      "text": "Vendor and landlord dependencies",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 462.7994,
+            "r": 473.55459999999965,
+            "b": 432.8019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            287
+          ]
+        }
+      ],
+      "orig": "Facilities records each dispatch, acceptance, estimated arrival, access requirement, and missed commitment. The Northstar duty lead remains the operational contact even when a landlord or vendor owns the repair. Procurement supports contract escalation for repeated performance failures.",
+      "text": "Facilities records each dispatch, acceptance, estimated arrival, access requirement, and missed commitment. The Northstar duty lead remains the operational contact even when a landlord or vendor owns the repair. Procurement supports contract escalation for repeated performance failures."
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 425.3594,
+            "r": 472.23489999999964,
+            "b": 395.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            238
+          ]
+        }
+      ],
+      "orig": "If a vendor cannot meet the needed response, the duty lead evaluates approved alternatives and operational relocation. An unapproved contractor may not be engaged solely to meet the target unless emergency purchasing authority permits it.",
+      "text": "If a vendor cannot meet the needed response, the duty lead evaluates approved alternatives and operational relocation. An unapproved contractor may not be engaged solely to meet the target unless emergency purchasing authority permits it."
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 389.49899999999997,
+            "r": 194.829,
+            "b": 379.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            29
+          ]
+        }
+      ],
+      "orig": "Service recovery verification",
+      "text": "Service recovery verification",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 369.9194,
+            "r": 468.52479999999946,
+            "b": 339.9219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            311
+          ]
+        }
+      ],
+      "orig": "The technician confirms equipment state, clears temporary locks or signage as authorized, and tests the affected function. The requester or site coordinator confirms that the operational area can be used as communicated. Building-management readings are observed long enough to identify an immediate recurrence.",
+      "text": "The technician confirms equipment state, clears temporary locks or signage as authorized, and tests the affected function. The requester or site coordinator confirms that the operational area can be used as communicated. Building-management readings are observed long enough to identify an immediate recurrence."
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 334.05899999999997,
+            "r": 141.1215,
+            "b": 324.3465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Post-event review",
+      "text": "Post-event review",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 314.4794,
+            "r": 466.65729999999974,
+            "b": 284.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            276
+          ]
+        }
+      ],
+      "orig": "A material P1, repeated BMS-E17, or two missed acknowledgments may trigger a review of staffing, vendor coverage, spare parts, monitoring, or intake routing. Improvement work receives a named owner and completion evidence outside the closed maintenance request when necessary.",
+      "text": "A material P1, repeated BMS-E17, or two missed acknowledgments may trigger a review of staffing, vendor coverage, spare parts, monitoring, or intake routing. Improvement work receives a named owner and completion evidence outside the closed maintenance request when necessary."
+    },
+    {
+      "self_ref": "#/texts/78",
       "parent": {
         "$ref": "#/body"
       },
@@ -1397,7 +2544,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/79",
       "parent": {
         "$ref": "#/body"
       },
@@ -1424,7 +2571,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/80",
       "parent": {
         "$ref": "#/body"
       },
@@ -1451,7 +2598,7 @@
       "text": "NSH-FAC-210"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/81",
       "parent": {
         "$ref": "#/body"
       },
@@ -1478,7 +2625,7 @@
       "text": "Building Maintenance Service Levels"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/82",
       "parent": {
         "$ref": "#/body"
       },
@@ -1490,9 +2637,9 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 346.9499999999999,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 327.27599999999984,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1506,7 +2653,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/83",
       "parent": {
         "$ref": "#/body"
       },
@@ -1518,23 +2665,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 181.96650000000002,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            27
+            26
           ]
         }
       ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
+      "orig": "Roles and responsibilities",
+      "text": "Roles and responsibilities",
       "level": 1
     },
     {
-      "self_ref": "#/texts/49",
+      "self_ref": "#/texts/84",
       "parent": {
         "$ref": "#/body"
       },
@@ -1546,50 +2693,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 466.3096,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 458.34899999999953,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            580
+            395
           ]
         }
       ],
-      "orig": "Priority-one facilities requests have a 30-minute acknowledgment SLA. This section is identified as NSH-FAC-210-P05-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Priority-one facilities requests have a 30-minute acknowledgment SLA. This section is identified as NSH-FAC-210-P05-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Clinical Operations reports observable conditions, describes workflow impact, follows interim room or supply instructions, and confirms service restoration. The Facilities intake coordinator records and routes requests. The duty lead assigns priority, owns P1 communication, dispatches resources, and authorizes reclassification. Technicians and vendors assess, repair, test, and record results.",
+      "text": "Clinical Operations reports observable conditions, describes workflow impact, follows interim room or supply instructions, and confirms service restoration. The Facilities intake coordinator records and routes requests. The duty lead assigns priority, owns P1 communication, dispatches resources, and authorizes reclassification. Technicians and vendors assess, repair, test, and record results."
     },
     {
-      "self_ref": "#/texts/50",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 5,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            14
-          ]
-        }
-      ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/51",
+      "self_ref": "#/texts/85",
       "parent": {
         "$ref": "#/body"
       },
@@ -1601,22 +2720,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 481.63679999999977,
-            "b": 505.6956,
+            "t": 657.1994,
+            "r": 465.2711999999996,
+            "b": 627.2018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            583
+            283
           ]
         }
       ],
-      "orig": "After two missed acknowledgments, escalation follows matrix NSH-OPS-470. This section is identified as NSH-FAC-210-P05-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "After two missed acknowledgments, escalation follows matrix NSH-OPS-470. This section is identified as NSH-FAC-210-P05-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Site coordinators manage local access and communications. Procurement supports vendor-performance action. Operations leadership receives escalations under NSH-OPS-470. Information Technology assists when a building-management communication path depends on supported network services.",
+      "text": "Site coordinators manage local access and communications. Procurement supports vendor-performance action. Operations leadership receives escalations under NSH-OPS-470. Information Technology assists when a building-management communication path depends on supported network services."
     },
     {
-      "self_ref": "#/texts/52",
+      "self_ref": "#/texts/86",
       "parent": {
         "$ref": "#/body"
       },
@@ -1628,9 +2747,9 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 183.19199999999995,
-            "b": 483.516,
+            "t": 621.3389999999999,
+            "r": 164.44200000000004,
+            "b": 611.6265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1639,12 +2758,12 @@
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "Records and reporting",
+      "text": "Records and reporting",
       "level": 1
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/87",
       "parent": {
         "$ref": "#/body"
       },
@@ -1656,22 +2775,412 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 466.81559999999996,
-            "b": 395.5356,
+            "t": 601.7593999999999,
+            "r": 482.75929999999954,
+            "b": 571.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            579
+            285
           ]
         }
       ],
-      "orig": "BMS-E17 identifies a building-management sensor communication fault. This section is identified as NSH-FAC-210-P05-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "BMS-E17 identifies a building-management sensor communication fault. This section is identified as NSH-FAC-210-P05-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The work order contains intake, priority, timestamps, acknowledgment, dispatch, findings, updates, restoration, resolution, vendor activity, and escalation. Facilities work orders use class FAC-WO under NSH-COMP-320. Related incident or hold records may require different preservation.",
+      "text": "The work order contains intake, priority, timestamps, acknowledgment, dispatch, findings, updates, restoration, resolution, vendor activity, and escalation. Facilities work orders use class FAC-WO under NSH-COMP-320. Related incident or hold records may require different preservation."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/88",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 564.3194,
+            "r": 460.6563999999995,
+            "b": 534.3218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            254
+          ]
+        }
+      ],
+      "orig": "Facilities reports acknowledgment performance by priority, missed targets, repeat faults, vendor response, and open temporary measures. Metrics retain enough detail to support improvement without publishing sensitive building-control information broadly.",
+      "text": "Facilities reports acknowledgment performance by priority, missed targets, repeat faults, vendor response, and open temporary measures. Metrics retain enough detail to support improvement without publishing sensitive building-control information broadly."
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 526.8793999999999,
+            "r": 463.4451999999998,
+            "b": 508.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            215
+          ]
+        }
+      ],
+      "orig": "The service manager reconciles samples of hotline, work-order, and building-management timestamps. Data corrections retain the source value, reason, authorizer, and date so performance reporting remains explainable.",
+      "text": "The service manager reconciles samples of hotline, work-order, and building-management timestamps. Data corrections retain the source value, reason, authorizer, and date so performance reporting remains explainable."
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 502.179,
+            "r": 107.85749999999996,
+            "b": 492.4665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "Exceptions",
+      "text": "Exceptions",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 482.5994,
+            "r": 484.66829999999976,
+            "b": 441.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            339
+          ]
+        }
+      ],
+      "orig": "The Director of Facilities may approve a site-specific service arrangement when landlord control, remote geography, or building design makes the standard dispatch model impractical. The arrangement documents alternate contacts, interim safeguards, targets, and review date. It cannot weaken emergency closure or conceal missed performance.",
+      "text": "The Director of Facilities may approve a site-specific service arrangement when landlord control, remote geography, or building design makes the standard dispatch model impractical. The arrangement documents alternate contacts, interim safeguards, targets, and review date. It cannot weaken emergency closure or conceal missed performance."
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 435.579,
+            "r": 150.45599999999996,
+            "b": 425.86650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Training and review",
+      "text": "Training and review",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 415.99940000000004,
+            "r": 471.28869999999966,
+            "b": 386.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            304
+          ]
+        }
+      ],
+      "orig": "Intake personnel learn priority assignment, acknowledgment content, warm handoffs, and escalation. Technicians learn documentation and service verification. Clinical-operations coordinators receive guidance on reporting observed conditions and distinguishing emergency activation from maintenance intake.",
+      "text": "Intake personnel learn priority assignment, acknowledgment content, warm handoffs, and escalation. Technicians learn documentation and service verification. Clinical-operations coordinators receive guidance on reporting observed conditions and distinguishing emergency activation from maintenance intake."
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 378.55940000000004,
+            "r": 472.18509999999964,
+            "b": 359.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            220
+          ]
+        }
+      ],
+      "orig": "The Facilities leadership team reviews service performance and recurring BMS faults on the established cadence. Material revisions to priorities or targets require controlled approval and communication to affected sites.",
+      "text": "The Facilities leadership team reviews service performance and recurring BMS faults on the established cadence. Material revisions to priorities or targets require controlled approval and communication to affected sites."
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 353.859,
+            "r": 148.69199999999998,
+            "b": 344.1465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Related documents",
+      "text": "Related documents",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 334.2794,
+            "r": 235.05410000000012,
+            "b": 326.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            45
+          ]
+        }
+      ],
+      "orig": "- NSH-FAC-120, Facilities Emergency Procedure",
+      "text": "NSH-FAC-120, Facilities Emergency Procedure",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 319.1594,
+            "r": 254.92430000000013,
+            "b": 311.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            49
+          ]
+        }
+      ],
+      "orig": "- NSH-FAC-130, Building Badge and Access Standard",
+      "text": "NSH-FAC-130, Building Badge and Access Standard",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 304.0394,
+            "r": 225.37630000000016,
+            "b": 296.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "- NSH-OPS-470, Escalation Matrix by Severity",
+      "text": "NSH-OPS-470, Escalation Matrix by Severity",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 288.9194,
+            "r": 231.84200000000013,
+            "b": 281.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            42
+          ]
+        }
+      ],
+      "orig": "- NSH-COMP-320, Records Retention Schedule",
+      "text": "NSH-COMP-320, Records Retention Schedule",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/100",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 275.3789999999999,
+            "r": 208.80450000000002,
+            "b": 265.66650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "Ownership and revision history",
+      "text": "Ownership and revision history",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/101",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 255.7994,
+            "r": 479.5554999999997,
+            "b": 236.9619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            179
+          ]
+        }
+      ],
+      "orig": "The Director of Facilities owns this standard. The Building Systems Manager maintains alarm-code procedures, and the Facilities Service Manager maintains work-order configuration.",
+      "text": "The Director of Facilities owns this standard. The Building Systems Manager maintains alarm-code procedures, and the Facilities Service Manager maintains work-order configuration."
+    },
+    {
+      "self_ref": "#/texts/102",
       "parent": {
         "$ref": "#/body"
       },
@@ -1698,7 +3207,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/103",
       "parent": {
         "$ref": "#/body"
       },
@@ -1726,7 +3235,1138 @@
     }
   ],
   "pictures": [],
-  "tables": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 50.38534927368164,
+            "t": 700.9567642211914,
+            "r": 561.2301635742188,
+            "b": 611.9040985107422,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 96.99299999999994,
+              "r": 75.06150000000001,
+              "b": 103.00549999999987,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Priority",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 96.99299999999994,
+              "r": 230.3255,
+              "b": 103.00549999999987,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Typical condition",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 96.99299999999994,
+              "r": 376.9185,
+              "b": 103.00549999999987,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Acknowledgment target",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 96.99299999999994,
+              "r": 493.52700000000004,
+              "b": 103.00549999999987,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Operating approach",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 110.293,
+              "r": 62.789500000000004,
+              "b": 116.30549999999994,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "P1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 110.29299999999989,
+              "r": 294.25950000000006,
+              "b": 123.60549999999989,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Serious disruption or credible imminent building risk",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 110.293,
+              "r": 340.7915,
+              "b": 116.30549999999994,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "30 minutes",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 110.29299999999989,
+              "r": 541.2045,
+              "b": 123.60549999999989,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Duty-lead ownership, rapid dispatch, frequent updates",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 130.89299999999992,
+              "r": 62.789500000000004,
+              "b": 136.90549999999985,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "P2",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 130.89299999999992,
+              "r": 287.766,
+              "b": 144.20549999999992,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Material degradation with a workable short-term alternative",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 130.89299999999992,
+              "r": 358.1335,
+              "b": 136.90549999999985,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "2 business hours",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 130.89299999999992,
+              "r": 539.768,
+              "b": 144.20549999999992,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Same-day assessment and planned restoration",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 151.49299999999994,
+              "r": 62.789500000000004,
+              "b": 157.50549999999987,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "P3",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 151.49299999999994,
+              "r": 282.345,
+              "b": 164.80549999999994,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Limited impact requiring scheduled corrective work",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 151.49299999999994,
+              "r": 352.355,
+              "b": 157.50549999999987,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "1 business day",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 151.49299999999994,
+              "r": 539.3975,
+              "b": 157.50549999999987,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Assign technician or vendor window",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 172.09299999999996,
+              "r": 62.789500000000004,
+              "b": 178.1054999999999,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "P4",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 172.09299999999996,
+              "r": 301.1170000000001,
+              "b": 178.1054999999999,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Cosmetic, minor, or improvement request",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 172.09299999999996,
+              "r": 355.605,
+              "b": 178.1054999999999,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "3 business days",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 172.09299999999996,
+              "r": 547.3535,
+              "b": 178.1054999999999,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Plan with routine maintenance backlog",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 5,
+        "num_cols": 4,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 96.99299999999994,
+                "r": 75.06150000000001,
+                "b": 103.00549999999987,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Priority",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 96.99299999999994,
+                "r": 230.3255,
+                "b": 103.00549999999987,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Typical condition",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 96.99299999999994,
+                "r": 376.9185,
+                "b": 103.00549999999987,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Acknowledgment target",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 96.99299999999994,
+                "r": 493.52700000000004,
+                "b": 103.00549999999987,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Operating approach",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 110.293,
+                "r": 62.789500000000004,
+                "b": 116.30549999999994,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "P1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 110.29299999999989,
+                "r": 294.25950000000006,
+                "b": 123.60549999999989,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Serious disruption or credible imminent building risk",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 110.293,
+                "r": 340.7915,
+                "b": 116.30549999999994,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "30 minutes",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 110.29299999999989,
+                "r": 541.2045,
+                "b": 123.60549999999989,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Duty-lead ownership, rapid dispatch, frequent updates",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 130.89299999999992,
+                "r": 62.789500000000004,
+                "b": 136.90549999999985,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "P2",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 130.89299999999992,
+                "r": 287.766,
+                "b": 144.20549999999992,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Material degradation with a workable short-term alternative",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 130.89299999999992,
+                "r": 358.1335,
+                "b": 136.90549999999985,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "2 business hours",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 130.89299999999992,
+                "r": 539.768,
+                "b": 144.20549999999992,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Same-day assessment and planned restoration",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 151.49299999999994,
+                "r": 62.789500000000004,
+                "b": 157.50549999999987,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "P3",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 151.49299999999994,
+                "r": 282.345,
+                "b": 164.80549999999994,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Limited impact requiring scheduled corrective work",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 151.49299999999994,
+                "r": 352.355,
+                "b": 157.50549999999987,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "1 business day",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 151.49299999999994,
+                "r": 539.3975,
+                "b": 157.50549999999987,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Assign technician or vendor window",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 172.09299999999996,
+                "r": 62.789500000000004,
+                "b": 178.1054999999999,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "P4",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 172.09299999999996,
+                "r": 301.1170000000001,
+                "b": 178.1054999999999,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Cosmetic, minor, or improvement request",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 172.09299999999996,
+                "r": 355.605,
+                "b": 178.1054999999999,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "3 business days",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 172.09299999999996,
+                "r": 547.3535,
+                "b": 178.1054999999999,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Plan with routine maintenance backlog",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    },
+    {
+      "self_ref": "#/tables/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.127906799316406,
+            "t": 224.77362060546875,
+            "r": 561.4298706054688,
+            "b": 189.2247314453125,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 573.273,
+              "r": 79.76100000000001,
+              "b": 579.2855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 573.273,
+              "r": 263.6635,
+              "b": 579.2855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 573.273,
+              "r": 421.52700000000004,
+              "b": 579.2855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Summary",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 586.573,
+              "r": 74.71700000000001,
+              "b": 592.5855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2026.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 586.573,
+              "r": 257.521,
+              "b": 592.5855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2026-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 586.573,
+              "r": 531.0065000000001,
+              "b": 599.8855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Established the 30-minute P1 acknowledgment, BMS-E17 handling, and two-miss escalation.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 3,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 573.273,
+                "r": 79.76100000000001,
+                "b": 579.2855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 573.273,
+                "r": 263.6635,
+                "b": 579.2855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 573.273,
+                "r": 421.52700000000004,
+                "b": 579.2855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Summary",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 586.573,
+                "r": 74.71700000000001,
+                "b": 592.5855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2026.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 586.573,
+                "r": 257.521,
+                "b": 592.5855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2026-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 586.573,
+                "r": 531.0065000000001,
+                "b": 599.8855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Established the 30-minute P1 acknowledgment, BMS-E17 handling, and two-miss escalation.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
   "key_value_items": [],
   "form_items": [],
   "pages": {

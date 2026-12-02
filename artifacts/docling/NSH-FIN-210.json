@@ -4,7 +4,7 @@
   "name": "NSH-FIN-210",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 1786125795400858589,
+    "binary_hash": 11563039735627158719,
     "filename": "NSH-FIN-210.pdf"
   },
   "furniture": {
@@ -184,13 +184,172 @@
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/92"
+      },
+      {
+        "$ref": "#/texts/93"
+      },
+      {
+        "$ref": "#/texts/94"
+      },
+      {
+        "$ref": "#/texts/95"
+      },
+      {
+        "$ref": "#/texts/96"
+      },
+      {
+        "$ref": "#/texts/97"
+      },
+      {
+        "$ref": "#/texts/98"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/99"
+      },
+      {
+        "$ref": "#/texts/100"
+      },
+      {
+        "$ref": "#/texts/101"
+      },
+      {
+        "$ref": "#/texts/102"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/87"
+        },
+        {
+          "$ref": "#/texts/88"
+        },
+        {
+          "$ref": "#/texts/89"
+        },
+        {
+          "$ref": "#/texts/90"
+        },
+        {
+          "$ref": "#/texts/91"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -259,9 +418,9 @@
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -287,9 +446,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 716.37,
-            "r": 295.2599999999999,
-            "b": 702.495,
+            "t": 725.0120000000001,
+            "r": 279.032,
+            "b": 712.062,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -315,19 +474,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 704.499,
+            "r": 93.85049999999998,
+            "b": 694.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            7
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Purpose",
+      "text": "Purpose",
       "level": 1
     },
     {
@@ -343,19 +502,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 664.6856,
-            "r": 463.8163999999999,
-            "b": 591.3756,
+            "t": 684.9194,
+            "r": 444.07299999999975,
+            "b": 643.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            567
+            385
           ]
         }
       ],
-      "orig": "A department manager may approve purchases up to USD 5,000. This section is identified as NSH-FIN-210-P01-A. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "A department manager may approve purchases up to USD 5,000. This section is identified as NSH-FIN-210-P01-A. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This standard defines financial approval for Northstar Health purchases before a commitment is made to a supplier. It separates authority to request goods or services from authority to approve expenditure, issue a purchase order, validate receipt, and release payment. The controls support budget discipline, competitive sourcing, accurate accounting, and a reviewable decision record.",
+      "text": "This standard defines financial approval for Northstar Health purchases before a commitment is made to a supplier. It separates authority to request goods or services from authority to approve expenditure, issue a purchase order, validate receipt, and release payment. The controls support budget discipline, competitive sourcing, accurate accounting, and a reviewable decision record."
     },
     {
       "self_ref": "#/texts/6",
@@ -370,19 +529,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
+            "t": 637.899,
+            "r": 83.35049999999998,
+            "b": 628.1865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            22
+            5
           ]
         }
       ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
+      "orig": "Scope",
+      "text": "Scope",
       "level": 1
     },
     {
@@ -398,50 +557,22 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 462.2707999999999,
-            "b": 481.2156,
+            "t": 618.3194,
+            "r": 471.28039999999953,
+            "b": 577.1619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            585
+            354
           ]
         }
       ],
-      "orig": "Purchases above USD 25,000 require finance director and procurement approval. This section is identified as NSH-FIN-210-P01-B. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Purchases above USD 25,000 require finance director and procurement approval. This section is identified as NSH-FIN-210-P01-B. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The standard applies to purchases made with company funds, including goods, services, subscriptions, renewals, rentals, and facilities work. It covers purchase requisitions and any other approved buying channel. Payroll, employee benefit payments, tax remittances, and transactions governed by a separate treasury authorization are outside this document.",
+      "text": "The standard applies to purchases made with company funds, including goods, services, subscriptions, renewals, rentals, and facilities work. It covers purchase requisitions and any other approved buying channel. Payroll, employee benefit payments, tax remittances, and transactions governed by a separate treasury authorization are outside this document."
     },
     {
       "self_ref": "#/texts/8",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 1,
-          "bbox": {
-            "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            36
-          ]
-        }
-      ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/9",
       "parent": {
         "$ref": "#/body"
       },
@@ -453,22 +584,214 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 444.3656,
-            "r": 499.00640000000004,
-            "b": 371.05559999999997,
+            "t": 569.7194,
+            "r": 475.91179999999946,
+            "b": 528.5618999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            550
+            351
           ]
         }
       ],
-      "orig": "The approval record uses form NSH-FRM-210. This section is identified as NSH-FIN-210-P01-C. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The approval record uses form NSH-FRM-210. This section is identified as NSH-FIN-210-P01-C. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Splitting a requirement into smaller requisitions, invoices, payment methods, or dates to avoid an approval threshold is prohibited. Related purchases that form one business need must be evaluated together. Finance or Procurement may aggregate transactions when scope, supplier, timing, or intended use shows that they are part of a single commitment.",
+      "text": "Splitting a requirement into smaller requisitions, invoices, payment methods, or dates to avoid an approval threshold is prohibited. Related purchases that form one business need must be evaluated together. Finance or Procurement may aggregate transactions when scope, supplier, timing, or intended use shows that they are part of a single commitment."
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 522.699,
+            "r": 106.09349999999998,
+            "b": 512.9865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Definitions",
+      "text": "Definitions",
+      "level": 1
     },
     {
       "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 503.11940000000004,
+            "r": 471.7534999999997,
+            "b": 450.8019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            453
+          ]
+        }
+      ],
+      "orig": "Purchase value means the total expected company commitment, excluding recoverable taxes but including setup, freight, implementation, options that are reasonably expected to be exercised, and the full committed term. Requester is the person preparing the business need. Approver is the role authorized for the applicable value. Commitment includes a signed agreement, accepted quote, verbal order, click-through acceptance, or instruction to begin work.",
+      "text": "Purchase value means the total expected company commitment, excluding recoverable taxes but including setup, freight, implementation, options that are reasonably expected to be exercised, and the full committed term. Requester is the person preparing the business need. Approver is the role authorized for the applicable value. Commitment includes a signed agreement, accepted quote, verbal order, click-through acceptance, or instruction to begin work."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 444.93899999999996,
+            "r": 146.92799999999997,
+            "b": 435.2265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "Approval Authority",
+      "text": "Approval Authority",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 425.3594,
+            "r": 495.76539999999966,
+            "b": 395.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            303
+          ]
+        }
+      ],
+      "orig": "A department manager may approve purchases up to USD 5,000. The manager must own the benefiting budget or have documented authority over it. Self-approval is not permitted when the manager is also the supplier, has a personal interest in the transaction, or would directly receive a nonbusiness benefit.",
+      "text": "A department manager may approve purchases up to USD 5,000. The manager must own the benefiting budget or have documented authority over it. Self-approval is not permitted when the manager is also the supplier, has a personal interest in the transaction, or would directly receive a nonbusiness benefit."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 387.9194,
+            "r": 486.5108999999997,
+            "b": 357.9219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            305
+          ]
+        }
+      ],
+      "orig": "Standard purchases from USD 5,001 through USD 25,000 require Finance Manager approval. Purchases above USD 25,000 require finance director and procurement approval. The Procurement approval confirms sourcing and contracting requirements; it does not replace the Finance Director's financial authorization.",
+      "text": "Standard purchases from USD 5,001 through USD 25,000 require Finance Manager approval. Purchases above USD 25,000 require finance director and procurement approval. The Procurement approval confirms sourcing and contracting requirements; it does not replace the Finance Director's financial authorization."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 352.05899999999997,
+            "r": 101.4315,
+            "b": 342.3465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "Core Rule",
+      "text": "Core Rule",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 332.4794,
+            "r": 471.2720999999996,
+            "b": 302.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            325
+          ]
+        }
+      ],
+      "orig": "Required approval must be obtained before an order is placed or work begins. An invoice received after an unauthorized commitment does not create retroactive authority. The requester immediately discloses the situation to Finance and Procurement so the company can determine the lawful and operationally appropriate response.",
+      "text": "Required approval must be obtained before an order is placed or work begins. An invoice received after an unauthorized commitment does not create retroactive authority. The requester immediately discloses the situation to Finance and Procurement so the company can determine the lawful and operationally appropriate response."
+    },
+    {
+      "self_ref": "#/texts/16",
       "parent": {
         "$ref": "#/body"
       },
@@ -495,7 +818,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/17",
       "parent": {
         "$ref": "#/body"
       },
@@ -522,7 +845,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/18",
       "parent": {
         "$ref": "#/body"
       },
@@ -549,7 +872,7 @@
       "text": "NSH-FIN-210"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/19",
       "parent": {
         "$ref": "#/body"
       },
@@ -576,7 +899,7 @@
       "text": "Purchase Approval Standard 2026"
     },
     {
-      "self_ref": "#/texts/14",
+      "self_ref": "#/texts/20",
       "parent": {
         "$ref": "#/body"
       },
@@ -588,23 +911,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 326.9399999999999,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 416.74999999999983,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            35
+            49
           ]
         }
       ],
-      "orig": "Purchase Approval Standard 2026 - 2",
-      "text": "Purchase Approval Standard 2026 - 2",
+      "orig": "Purchase Approval Standard 2026 - Request Package",
+      "text": "Purchase Approval Standard 2026 - Request Package",
       "level": 1
     },
     {
-      "self_ref": "#/texts/15",
+      "self_ref": "#/texts/21",
       "parent": {
         "$ref": "#/body"
       },
@@ -616,23 +939,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 136.4385,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            23
+            15
           ]
         }
       ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
+      "orig": "Approval Record",
+      "text": "Approval Record",
       "level": 1
     },
     {
-      "self_ref": "#/texts/16",
+      "self_ref": "#/texts/22",
       "parent": {
         "$ref": "#/body"
       },
@@ -644,22 +967,49 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 462.2707999999999,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 456.9545999999996,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            585
+            322
           ]
         }
       ],
-      "orig": "Purchases above USD 25,000 require finance director and procurement approval. This section is identified as NSH-FIN-210-P02-A. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Purchases above USD 25,000 require finance director and procurement approval. This section is identified as NSH-FIN-210-P02-A. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The approval record uses form NSH-FRM-210. The requester completes the current version and links it to the requisition or purchasing record. The form identifies the business purpose, department, accounting code, supplier, total purchase value, term, funding status, requested date, and related contract or sourcing record.",
+      "text": "The approval record uses form NSH-FRM-210. The requester completes the current version and links it to the requisition or purchasing record. The form identifies the business purpose, department, accounting code, supplier, total purchase value, term, funding status, requested date, and related contract or sourcing record."
     },
     {
-      "self_ref": "#/texts/17",
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 668.3593999999999,
+            "r": 456.08309999999966,
+            "b": 638.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            276
+          ]
+        }
+      ],
+      "orig": "Approvers act on the complete package, not on an isolated total copied into an email. If price, quantity, term, scope, or supplier changes materially after approval, the requester updates the form and obtains the approval required for the revised commitment before proceeding.",
+      "text": "Approvers act on the complete package, not on an isolated total copied into an email. If price, quantity, term, scope, or supplier changes materially after approval, the requester updates the form and obtains the approval required for the revised commitment before proceeding."
+    },
+    {
+      "self_ref": "#/texts/24",
       "parent": {
         "$ref": "#/body"
       },
@@ -671,9 +1021,255 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
+            "t": 632.499,
+            "r": 198.861,
+            "b": 622.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "Required Supporting Material",
+      "text": "Required Supporting Material",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 612.9194,
+            "r": 458.38219999999967,
+            "b": 571.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            362
+          ]
+        }
+      ],
+      "orig": "The package includes a supplier quote or other pricing basis, the proposed scope, delivery or service dates, budget confirmation, and the procurement route. When applicable, it also contains competitive-bid evidence, a sole-source justification, contract review, vendor due-diligence status, information-security review, facilities review, or a renewal analysis.",
+      "text": "The package includes a supplier quote or other pricing basis, the proposed scope, delivery or service dates, budget confirmation, and the procurement route. When applicable, it also contains competitive-bid evidence, a sole-source justification, contract review, vendor due-diligence status, information-security review, facilities review, or a renewal analysis."
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 564.3194,
+            "r": 497.10999999999956,
+            "b": 534.3218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            253
+          ]
+        }
+      ],
+      "orig": "Documents should be stored in the approved purchasing location and referenced from NSH-FRM-210. Approvers should not rely on attachments available only in personal mailboxes. Sensitive supplier information receives access appropriate to the transaction.",
+      "text": "Documents should be stored in the approved purchasing location and referenced from NSH-FRM-210. Approvers should not rely on attachments available only in personal mailboxes. Sensitive supplier information receives access appropriate to the transaction."
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 528.459,
+            "r": 142.287,
+            "b": 518.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Requester Review",
+      "text": "Requester Review",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 508.87940000000003,
+            "r": 473.1478999999996,
+            "b": 478.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            329
+          ]
+        }
+      ],
+      "orig": "Before submission, the requester confirms that the value reflects the whole commitment and that the need has not been divided. The requester also checks whether an existing agreement, catalog, inventory source, or approved supplier can satisfy the requirement. A preferred product does not by itself justify avoiding competition.",
+      "text": "Before submission, the requester confirms that the value reflects the whole commitment and that the need has not been divided. The requester also checks whether an existing agreement, catalog, inventory source, or approved supplier can satisfy the requirement. A preferred product does not by itself justify avoiding competition."
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 471.43940000000003,
+            "r": 463.4534999999997,
+            "b": 441.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            266
+          ]
+        }
+      ],
+      "orig": "For a renewal, the requester assesses current use, remaining licenses or capacity, price change, notice deadline, and whether the company still needs the service. Automatic renewal language must be surfaced early enough for Procurement and the business owner to act.",
+      "text": "For a renewal, the requester assesses current use, remaining licenses or capacity, price change, notice deadline, and whether the company still needs the service. Automatic renewal language must be surfaced early enough for Procurement and the business owner to act."
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 435.579,
+            "r": 137.61450000000002,
+            "b": 425.86650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "Approver Review",
+      "text": "Approver Review",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 415.99940000000004,
+            "r": 458.3572999999996,
+            "b": 386.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            321
+          ]
+        }
+      ],
+      "orig": "The approver confirms business necessity, available budget, reasonable value, correct authority level, and absence of a conflict. Approval may be denied, returned for more information, or conditioned on a defined procurement action. An approval comment should explain a material condition rather than merely state \"okay.\"",
+      "text": "The approver confirms business necessity, available budget, reasonable value, correct authority level, and absence of a conflict. Approval may be denied, returned for more information, or conditioned on a defined procurement action. An approval comment should explain a material condition rather than merely state \"okay.\""
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 378.55940000000004,
+            "r": 472.4008999999997,
+            "b": 348.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            272
+          ]
+        }
+      ],
+      "orig": "Finance reviews accounting treatment and funding. Procurement reviews supplier selection, required competition, contract route, and purchase-order readiness. Neither team should mark another function's work complete without the supporting status in the appropriate record.",
+      "text": "Finance reviews accounting treatment and funding. Procurement reviews supplier selection, required competition, contract route, and purchase-order readiness. Neither team should mark another function's work complete without the supporting status in the appropriate record."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 342.699,
+            "r": 149.86799999999997,
+            "b": 332.98650000000004,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -682,12 +1278,12 @@
           ]
         }
       ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
+      "orig": "Approval Sequence",
+      "text": "Approval Sequence",
       "level": 1
     },
     {
-      "self_ref": "#/texts/18",
+      "self_ref": "#/texts/34",
       "parent": {
         "$ref": "#/body"
       },
@@ -699,77 +1295,22 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 498.5004,
-            "b": 505.6956,
+            "t": 323.11940000000004,
+            "r": 460.1915999999996,
+            "b": 281.9619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            550
+            335
           ]
         }
       ],
-      "orig": "The approval record uses form NSH-FRM-210. This section is identified as NSH-FIN-210-P02-B. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The approval record uses form NSH-FRM-210. This section is identified as NSH-FIN-210-P02-B. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "When multiple approvals are required, the system routes them in the configured order. A Finance Director may review before Procurement completes final contracting, but no commitment may be issued until every required approval is present. Delegated approval must be active, written, and within the delegate's limit on the decision date.",
+      "text": "When multiple approvals are required, the system routes them in the configured order. A Finance Director may review before Procurement completes final contracting, but no commitment may be issued until every required approval is present. Delegated approval must be active, written, and within the delegate's limit on the decision date."
     },
     {
-      "self_ref": "#/texts/19",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 494.616,
-            "r": 228.53999999999996,
-            "b": 483.516,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            29
-          ]
-        }
-      ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/20",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 468.8456,
-            "r": 463.8163999999999,
-            "b": 395.5356,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            567
-          ]
-        }
-      ],
-      "orig": "A department manager may approve purchases up to USD 5,000. This section is identified as NSH-FIN-210-P02-C. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "A department manager may approve purchases up to USD 5,000. This section is identified as NSH-FIN-210-P02-C. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/21",
+      "self_ref": "#/texts/35",
       "parent": {
         "$ref": "#/body"
       },
@@ -796,7 +1337,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/36",
       "parent": {
         "$ref": "#/body"
       },
@@ -823,7 +1364,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/37",
       "parent": {
         "$ref": "#/body"
       },
@@ -850,7 +1391,7 @@
       "text": "NSH-FIN-210"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/38",
       "parent": {
         "$ref": "#/body"
       },
@@ -877,7 +1418,7 @@
       "text": "Purchase Approval Standard 2026"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/39",
       "parent": {
         "$ref": "#/body"
       },
@@ -889,9 +1430,201 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 326.9399999999999,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 434.6419999999998,
+            "b": 732.942,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            52
+          ]
+        }
+      ],
+      "orig": "Purchase Approval Standard 2026 - Purchase Execution",
+      "text": "Purchase Approval Standard 2026 - Purchase Execution",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 725.379,
+            "r": 212.301,
+            "b": 715.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "Requisition and Purchase Order",
+      "text": "Requisition and Purchase Order",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 705.7994,
+            "r": 468.9812999999997,
+            "b": 664.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            338
+          ]
+        }
+      ],
+      "orig": "After financial approval, Procurement converts an eligible requisition into a purchase order or another authorized commitment. The purchase order identifies the approved supplier, value, scope, delivery location, and commercial terms. Requesters must not tell a supplier that an internal approval number is equivalent to a purchase order.",
+      "text": "After financial approval, Procurement converts an eligible requisition into a purchase order or another authorized commitment. The purchase order identifies the approved supplier, value, scope, delivery location, and commercial terms. Requesters must not tell a supplier that an internal approval number is equivalent to a purchase order."
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 462.5487999999996,
+            "b": 627.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            274
+          ]
+        }
+      ],
+      "orig": "Changes that increase the total above an approval band require review at the higher level before the supplier is authorized to continue. A no-cost scope change still requires Procurement review when it changes risk, deliverables, term, ownership, or contractual obligations.",
+      "text": "Changes that increase the total above an approval band require review at the higher level before the supplier is authorized to continue. A no-cost scope change still requires Procurement review when it changes risk, deliverables, term, ownership, or contractual obligations."
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 621.3389999999999,
+            "r": 162.13199999999998,
+            "b": 611.6265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "Receipts and Invoices",
+      "text": "Receipts and Invoices",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 601.7593999999999,
+            "r": 468.9563999999994,
+            "b": 571.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            315
+          ]
+        }
+      ],
+      "orig": "The receiving department records goods received or confirms satisfactory service against the purchase record. A person should not approve both the commitment and receipt when separation of duties can reasonably be maintained. Discrepancies in quantity, quality, price, or scope are resolved before invoice approval.",
+      "text": "The receiving department records goods received or confirms satisfactory service against the purchase record. A person should not approve both the commitment and receipt when separation of duties can reasonably be maintained. Discrepancies in quantity, quality, price, or scope are resolved before invoice approval."
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 564.3194,
+            "r": 461.1626999999997,
+            "b": 534.3218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            268
+          ]
+        }
+      ],
+      "orig": "Accounts Payable matches the invoice to the authorized purchase and receipt evidence. It may hold an invoice that lacks required support, uses an incorrect supplier, exceeds approved tolerance, or appears duplicated. Payment timing does not cure a missing preapproval.",
+      "text": "Accounts Payable matches the invoice to the authorized purchase and receipt evidence. It may hold an invoice that lacks required support, uses an incorrect supplier, exceeds approved tolerance, or appears duplicated. Payment timing does not cure a missing preapproval."
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 528.459,
+            "r": 244.956,
+            "b": 518.7465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -900,40 +1633,12 @@
           ]
         }
       ],
-      "orig": "Purchase Approval Standard 2026 - 3",
-      "text": "Purchase Approval Standard 2026 - 3",
+      "orig": "Recurring and Multiyear Commitments",
+      "text": "Recurring and Multiyear Commitments",
       "level": 1
     },
     {
-      "self_ref": "#/texts/26",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 3,
-          "bbox": {
-            "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            29
-          ]
-        }
-      ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/27",
+      "self_ref": "#/texts/47",
       "parent": {
         "$ref": "#/body"
       },
@@ -945,50 +1650,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 498.5004,
-            "b": 615.8556,
+            "t": 508.87940000000003,
+            "r": 468.98129999999964,
+            "b": 467.7219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            550
+            358
           ]
         }
       ],
-      "orig": "The approval record uses form NSH-FRM-210. This section is identified as NSH-FIN-210-P03-A. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The approval record uses form NSH-FRM-210. This section is identified as NSH-FIN-210-P03-A. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Purchase value is based on the committed term, not the monthly invoice amount. A twelve-month service billed monthly is evaluated at the twelve-month commitment. When a contract contains an optional extension, the initial approval covers only options specifically included in the evaluated value; exercising a later option requires a new or updated approval.",
+      "text": "Purchase value is based on the committed term, not the monthly invoice amount. A twelve-month service billed monthly is evaluated at the twelve-month commitment. When a contract contains an optional extension, the initial approval covers only options specifically included in the evaluated value; exercising a later option requires a new or updated approval."
     },
     {
-      "self_ref": "#/texts/28",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 3,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 146.544,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            16
-          ]
-        }
-      ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/48",
       "parent": {
         "$ref": "#/body"
       },
@@ -1000,22 +1677,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 463.8163999999999,
-            "b": 505.6956,
+            "t": 460.2794,
+            "r": 456.9794999999998,
+            "b": 430.2819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            567
+            226
           ]
         }
       ],
-      "orig": "A department manager may approve purchases up to USD 5,000. This section is identified as NSH-FIN-210-P03-B. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "A department manager may approve purchases up to USD 5,000. This section is identified as NSH-FIN-210-P03-B. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Evergreen subscriptions are reviewed before the cancellation deadline. The business owner is responsible for initiating renewal analysis, while Procurement manages supplier notice when the contract assigns that responsibility.",
+      "text": "Evergreen subscriptions are reviewed before the cancellation deadline. The business owner is responsible for initiating renewal analysis, while Procurement manages supplier notice when the contract assigns that responsibility."
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/49",
       "parent": {
         "$ref": "#/body"
       },
@@ -1027,23 +1704,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 107.84399999999998,
-            "b": 483.516,
+            "t": 424.419,
+            "r": 164.47349999999997,
+            "b": 414.7065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            11
+            19
           ]
         }
       ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
+      "orig": "Emergency Purchases",
+      "text": "Emergency Purchases",
       "level": 1
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/50",
       "parent": {
         "$ref": "#/body"
       },
@@ -1055,22 +1732,104 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 462.2707999999999,
-            "b": 395.5356,
+            "t": 404.8394,
+            "r": 460.68959999999964,
+            "b": 363.6819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            585
+            383
           ]
         }
       ],
-      "orig": "Purchases above USD 25,000 require finance director and procurement approval. This section is identified as NSH-FIN-210-P03-C. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Purchases above USD 25,000 require finance director and procurement approval. This section is identified as NSH-FIN-210-P03-C. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "An emergency exists when delay would create an immediate safety, facilities, security, or continuity risk and ordinary routing cannot be completed in time. The requester contacts the authorized Finance and Procurement roles, limits the commitment to what is necessary to stabilize the situation, and uses the emergency route in the Procurement Approval Limits Matrix when applicable.",
+      "text": "An emergency exists when delay would create an immediate safety, facilities, security, or continuity risk and ordinary routing cannot be completed in time. The requester contacts the authorized Finance and Procurement roles, limits the commitment to what is necessary to stabilize the situation, and uses the emergency route in the Procurement Approval Limits Matrix when applicable."
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 356.2394,
+            "r": 485.57299999999964,
+            "b": 326.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            292
+          ]
+        }
+      ],
+      "orig": "The emergency does not eliminate financial accountability. NSH-FRM-210 and supporting evidence are completed as soon as practical, with the event, decision time, supplier, value, and approving roles identified. Routine urgency, poor planning, or a missed renewal deadline is not an emergency.",
+      "text": "The emergency does not eliminate financial accountability. NSH-FRM-210 and supporting evidence are completed as soon as practical, with the event, decision time, supplier, value, and approving roles identified. Routine urgency, poor planning, or a missed renewal deadline is not an emergency."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 320.37899999999996,
+            "r": 153.37499999999997,
+            "b": 310.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Prohibited Practices",
+      "text": "Prohibited Practices",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 300.7994,
+            "r": 479.82109999999966,
+            "b": 259.6419000000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            369
+          ]
+        }
+      ],
+      "orig": "Employees may not use personal funds, a personal payment account, an unapproved card, or another department's purchase order to bypass controls. Supplier work must not begin on the promise that paperwork will follow. Suspected duplicate billing, conflict of interest, kickback, or manipulated threshold is reported through the appropriate Finance or compliance channel.",
+      "text": "Employees may not use personal funds, a personal payment account, an unapproved card, or another department's purchase order to bypass controls. Supplier work must not begin on the promise that paperwork will follow. Suspected duplicate billing, conflict of interest, kickback, or manipulated threshold is reported through the appropriate Finance or compliance channel."
+    },
+    {
+      "self_ref": "#/texts/54",
       "parent": {
         "$ref": "#/body"
       },
@@ -1097,7 +1856,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/55",
       "parent": {
         "$ref": "#/body"
       },
@@ -1124,7 +1883,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/56",
       "parent": {
         "$ref": "#/body"
       },
@@ -1151,7 +1910,7 @@
       "text": "NSH-FIN-210"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/57",
       "parent": {
         "$ref": "#/body"
       },
@@ -1178,7 +1937,7 @@
       "text": "Purchase Approval Standard 2026"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/58",
       "parent": {
         "$ref": "#/body"
       },
@@ -1190,23 +1949,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 326.9399999999999,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 394.9799999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            35
+            47
           ]
         }
       ],
-      "orig": "Purchase Approval Standard 2026 - 4",
-      "text": "Purchase Approval Standard 2026 - 4",
+      "orig": "Purchase Approval Standard 2026 - Special Cases",
+      "text": "Purchase Approval Standard 2026 - Special Cases",
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/59",
       "parent": {
         "$ref": "#/body"
       },
@@ -1218,23 +1977,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 229.78350000000006,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            15
+            33
           ]
         }
       ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
+      "orig": "Contracts and Supplier Onboarding",
+      "text": "Contracts and Supplier Onboarding",
       "level": 1
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/60",
       "parent": {
         "$ref": "#/body"
       },
@@ -1246,50 +2005,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 463.8163999999999,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 457.4193999999996,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            567
+            296
           ]
         }
       ],
-      "orig": "A department manager may approve purchases up to USD 5,000. This section is identified as NSH-FIN-210-P04-A. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "A department manager may approve purchases up to USD 5,000. This section is identified as NSH-FIN-210-P04-A. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Financial approval does not authorize a contract signature by a person who lacks signature authority. Procurement coordinates contract review and confirms that a supplier is active before ordering. New suppliers follow NSH-PROC-110, including required due diligence for the supplier's risk level.",
+      "text": "Financial approval does not authorize a contract signature by a person who lacks signature authority. Procurement coordinates contract review and confirms that a supplier is active before ordering. New suppliers follow NSH-PROC-110, including required due diligence for the supplier's risk level."
     },
     {
-      "self_ref": "#/texts/39",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            16
-          ]
-        }
-      ],
-      "orig": "Related policies",
-      "text": "Related policies",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/61",
       "parent": {
         "$ref": "#/body"
       },
@@ -1301,22 +2032,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 462.2707999999999,
-            "b": 505.6956,
+            "t": 668.3593999999999,
+            "r": 457.9007999999998,
+            "b": 638.3619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            585
+            243
           ]
         }
       ],
-      "orig": "Purchases above USD 25,000 require finance director and procurement approval. This section is identified as NSH-FIN-210-P04-B. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Purchases above USD 25,000 require finance director and procurement approval. This section is identified as NSH-FIN-210-P04-B. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "If approval is granted while onboarding is still underway, the decision remains conditional. The requester may not direct performance until Procurement confirms the supplier is eligible for use and the approved purchasing instrument is issued.",
+      "text": "If approval is granted while onboarding is still underway, the decision remains conditional. The requester may not direct performance until Procurement confirms the supplier is eligible for use and the approved purchasing instrument is issued."
     },
     {
-      "self_ref": "#/texts/41",
+      "self_ref": "#/texts/62",
       "parent": {
         "$ref": "#/body"
       },
@@ -1328,23 +2059,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
+            "t": 632.499,
+            "r": 179.61450000000002,
+            "b": 622.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            20
+            23
           ]
         }
       ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
+      "orig": "Software and Technology",
+      "text": "Software and Technology",
       "level": 1
     },
     {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/63",
       "parent": {
         "$ref": "#/body"
       },
@@ -1356,22 +2087,323 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 499.00640000000004,
-            "b": 395.5356,
+            "t": 612.9194,
+            "r": 464.8229999999997,
+            "b": 571.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            550
+            347
           ]
         }
       ],
-      "orig": "The approval record uses form NSH-FRM-210. This section is identified as NSH-FIN-210-P04-C. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The approval record uses form NSH-FRM-210. This section is identified as NSH-FIN-210-P04-C. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Software, hosted services, and renewals require review appropriate to access, integration, information handling, licensing, and security. The total value includes implementation and required support. Free trials that require acceptance of business terms or company information still need the designated review even when the initial charge is zero.",
+      "text": "Software, hosted services, and renewals require review appropriate to access, integration, information handling, licensing, and security. The total value includes implementation and required support. Free trials that require acceptance of business terms or company information still need the designated review even when the initial charge is zero."
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 564.3194,
+            "r": 446.8534999999997,
+            "b": 545.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            194
+          ]
+        }
+      ],
+      "orig": "The business owner should identify duplicate tools and available licenses before requesting a new product. Approval of funding does not mean IT has approved installation, integration, or access.",
+      "text": "The business owner should identify duplicate tools and available licenses before requesting a new product. Approval of funding does not mean IT has approved installation, integration, or access."
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 539.619,
+            "r": 186.63899999999998,
+            "b": 529.9065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "Facilities and Capital Items",
+      "text": "Facilities and Capital Items",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 520.0394,
+            "r": 446.82029999999963,
+            "b": 478.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            351
+          ]
+        }
+      ],
+      "orig": "Facilities work is coordinated with the Facilities function before supplier commitment. Construction, repair, building systems, furniture, and installed equipment may require site access planning, insurance evidence, permits, or capital accounting review. An emergency facilities route is reserved for the conditions defined in the procurement matrix.",
+      "text": "Facilities work is coordinated with the Facilities function before supplier commitment. Construction, repair, building systems, furniture, and installed equipment may require site access planning, insurance evidence, permits, or capital accounting review. An emergency facilities route is reserved for the conditions defined in the procurement matrix."
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 471.43940000000003,
+            "r": 468.9895999999997,
+            "b": 441.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            271
+          ]
+        }
+      ],
+      "orig": "Capital classification is determined by Finance. A department should not divide related components to keep each item below a capitalization or approval threshold. Installation and other directly attributable costs are included when Finance evaluates accounting treatment.",
+      "text": "Capital classification is determined by Finance. A department should not divide related components to keep each item below a capitalization or approval threshold. Installation and other directly attributable costs are included when Finance evaluates accounting treatment."
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 435.579,
+            "r": 150.43499999999995,
+            "b": 425.86650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "Conflicts of Interest",
+      "text": "Conflicts of Interest",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 415.99940000000004,
+            "r": 453.32749999999976,
+            "b": 374.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            385
+          ]
+        }
+      ],
+      "orig": "A requester or approver discloses a personal, family, financial, or outside-business relationship with a proposed supplier. The disclosure goes to the designated compliance channel and the individual steps out of supplier selection and approval until direction is issued. Selecting a familiar supplier without disclosure can invalidate the process even when pricing appears reasonable.",
+      "text": "A requester or approver discloses a personal, family, financial, or outside-business relationship with a proposed supplier. The disclosure goes to the designated compliance channel and the individual steps out of supplier selection and approval until direction is issued. Selecting a familiar supplier without disclosure can invalidate the process even when pricing appears reasonable."
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 368.979,
+            "r": 224.55449999999996,
+            "b": 359.2665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "Delegation and Absence Coverage",
+      "text": "Delegation and Absence Coverage",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 349.3994,
+            "r": 475.9200999999996,
+            "b": 319.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            311
+          ]
+        }
+      ],
+      "orig": "An approver may delegate authority only through the approved written mechanism. The record states the delegate, limit, covered period, and any excluded categories. Delegation does not permit the original approver and delegate to combine limits or approve a transaction that neither could authorize individually.",
+      "text": "An approver may delegate authority only through the approved written mechanism. The record states the delegate, limit, covered period, and any excluded categories. Delegation does not permit the original approver and delegate to combine limits or approve a transaction that neither could authorize individually."
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 311.9594,
+            "r": 471.7534999999996,
+            "b": 293.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            224
+          ]
+        }
+      ],
+      "orig": "When no authorized approver is available, the request waits or is escalated through Finance. Requesters may not substitute a higher job title found in an organization chart unless that role holds active purchasing authority.",
+      "text": "When no authorized approver is available, the request waits or is escalated through Finance. Requesters may not substitute a higher job title found in an organization chart unless that role holds active purchasing authority."
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 287.259,
+            "r": 180.7905,
+            "b": 277.54650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Cancellations and Credits",
+      "text": "Cancellations and Credits",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 267.6794,
+            "r": 462.9803999999996,
+            "b": 237.68190000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            286
+          ]
+        }
+      ],
+      "orig": "The business owner alerts Procurement promptly when a purchase is canceled, reduced, returned, or disputed. Credits and refunds are applied to the original accounting treatment where possible. A credit does not create a new spending balance that a department may reuse without approval.",
+      "text": "The business owner alerts Procurement promptly when a purchase is canceled, reduced, returned, or disputed. Credits and refunds are applied to the original accounting treatment where possible. A credit does not create a new spending balance that a department may reuse without approval."
+    },
+    {
+      "self_ref": "#/texts/75",
       "parent": {
         "$ref": "#/body"
       },
@@ -1398,7 +2430,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/76",
       "parent": {
         "$ref": "#/body"
       },
@@ -1425,7 +2457,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/77",
       "parent": {
         "$ref": "#/body"
       },
@@ -1452,7 +2484,7 @@
       "text": "NSH-FIN-210"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/78",
       "parent": {
         "$ref": "#/body"
       },
@@ -1479,7 +2511,7 @@
       "text": "Purchase Approval Standard 2026"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/79",
       "parent": {
         "$ref": "#/body"
       },
@@ -1491,23 +2523,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 326.9399999999999,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 366.1679999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            35
+            43
           ]
         }
       ],
-      "orig": "Purchase Approval Standard 2026 - 5",
-      "text": "Purchase Approval Standard 2026 - 5",
+      "orig": "Purchase Approval Standard 2026 - Oversight",
+      "text": "Purchase Approval Standard 2026 - Oversight",
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/80",
       "parent": {
         "$ref": "#/body"
       },
@@ -1519,23 +2551,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 107.85749999999996,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            27
+            10
           ]
         }
       ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
+      "orig": "Exceptions",
+      "text": "Exceptions",
       "level": 1
     },
     {
-      "self_ref": "#/texts/49",
+      "self_ref": "#/texts/81",
       "parent": {
         "$ref": "#/body"
       },
@@ -1547,50 +2579,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 462.2707999999999,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 467.12209999999965,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            585
+            390
           ]
         }
       ],
-      "orig": "Purchases above USD 25,000 require finance director and procurement approval. This section is identified as NSH-FIN-210-P05-A. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Purchases above USD 25,000 require finance director and procurement approval. This section is identified as NSH-FIN-210-P05-A. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "An exception request must be made before commitment and must identify the requirement that cannot be met, business reason, value, duration, proposed safeguards, and requested approving authority. Finance decides exceptions to financial workflow; Procurement decides sourcing and purchase-order exceptions. Neither function may waive a legal or contractual requirement outside its authority.",
+      "text": "An exception request must be made before commitment and must identify the requirement that cannot be met, business reason, value, duration, proposed safeguards, and requested approving authority. Finance decides exceptions to financial workflow; Procurement decides sourcing and purchase-order exceptions. Neither function may waive a legal or contractual requirement outside its authority."
     },
     {
-      "self_ref": "#/texts/50",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 5,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            14
-          ]
-        }
-      ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/51",
+      "self_ref": "#/texts/82",
       "parent": {
         "$ref": "#/body"
       },
@@ -1602,22 +2606,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 498.5004,
-            "b": 505.6956,
+            "t": 657.1994,
+            "r": 427.91289999999964,
+            "b": 638.3619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            550
+            201
           ]
         }
       ],
-      "orig": "The approval record uses form NSH-FRM-210. This section is identified as NSH-FIN-210-P05-B. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The approval record uses form NSH-FRM-210. This section is identified as NSH-FIN-210-P05-B. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "An exception is limited to the transaction described. It does not amend future thresholds, establish a department custom, or excuse inaccurate valuation. Repeated requests may trigger a process review.",
+      "text": "An exception is limited to the transaction described. It does not amend future thresholds, establish a department custom, or excuse inaccurate valuation. Repeated requests may trigger a process review."
     },
     {
-      "self_ref": "#/texts/52",
+      "self_ref": "#/texts/83",
       "parent": {
         "$ref": "#/body"
       },
@@ -1629,23 +2633,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 183.19199999999995,
-            "b": 483.516,
+            "t": 632.499,
+            "r": 206.442,
+            "b": 622.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            21
+            29
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "Monitoring and Audit Evidence",
+      "text": "Monitoring and Audit Evidence",
       "level": 1
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/84",
       "parent": {
         "$ref": "#/body"
       },
@@ -1657,22 +2661,470 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 463.8163999999999,
-            "b": 395.5356,
+            "t": 612.9194,
+            "r": 459.72679999999957,
+            "b": 571.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            567
+            332
           ]
         }
       ],
-      "orig": "A department manager may approve purchases up to USD 5,000. This section is identified as NSH-FIN-210-P05-C. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "A department manager may approve purchases up to USD 5,000. This section is identified as NSH-FIN-210-P05-C. The finance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Finance and Procurement may review approval timing, threshold clustering, split transactions, emergency use, delegation, missing receipts, and commitments made before approval. The purchasing record should allow a reviewer to connect NSH-FRM-210, the decision, supplier evidence, purchase order, receipt, invoice, and any exception.",
+      "text": "Finance and Procurement may review approval timing, threshold clustering, split transactions, emergency use, delegation, missing receipts, and commitments made before approval. The purchasing record should allow a reviewer to connect NSH-FRM-210, the decision, supplier evidence, purchase order, receipt, invoice, and any exception."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/85",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 564.3194,
+            "r": 453.27769999999987,
+            "b": 534.3218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            322
+          ]
+        }
+      ],
+      "orig": "Control findings are assigned to an owner with a due date. Corrective action may include training, system configuration, repayment review, supplier remediation, or escalation under the Code of Conduct. The review record should distinguish an administrative error from intentional circumvention based on available evidence.",
+      "text": "Control findings are assigned to an owner with a due date. Corrective action may include training, system configuration, repayment review, supplier remediation, or escalation under the Code of Conduct. The review record should distinguish an administrative error from intentional circumvention based on available evidence."
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 528.459,
+            "r": 149.8575,
+            "b": 518.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Related Documents",
+      "text": "Related Documents",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 508.87940000000003,
+            "r": 238.30770000000012,
+            "b": 501.2019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "- NSH-PROC-110, Vendor Onboarding Procedure",
+      "text": "NSH-PROC-110, Vendor Onboarding Procedure",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 493.7594,
+            "r": 256.72540000000015,
+            "b": 486.0819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            50
+          ]
+        }
+      ],
+      "orig": "- NSH-PROC-220, Procurement Approval Limits Matrix",
+      "text": "NSH-PROC-220, Procurement Approval Limits Matrix",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 478.6394,
+            "r": 242.91420000000014,
+            "b": 470.9619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            45
+          ]
+        }
+      ],
+      "orig": "- NSH-COMP-450, Vendor Due Diligence Standard",
+      "text": "NSH-COMP-450, Vendor Due Diligence Standard",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 463.5194,
+            "r": 218.4541000000001,
+            "b": 455.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            39
+          ]
+        }
+      ],
+      "orig": "- NSH-FRM-210, Purchase Approval Record",
+      "text": "NSH-FRM-210, Purchase Approval Record",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 448.3994,
+            "r": 122.07450000000003,
+            "b": 440.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "- Code of Conduct",
+      "text": "Code of Conduct",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 434.859,
+            "r": 185.46300000000005,
+            "b": 425.1465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "Roles and Responsibilities",
+      "text": "Roles and Responsibilities",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 415.2794,
+            "r": 471.28039999999964,
+            "b": 374.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            376
+          ]
+        }
+      ],
+      "orig": "Department managers validate need and budget within their authority. Finance maintains approval authority and accounting controls. Procurement owns sourcing, supplier activation, contracting workflow, and purchase-order issuance. Requesters prepare accurate packages and disclose related commitments. Accounts Payable validates invoice support and approved payment processing.",
+      "text": "Department managers validate need and budget within their authority. Finance maintains approval authority and accounting controls. Procurement owns sourcing, supplier activation, contracting workflow, and purchase-order issuance. Requesters prepare accurate packages and disclose related commitments. Accounts Payable validates invoice support and approved payment processing."
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 368.259,
+            "r": 93.26249999999997,
+            "b": 358.54650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "Training",
+      "text": "Training",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 348.67940000000004,
+            "r": 459.75999999999954,
+            "b": 318.6819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            283
+          ]
+        }
+      ],
+      "orig": "Finance and Procurement provide role-based training to requesters, approvers, buyers, and Accounts Payable staff. New approvers receive instruction before authority is activated. Refresher material addresses valuation, split transactions, conflicts, emergency use, and documentation.",
+      "text": "Finance and Procurement provide role-based training to requesters, approvers, buyers, and Accounts Payable staff. New approvers receive instruction before authority is activated. Refresher material addresses valuation, split transactions, conflicts, emergency use, and documentation."
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 312.81899999999996,
+            "r": 166.79399999999998,
+            "b": 303.1065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Ownership and Review",
+      "text": "Ownership and Review",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 293.2394,
+            "r": 448.67119999999966,
+            "b": 263.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            274
+          ]
+        }
+      ],
+      "orig": "The Finance Director owns this standard with the Head of Procurement. They review it annually and after a material change in authority, purchasing systems, or operating risk. Updated thresholds require a controlled revision; a slide deck or email summary cannot change them.",
+      "text": "The Finance Director owns this standard with the Head of Procurement. They review it annually and after a material change in authority, purchasing systems, or operating risk. Updated thresholds require a controlled revision; a slide deck or email summary cannot change them."
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 257.379,
+            "r": 134.69549999999998,
+            "b": 247.66650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Revision History",
+      "text": "Revision History",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 171.81899999999996,
+            "r": 103.18499999999997,
+            "b": 162.10649999999998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "Questions",
+      "text": "Questions",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/100",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 152.23939999999993,
+            "r": 473.1312999999996,
+            "b": 122.24189999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            302
+          ]
+        }
+      ],
+      "orig": "Questions about value calculation or accounting go to Finance. Supplier, competition, contracting, and purchase-order questions go to Procurement. A user who cannot access the approval form should request system support without sending supplier banking information through an ordinary technical ticket.",
+      "text": "Questions about value calculation or accounting go to Finance. Supplier, competition, contracting, and purchase-order questions go to Procurement. A user who cannot access the approval form should request system support without sending supplier banking information through an ordinary technical ticket."
+    },
+    {
+      "self_ref": "#/texts/101",
       "parent": {
         "$ref": "#/body"
       },
@@ -1699,7 +3151,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/102",
       "parent": {
         "$ref": "#/body"
       },
@@ -1727,7 +3179,532 @@
     }
   ],
   "pictures": [],
-  "tables": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.26802062988281,
+            "t": 232.9248046875,
+            "r": 561.2894897460938,
+            "b": 168.88665771484375,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 564.9929999999999,
+              "r": 79.76100000000001,
+              "b": 571.0055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 564.9929999999999,
+              "r": 221.3035,
+              "b": 571.0055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 564.9929999999999,
+              "r": 336.807,
+              "b": 571.0055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Summary",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 564.9929999999999,
+              "r": 455.2225,
+              "b": 571.0055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Owner",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 578.293,
+              "r": 74.71700000000001,
+              "b": 584.3054999999999,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2026.2",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 578.293,
+              "r": 215.161,
+              "b": 584.3054999999999,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2026-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 578.293,
+              "r": 424.58950000000004,
+              "b": 606.2055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Set the manager limit at USD 5,000, director/procurement review above USD 25,000, and NSH-FRM-210 as the approval record.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 578.293,
+              "r": 483.75750000000005,
+              "b": 584.3054999999999,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Finance Director",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 613.4929999999999,
+              "r": 74.71700000000001,
+              "b": 619.5055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2025.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 613.4929999999999,
+              "r": 215.161,
+              "b": 619.5055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2025-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 613.4929999999999,
+              "r": 405.447,
+              "b": 619.5055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Prior approval limits; superseded.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 613.4929999999999,
+              "r": 483.75750000000005,
+              "b": 619.5055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Finance Director",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 3,
+        "num_cols": 4,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 564.9929999999999,
+                "r": 79.76100000000001,
+                "b": 571.0055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 564.9929999999999,
+                "r": 221.3035,
+                "b": 571.0055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 564.9929999999999,
+                "r": 336.807,
+                "b": 571.0055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Summary",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 564.9929999999999,
+                "r": 455.2225,
+                "b": 571.0055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Owner",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 578.293,
+                "r": 74.71700000000001,
+                "b": 584.3054999999999,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2026.2",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 578.293,
+                "r": 215.161,
+                "b": 584.3054999999999,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2026-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 578.293,
+                "r": 424.58950000000004,
+                "b": 606.2055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Set the manager limit at USD 5,000, director/procurement review above USD 25,000, and NSH-FRM-210 as the approval record.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 578.293,
+                "r": 483.75750000000005,
+                "b": 584.3054999999999,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Finance Director",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 613.4929999999999,
+                "r": 74.71700000000001,
+                "b": 619.5055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2025.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 613.4929999999999,
+                "r": 215.161,
+                "b": 619.5055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2025-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 613.4929999999999,
+                "r": 405.447,
+                "b": 619.5055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Prior approval limits; superseded.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 613.4929999999999,
+                "r": 483.75750000000005,
+                "b": 619.5055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Finance Director",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
   "key_value_items": [],
   "form_items": [],
   "pages": {

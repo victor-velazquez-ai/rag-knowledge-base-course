@@ -2,7 +2,9 @@ from __future__ import annotations
 
 import json
 
-from rag_course.generation.answer import abstain, generate_grounded_answer
+import rag_course.generation.demo_support as demo_support
+from rag_course.demos.rag_6_1 import _generate
+from rag_course.generation.answer import abstain, generate_grounded_answer, generation_messages
 from rag_course.generation.citations import Citation, Claim, validate_citations
 from rag_course.generation.context import Passage, build_context
 from rag_course.testing import DeterministicChat
@@ -92,3 +94,74 @@ def test_respuesta_conflictiva_cita_ambas_revisiones() -> None:
     assert result.citation_report.valid is True
     assert len(result.claims[0].citations) == 2
     assert model.call_count == 1
+
+
+def test_capture_guard_mantiene_lock_durante_corrida(monkeypatch, tmp_path) -> None:
+    lock = tmp_path / ".coord" / "heavy.lock"
+    monkeypatch.setattr(demo_support, "HEAVY_LOCK", lock)
+    monkeypatch.setattr(demo_support, "available_memory_mb", lambda: 4000.1)
+    monkeypatch.setattr(demo_support.sys, "argv", ["demo"])
+
+    @demo_support.capture_guard
+    def run() -> str:
+        assert lock.exists()
+        return "ok"
+
+    assert run() == "ok"
+    assert not lock.exists()
+
+
+def test_reintento_conserva_fallo_de_validacion_de_cita() -> None:
+    context = build_context([_passage("kept")], token_budget=100)
+    invalid = {
+        "status": "answered",
+        "answer": "Unsupported answer.",
+        "claims": [
+            {
+                "text": "Unsupported claim.",
+                "citations": [
+                    {
+                        "ref": "S9",
+                        "document_id": "NSH-IT-520",
+                        "revision": 1,
+                        "page": 4,
+                        "span_id": "missing",
+                    }
+                ],
+            }
+        ],
+    }
+    valid = {
+        "status": "answered",
+        "answer": "Access expires in 30 days.",
+        "claims": [
+            {
+                "text": "Access expires in 30 days.",
+                "citations": [
+                    {
+                        "ref": "S1",
+                        "document_id": "NSH-IT-520",
+                        "revision": 1,
+                        "page": 4,
+                        "span_id": "kept",
+                    }
+                ],
+            }
+        ],
+    }
+    model = DeterministicChat((json.dumps(invalid), json.dumps(valid)))
+
+    answer, attempts, rejected = _generate("How long?", context, model)
+
+    assert answer.citation_report.valid is True
+    assert attempts == 2
+    assert rejected[0]["citation_validation_failure"] is True
+
+
+def test_contrato_serializa_revision_con_punto_como_string() -> None:
+    context = build_context([_passage("kept", revision="2026.1")], token_budget=100)
+
+    messages = generation_messages("How long?", context, expected_status="answered")
+
+    assert '"revision": "exacta"' in messages[0]["content"]
+    assert "debe llevar comillas JSON" in messages[0]["content"]

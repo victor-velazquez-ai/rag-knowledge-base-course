@@ -4,7 +4,7 @@
   "name": "NSH-COMP-310",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 13559527193569636935,
+    "binary_hash": 2593103963460507156,
     "filename": "NSH-COMP-310.pdf"
   },
   "furniture": {
@@ -153,28 +153,7 @@
         "$ref": "#/texts/44"
       },
       {
-        "$ref": "#/texts/45"
-      },
-      {
-        "$ref": "#/texts/46"
-      },
-      {
-        "$ref": "#/texts/47"
-      },
-      {
-        "$ref": "#/texts/48"
-      },
-      {
-        "$ref": "#/texts/49"
-      },
-      {
-        "$ref": "#/texts/50"
-      },
-      {
-        "$ref": "#/texts/51"
-      },
-      {
-        "$ref": "#/texts/52"
+        "$ref": "#/groups/0"
       },
       {
         "$ref": "#/texts/53"
@@ -184,13 +163,216 @@
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/texts/87"
+      },
+      {
+        "$ref": "#/texts/88"
+      },
+      {
+        "$ref": "#/texts/89"
+      },
+      {
+        "$ref": "#/texts/90"
+      },
+      {
+        "$ref": "#/texts/91"
+      },
+      {
+        "$ref": "#/texts/92"
+      },
+      {
+        "$ref": "#/texts/93"
+      },
+      {
+        "$ref": "#/texts/94"
+      },
+      {
+        "$ref": "#/texts/95"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/100"
+      },
+      {
+        "$ref": "#/texts/101"
+      },
+      {
+        "$ref": "#/texts/102"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/103"
+      },
+      {
+        "$ref": "#/texts/104"
+      },
+      {
+        "$ref": "#/texts/105"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/45"
+        },
+        {
+          "$ref": "#/texts/46"
+        },
+        {
+          "$ref": "#/texts/47"
+        },
+        {
+          "$ref": "#/texts/48"
+        },
+        {
+          "$ref": "#/texts/49"
+        },
+        {
+          "$ref": "#/texts/50"
+        },
+        {
+          "$ref": "#/texts/51"
+        },
+        {
+          "$ref": "#/texts/52"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/96"
+        },
+        {
+          "$ref": "#/texts/97"
+        },
+        {
+          "$ref": "#/texts/98"
+        },
+        {
+          "$ref": "#/texts/99"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -253,15 +435,15 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "text",
+      "label": "section_header",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -271,7 +453,8 @@
         }
       ],
       "orig": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
-      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
+      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
+      "level": 1
     },
     {
       "self_ref": "#/texts/3",
@@ -286,9 +469,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 716.37,
-            "r": 339.3899999999999,
-            "b": 702.495,
+            "t": 725.0120000000001,
+            "r": 320.2199999999999,
+            "b": 712.062,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -314,19 +497,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 704.499,
+            "r": 93.85049999999998,
+            "b": 694.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            7
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Purpose",
+      "text": "Purpose",
       "level": 1
     },
     {
@@ -342,19 +525,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 664.6856,
-            "r": 476.02480000000014,
-            "b": 591.3756,
+            "t": 684.9194,
+            "r": 438.52859999999964,
+            "b": 654.9218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            592
+            301
           ]
         }
       ],
-      "orig": "Operational incidents requiring compliance review are submitted within 24 hours. This section is identified as NSH-COMP-310-P01-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Operational incidents requiring compliance review are submitted within 24 hours. This section is identified as NSH-COMP-310-P01-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This policy establishes the formal reporting and review process for operational incidents that may require Compliance assessment. It provides a consistent written record, sets the reporting period, and separates compliance review from technical, facilities, workforce, or business-continuity response.",
+      "text": "This policy establishes the formal reporting and review process for operational incidents that may require Compliance assessment. It provides a consistent written record, sets the reporting period, and separates compliance review from technical, facilities, workforce, or business-continuity response."
     },
     {
       "self_ref": "#/texts/6",
@@ -369,19 +552,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
+            "t": 649.059,
+            "r": 83.35049999999998,
+            "b": 639.3465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            22
+            5
           ]
         }
       ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
+      "orig": "Scope",
+      "text": "Scope",
       "level": 1
     },
     {
@@ -397,50 +580,22 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 470.8728,
-            "b": 481.2156,
+            "t": 629.4793999999999,
+            "r": 474.9655999999999,
+            "b": 588.3218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            555
+            402
           ]
         }
       ],
-      "orig": "The controlling report is form NSH-FRM-310. This section is identified as NSH-COMP-310-P01-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The controlling report is form NSH-FRM-310. This section is identified as NSH-COMP-310-P01-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The policy applies to clinical-operations coordinators, Compliance personnel, and operational leaders who become aware of a reportable Northstar event. Covered matters may involve process failures, missing required approvals, loss of controlled operational records, vendor conduct, repeated control breakdowns, or an event referred from Security, Facilities, Finance, Procurement, or People Operations.",
+      "text": "The policy applies to clinical-operations coordinators, Compliance personnel, and operational leaders who become aware of a reportable Northstar event. Covered matters may involve process failures, missing required approvals, loss of controlled operational records, vendor conduct, repeated control breakdowns, or an event referred from Security, Facilities, Finance, Procurement, or People Operations."
     },
     {
       "self_ref": "#/texts/8",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 1,
-          "bbox": {
-            "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            36
-          ]
-        }
-      ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/9",
       "parent": {
         "$ref": "#/body"
       },
@@ -452,22 +607,241 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 444.3656,
-            "r": 476.5308000000001,
-            "b": 371.05559999999997,
+            "t": 580.8793999999999,
+            "r": 454.2072999999998,
+            "b": 550.8819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            589
+            263
           ]
         }
       ],
-      "orig": "SEC-P2 tickets may be attached but do not replace the signed compliance form. This section is identified as NSH-COMP-310-P01-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "SEC-P2 tickets may be attached but do not replace the signed compliance form. This section is identified as NSH-COMP-310-P01-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The report records operational facts only. It does not contain patient information, clinical decisions, diagnoses, treatment details, or medical advice. Emergencies and immediate hazards follow their designated response procedures before administrative reporting.",
+      "text": "The report records operational facts only. It does not contain patient information, clinical decisions, diagnoses, treatment details, or medical advice. Emergencies and immediate hazards follow their designated response procedures before administrative reporting."
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 545.019,
+            "r": 106.09349999999998,
+            "b": 535.3065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Definitions",
+      "text": "Definitions",
+      "level": 1
     },
     {
       "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 525.4394,
+            "r": 467.1635999999997,
+            "b": 473.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            448
+          ]
+        }
+      ],
+      "orig": "An operational incident is an unplanned occurrence that disrupted or could reasonably have disrupted a required business control. Discovery is when an authorized worker first knows facts sufficient to recognize that compliance review may be needed. Reporter means the responsible operational role completing the form. Notification assessment is Compliance's decision about further internal or external communication; it is not made by the reporter.",
+      "text": "An operational incident is an unplanned occurrence that disrupted or could reasonably have disrupted a required business control. Discovery is when an authorized worker first knows facts sufficient to recognize that compliance review may be needed. Reporter means the responsible operational role completing the form. Notification assessment is Compliance's decision about further internal or external communication; it is not made by the reporter."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 467.259,
+            "r": 165.01949999999997,
+            "b": 457.54650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "Reporting requirement",
+      "text": "Reporting requirement",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 447.67940000000004,
+            "r": 468.4998999999997,
+            "b": 417.6819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            298
+          ]
+        }
+      ],
+      "orig": "Operational incidents requiring compliance review are submitted within 24 hours. The period begins at discovery, including on weekends or holidays; when the normal form system is unavailable, the reporter uses the approved downtime submission route and enters the final record when service returns.",
+      "text": "Operational incidents requiring compliance review are submitted within 24 hours. The period begins at discovery, including on weekends or holidays; when the normal form system is unavailable, the reporter uses the approved downtime submission route and enters the final record when service returns."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 410.2394,
+            "r": 462.9803999999996,
+            "b": 380.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            268
+          ]
+        }
+      ],
+      "orig": "The controlling report is form NSH-FRM-310. A manager's email, chat message, service ticket, or verbal notice may alert responders but does not replace the completed form. The reporter should submit known facts on time rather than wait for a final root-cause analysis.",
+      "text": "The controlling report is form NSH-FRM-310. A manager's email, chat message, service ticket, or verbal notice may alert responders but does not replace the completed form. The reporter should submit known facts on time rather than wait for a final root-cause analysis."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 374.37899999999996,
+            "r": 153.92099999999996,
+            "b": 364.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Good-faith reporting",
+      "text": "Good-faith reporting",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 354.7994,
+            "r": 461.5859999999996,
+            "b": 324.8019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            322
+          ]
+        }
+      ],
+      "orig": "Workers are expected to raise concerns promptly and factually. A report may later be determined not to require further action without reflecting negatively on the reporter. Knowingly false statements, retaliation, or deliberate alteration of evidence are handled through the appropriate workforce and compliance processes.",
+      "text": "Workers are expected to raise concerns promptly and factually. A report may later be determined not to require further action without reflecting negatively on the reporter. Knowingly false statements, retaliation, or deliberate alteration of evidence are handled through the appropriate workforce and compliance processes."
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 317.3594,
+            "r": 449.1276999999996,
+            "b": 298.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            168
+          ]
+        }
+      ],
+      "orig": "No worker should be instructed to delay a report until a meeting, weekly review, or vendor response occurs. Consultation may proceed in parallel with timely submission.",
+      "text": "No worker should be instructed to delay a report until a meeting, weekly review, or vendor response occurs. Consultation may proceed in parallel with timely submission."
+    },
+    {
+      "self_ref": "#/texts/17",
       "parent": {
         "$ref": "#/body"
       },
@@ -494,7 +868,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/18",
       "parent": {
         "$ref": "#/body"
       },
@@ -521,7 +895,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/19",
       "parent": {
         "$ref": "#/body"
       },
@@ -548,7 +922,7 @@
       "text": "NSH-COMP-310"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/20",
       "parent": {
         "$ref": "#/body"
       },
@@ -575,7 +949,7 @@
       "text": "Incident Reporting and Notification 2026"
     },
     {
-      "self_ref": "#/texts/14",
+      "self_ref": "#/texts/21",
       "parent": {
         "$ref": "#/body"
       },
@@ -587,9 +961,9 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 371.0699999999999,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 349.7879999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -603,7 +977,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/15",
+      "self_ref": "#/texts/22",
       "parent": {
         "$ref": "#/body"
       },
@@ -615,23 +989,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 188.95949999999996,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            23
+            28
           ]
         }
       ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
+      "orig": "Events that require a report",
+      "text": "Events that require a report",
       "level": 1
     },
     {
-      "self_ref": "#/texts/16",
+      "self_ref": "#/texts/23",
       "parent": {
         "$ref": "#/body"
       },
@@ -643,22 +1017,49 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 470.8728,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 478.19429999999966,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            555
+            354
           ]
         }
       ],
-      "orig": "The controlling report is form NSH-FRM-310. This section is identified as NSH-COMP-310-P02-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The controlling report is form NSH-FRM-310. This section is identified as NSH-COMP-310-P02-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Submit NSH-FRM-310 when an event caused or could reasonably cause a material failure of a required operational control; when a regulated or contractually required process was missed; when controlled records were lost, altered, or unavailable; when a vendor's actions create a compliance concern; or when another policy directs a formal Compliance review.",
+      "text": "Submit NSH-FRM-310 when an event caused or could reasonably cause a material failure of a required operational control; when a regulated or contractually required process was missed; when controlled records were lost, altered, or unavailable; when a vendor's actions create a compliance concern; or when another policy directs a formal Compliance review."
     },
     {
-      "self_ref": "#/texts/17",
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 466.19249999999965,
+            "b": 627.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            311
+          ]
+        }
+      ],
+      "orig": "Patterns matter. Several small occurrences with the same cause may warrant a report even when each one was corrected locally. The responsible leader should consult Compliance when the reporting threshold is uncertain rather than assuming that a low financial value or short duration makes the matter immaterial.",
+      "text": "Patterns matter. Several small occurrences with the same cause may warrant a report even when each one was corrected locally. The responsible leader should consult Compliance when the reporting threshold is uncertain rather than assuming that a low financial value or short duration makes the matter immaterial."
+    },
+    {
+      "self_ref": "#/texts/25",
       "parent": {
         "$ref": "#/body"
       },
@@ -670,9 +1071,64 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
+            "t": 621.3389999999999,
+            "r": 183.14249999999998,
+            "b": 611.6265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Events handled elsewhere",
+      "text": "Events handled elsewhere",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 601.7593999999999,
+            "r": 494.76939999999956,
+            "b": 560.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            401
+          ]
+        }
+      ],
+      "orig": "Routine service requests, ordinary maintenance, scheduling corrections, and minor administrative errors may remain in their operating systems when they do not meet a reporting criterion. Security events follow NSH-IT-310, building emergencies follow NSH-FAC-120, and workforce concerns follow People Operations procedures. If those events also meet the compliance threshold, both records are required.",
+      "text": "Routine service requests, ordinary maintenance, scheduling corrections, and minor administrative errors may remain in their operating systems when they do not meet a reporting criterion. Security events follow NSH-IT-310, building emergencies follow NSH-FAC-120, and workforce concerns follow People Operations procedures. If those events also meet the compliance threshold, both records are required."
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 554.739,
+            "r": 143.4525,
+            "b": 545.0265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -681,12 +1137,12 @@
           ]
         }
       ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
+      "orig": "Immediate actions",
+      "text": "Immediate actions",
       "level": 1
     },
     {
-      "self_ref": "#/texts/18",
+      "self_ref": "#/texts/28",
       "parent": {
         "$ref": "#/body"
       },
@@ -698,22 +1154,49 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 476.02480000000014,
-            "b": 505.6956,
+            "t": 535.1594,
+            "r": 472.18509999999975,
+            "b": 494.00190000000003,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            589
+            337
           ]
         }
       ],
-      "orig": "SEC-P2 tickets may be attached but do not replace the signed compliance form. This section is identified as NSH-COMP-310-P02-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "SEC-P2 tickets may be attached but do not replace the signed compliance form. This section is identified as NSH-COMP-310-P02-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Protect people and stabilize the affected operation using the relevant emergency or continuity procedure. Preserve original records, messages, logs, forms, approvals, and vendor communications. Avoid changing source material merely to make the process appear complete. A corrected transaction should retain a trace to the original error.",
+      "text": "Protect people and stabilize the affected operation using the relevant emergency or continuity procedure. Preserve original records, messages, logs, forms, approvals, and vendor communications. Avoid changing source material merely to make the process appear complete. A corrected transaction should retain a trace to the original error."
     },
     {
-      "self_ref": "#/texts/19",
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 486.55940000000004,
+            "r": 478.2108999999996,
+            "b": 456.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            241
+          ]
+        }
+      ],
+      "orig": "Notify the responsible operational leader and Compliance duty contact when delay could increase impact or when a required control remains unavailable. Do not wait for management permission to preserve evidence or meet the reporting deadline.",
+      "text": "Notify the responsible operational leader and Compliance duty contact when delay could increase impact or when a required control remains unavailable. Do not wait for management permission to preserve evidence or meet the reporting deadline."
+    },
+    {
+      "self_ref": "#/texts/30",
       "parent": {
         "$ref": "#/body"
       },
@@ -725,23 +1208,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 228.53999999999996,
-            "b": 483.516,
+            "t": 450.699,
+            "r": 190.72349999999994,
+            "b": 440.98650000000004,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            27
           ]
         }
       ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
+      "orig": "Establishing discovery time",
+      "text": "Establishing discovery time",
       "level": 1
     },
     {
-      "self_ref": "#/texts/20",
+      "self_ref": "#/texts/31",
       "parent": {
         "$ref": "#/body"
       },
@@ -753,22 +1236,132 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 476.5308000000001,
-            "b": 395.5356,
+            "t": 431.11940000000004,
+            "r": 468.96469999999965,
+            "b": 389.9619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            592
+            354
           ]
         }
       ],
-      "orig": "Operational incidents requiring compliance review are submitted within 24 hours. This section is identified as NSH-COMP-310-P02-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Operational incidents requiring compliance review are submitted within 24 hours. This section is identified as NSH-COMP-310-P02-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Record when the reporter or responsible function first had enough information to recognize a possible reportable event. This may differ from when the underlying activity occurred or when a supervisor read the message. If discovery time is disputed, state each known timestamp and how the event surfaced; Compliance will resolve the reporting calculation.",
+      "text": "Record when the reporter or responsible function first had enough information to recognize a possible reportable event. This may differ from when the underlying activity occurred or when a supervisor read the message. If discovery time is disputed, state each known timestamp and how the event surfaced; Compliance will resolve the reporting calculation."
     },
     {
-      "self_ref": "#/texts/21",
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 384.099,
+            "r": 215.20950000000005,
+            "b": 374.3865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "Avoiding premature conclusions",
+      "text": "Avoiding premature conclusions",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 364.5194,
+            "r": 457.9339999999996,
+            "b": 334.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            292
+          ]
+        }
+      ],
+      "orig": "Use neutral language that distinguishes observation from inference. Write \"the approval field was blank at 14:10\" rather than \"the manager ignored the request\" unless evidence supports that conclusion. Do not assign blame, promise an outcome, or speculate about legal obligations on the form.",
+      "text": "Use neutral language that distinguishes observation from inference. Write \"the approval field was blank at 14:10\" rather than \"the manager ignored the request\" unless evidence supports that conclusion. Do not assign blame, promise an outcome, or speculate about legal obligations on the form."
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 328.659,
+            "r": 159.18150000000003,
+            "b": 318.9465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "Confidential handling",
+      "text": "Confidential handling",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 309.0794,
+            "r": 449.59249999999963,
+            "b": 279.0819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            249
+          ]
+        }
+      ],
+      "orig": "Share reports only with roles that need them for response, review, or oversight. Broad email distribution can expose incomplete allegations and make version control difficult. Use the case workspace established by Compliance for supporting material.",
+      "text": "Share reports only with roles that need them for response, review, or oversight. Broad email distribution can expose incomplete allegations and make version control difficult. Use the case workspace established by Compliance for supporting material."
+    },
+    {
+      "self_ref": "#/texts/36",
       "parent": {
         "$ref": "#/body"
       },
@@ -795,7 +1388,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/37",
       "parent": {
         "$ref": "#/body"
       },
@@ -822,7 +1415,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/38",
       "parent": {
         "$ref": "#/body"
       },
@@ -849,7 +1442,7 @@
       "text": "NSH-COMP-310"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/39",
       "parent": {
         "$ref": "#/body"
       },
@@ -876,7 +1469,7 @@
       "text": "Incident Reporting and Notification 2026"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/40",
       "parent": {
         "$ref": "#/body"
       },
@@ -888,9 +1481,9 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 371.0699999999999,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 349.7879999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -904,7 +1497,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/26",
+      "self_ref": "#/texts/41",
       "parent": {
         "$ref": "#/body"
       },
@@ -916,23 +1509,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 181.92449999999997,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            22
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "Completing NSH-FRM-310",
+      "text": "Completing NSH-FRM-310",
       "level": 1
     },
     {
-      "self_ref": "#/texts/27",
+      "self_ref": "#/texts/42",
       "parent": {
         "$ref": "#/body"
       },
@@ -944,22 +1537,49 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 476.02480000000014,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 463.4617999999997,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            589
+            373
           ]
         }
       ],
-      "orig": "SEC-P2 tickets may be attached but do not replace the signed compliance form. This section is identified as NSH-COMP-310-P03-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "SEC-P2 tickets may be attached but do not replace the signed compliance form. This section is identified as NSH-COMP-310-P03-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The reporter enters the business area, site or remote operation, discovery date and time, occurrence date if known, concise event description, affected process, immediate operational effect, actions already taken, people or functions notified, and locations of supporting records. The form must identify a responsible operational contact who can answer follow-up questions.",
+      "text": "The reporter enters the business area, site or remote operation, discovery date and time, occurrence date if known, concise event description, affected process, immediate operational effect, actions already taken, people or functions notified, and locations of supporting records. The form must identify a responsible operational contact who can answer follow-up questions."
     },
     {
-      "self_ref": "#/texts/28",
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 451.46829999999966,
+            "b": 616.0418999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            356
+          ]
+        }
+      ],
+      "orig": "Do not include patient data, medical details, passwords, active tokens, privileged recovery material, or unrelated personnel information. When restricted technical evidence is relevant, cite the security case rather than reproducing its contents. When a vendor is involved, use the contracted organization and service name rather than an individual's name.",
+      "text": "Do not include patient data, medical details, passwords, active tokens, privileged recovery material, or unrelated personnel information. When restricted technical evidence is relevant, cite the security case rather than reproducing its contents. When a vendor is involved, use the contracted organization and service name rather than an individual's name."
+    },
+    {
+      "self_ref": "#/texts/44",
       "parent": {
         "$ref": "#/body"
       },
@@ -971,23 +1591,255 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 146.544,
-            "b": 593.6759999999999,
+            "t": 610.179,
+            "r": 165.61799999999997,
+            "b": 600.4665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            20
           ]
         }
       ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
+      "orig": "Submission procedure",
+      "text": "Submission procedure",
       "level": 1
     },
     {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 590.5994,
+            "r": 304.716,
+            "b": 582.9218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            66
+          ]
+        }
+      ],
+      "orig": "1. Open the current NSH-FRM-310 from the controlled forms library.",
+      "text": "Open the current NSH-FRM-310 from the controlled forms library.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 575.4793999999999,
+            "r": 259.07430000000016,
+            "b": 567.8018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            58
+          ]
+        }
+      ],
+      "orig": "2. Enter discovery time before preparing a full narrative.",
+      "text": "Enter discovery time before preparing a full narrative.",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 560.3593999999999,
+            "r": 334.2722999999999,
+            "b": 552.6818999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            78
+          ]
+        }
+      ],
+      "orig": "3. Describe verified facts in chronological order and identify unknown points.",
+      "text": "Describe verified facts in chronological order and identify unknown points.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 545.2393999999999,
+            "r": 287.68440000000015,
+            "b": 537.5618999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            65
+          ]
+        }
+      ],
+      "orig": "4. List stabilization and preservation actions already completed.",
+      "text": "List stabilization and preservation actions already completed.",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 530.1193999999999,
+            "r": 283.0779000000001,
+            "b": 522.4418999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            61
+          ]
+        }
+      ],
+      "orig": "5. Add references to source records using approved locations.",
+      "text": "Add references to source records using approved locations.",
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 514.9994,
+            "r": 305.2306,
+            "b": 507.3219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            71
+          ]
+        }
+      ],
+      "orig": "6. Obtain the required operational signature or electronic attestation.",
+      "text": "Obtain the required operational signature or electronic attestation.",
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 499.87940000000003,
+            "r": 304.7658,
+            "b": 492.2019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            67
+          ]
+        }
+      ],
+      "orig": "7. Submit to the Compliance intake queue within the 24-hour period.",
+      "text": "Submit to the Compliance intake queue within the 24-hour period.",
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 484.7594,
+            "r": 344.89629999999994,
+            "b": 477.0819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            77
+          ]
+        }
+      ],
+      "orig": "8. Retain the confirmation number and respond to assigned follow-up requests.",
+      "text": "Retain the confirmation number and respond to assigned follow-up requests.",
+      "enumerated": true,
+      "marker": "8."
+    },
+    {
+      "self_ref": "#/texts/53",
       "parent": {
         "$ref": "#/body"
       },
@@ -999,22 +1851,49 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 476.02480000000014,
-            "b": 505.6956,
+            "t": 469.6394,
+            "r": 459.7765999999998,
+            "b": 450.8019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            592
+            214
           ]
         }
       ],
-      "orig": "Operational incidents requiring compliance review are submitted within 24 hours. This section is identified as NSH-COMP-310-P03-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Operational incidents requiring compliance review are submitted within 24 hours. This section is identified as NSH-COMP-310-P03-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "If the authorized signer is unavailable, the reporter uses the alternate attestation path shown on the form. Absence of a manager does not extend the deadline. Compliance may accept an initial signed submission and",
+      "text": "If the authorized signer is unavailable, the reporter uses the alternate attestation path shown on the form. Absence of a manager does not extend the deadline. Compliance may accept an initial signed submission and"
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 447.31940000000003,
+            "r": 200.5012000000001,
+            "b": 439.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            39
+          ]
+        }
+      ],
+      "orig": "request a supplemental statement later.",
+      "text": "request a supplemental statement later."
+    },
+    {
+      "self_ref": "#/texts/55",
       "parent": {
         "$ref": "#/body"
       },
@@ -1026,23 +1905,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 107.84399999999998,
-            "b": 483.516,
+            "t": 433.779,
+            "r": 163.2765,
+            "b": 424.0665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            11
+            19
           ]
         }
       ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
+      "orig": "Downtime submission",
+      "text": "Downtime submission",
       "level": 1
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/56",
       "parent": {
         "$ref": "#/body"
       },
@@ -1054,22 +1933,132 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 471.3788,
-            "b": 395.5356,
+            "t": 414.1994,
+            "r": 474.4924999999995,
+            "b": 384.2019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            555
+            300
           ]
         }
       ],
-      "orig": "The controlling report is form NSH-FRM-310. This section is identified as NSH-COMP-310-P03-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The controlling report is form NSH-FRM-310. This section is identified as NSH-COMP-310-P03-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "When the forms library or intake queue is unavailable, use the controlled downtime copy and the designated Compliance contact. Record the outage, submission time, recipient, and later system confirmation. Once access is restored, enter the document without changing its original submission timestamp.",
+      "text": "When the forms library or intake queue is unavailable, use the controlled downtime copy and the designated Compliance contact. Record the outage, submission time, recipient, and later system confirmation. Once access is restored, enter the document without changing its original submission timestamp."
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 378.339,
+            "r": 155.69549999999995,
+            "b": 368.6265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Supporting evidence",
+      "text": "Supporting evidence",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 358.7594,
+            "r": 461.1211999999996,
+            "b": 328.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            307
+          ]
+        }
+      ],
+      "orig": "Preserve source files in their original systems when feasible. A working chronology may link to service tickets, facilities logs, purchase records, training records, access events, or vendor correspondence. Copies are stored only when the case plan requires them, with source and collection time identified.",
+      "text": "Preserve source files in their original systems when feasible. A working chronology may link to service tickets, facilities logs, purchase records, training records, access events, or vendor correspondence. Copies are stored only when the case plan requires them, with source and collection time identified."
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 322.899,
+            "r": 200.037,
+            "b": 313.1865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "Corrections and supplements",
+      "text": "Corrections and supplements",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 303.31940000000003,
+            "r": 463.9016999999996,
+            "b": 273.3219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            264
+          ]
+        }
+      ],
+      "orig": "Do not overwrite a submitted form to conceal an error. Contact Compliance, state the correction, and use the supplement or amendment function. New facts discovered after submission do not make the original report late; they are added with their own discovery time.",
+      "text": "Do not overwrite a submitted form to conceal an error. Contact Compliance, state the correction, and use the supplement or amendment function. New facts discovered after submission do not make the original report late; they are added with their own discovery time."
+    },
+    {
+      "self_ref": "#/texts/61",
       "parent": {
         "$ref": "#/body"
       },
@@ -1096,7 +2085,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/62",
       "parent": {
         "$ref": "#/body"
       },
@@ -1123,7 +2112,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/63",
       "parent": {
         "$ref": "#/body"
       },
@@ -1150,7 +2139,7 @@
       "text": "NSH-COMP-310"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/64",
       "parent": {
         "$ref": "#/body"
       },
@@ -1177,7 +2166,7 @@
       "text": "Incident Reporting and Notification 2026"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/65",
       "parent": {
         "$ref": "#/body"
       },
@@ -1189,9 +2178,9 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 371.0699999999999,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 349.7879999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1205,7 +2194,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/66",
       "parent": {
         "$ref": "#/body"
       },
@@ -1217,23 +2206,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 229.23749999999995,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            15
+            32
           ]
         }
       ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
+      "orig": "Compliance intake and assessment",
+      "text": "Compliance intake and assessment",
       "level": 1
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/67",
       "parent": {
         "$ref": "#/body"
       },
@@ -1245,22 +2234,49 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 476.02480000000014,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 467.08889999999957,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            592
+            354
           ]
         }
       ],
-      "orig": "Operational incidents requiring compliance review are submitted within 24 hours. This section is identified as NSH-COMP-310-P04-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Operational incidents requiring compliance review are submitted within 24 hours. This section is identified as NSH-COMP-310-P04-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Compliance confirms receipt, checks required fields and signature, assigns a reviewer, and determines the assessment scope. The reviewer may request clarification, supporting records, interviews with responsible roles, or coordination with another control owner. An incomplete form is returned for correction without erasing the original submission time.",
+      "text": "Compliance confirms receipt, checks required fields and signature, assigns a reviewer, and determines the assessment scope. The reviewer may request clarification, supporting records, interviews with responsible roles, or coordination with another control owner. An incomplete form is returned for correction without erasing the original submission time."
     },
     {
-      "self_ref": "#/texts/39",
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 459.2785999999997,
+            "b": 627.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            307
+          ]
+        }
+      ],
+      "orig": "The assessment considers the control involved, duration, frequency, operational reach, corrective action, contractual duties, and whether specialized review is needed. Compliance records its conclusions and assigns remediation owners. The reporter is not expected to make legal or regulatory determinations.",
+      "text": "The assessment considers the control involved, duration, frequency, operational reach, corrective action, contractual duties, and whether specialized review is needed. Compliance records its conclusions and assigns remediation owners. The reporter is not expected to make legal or regulatory determinations."
+    },
+    {
+      "self_ref": "#/texts/69",
       "parent": {
         "$ref": "#/body"
       },
@@ -1272,23 +2288,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
+            "t": 621.3389999999999,
+            "r": 186.62850000000003,
+            "b": 611.6265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            28
           ]
         }
       ],
-      "orig": "Related policies",
-      "text": "Related policies",
+      "orig": "Security-ticket relationship",
+      "text": "Security-ticket relationship",
       "level": 1
     },
     {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/70",
       "parent": {
         "$ref": "#/body"
       },
@@ -1300,22 +2316,49 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 470.8728,
-            "b": 505.6956,
+            "t": 601.7593999999999,
+            "r": 457.4193999999996,
+            "b": 571.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            555
+            307
           ]
         }
       ],
-      "orig": "The controlling report is form NSH-FRM-310. This section is identified as NSH-COMP-310-P04-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The controlling report is form NSH-FRM-310. This section is identified as NSH-COMP-310-P04-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "SEC-P2 tickets may be attached but do not replace the signed compliance form. A security ticket documents technical intake and containment; NSH-FRM-310 documents the formal operational report. Restricted security evidence stays in its controlled case, with an appropriate reference in the compliance record.",
+      "text": "SEC-P2 tickets may be attached but do not replace the signed compliance form. A security ticket documents technical intake and containment; NSH-FRM-310 documents the formal operational report. Restricted security evidence stays in its controlled case, with an appropriate reference in the compliance record."
     },
     {
-      "self_ref": "#/texts/41",
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 564.3194,
+            "r": 446.3471999999997,
+            "b": 534.3218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            282
+          ]
+        }
+      ],
+      "orig": "If Security discovers the event first, the operational owner still completes the form when compliance criteria apply. If Compliance receives the first report and technical misuse is possible, it refers the matter to Information Security without waiting for its own review to finish.",
+      "text": "If Security discovers the event first, the operational owner still completes the form when compliance criteria apply. If Compliance receives the first report and technical misuse is possible, it refers the matter to Information Security without waiting for its own review to finish."
+    },
+    {
+      "self_ref": "#/texts/72",
       "parent": {
         "$ref": "#/body"
       },
@@ -1327,23 +2370,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
+            "t": 528.459,
+            "r": 160.94549999999998,
+            "b": 518.7465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            20
+            22
           ]
         }
       ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
+      "orig": "Notification decisions",
+      "text": "Notification decisions",
       "level": 1
     },
     {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/73",
       "parent": {
         "$ref": "#/body"
       },
@@ -1355,22 +2398,186 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 476.5308000000001,
-            "b": 395.5356,
+            "t": 508.87940000000003,
+            "r": 467.5951999999996,
+            "b": 467.7219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            589
+            362
           ]
         }
       ],
-      "orig": "SEC-P2 tickets may be attached but do not replace the signed compliance form. This section is identified as NSH-COMP-310-P04-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "SEC-P2 tickets may be attached but do not replace the signed compliance form. This section is identified as NSH-COMP-310-P04-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Only designated Compliance and Legal roles decide whether the event requires notice outside the immediate response group. Factors may include contractual language, oversight commitments, affected business functions, and verified facts. Operational staff must not promise a notice, deny that one will occur, or contact an external authority without authorization.",
+      "text": "Only designated Compliance and Legal roles decide whether the event requires notice outside the immediate response group. Factors may include contractual language, oversight commitments, affected business functions, and verified facts. Operational staff must not promise a notice, deny that one will occur, or contact an external authority without authorization."
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 460.2794,
+            "r": 465.2794999999997,
+            "b": 430.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            244
+          ]
+        }
+      ],
+      "orig": "Approved internal communications describe confirmed operational impact and required staff actions. They avoid unnecessary identities and unverified attribution. Communications maintains external messaging when a coordinated statement is needed.",
+      "text": "Approved internal communications describe confirmed operational impact and required staff actions. They avoid unnecessary identities and unverified attribution. Communications maintains external messaging when a coordinated statement is needed."
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 424.419,
+            "r": 186.01950000000008,
+            "b": 414.7065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Remediation and follow-up",
+      "text": "Remediation and follow-up",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 404.8394,
+            "r": 468.4998999999997,
+            "b": 374.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            263
+          ]
+        }
+      ],
+      "orig": "Each corrective action has a named role, due date, measurable result, and evidence source. Temporary controls include an expiration or review point. Compliance verifies completion from source evidence rather than accepting a statement that the issue is \"handled.\"",
+      "text": "Each corrective action has a named role, due date, measurable result, and evidence source. Temporary controls include an expiration or review point. Compliance verifies completion from source evidence rather than accepting a statement that the issue is \"handled.\""
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 367.3994,
+            "r": 448.67119999999966,
+            "b": 348.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            192
+          ]
+        }
+      ],
+      "orig": "Repeated incidents may be combined for trend analysis while each original report remains intact. A broader corrective plan does not cancel individual reporting obligations or their timestamps.",
+      "text": "Repeated incidents may be combined for trend analysis while each original report remains intact. A broader corrective plan does not cancel individual reporting obligations or their timestamps."
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 342.699,
+            "r": 90.9315,
+            "b": 332.98650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            7
+          ]
+        }
+      ],
+      "orig": "Closure",
+      "text": "Closure",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/79",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 323.11940000000004,
+            "r": 468.9480999999998,
+            "b": 293.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            292
+          ]
+        }
+      ],
+      "orig": "Compliance closes the case after assessment, notifications, and required corrective actions reach an approved state. Deferred long-term work may transfer to a tracked improvement plan with leadership approval. The closure note states the disposition, remaining ownership, and record location.",
+      "text": "Compliance closes the case after assessment, notifications, and required corrective actions reach an approved state. Deferred long-term work may transfer to a tracked improvement plan with leadership approval. The closure note states the disposition, remaining ownership, and record location."
+    },
+    {
+      "self_ref": "#/texts/80",
       "parent": {
         "$ref": "#/body"
       },
@@ -1397,7 +2604,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/81",
       "parent": {
         "$ref": "#/body"
       },
@@ -1424,7 +2631,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/82",
       "parent": {
         "$ref": "#/body"
       },
@@ -1451,7 +2658,7 @@
       "text": "NSH-COMP-310"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/83",
       "parent": {
         "$ref": "#/body"
       },
@@ -1478,7 +2685,7 @@
       "text": "Incident Reporting and Notification 2026"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/84",
       "parent": {
         "$ref": "#/body"
       },
@@ -1490,9 +2697,9 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 371.0699999999999,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 349.7879999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1506,7 +2713,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/85",
       "parent": {
         "$ref": "#/body"
       },
@@ -1518,23 +2725,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 181.96650000000002,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            27
+            26
           ]
         }
       ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
+      "orig": "Roles and responsibilities",
+      "text": "Roles and responsibilities",
       "level": 1
     },
     {
-      "self_ref": "#/texts/49",
+      "self_ref": "#/texts/86",
       "parent": {
         "$ref": "#/body"
       },
@@ -1546,22 +2753,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 470.8728,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 497.53329999999954,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            555
+            431
           ]
         }
       ],
-      "orig": "The controlling report is form NSH-FRM-310. This section is identified as NSH-COMP-310-P05-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The controlling report is form NSH-FRM-310. This section is identified as NSH-COMP-310-P05-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Clinical-operations and business leaders recognize reportable events, stabilize operations, preserve evidence, and complete NSH-FRM-310. Managers make qualified signers available and support corrective work. Compliance owns intake, assessment, notification analysis, remediation oversight, and case closure. Legal, Security, Facilities, Procurement, Finance, People Operations, or Communications participate according to the event.",
+      "text": "Clinical-operations and business leaders recognize reportable events, stabilize operations, preserve evidence, and complete NSH-FRM-310. Managers make qualified signers available and support corrective work. Compliance owns intake, assessment, notification analysis, remediation oversight, and case closure. Legal, Security, Facilities, Procurement, Finance, People Operations, or Communications participate according to the event."
     },
     {
-      "self_ref": "#/texts/50",
+      "self_ref": "#/texts/87",
       "parent": {
         "$ref": "#/body"
       },
@@ -1573,23 +2780,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
+            "t": 658.779,
+            "r": 107.85749999999996,
+            "b": 649.0665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            14
+            10
           ]
         }
       ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
+      "orig": "Exceptions",
+      "text": "Exceptions",
       "level": 1
     },
     {
-      "self_ref": "#/texts/51",
+      "self_ref": "#/texts/88",
       "parent": {
         "$ref": "#/body"
       },
@@ -1601,22 +2808,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 476.02480000000014,
-            "b": 505.6956,
+            "t": 639.1994,
+            "r": 473.1312999999997,
+            "b": 598.0418999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            589
+            366
           ]
         }
       ],
-      "orig": "SEC-P2 tickets may be attached but do not replace the signed compliance form. This section is identified as NSH-COMP-310-P05-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "SEC-P2 tickets may be attached but do not replace the signed compliance form. This section is identified as NSH-COMP-310-P05-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The Chief Compliance Officer may approve an alternate submission method during an extended system outage or other documented disruption. An exception changes the method, not the 24-hour reporting expectation, unless a binding external requirement or declared organization-wide contingency requires different handling. The approval and rationale remain with the case.",
+      "text": "The Chief Compliance Officer may approve an alternate submission method during an extended system outage or other documented disruption. An exception changes the method, not the 24-hour reporting expectation, unless a binding external requirement or declared organization-wide contingency requires different handling. The approval and rationale remain with the case."
     },
     {
-      "self_ref": "#/texts/52",
+      "self_ref": "#/texts/89",
       "parent": {
         "$ref": "#/body"
       },
@@ -1628,23 +2835,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 183.19199999999995,
-            "b": 483.516,
+            "t": 592.179,
+            "r": 153.38549999999998,
+            "b": 582.4665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            21
+            18
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "Records and access",
+      "text": "Records and access",
       "level": 1
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/90",
       "parent": {
         "$ref": "#/body"
       },
@@ -1656,22 +2863,385 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 476.5308000000001,
-            "b": 395.5356,
+            "t": 572.5994,
+            "r": 480.02859999999964,
+            "b": 531.4418999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            592
+            380
           ]
         }
       ],
-      "orig": "Operational incidents requiring compliance review are submitted within 24 hours. This section is identified as NSH-COMP-310-P05-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Operational incidents requiring compliance review are submitted within 24 hours. This section is identified as NSH-COMP-310-P05-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The compliance case contains the signed form, submission confirmation, amendments, evidence references, review notes, decisions, notification approvals, remediation records, and closure. Access is limited to authorized clinical-operations, Compliance, and participating oversight roles. Material subject to another function's tighter restriction remains in that function's system.",
+      "text": "The compliance case contains the signed form, submission confirmation, amendments, evidence references, review notes, decisions, notification approvals, remediation records, and closure. Access is limited to authorized clinical-operations, Compliance, and participating oversight roles. Material subject to another function's tighter restriction remains in that function's system."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 523.9993999999999,
+            "r": 478.1942999999998,
+            "b": 494.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            222
+          ]
+        }
+      ],
+      "orig": "Retention follows NSH-COMP-320 and any legal or compliance hold. Local convenience copies should be removed after the controlled record is confirmed. Historical reports must not be edited to reflect a later policy version.",
+      "text": "Retention follows NSH-COMP-320 and any legal or compliance hold. Local convenience copies should be removed after the controlled record is confirmed. Historical reports must not be edited to reflect a later policy version."
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 486.55940000000004,
+            "r": 460.18329999999975,
+            "b": 456.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            254
+          ]
+        }
+      ],
+      "orig": "Compliance reconciles intake confirmations with case records and investigates missing signatures, unmatched submissions, or unexplained status changes. Control testing uses case identifiers and timing evidence without redistributing sensitive narratives.",
+      "text": "Compliance reconciles intake confirmations with case records and investigates missing signatures, unmatched submissions, or unexplained status changes. Control testing uses case identifiers and timing evidence without redistributing sensitive narratives."
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 450.699,
+            "r": 93.26249999999997,
+            "b": 440.98650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "Training",
+      "text": "Training",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 431.11940000000004,
+            "r": 459.2536999999998,
+            "b": 389.9619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            331
+          ]
+        }
+      ],
+      "orig": "Covered roles receive instruction on discovery time, the reporting threshold, neutral writing, evidence preservation, and the form. Supervisors reinforce that early reporting is preferable to waiting for certainty. Compliance periodically reviews samples for timeliness and completeness and publishes de-identified process lessons.",
+      "text": "Covered roles receive instruction on discovery time, the reporting threshold, neutral writing, evidence preservation, and the form. Supervisors reinforce that early reporting is preferable to waiting for certainty. Compliance periodically reviews samples for timeliness and completeness and publishes de-identified process lessons."
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 384.099,
+            "r": 148.69199999999998,
+            "b": 374.3865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Related documents",
+      "text": "Related documents",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 364.5194,
+            "r": 230.9373000000001,
+            "b": 356.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            47
+          ]
+        }
+      ],
+      "orig": "- NSH-IT-310, Security Incident Intake Standard",
+      "text": "NSH-IT-310, Security Incident Intake Standard",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 349.3994,
+            "r": 231.84200000000013,
+            "b": 341.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            42
+          ]
+        }
+      ],
+      "orig": "- NSH-COMP-320, Records Retention Schedule",
+      "text": "NSH-COMP-320, Records Retention Schedule",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 334.2794,
+            "r": 242.46600000000015,
+            "b": 326.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            48
+          ]
+        }
+      ],
+      "orig": "- NSH-OPS-430, Operational Incident Coordination",
+      "text": "NSH-OPS-430, Operational Incident Coordination",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 319.1594,
+            "r": 235.05410000000012,
+            "b": 311.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            45
+          ]
+        }
+      ],
+      "orig": "- NSH-FAC-120, Facilities Emergency Procedure",
+      "text": "NSH-FAC-120, Facilities Emergency Procedure",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/100",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 305.61899999999997,
+            "r": 138.20250000000001,
+            "b": 295.9065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Policy ownership",
+      "text": "Policy ownership",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/101",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 286.0394,
+            "r": 465.7608999999996,
+            "b": 256.04189999999994,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            279
+          ]
+        }
+      ],
+      "orig": "The Chief Compliance Officer owns this policy and the controlled form. Questions about whether an event is reportable go to the Compliance duty contact. Technical containment questions go to Information Security, while immediate facilities hazards go to the Facilities duty lead.",
+      "text": "The Chief Compliance Officer owns this policy and the controlled form. Questions about whether an event is reportable go to the Compliance duty contact. Technical containment questions go to Information Security, while immediate facilities hazards go to the Facilities duty lead."
+    },
+    {
+      "self_ref": "#/texts/102",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 250.17899999999997,
+            "r": 133.52999999999997,
+            "b": 240.4665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Revision history",
+      "text": "Revision history",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/103",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 177.63940000000002,
+            "r": 449.1193999999997,
+            "b": 158.80190000000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            199
+          ]
+        }
+      ],
+      "orig": "The policy owner reviews form usability and recurring threshold questions with covered functions. Approved clarifications are issued through controlled guidance rather than informal deadline changes.",
+      "text": "The policy owner reviews form usability and recurring threshold questions with covered functions. Approved clarifications are issued through controlled guidance rather than informal deadline changes."
+    },
+    {
+      "self_ref": "#/texts/104",
       "parent": {
         "$ref": "#/body"
       },
@@ -1698,7 +3268,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/105",
       "parent": {
         "$ref": "#/body"
       },
@@ -1726,7 +3296,412 @@
     }
   ],
   "pictures": [],
-  "tables": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.30537414550781,
+            "t": 226.00164794921875,
+            "r": 561.61279296875,
+            "b": 177.14337158203125,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 572.193,
+              "r": 79.76100000000001,
+              "b": 578.2055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 572.193,
+              "r": 263.6635,
+              "b": 578.2055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 572.193,
+              "r": 421.52700000000004,
+              "b": 578.2055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Summary",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 585.4929999999999,
+              "r": 74.71700000000001,
+              "b": 591.5055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2026.2",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 585.4929999999999,
+              "r": 257.521,
+              "b": 591.5055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2026-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 585.4929999999999,
+              "r": 529.1995000000001,
+              "b": 598.8054999999999,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Established the 24-hour submission period and NSH-FRM-310 as the controlling report.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 606.093,
+              "r": 74.71700000000001,
+              "b": 612.1055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2025.2",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 606.093,
+              "r": 257.521,
+              "b": 612.1055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2025-02-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 606.093,
+              "r": 555.1930000000001,
+              "b": 612.1055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Prior 48-hour procedure and COMP-INC-8; superseded.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 3,
+        "num_cols": 3,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 572.193,
+                "r": 79.76100000000001,
+                "b": 578.2055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 572.193,
+                "r": 263.6635,
+                "b": 578.2055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 572.193,
+                "r": 421.52700000000004,
+                "b": 578.2055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Summary",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 585.4929999999999,
+                "r": 74.71700000000001,
+                "b": 591.5055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2026.2",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 585.4929999999999,
+                "r": 257.521,
+                "b": 591.5055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2026-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 585.4929999999999,
+                "r": 529.1995000000001,
+                "b": 598.8054999999999,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Established the 24-hour submission period and NSH-FRM-310 as the controlling report.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 606.093,
+                "r": 74.71700000000001,
+                "b": 612.1055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2025.2",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 606.093,
+                "r": 257.521,
+                "b": 612.1055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2025-02-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 606.093,
+                "r": 555.1930000000001,
+                "b": 612.1055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Prior 48-hour procedure and COMP-INC-8; superseded.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
   "key_value_items": [],
   "form_items": [],
   "pages": {

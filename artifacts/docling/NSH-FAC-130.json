@@ -4,7 +4,7 @@
   "name": "NSH-FAC-130",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 5447652012625785233,
+    "binary_hash": 2197852372053194865,
     "filename": "NSH-FAC-130.pdf"
   },
   "furniture": {
@@ -96,25 +96,7 @@
         "$ref": "#/texts/25"
       },
       {
-        "$ref": "#/texts/26"
-      },
-      {
-        "$ref": "#/texts/27"
-      },
-      {
-        "$ref": "#/texts/28"
-      },
-      {
-        "$ref": "#/texts/29"
-      },
-      {
-        "$ref": "#/texts/30"
-      },
-      {
-        "$ref": "#/texts/31"
-      },
-      {
-        "$ref": "#/texts/32"
+        "$ref": "#/groups/0"
       },
       {
         "$ref": "#/texts/33"
@@ -162,35 +144,273 @@
         "$ref": "#/texts/47"
       },
       {
-        "$ref": "#/texts/48"
-      },
-      {
-        "$ref": "#/texts/49"
-      },
-      {
-        "$ref": "#/texts/50"
-      },
-      {
-        "$ref": "#/texts/51"
-      },
-      {
-        "$ref": "#/texts/52"
-      },
-      {
-        "$ref": "#/texts/53"
-      },
-      {
-        "$ref": "#/texts/54"
+        "$ref": "#/groups/1"
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/texts/87"
+      },
+      {
+        "$ref": "#/texts/88"
+      },
+      {
+        "$ref": "#/texts/89"
+      },
+      {
+        "$ref": "#/texts/90"
+      },
+      {
+        "$ref": "#/texts/91"
+      },
+      {
+        "$ref": "#/texts/92"
+      },
+      {
+        "$ref": "#/texts/93"
+      },
+      {
+        "$ref": "#/texts/94"
+      },
+      {
+        "$ref": "#/texts/95"
+      },
+      {
+        "$ref": "#/texts/96"
+      },
+      {
+        "$ref": "#/texts/97"
+      },
+      {
+        "$ref": "#/texts/98"
+      },
+      {
+        "$ref": "#/texts/99"
+      },
+      {
+        "$ref": "#/texts/100"
+      },
+      {
+        "$ref": "#/texts/101"
+      },
+      {
+        "$ref": "#/texts/102"
+      },
+      {
+        "$ref": "#/groups/2"
+      },
+      {
+        "$ref": "#/texts/108"
+      },
+      {
+        "$ref": "#/texts/109"
+      },
+      {
+        "$ref": "#/texts/110"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/111"
+      },
+      {
+        "$ref": "#/texts/112"
+      },
+      {
+        "$ref": "#/texts/113"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/26"
+        },
+        {
+          "$ref": "#/texts/27"
+        },
+        {
+          "$ref": "#/texts/28"
+        },
+        {
+          "$ref": "#/texts/29"
+        },
+        {
+          "$ref": "#/texts/30"
+        },
+        {
+          "$ref": "#/texts/31"
+        },
+        {
+          "$ref": "#/texts/32"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/48"
+        },
+        {
+          "$ref": "#/texts/49"
+        },
+        {
+          "$ref": "#/texts/50"
+        },
+        {
+          "$ref": "#/texts/51"
+        },
+        {
+          "$ref": "#/texts/52"
+        },
+        {
+          "$ref": "#/texts/53"
+        },
+        {
+          "$ref": "#/texts/54"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/103"
+        },
+        {
+          "$ref": "#/texts/104"
+        },
+        {
+          "$ref": "#/texts/105"
+        },
+        {
+          "$ref": "#/texts/106"
+        },
+        {
+          "$ref": "#/texts/107"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -253,15 +473,15 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "text",
+      "label": "section_header",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -271,7 +491,8 @@
         }
       ],
       "orig": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
-      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
+      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
+      "level": 1
     },
     {
       "self_ref": "#/texts/3",
@@ -286,9 +507,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 716.37,
-            "r": 318.57,
-            "b": 702.495,
+            "t": 725.0120000000001,
+            "r": 300.7879999999999,
+            "b": 712.062,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -314,19 +535,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 704.499,
+            "r": 93.85049999999998,
+            "b": 694.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            7
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Purpose",
+      "text": "Purpose",
       "level": 1
     },
     {
@@ -342,19 +563,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 664.6856,
-            "r": 466.3096,
-            "b": 591.3756,
+            "t": 684.9194,
+            "r": 458.3821999999995,
+            "b": 654.9218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            566
+            317
           ]
         }
       ],
-      "orig": "A replacement building badge requires form NSH-FRM-130. This section is identified as NSH-FAC-130-P01-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "A replacement building badge requires form NSH-FRM-130. This section is identified as NSH-FAC-130-P01-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This standard governs issuance, use, replacement, and return of Northstar Health building badges. It supports controlled access to offices, operational rooms, supply areas, and other nonpublic spaces. It also sets the reporting path for a lost or stolen badge and distinguishes physical entry from application access.",
+      "text": "This standard governs issuance, use, replacement, and return of Northstar Health building badges. It supports controlled access to offices, operational rooms, supply areas, and other nonpublic spaces. It also sets the reporting path for a lost or stolen badge and distinguishes physical entry from application access."
     },
     {
       "self_ref": "#/texts/6",
@@ -369,19 +590,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
+            "t": 649.059,
+            "r": 83.35049999999998,
+            "b": 639.3465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            22
+            5
           ]
         }
       ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
+      "orig": "Scope",
+      "text": "Scope",
       "level": 1
     },
     {
@@ -397,50 +618,22 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 466.3096,
-            "b": 481.2156,
+            "t": 629.4793999999999,
+            "r": 478.1942999999997,
+            "b": 588.3218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            574
+            337
           ]
         }
       ],
-      "orig": "Lost badges are reported under physical-access code BADGE-LOST. This section is identified as NSH-FAC-130-P01-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Lost badges are reported under physical-access code BADGE-LOST. This section is identified as NSH-FAC-130-P01-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The requirements apply to employees, contractors, managers, Facilities personnel, site coordinators, and authorized badge administrators. They cover permanent badges, temporary worker credentials, approved visitor access, access-level changes, and separation. Mechanical keys and specialized room controls may have additional procedures.",
+      "text": "The requirements apply to employees, contractors, managers, Facilities personnel, site coordinators, and authorized badge administrators. They cover permanent badges, temporary worker credentials, approved visitor access, access-level changes, and separation. Mechanical keys and specialized room controls may have additional procedures."
     },
     {
       "self_ref": "#/texts/8",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 1,
-          "bbox": {
-            "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            36
-          ]
-        }
-      ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/9",
       "parent": {
         "$ref": "#/body"
       },
@@ -452,22 +645,241 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 444.3656,
-            "r": 466.81559999999996,
-            "b": 371.05559999999997,
+            "t": 580.8793999999999,
+            "r": 444.54609999999974,
+            "b": 550.8819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            581
+            294
           ]
         }
       ],
-      "orig": "Application access remains governed by IT policies, not this standard. This section is identified as NSH-FAC-130-P01-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Application access remains governed by IT policies, not this standard. This section is identified as NSH-FAC-130-P01-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Application access remains governed by IT policies, not this standard. A building badge does not establish identity for a password reset, approve system privileges, or authorize access to a Northstar application. Likewise, an active network account does not permit entry into a controlled room.",
+      "text": "Application access remains governed by IT policies, not this standard. A building badge does not establish identity for a password reset, approve system privileges, or authorize access to a Northstar application. Likewise, an active network account does not permit entry into a controlled room."
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 545.019,
+            "r": 106.09349999999998,
+            "b": 535.3065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Definitions",
+      "text": "Definitions",
+      "level": 1
     },
     {
       "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 525.4394,
+            "r": 454.68039999999974,
+            "b": 495.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            330
+          ]
+        }
+      ],
+      "orig": "A badge is the physical credential issued for site entry. An access profile is the approved set of doors, sites, and times assigned to the badge. A sponsor is the manager or Northstar role accountable for a contractor or visitor. Tailgating occurs when someone enters a controlled door without presenting an authorized credential.",
+      "text": "A badge is the physical credential issued for site entry. An access profile is the approved set of doors, sites, and times assigned to the badge. A sponsor is the manager or Northstar role accountable for a contractor or visitor. Tailgating occurs when someone enters a controlled door without presenting an authorized credential."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 489.579,
+            "r": 160.3785,
+            "b": 479.86650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "General requirements",
+      "text": "General requirements",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 469.99940000000004,
+            "r": 464.83959999999945,
+            "b": 428.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            368
+          ]
+        }
+      ],
+      "orig": "Badges are issued to one person, remain Northstar property, and may not be shared, copied, photographed for duplication, or used to admit an unbadged person. The badge must be presented according to site practice and kept secure outside work. Staff should not challenge an unknown person physically; they contact site security or Facilities through the posted channel.",
+      "text": "Badges are issued to one person, remain Northstar property, and may not be shared, copied, photographed for duplication, or used to admit an unbadged person. The badge must be presented according to site practice and kept secure outside work. Staff should not challenge an unknown person physically; they contact site security or Facilities through the posted channel."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 421.3994,
+            "r": 486.48599999999965,
+            "b": 391.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            289
+          ]
+        }
+      ],
+      "orig": "A replacement building badge requires form NSH-FRM-130. The form records the badge holder, manager or sponsor, site, reason, former credential status, requested access profile, authorizer, issuance, and receipt. The same form is used to reconcile the previous badge when it is later found.",
+      "text": "A replacement building badge requires form NSH-FRM-130. The form records the badge holder, manager or sponsor, site, reason, former credential status, requested access profile, authorizer, issuance, and receipt. The same form is used to reconcile the previous badge when it is later found."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 383.9594,
+            "r": 493.8978999999996,
+            "b": 353.9619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            240
+          ]
+        }
+      ],
+      "orig": "Lost badges are reported under physical-access code BADGE-LOST. The report should be made as soon as the loss is noticed so the credential can be disabled. Waiting to search a vehicle or home can leave active building access in circulation.",
+      "text": "Lost badges are reported under physical-access code BADGE-LOST. The report should be made as soon as the loss is noticed so the credential can be disabled. Waiting to search a vehicle or home can leave active building access in circulation."
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 348.099,
+            "r": 139.35750000000002,
+            "b": 338.3865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "Badge ownership",
+      "text": "Badge ownership",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 328.5194,
+            "r": 471.7368999999997,
+            "b": 309.6819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            221
+          ]
+        }
+      ],
+      "orig": "Facilities owns the badge system and physical-access profiles. Managers approve business need. Site leadership may impose additional local restrictions for controlled areas, but may not bypass the central issuance record.",
+      "text": "Facilities owns the badge system and physical-access profiles. Managers approve business need. Site leadership may impose additional local restrictions for controlled areas, but may not bypass the central issuance record."
+    },
+    {
+      "self_ref": "#/texts/17",
       "parent": {
         "$ref": "#/body"
       },
@@ -494,7 +906,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/18",
       "parent": {
         "$ref": "#/body"
       },
@@ -521,7 +933,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/19",
       "parent": {
         "$ref": "#/body"
       },
@@ -548,7 +960,7 @@
       "text": "NSH-FAC-130"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/20",
       "parent": {
         "$ref": "#/body"
       },
@@ -575,7 +987,7 @@
       "text": "Building Badge and Access Standard"
     },
     {
-      "self_ref": "#/texts/14",
+      "self_ref": "#/texts/21",
       "parent": {
         "$ref": "#/body"
       },
@@ -587,9 +999,9 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 350.25,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 330.3559999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -603,7 +1015,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/15",
+      "self_ref": "#/texts/22",
       "parent": {
         "$ref": "#/body"
       },
@@ -615,23 +1027,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 153.9525,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            23
+            21
           ]
         }
       ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
+      "orig": "Initial badge request",
+      "text": "Initial badge request",
       "level": 1
     },
     {
-      "self_ref": "#/texts/16",
+      "self_ref": "#/texts/23",
       "parent": {
         "$ref": "#/body"
       },
@@ -643,22 +1055,49 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 466.3096,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 463.47009999999966,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            574
+            317
           ]
         }
       ],
-      "orig": "Lost badges are reported under physical-access code BADGE-LOST. This section is identified as NSH-FAC-130-P02-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Lost badges are reported under physical-access code BADGE-LOST. This section is identified as NSH-FAC-130-P02-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "People Operations or the approved contractor-sponsor workflow provides the person's identity, relationship to Northstar, assigned site, start date, end date when applicable, manager or sponsor, and requested access. The badge administrator compares the request with the authorized roster before creating a credential.",
+      "text": "People Operations or the approved contractor-sponsor workflow provides the person's identity, relationship to Northstar, assigned site, start date, end date when applicable, manager or sponsor, and requested access. The badge administrator compares the request with the authorized roster before creating a credential."
     },
     {
-      "self_ref": "#/texts/17",
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 668.3593999999999,
+            "r": 489.29139999999956,
+            "b": 638.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            275
+          ]
+        }
+      ],
+      "orig": "The manager requests the minimum access needed for the assignment. A standard office profile should be used when it meets the role. Controlled rooms, after-hours entry, loading areas, and multiple sites require specific justification and the designated area owner's approval.",
+      "text": "The manager requests the minimum access needed for the assignment. A standard office profile should be used when it meets the role. Controlled rooms, after-hours entry, loading areas, and multiple sites require specific justification and the designated area owner's approval."
+    },
+    {
+      "self_ref": "#/texts/25",
       "parent": {
         "$ref": "#/body"
       },
@@ -670,23 +1109,226 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
+            "t": 632.499,
+            "r": 151.04399999999998,
+            "b": 622.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            17
+            18
           ]
         }
       ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
+      "orig": "Issuance procedure",
+      "text": "Issuance procedure",
       "level": 1
     },
     {
-      "self_ref": "#/texts/18",
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 612.9194,
+            "r": 365.8454999999998,
+            "b": 605.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            86
+          ]
+        }
+      ],
+      "orig": "1. Confirm the authorized request and the person's active relationship with Northstar.",
+      "text": "Confirm the authorized request and the person's active relationship with Northstar.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 597.7994,
+            "r": 281.7001000000001,
+            "b": 590.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            62
+          ]
+        }
+      ],
+      "orig": "2. Review the requested site, doors, schedule, and expiration.",
+      "text": "Review the requested site, doors, schedule, and expiration.",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 582.6794,
+            "r": 284.4474000000001,
+            "b": 575.0019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            65
+          ]
+        }
+      ],
+      "orig": "3. Obtain additional area-owner approval for restricted profiles.",
+      "text": "Obtain additional area-owner approval for restricted profiles.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 567.5594,
+            "r": 333.3675999999999,
+            "b": 559.8819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            78
+          ]
+        }
+      ],
+      "orig": "4. Create the credential in the badge system and record its unique identifier.",
+      "text": "Create the credential in the badge system and record its unique identifier.",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 552.4394,
+            "r": 342.5888999999999,
+            "b": 544.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            78
+          ]
+        }
+      ],
+      "orig": "5. Test access at a designated door without granting broader temporary rights.",
+      "text": "Test access at a designated door without granting broader temporary rights.",
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 537.3194,
+            "r": 262.7761000000001,
+            "b": 529.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            57
+          ]
+        }
+      ],
+      "orig": "6. Provide the badge-use and loss-reporting instructions.",
+      "text": "Provide the badge-use and loss-reporting instructions.",
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 522.1994,
+            "r": 293.4446000000001,
+            "b": 514.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "7. Obtain the recipient's acknowledgment and release the badge.",
+      "text": "Obtain the recipient's acknowledgment and release the badge.",
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/33",
       "parent": {
         "$ref": "#/body"
       },
@@ -698,22 +1340,22 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 466.3096,
-            "b": 505.6956,
+            "t": 507.0794,
+            "r": 476.82479999999947,
+            "b": 477.0819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            581
+            238
           ]
         }
       ],
-      "orig": "Application access remains governed by IT policies, not this standard. This section is identified as NSH-FAC-130-P02-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Application access remains governed by IT policies, not this standard. This section is identified as NSH-FAC-130-P02-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Badge administrators do not copy identity documents into the access record unless an approved process expressly requires it. The record needs enough information to distinguish the recipient without retaining unnecessary personal material.",
+      "text": "Badge administrators do not copy identity documents into the access record unless an approved process expressly requires it. The record needs enough information to distinguish the recipient without retaining unnecessary personal material."
     },
     {
-      "self_ref": "#/texts/19",
+      "self_ref": "#/texts/34",
       "parent": {
         "$ref": "#/body"
       },
@@ -725,23 +1367,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 228.53999999999996,
-            "b": 483.516,
+            "t": 471.219,
+            "r": 129.45599999999996,
+            "b": 461.5065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            15
           ]
         }
       ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
+      "orig": "Access profiles",
+      "text": "Access profiles",
       "level": 1
     },
     {
-      "self_ref": "#/texts/20",
+      "self_ref": "#/texts/35",
       "parent": {
         "$ref": "#/body"
       },
@@ -753,22 +1395,186 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 466.81559999999996,
-            "b": 395.5356,
+            "t": 451.6394,
+            "r": 471.2554999999994,
+            "b": 421.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            566
+            278
           ]
         }
       ],
-      "orig": "A replacement building badge requires form NSH-FRM-130. This section is identified as NSH-FAC-130-P02-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "A replacement building badge requires form NSH-FRM-130. This section is identified as NSH-FAC-130-P02-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Profiles are based on current work duties and scheduled access. Twenty-four-hour or multisite access is reserved for roles with a documented operational need. A manager's convenience or occasional preference for another entrance is not sufficient justification for broad rights.",
+      "text": "Profiles are based on current work duties and scheduled access. Twenty-four-hour or multisite access is reserved for roles with a documented operational need. A manager's convenience or occasional preference for another entrance is not sufficient justification for broad rights."
     },
     {
-      "self_ref": "#/texts/21",
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 414.1994,
+            "r": 475.90349999999967,
+            "b": 384.2019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            235
+          ]
+        }
+      ],
+      "orig": "Temporary expansions include an end date. Facilities reviews expired profiles and removes access that is no longer approved. Area owners notify Facilities when a room changes function or when its access population should be reassessed.",
+      "text": "Temporary expansions include an end date. Facilities reviews expired profiles and removes access that is no longer approved. Area owners notify Facilities when a room changes function or when its access population should be reassessed."
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 378.339,
+            "r": 149.27999999999997,
+            "b": 368.6265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "Badge use at doors",
+      "text": "Badge use at doors",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 358.7594,
+            "r": 473.59609999999964,
+            "b": 328.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            290
+          ]
+        }
+      ],
+      "orig": "Each person presents their own badge. Staff should not hold a controlled door for someone they do not recognize as authorized, even when that person appears to be carrying supplies or wearing a vendor uniform. Deliveries and service vendors use the designated entrance and check-in process.",
+      "text": "Each person presents their own badge. Staff should not hold a controlled door for someone they do not recognize as authorized, even when that person appears to be carrying supplies or wearing a vendor uniform. Deliveries and service vendors use the designated entrance and check-in process."
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 321.31940000000003,
+            "r": 462.5736999999996,
+            "b": 291.3219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            232
+          ]
+        }
+      ],
+      "orig": "A badge that fails at one door should be tested only through the support process. Repeated attempts at several controlled doors can generate security alerts. The holder reports the location, time, and displayed signal to Facilities.",
+      "text": "A badge that fails at one door should be tested only through the support process. Repeated attempts at several controlled doors can generate security alerts. The holder reports the location, time, and displayed signal to Facilities."
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 285.459,
+            "r": 120.12149999999998,
+            "b": 275.74649999999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Profile review",
+      "text": "Profile review",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 265.87940000000003,
+            "r": 474.0359999999996,
+            "b": 235.88189999999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            240
+          ]
+        }
+      ],
+      "orig": "Managers and area owners participate in periodic access reviews. They confirm continued business need, remove former assignments, and identify badges that should expire. Facilities retains the review evidence and completes approved changes.",
+      "text": "Managers and area owners participate in periodic access reviews. They confirm continued business need, remove former assignments, and identify badges that should expire. Facilities retains the review evidence and completes approved changes."
+    },
+    {
+      "self_ref": "#/texts/42",
       "parent": {
         "$ref": "#/body"
       },
@@ -795,7 +1601,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/43",
       "parent": {
         "$ref": "#/body"
       },
@@ -822,7 +1628,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/44",
       "parent": {
         "$ref": "#/body"
       },
@@ -849,7 +1655,7 @@
       "text": "NSH-FAC-130"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/45",
       "parent": {
         "$ref": "#/body"
       },
@@ -876,7 +1682,7 @@
       "text": "Building Badge and Access Standard"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/46",
       "parent": {
         "$ref": "#/body"
       },
@@ -888,9 +1694,9 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 350.25,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 330.3559999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -904,7 +1710,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/26",
+      "self_ref": "#/texts/47",
       "parent": {
         "$ref": "#/body"
       },
@@ -916,23 +1722,226 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 209.3715,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            30
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "Lost or stolen badge procedure",
+      "text": "Lost or stolen badge procedure",
       "level": 1
     },
     {
-      "self_ref": "#/texts/27",
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 705.7994,
+            "r": 423.7794999999997,
+            "b": 698.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            93
+          ]
+        }
+      ],
+      "orig": "1. The badge holder or manager reports BADGE-LOST through the posted physical-access channel.",
+      "text": "The badge holder or manager reports BADGE-LOST through the posted physical-access channel.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 690.6794,
+            "r": 457.9173999999997,
+            "b": 683.0019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            107
+          ]
+        }
+      ],
+      "orig": "2. The badge administrator identifies the credential from the badge record, not from an assumed name match.",
+      "text": "The badge administrator identifies the credential from the badge record, not from an assumed name match.",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 675.5594,
+            "r": 310.7501000000001,
+            "b": 667.8819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            71
+          ]
+        }
+      ],
+      "orig": "3. Facilities disables the lost badge and records the disablement time.",
+      "text": "Facilities disables the lost badge and records the disablement time.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 660.4394,
+            "r": 337.47610000000003,
+            "b": 652.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            72
+          ]
+        }
+      ],
+      "orig": "4. The holder submits NSH-FRM-130 with manager or sponsor authorization.",
+      "text": "The holder submits NSH-FRM-130 with manager or sponsor authorization.",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 645.3194,
+            "r": 331.9399999999999,
+            "b": 637.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            78
+          ]
+        }
+      ],
+      "orig": "5. The administrator confirms the access profile still matches current duties.",
+      "text": "The administrator confirms the access profile still matches current duties.",
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 630.1994,
+            "r": 305.2389,
+            "b": 622.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            68
+          ]
+        }
+      ],
+      "orig": "6. A new credential is issued and tested through the normal handoff.",
+      "text": "A new credential is issued and tested through the normal handoff.",
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 615.0794,
+            "r": 345.8176,
+            "b": 607.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            85
+          ]
+        }
+      ],
+      "orig": "7. If the original badge is found, it is returned to Facilities and remains disabled.",
+      "text": "If the original badge is found, it is returned to Facilities and remains disabled.",
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/55",
       "parent": {
         "$ref": "#/body"
       },
@@ -944,22 +1953,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 466.3096,
-            "b": 615.8556,
+            "t": 599.9594,
+            "r": 454.2238999999997,
+            "b": 569.9618999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            581
+            251
           ]
         }
       ],
-      "orig": "Application access remains governed by IT policies, not this standard. This section is identified as NSH-FAC-130-P03-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Application access remains governed by IT policies, not this standard. This section is identified as NSH-FAC-130-P03-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The report should state the last known location, approximate time, whether building identifiers were attached, and whether suspicious entry is known. Do not place home-access details or unrelated personal property information in the facilities record.",
+      "text": "The report should state the last known location, approximate time, whether building identifiers were attached, and whether suspicious entry is known. Do not place home-access details or unrelated personal property information in the facilities record."
     },
     {
-      "self_ref": "#/texts/28",
+      "self_ref": "#/texts/56",
       "parent": {
         "$ref": "#/body"
       },
@@ -971,23 +1980,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 146.544,
-            "b": 593.6759999999999,
+            "t": 564.0989999999999,
+            "r": 168.5475,
+            "b": 554.3865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            21
           ]
         }
       ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
+      "orig": "Replacement decisions",
+      "text": "Replacement decisions",
       "level": 1
     },
     {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/57",
       "parent": {
         "$ref": "#/body"
       },
@@ -999,22 +2008,49 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 466.3096,
-            "b": 505.6956,
+            "t": 544.5193999999999,
+            "r": 479.1238999999997,
+            "b": 514.5219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            566
+            282
           ]
         }
       ],
-      "orig": "A replacement building badge requires form NSH-FRM-130. This section is identified as NSH-FAC-130-P03-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "A replacement building badge requires form NSH-FRM-130. This section is identified as NSH-FAC-130-P03-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "A damaged or malfunctioning badge also uses NSH-FRM-130, but the old credential is surrendered when available. Facilities examines repeated damage or failure for equipment issues. A forgotten badge normally uses the site's temporary-access process rather than permanent replacement.",
+      "text": "A damaged or malfunctioning badge also uses NSH-FRM-130, but the old credential is surrendered when available. Facilities examines repeated damage or failure for equipment issues. A forgotten badge normally uses the site's temporary-access process rather than permanent replacement."
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 507.0794,
+            "r": 460.20819999999964,
+            "b": 477.0819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            253
+          ]
+        }
+      ],
+      "orig": "The manager confirms that access has not changed since original issuance. Copying the former profile without review can preserve doors or schedules from a previous assignment. Restricted-area owners reapprove their portions when required by the profile.",
+      "text": "The manager confirms that access has not changed since original issuance. Copying the former profile without review can preserve doors or schedules from a previous assignment. Restricted-area owners reapprove their portions when required by the profile."
+    },
+    {
+      "self_ref": "#/texts/59",
       "parent": {
         "$ref": "#/body"
       },
@@ -1026,23 +2062,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 107.84399999999998,
-            "b": 483.516,
+            "t": 471.219,
+            "r": 293.43450000000007,
+            "b": 461.5065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            11
+            45
           ]
         }
       ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
+      "orig": "Temporary access while replacement is pending",
+      "text": "Temporary access while replacement is pending",
       "level": 1
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/60",
       "parent": {
         "$ref": "#/body"
       },
@@ -1054,22 +2090,131 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 466.81559999999996,
-            "b": 395.5356,
+            "t": 451.6394,
+            "r": 451.43509999999975,
+            "b": 421.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            574
+            294
           ]
         }
       ],
-      "orig": "Lost badges are reported under physical-access code BADGE-LOST. This section is identified as NSH-FAC-130-P03-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Lost badges are reported under physical-access code BADGE-LOST. This section is identified as NSH-FAC-130-P03-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The site may issue a time-limited temporary badge after identity and active status are confirmed through the approved roster. The temporary credential carries only access needed for the immediate workday or defined period. It is returned at checkout and does not remain active after expiration.",
+      "text": "The site may issue a time-limited temporary badge after identity and active status are confirmed through the approved roster. The temporary credential carries only access needed for the immediate workday or defined period. It is returned at checkout and does not remain active after expiration."
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 414.1994,
+            "r": 460.6729999999998,
+            "b": 384.2019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            238
+          ]
+        }
+      ],
+      "orig": "Coworkers must not lend badges or escort someone repeatedly as a substitute for replacement. The site coordinator may arrange a controlled escort for a short operational need, with the escort remaining responsible for the visitor's route.",
+      "text": "Coworkers must not lend badges or escort someone repeatedly as a substitute for replacement. The site coordinator may arrange a controlled escort for a short operational need, with the escort remaining responsible for the visitor's route."
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 378.339,
+            "r": 128.86799999999997,
+            "b": 368.6265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Suspicious use",
+      "text": "Suspicious use",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 358.7594,
+            "r": 437.19229999999965,
+            "b": 328.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            270
+          ]
+        }
+      ],
+      "orig": "Unexpected entry records, a badge found in an unusual location, or a report that someone else used the credential is escalated to Facilities and Security. Preserve the badge and access history. Do not test the credential at additional doors or confront a suspected user.",
+      "text": "Unexpected entry records, a badge found in an unusual location, or a report that someone else used the credential is escalated to Facilities and Security. Preserve the badge and access history. Do not test the credential at additional doors or confront a suspected user."
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 321.31940000000003,
+            "r": 436.6859999999995,
+            "b": 302.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            189
+          ]
+        }
+      ],
+      "orig": "If a lost credential was used after the reported loss, Facilities links the access event to the security case. Replacement can proceed, but the original record remains available for review.",
+      "text": "If a lost credential was used after the reported loss, Facilities links the access event to the security case. Replacement can proceed, but the original record remains available for review."
+    },
+    {
+      "self_ref": "#/texts/65",
       "parent": {
         "$ref": "#/body"
       },
@@ -1096,7 +2241,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/66",
       "parent": {
         "$ref": "#/body"
       },
@@ -1123,7 +2268,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/67",
       "parent": {
         "$ref": "#/body"
       },
@@ -1150,7 +2295,7 @@
       "text": "NSH-FAC-130"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/68",
       "parent": {
         "$ref": "#/body"
       },
@@ -1177,7 +2322,7 @@
       "text": "Building Badge and Access Standard"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/69",
       "parent": {
         "$ref": "#/body"
       },
@@ -1189,9 +2334,9 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 350.25,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 330.3559999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1205,7 +2350,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/70",
       "parent": {
         "$ref": "#/body"
       },
@@ -1217,119 +2362,9 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            15
-          ]
-        }
-      ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/38",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 466.3096,
-            "b": 615.8556,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            566
-          ]
-        }
-      ],
-      "orig": "A replacement building badge requires form NSH-FRM-130. This section is identified as NSH-FAC-130-P04-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "A replacement building badge requires form NSH-FRM-130. This section is identified as NSH-FAC-130-P04-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/39",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            16
-          ]
-        }
-      ],
-      "orig": "Related policies",
-      "text": "Related policies",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/40",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 54.72,
-            "t": 579.0056,
-            "r": 466.3096,
-            "b": 505.6956,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            574
-          ]
-        }
-      ],
-      "orig": "Lost badges are reported under physical-access code BADGE-LOST. This section is identified as NSH-FAC-130-P04-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Lost badges are reported under physical-access code BADGE-LOST. This section is identified as NSH-FAC-130-P04-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/41",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
+            "t": 725.379,
+            "r": 155.70600000000002,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1338,12 +2373,12 @@
           ]
         }
       ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
+      "orig": "Visitors and vendors",
+      "text": "Visitors and vendors",
       "level": 1
     },
     {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/71",
       "parent": {
         "$ref": "#/body"
       },
@@ -1355,22 +2390,377 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 466.81559999999996,
-            "b": 395.5356,
+            "t": 705.7994,
+            "r": 466.1841999999996,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            581
+            272
           ]
         }
       ],
-      "orig": "Application access remains governed by IT policies, not this standard. This section is identified as NSH-FAC-130-P04-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Application access remains governed by IT policies, not this standard. This section is identified as NSH-FAC-130-P04-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Visitors use the designated check-in point, identify their sponsor, receive the approved visitor credential, and remain within authorized areas. Sponsors meet visitors promptly and ensure checkout. Visitor badges are visibly distinct and expire according to site settings.",
+      "text": "Visitors use the designated check-in point, identify their sponsor, receive the approved visitor credential, and remain within authorized areas. Sponsors meet visitors promptly and ensure checkout. Visitor badges are visibly distinct and expire according to site settings."
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 668.3593999999999,
+            "r": 455.10369999999966,
+            "b": 638.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            276
+          ]
+        }
+      ],
+      "orig": "Vendors performing facilities or logistics work receive only the doors and times required for the job. Recurring vendor access requires an active sponsor, contract or work authorization, and periodic review. A uniform, delivery label, or prior visit does not replace check-in.",
+      "text": "Vendors performing facilities or logistics work receive only the doors and times required for the job. Recurring vendor access requires an active sponsor, contract or work authorization, and periodic review. A uniform, delivery label, or prior visit does not replace check-in."
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 632.499,
+            "r": 146.94899999999998,
+            "b": 622.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "After-hours access",
+      "text": "After-hours access",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 612.9194,
+            "r": 459.28689999999955,
+            "b": 582.9218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            283
+          ]
+        }
+      ],
+      "orig": "After-hours profiles require a stated operational need, manager approval, and any required site-lead authorization. Badge holders follow check-in or lone-worker practices established for the site. Propping a door, admitting an unregistered guest, or bypassing an alarm is prohibited.",
+      "text": "After-hours profiles require a stated operational need, manager approval, and any required site-lead authorization. Badge holders follow check-in or lone-worker practices established for the site. Propping a door, admitting an unregistered guest, or bypassing an alarm is prohibited."
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 575.4793999999999,
+            "r": 448.67949999999973,
+            "b": 556.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            204
+          ]
+        }
+      ],
+      "orig": "An after-hours alarm or door problem is reported through the posted facilities channel. The holder waits in a safe public or approved area and does not attempt to force a door or reset building equipment.",
+      "text": "An after-hours alarm or door problem is reported through the posted facilities channel. The holder waits in a safe public or approved area and does not attempt to force a door or reset building equipment."
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 550.779,
+            "r": 204.74099999999999,
+            "b": 541.0665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "Transfers and access changes",
+      "text": "Transfers and access changes",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 531.1994,
+            "r": 462.95549999999963,
+            "b": 501.2019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            266
+          ]
+        }
+      ],
+      "orig": "Managers request profile changes when a worker changes site, schedule, or responsibilities. Facilities removes obsolete access before or when new access begins, according to the approved date. A transfer should not accumulate the profiles of both roles indefinitely.",
+      "text": "Managers request profile changes when a worker changes site, schedule, or responsibilities. Facilities removes obsolete access before or when new access begins, according to the approved date. A transfer should not accumulate the profiles of both roles indefinitely."
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 493.7594,
+            "r": 460.6563999999997,
+            "b": 474.9219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            196
+          ]
+        }
+      ],
+      "orig": "Temporary project access expires automatically. Extension requires a fresh confirmation of need and a revised end date. Area owners may request an immediate removal when the assignment ends early.",
+      "text": "Temporary project access expires automatically. Extension requires a fresh confirmation of need and a revised end date. Area owners may request an immediate removal when the assignment ends early."
+    },
+    {
+      "self_ref": "#/texts/79",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 469.05899999999997,
+            "r": 194.787,
+            "b": 459.3465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "Separation and badge return",
+      "text": "Separation and badge return",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/80",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 449.4794,
+            "r": 453.7590999999996,
+            "b": 419.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            281
+          ]
+        }
+      ],
+      "orig": "People Operations notifies Facilities through the approved separation workflow. Facilities schedules badge disablement for the authorized time and records the result. The worker returns the credential to the manager, People Operations, or Facilities according to site instructions.",
+      "text": "People Operations notifies Facilities through the approved separation workflow. Facilities schedules badge disablement for the authorized time and records the result. The worker returns the credential to the manager, People Operations, or Facilities according to site instructions."
+    },
+    {
+      "self_ref": "#/texts/81",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 412.0394,
+            "r": 451.92479999999966,
+            "b": 382.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            224
+          ]
+        }
+      ],
+      "orig": "A badge that is not returned remains disabled and is recorded as outstanding. Its physical return is tracked separately from application access and IT equipment. Managers should not retain badges in desks for future workers.",
+      "text": "A badge that is not returned remains disabled and is recorded as outstanding. Its physical return is tracked separately from application access and IT equipment. Managers should not retain badges in desks for future workers."
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 376.179,
+            "r": 107.85749999999996,
+            "b": 366.4665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "Exceptions",
+      "text": "Exceptions",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 356.5994,
+            "r": 473.5794999999997,
+            "b": 326.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            320
+          ]
+        }
+      ],
+      "orig": "Accessibility or site-layout needs may support an alternate credential, door route, or presentation method. Facilities and the appropriate workplace support role document the access arrangement without recording medical details. Emergency services and public authorities follow site command direction during an incident.",
+      "text": "Accessibility or site-layout needs may support an alternate credential, door route, or presentation method. Facilities and the appropriate workplace support role document the access arrangement without recording medical details. Emergency services and public authorities follow site command direction during an incident."
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 319.1594,
+            "r": 465.30439999999965,
+            "b": 300.3219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            200
+          ]
+        }
+      ],
+      "orig": "No exception permits badge sharing or an unrecorded permanent credential. If the badge system is unavailable, the site uses its approved downtime access log and later reconciles every temporary entry.",
+      "text": "No exception permits badge sharing or an unrecorded permanent credential. If the badge system is unavailable, the site uses its approved downtime access log and later reconciles every temporary entry."
+    },
+    {
+      "self_ref": "#/texts/85",
       "parent": {
         "$ref": "#/body"
       },
@@ -1397,7 +2787,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/86",
       "parent": {
         "$ref": "#/body"
       },
@@ -1424,7 +2814,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/87",
       "parent": {
         "$ref": "#/body"
       },
@@ -1451,7 +2841,7 @@
       "text": "NSH-FAC-130"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/88",
       "parent": {
         "$ref": "#/body"
       },
@@ -1478,7 +2868,7 @@
       "text": "Building Badge and Access Standard"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/89",
       "parent": {
         "$ref": "#/body"
       },
@@ -1490,9 +2880,9 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 350.25,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 330.3559999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1506,7 +2896,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/90",
       "parent": {
         "$ref": "#/body"
       },
@@ -1518,23 +2908,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 181.96650000000002,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            27
+            26
           ]
         }
       ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
+      "orig": "Roles and responsibilities",
+      "text": "Roles and responsibilities",
       "level": 1
     },
     {
-      "self_ref": "#/texts/49",
+      "self_ref": "#/texts/91",
       "parent": {
         "$ref": "#/body"
       },
@@ -1546,22 +2936,49 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 466.3096,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 477.7709999999995,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            574
+            388
           ]
         }
       ],
-      "orig": "Lost badges are reported under physical-access code BADGE-LOST. This section is identified as NSH-FAC-130-P05-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Lost badges are reported under physical-access code BADGE-LOST. This section is identified as NSH-FAC-130-P05-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Badge holders protect credentials, use only approved entrances, report loss, and return badges when access ends. Managers and sponsors request least-necessary profiles and report changes. Badge administrators issue, disable, and reconcile credentials. Area owners approve restricted spaces. Site coordinators manage visitors and downtime entry, while Security investigates suspicious use.",
+      "text": "Badge holders protect credentials, use only approved entrances, report loss, and return badges when access ends. Managers and sponsors request least-necessary profiles and report changes. Badge administrators issue, disable, and reconcile credentials. Area owners approve restricted spaces. Site coordinators manage visitors and downtime entry, while Security investigates suspicious use."
     },
     {
-      "self_ref": "#/texts/50",
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 441.7738999999995,
+            "b": 627.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            237
+          ]
+        }
+      ],
+      "orig": "People Operations supplies authoritative workforce start, transfer, and separation events. Information Technology manages application access separately. A facilities ticket should reference, but not attempt to close, an IT identity task.",
+      "text": "People Operations supplies authoritative workforce start, transfer, and separation events. Information Technology manages application access separately. A facilities ticket should reference, but not attempt to close, an IT identity task."
+    },
+    {
+      "self_ref": "#/texts/93",
       "parent": {
         "$ref": "#/body"
       },
@@ -1573,23 +2990,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
+            "t": 621.3389999999999,
+            "r": 93.85050000000001,
+            "b": 611.6265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            14
+            7
           ]
         }
       ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
+      "orig": "Records",
+      "text": "Records",
       "level": 1
     },
     {
-      "self_ref": "#/texts/51",
+      "self_ref": "#/texts/94",
       "parent": {
         "$ref": "#/body"
       },
@@ -1601,22 +3018,103 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 466.3096,
-            "b": 505.6956,
+            "t": 601.7593999999999,
+            "r": 487.8388999999994,
+            "b": 571.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            581
+            290
           ]
         }
       ],
-      "orig": "Application access remains governed by IT policies, not this standard. This section is identified as NSH-FAC-130-P05-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Application access remains governed by IT policies, not this standard. This section is identified as NSH-FAC-130-P05-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The badge record includes the authorized request, credential identifier, profile, approvals, issue and disable dates, acknowledgments, NSH-FRM-130 replacements, BADGE-LOST reports, temporary access, and review history. Visitor records and vendor access are kept in their designated systems.",
+      "text": "The badge record includes the authorized request, credential identifier, profile, approvals, issue and disable dates, acknowledgments, NSH-FRM-130 replacements, BADGE-LOST reports, temporary access, and review history. Visitor records and vendor access are kept in their designated systems."
     },
     {
-      "self_ref": "#/texts/52",
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 564.3194,
+            "r": 462.9969999999997,
+            "b": 534.3218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            236
+          ]
+        }
+      ],
+      "orig": "Access logs are protected according to security requirements and the retention schedule. They are not used for casual attendance monitoring. Requests for investigative access history follow the authorized Security or Compliance process.",
+      "text": "Access logs are protected according to security requirements and the retention schedule. They are not used for casual attendance monitoring. Requests for investigative access history follow the authorized Security or Compliance process."
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 526.8793999999999,
+            "r": 438.5202999999995,
+            "b": 519.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            104
+          ]
+        }
+      ],
+      "orig": "Badge administrators reconcile active credentials against the approved workforce and contractor rosters.",
+      "text": "Badge administrators reconcile active credentials against the approved workforce and contractor rosters."
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 515.7194,
+            "r": 482.3857999999997,
+            "b": 496.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            173
+          ]
+        }
+      ],
+      "orig": "Exceptions such as leave, extended projects, or pending separation are documented with an owner and review date. Unmatched credentials are disabled or investigated promptly.",
+      "text": "Exceptions such as leave, extended projects, or pending separation are documented with an owner and review date. Unmatched credentials are disabled or investigated promptly."
+    },
+    {
+      "self_ref": "#/texts/98",
       "parent": {
         "$ref": "#/body"
       },
@@ -1628,23 +3126,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 183.19199999999995,
-            "b": 483.516,
+            "t": 491.019,
+            "r": 150.45599999999996,
+            "b": 481.3065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            21
+            19
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "Training and review",
+      "text": "Training and review",
       "level": 1
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/99",
       "parent": {
         "$ref": "#/body"
       },
@@ -1656,22 +3154,359 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 466.81559999999996,
-            "b": 395.5356,
+            "t": 471.43940000000003,
+            "r": 453.7175999999995,
+            "b": 441.44190000000003,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            566
+            255
           ]
         }
       ],
-      "orig": "A replacement building badge requires form NSH-FRM-130. This section is identified as NSH-FAC-130-P05-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "A replacement building badge requires form NSH-FRM-130. This section is identified as NSH-FAC-130-P05-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "New badge holders receive instructions on individual use, tailgating, visitors, loss reporting, and controlled doors. Badge administrators complete system and identity-verification training. Area owners review restricted access on the established cadence.",
+      "text": "New badge holders receive instructions on individual use, tailgating, visitors, loss reporting, and controlled doors. Badge administrators complete system and identity-verification training. Area owners review restricted access on the established cadence."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/100",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 433.99940000000004,
+            "r": 443.1267999999997,
+            "b": 415.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            198
+          ]
+        }
+      ],
+      "orig": "Facilities tests the lost-badge workflow, downtime issuance, and termination feed periodically. Exceptions, failed disablements, unmatched credentials, and overdue reviews are tracked to resolution.",
+      "text": "Facilities tests the lost-badge workflow, downtime issuance, and termination feed periodically. Exceptions, failed disablements, unmatched credentials, and overdue reviews are tracked to resolution."
+    },
+    {
+      "self_ref": "#/texts/101",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 407.7194,
+            "r": 441.7406999999997,
+            "b": 388.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            186
+          ]
+        }
+      ],
+      "orig": "Site reviews also sample temporary badges and visitor checkout. Repeated missing credentials trigger an assessment of desk practice, sponsor follow-up, and automatic expiration settings.",
+      "text": "Site reviews also sample temporary badges and visitor checkout. Repeated missing credentials trigger an assessment of desk practice, sponsor follow-up, and automatic expiration settings."
+    },
+    {
+      "self_ref": "#/texts/102",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 383.019,
+            "r": 148.69199999999998,
+            "b": 373.3065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Related documents",
+      "text": "Related documents",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/103",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 363.43940000000003,
+            "r": 235.05410000000012,
+            "b": 355.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            45
+          ]
+        }
+      ],
+      "orig": "- NSH-FAC-120, Facilities Emergency Procedure",
+      "text": "NSH-FAC-120, Facilities Emergency Procedure",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/104",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 348.31940000000003,
+            "r": 253.52160000000015,
+            "b": 340.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            50
+          ]
+        }
+      ],
+      "orig": "- NSH-FAC-210, Building Maintenance Service Levels",
+      "text": "NSH-FAC-210, Building Maintenance Service Levels",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/105",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 333.1994,
+            "r": 224.46330000000012,
+            "b": 325.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "- NSH-IT-220, Device and Access Policy 2026",
+      "text": "NSH-IT-220, Device and Access Policy 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/106",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 318.0794,
+            "r": 225.84110000000013,
+            "b": 310.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            45
+          ]
+        }
+      ],
+      "orig": "- NSH-IT-225, Technical Offboarding Checklist",
+      "text": "NSH-IT-225, Technical Offboarding Checklist",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/107",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 302.9594,
+            "r": 231.84200000000013,
+            "b": 295.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            42
+          ]
+        }
+      ],
+      "orig": "- NSH-COMP-320, Records Retention Schedule",
+      "text": "NSH-COMP-320, Records Retention Schedule",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/108",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 289.419,
+            "r": 152.77649999999997,
+            "b": 279.7065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "Standard ownership",
+      "text": "Standard ownership",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/109",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 269.83940000000007,
+            "r": 452.86269999999973,
+            "b": 239.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            247
+          ]
+        }
+      ],
+      "orig": "The Director of Facilities owns this standard. The Physical Access Administrator maintains the badge configuration and controlled forms. Questions about a door or badge go to Facilities; account and application questions go to the IT Service Desk.",
+      "text": "The Director of Facilities owns this standard. The Physical Access Administrator maintains the badge configuration and controlled forms. Questions about a door or badge go to Facilities; account and application questions go to the IT Service Desk."
+    },
+    {
+      "self_ref": "#/texts/110",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 233.97900000000004,
+            "r": 133.52999999999997,
+            "b": 224.26649999999995,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Revision history",
+      "text": "Revision history",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/111",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 174.73939999999993,
+            "r": 471.7534999999996,
+            "b": 155.90190000000007,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            182
+          ]
+        }
+      ],
+      "orig": "Questions about suspected misuse are escalated without confronting the person involved. Facilities preserves the credential record and coordinates with Security on any investigation.",
+      "text": "Questions about suspected misuse are escalated without confronting the person involved. Facilities preserves the credential record and coordinates with Security on any investigation."
+    },
+    {
+      "self_ref": "#/texts/112",
       "parent": {
         "$ref": "#/body"
       },
@@ -1698,7 +3533,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/113",
       "parent": {
         "$ref": "#/body"
       },
@@ -1726,7 +3561,290 @@
     }
   ],
   "pictures": [],
-  "tables": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.22258758544922,
+            "t": 209.40509033203125,
+            "r": 561.5042724609375,
+            "b": 174.5247802734375,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 588.393,
+              "r": 79.76100000000001,
+              "b": 594.4055000000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 588.393,
+              "r": 263.6635,
+              "b": 594.4055000000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 588.393,
+              "r": 421.52700000000004,
+              "b": 594.4055000000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Summary",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 601.693,
+              "r": 74.71700000000001,
+              "b": 607.7055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2026.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 601.693,
+              "r": 257.521,
+              "b": 607.7055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2026-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 601.693,
+              "r": 555.1800000000001,
+              "b": 615.0055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Established NSH-FRM-130 replacement, BADGE-LOST intake, and separation from IT access.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 3,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 588.393,
+                "r": 79.76100000000001,
+                "b": 594.4055000000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 588.393,
+                "r": 263.6635,
+                "b": 594.4055000000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 588.393,
+                "r": 421.52700000000004,
+                "b": 594.4055000000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Summary",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 601.693,
+                "r": 74.71700000000001,
+                "b": 607.7055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2026.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 601.693,
+                "r": 257.521,
+                "b": 607.7055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2026-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 601.693,
+                "r": 555.1800000000001,
+                "b": 615.0055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Established NSH-FRM-130 replacement, BADGE-LOST intake, and separation from IT access.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
   "key_value_items": [],
   "form_items": [],
   "pages": {

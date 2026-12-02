@@ -4,7 +4,7 @@
   "name": "NSH-HR-330",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 1992197540248027768,
+    "binary_hash": 11786161941603452906,
     "filename": "NSH-HR-330.pdf"
   },
   "furniture": {
@@ -184,13 +184,175 @@
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/texts/87"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/94"
+      },
+      {
+        "$ref": "#/texts/95"
+      },
+      {
+        "$ref": "#/texts/96"
+      },
+      {
+        "$ref": "#/texts/97"
+      },
+      {
+        "$ref": "#/texts/98"
+      },
+      {
+        "$ref": "#/texts/99"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/100"
+      },
+      {
+        "$ref": "#/texts/101"
+      },
+      {
+        "$ref": "#/texts/102"
+      },
+      {
+        "$ref": "#/texts/103"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/88"
+        },
+        {
+          "$ref": "#/texts/89"
+        },
+        {
+          "$ref": "#/texts/90"
+        },
+        {
+          "$ref": "#/texts/91"
+        },
+        {
+          "$ref": "#/texts/92"
+        },
+        {
+          "$ref": "#/texts/93"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -259,9 +421,9 @@
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -287,9 +449,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 716.37,
-            "r": 342.73500000000007,
-            "b": 702.495,
+            "t": 725.0120000000001,
+            "r": 323.34199999999987,
+            "b": 712.062,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -315,19 +477,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 704.499,
+            "r": 93.85049999999998,
+            "b": 694.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            7
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Purpose",
+      "text": "Purpose",
       "level": 1
     },
     {
@@ -343,19 +505,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 664.6856,
-            "r": 492.3548,
-            "b": 591.3756,
+            "t": 684.9194,
+            "r": 479.13219999999967,
+            "b": 654.9218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            569
+            324
           ]
         }
       ],
-      "orig": "Employees start a leave request with form NSH-FRM-330. This section is identified as NSH-HR-330-P01-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Employees start a leave request with form NSH-FRM-330. This section is identified as NSH-HR-330-P01-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This policy explains how employees request a leave of absence and how approved leave is distinguished from ordinary paid time off. It creates a consistent intake path, protects confidential information, and gives managers enough scheduling information to arrange coverage without administering the leave decision themselves.",
+      "text": "This policy explains how employees request a leave of absence and how approved leave is distinguished from ordinary paid time off. It creates a consistent intake path, protects confidential information, and gives managers enough scheduling information to arrange coverage without administering the leave decision themselves."
     },
     {
       "self_ref": "#/texts/6",
@@ -370,19 +532,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
+            "t": 649.059,
+            "r": 83.35049999999998,
+            "b": 639.3465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            22
+            5
           ]
         }
       ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
+      "orig": "Scope",
+      "text": "Scope",
       "level": 1
     },
     {
@@ -398,50 +560,22 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 486.7612000000002,
-            "b": 481.2156,
+            "t": 629.4793999999999,
+            "r": 474.9655999999994,
+            "b": 588.3218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            592
+            389
           ]
         }
       ],
-      "orig": "LOA time is recorded separately from PTO and must not be entered as vacation. This section is identified as NSH-HR-330-P01-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "LOA time is recorded separately from PTO and must not be entered as vacation. This section is identified as NSH-HR-330-P01-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The policy applies to Northstar Health employees in United States operations who expect to be away from work for a period that may require formal leave review. It covers continuous and intermittent arrangements, related time entry, status communication, and return-to-work coordination. A brief absence handled entirely under the employee handbook's PTO rules may not require a leave case.",
+      "text": "The policy applies to Northstar Health employees in United States operations who expect to be away from work for a period that may require formal leave review. It covers continuous and intermittent arrangements, related time entry, status communication, and return-to-work coordination. A brief absence handled entirely under the employee handbook's PTO rules may not require a leave case."
     },
     {
       "self_ref": "#/texts/8",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 1,
-          "bbox": {
-            "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            36
-          ]
-        }
-      ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/9",
       "parent": {
         "$ref": "#/body"
       },
@@ -453,22 +587,241 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 444.3656,
-            "r": 462.2707999999999,
-            "b": 371.05559999999997,
+            "t": 580.8793999999999,
+            "r": 459.7765999999996,
+            "b": 550.8819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            584
+            306
           ]
         }
       ],
-      "orig": "Questions use ticket category HR-LEAVE rather than the payroll queue. This section is identified as NSH-HR-330-P01-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Questions use ticket category HR-LEAVE rather than the payroll queue. This section is identified as NSH-HR-330-P01-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Eligibility and available protections depend on the employee's circumstances, work location, length of service, and the requirements in effect at the time. This document describes the internal process; it does not guarantee approval or replace a written eligibility determination from Leave Administration.",
+      "text": "Eligibility and available protections depend on the employee's circumstances, work location, length of service, and the requirements in effect at the time. This document describes the internal process; it does not guarantee approval or replace a written eligibility determination from Leave Administration."
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 545.019,
+            "r": 106.09349999999998,
+            "b": 535.3065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Definitions",
+      "text": "Definitions",
+      "level": 1
     },
     {
       "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 525.4394,
+            "r": 475.9034999999997,
+            "b": 495.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            309
+          ]
+        }
+      ],
+      "orig": "LOA means leave of absence, a formally reviewed period away from work or a reduced/intermittent schedule administered by Leave Administration. PTO means paid time off available under the employee handbook. PTO is a pay and absence category; it is not itself a determination that an employee qualifies for LOA.",
+      "text": "LOA means leave of absence, a formally reviewed period away from work or a reduced/intermittent schedule administered by Leave Administration. PTO means paid time off available under the employee handbook. PTO is a pay and absence category; it is not itself a determination that an employee qualifies for LOA."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 487.99940000000004,
+            "r": 466.84819999999974,
+            "b": 458.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            336
+          ]
+        }
+      ],
+      "orig": "Leave Administration is the People Operations function authorized to receive confidential supporting material, decide internal eligibility, communicate status, and issue time-entry instructions. Manager means the employee's responsible supervisor for staffing and work assignment, not the decision maker for protected leave eligibility.",
+      "text": "Leave Administration is the People Operations function authorized to receive confidential supporting material, decide internal eligibility, communicate status, and issue time-entry instructions. Manager means the employee's responsible supervisor for staffing and work assignment, not the decision maker for protected leave eligibility."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 452.139,
+            "r": 178.43849999999998,
+            "b": 442.42650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "When to Begin a Request",
+      "text": "When to Begin a Request",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 432.55940000000004,
+            "r": 486.0875999999995,
+            "b": 391.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            352
+          ]
+        }
+      ],
+      "orig": "An employee should begin the process when an absence is expected to extend beyond ordinary PTO use, occur on a recurring schedule, require a workplace restriction, or relate to a circumstance that may be covered by a leave program. Advance notice is encouraged when the need is foreseeable. An emergency may be reported as soon as reasonably practical.",
+      "text": "An employee should begin the process when an absence is expected to extend beyond ordinary PTO use, occur on a recurring schedule, require a workplace restriction, or relate to a circumstance that may be covered by a leave program. Advance notice is encouraged when the need is foreseeable. An emergency may be reported as soon as reasonably practical."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 383.9594,
+            "r": 478.1859999999997,
+            "b": 353.9619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            263
+          ]
+        }
+      ],
+      "orig": "Employees start a leave request with form NSH-FRM-330. The form collects the information needed to open a case and directs supporting material to the confidential intake location. It should not be posted in a team channel or attached to a general payroll request.",
+      "text": "Employees start a leave request with form NSH-FRM-330. The form collects the information needed to open a case and directs supporting material to the confidential intake location. It should not be posted in a team channel or attached to a general payroll request."
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 348.099,
+            "r": 184.29749999999996,
+            "b": 338.3865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "Nonretaliation and Privacy",
+      "text": "Nonretaliation and Privacy",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 328.5194,
+            "r": 436.2211999999997,
+            "b": 298.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            301
+          ]
+        }
+      ],
+      "orig": "Northstar Health prohibits retaliation for requesting information, submitting a good-faith leave request, or participating in the process. Leave details are shared only with roles that need them. Managers receive scheduling and work-status instructions rather than confidential supporting information.",
+      "text": "Northstar Health prohibits retaliation for requesting information, submitting a good-faith leave request, or participating in the process. Leave details are shared only with roles that need them. Managers receive scheduling and work-status instructions rather than confidential supporting information."
+    },
+    {
+      "self_ref": "#/texts/17",
       "parent": {
         "$ref": "#/body"
       },
@@ -495,7 +848,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/18",
       "parent": {
         "$ref": "#/body"
       },
@@ -522,7 +875,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/19",
       "parent": {
         "$ref": "#/body"
       },
@@ -549,7 +902,7 @@
       "text": "NSH-HR-330"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/20",
       "parent": {
         "$ref": "#/body"
       },
@@ -576,200 +929,418 @@
       "text": "Leave of Absence and PTO Coordination"
     },
     {
-      "self_ref": "#/texts/14",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 740.85,
-            "r": 374.4150000000001,
-            "b": 726.975,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            41
-          ]
-        }
-      ],
-      "orig": "Leave of Absence and PTO Coordination - 2",
-      "text": "Leave of Absence and PTO Coordination - 2",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/15",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            23
-          ]
-        }
-      ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/16",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 486.7612000000002,
-            "b": 615.8556,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            592
-          ]
-        }
-      ],
-      "orig": "LOA time is recorded separately from PTO and must not be entered as vacation. This section is identified as NSH-HR-330-P02-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "LOA time is recorded separately from PTO and must not be entered as vacation. This section is identified as NSH-HR-330-P02-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/17",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            17
-          ]
-        }
-      ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/18",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 579.0056,
-            "r": 462.2707999999999,
-            "b": 505.6956,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            584
-          ]
-        }
-      ],
-      "orig": "Questions use ticket category HR-LEAVE rather than the payroll queue. This section is identified as NSH-HR-330-P02-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Questions use ticket category HR-LEAVE rather than the payroll queue. This section is identified as NSH-HR-330-P02-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/19",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 494.616,
-            "r": 228.53999999999996,
-            "b": 483.516,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            29
-          ]
-        }
-      ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/20",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 468.8456,
-            "r": 492.86080000000004,
-            "b": 395.5356,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            569
-          ]
-        }
-      ],
-      "orig": "Employees start a leave request with form NSH-FRM-330. This section is identified as NSH-HR-330-P02-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Employees start a leave request with form NSH-FRM-330. This section is identified as NSH-HR-330-P02-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
       "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 745.892,
+            "r": 325.6939999999999,
+            "b": 732.942,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            38
+          ]
+        }
+      ],
+      "orig": "Leave Coordination - Intake and Review",
+      "text": "Leave Coordination - Intake and Review",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 725.379,
+            "r": 181.92449999999997,
+            "b": 715.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Completing NSH-FRM-330",
+      "text": "Completing NSH-FRM-330",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 705.7994,
+            "r": 475.00709999999975,
+            "b": 664.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            343
+          ]
+        }
+      ],
+      "orig": "The employee provides contact information, job and manager details, the anticipated start date, whether the request is continuous or intermittent, and the best available estimate of duration or schedule. The employee signs the acknowledgment and submits the form through the confidential People Operations channel shown on the current version.",
+      "text": "The employee provides contact information, job and manager details, the anticipated start date, whether the request is continuous or intermittent, and the best available estimate of duration or schedule. The employee signs the acknowledgment and submits the form through the confidential People Operations channel shown on the current version."
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 481.46449999999965,
+            "b": 627.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            282
+          ]
+        }
+      ],
+      "orig": "If the employee cannot complete the form, a designated People Operations representative may open the intake from the available information and arrange follow-up. A manager may help identify dates and job duties but should not complete confidential sections on the employee's behalf.",
+      "text": "If the employee cannot complete the form, a designated People Operations representative may open the intake from the available information and arrange follow-up. A manager may help identify dates and job duties but should not complete confidential sections on the employee's behalf."
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 621.3389999999999,
+            "r": 132.3645,
+            "b": 611.6265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Initial Response",
+      "text": "Initial Response",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 601.7593999999999,
+            "r": 473.13129999999967,
+            "b": 571.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            326
+          ]
+        }
+      ],
+      "orig": "Leave Administration acknowledges receipt, assigns a case reference, and advises whether additional information is required. The acknowledgment is not an approval. It states the next action, submission channel, and date by which the employee should respond. Employees should retain the case reference for later communications.",
+      "text": "Leave Administration acknowledges receipt, assigns a case reference, and advises whether additional information is required. The acknowledgment is not an approval. It states the next action, submission channel, and date by which the employee should respond. Employees should retain the case reference for later communications."
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 564.3194,
+            "r": 456.9960999999997,
+            "b": 534.3218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            283
+          ]
+        }
+      ],
+      "orig": "An incomplete request is evaluated using the information available. Leave Administration explains what is missing and provides a reasonable opportunity to supply it. Employees should not send supporting material to coworkers, scheduling staff, or Payroll merely to accelerate review.",
+      "text": "An incomplete request is evaluated using the information available. Leave Administration explains what is missing and provides a reasonable opportunity to supply it. Employees should not send supporting material to coworkers, scheduling staff, or Payroll merely to accelerate review."
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 528.459,
+            "r": 183.1215,
+            "b": 518.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Review and Determination",
+      "text": "Review and Determination",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 508.87940000000003,
+            "r": 473.1312999999998,
+            "b": 467.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            394
+          ]
+        }
+      ],
+      "orig": "Leave Administration assesses the request under the applicable company program and legal requirements. It may coordinate with People Operations, benefits administration, or another authorized reviewer while preserving confidentiality. The manager may be asked about essential duties, normal schedule, coverage constraints, and whether a proposed intermittent pattern can be recorded accurately.",
+      "text": "Leave Administration assesses the request under the applicable company program and legal requirements. It may coordinate with People Operations, benefits administration, or another authorized reviewer while preserving confidentiality. The manager may be asked about essential duties, normal schedule, coverage constraints, and whether a proposed intermittent pattern can be recorded accurately."
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 460.2794,
+            "r": 453.31089999999966,
+            "b": 419.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            381
+          ]
+        }
+      ],
+      "orig": "The written determination identifies approved dates or frequency, the current status, any employee reporting obligation, applicable time-entry instructions, and the process for reporting a change. A denial or pending notice explains the administrative reason and available next step. Managers must not tell an employee that a request is approved before the formal notice is issued.",
+      "text": "The written determination identifies approved dates or frequency, the current status, any employee reporting obligation, applicable time-entry instructions, and the process for reporting a change. A denial or pending notice explains the administrative reason and available next step. Managers must not tell an employee that a request is approved before the formal notice is issued."
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 413.259,
+            "r": 251.382,
+            "b": 403.54650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "Employee and Manager Communication",
+      "text": "Employee and Manager Communication",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 393.67940000000004,
+            "r": 451.02009999999956,
+            "b": 363.6819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            324
+          ]
+        }
+      ],
+      "orig": "The employee continues to follow the normal absence-notification practice unless the determination states otherwise. The employee does not have to disclose confidential details to the manager. A statement that the absence relates to an active leave case, together with the required schedule notice, is ordinarily sufficient.",
+      "text": "The employee continues to follow the normal absence-notification practice unless the determination states otherwise. The employee does not have to disclose confidential details to the manager. A statement that the absence relates to an active leave case, together with the required schedule notice, is ordinarily sufficient."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 356.2394,
+            "r": 477.04889999999966,
+            "b": 326.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            334
+          ]
+        }
+      ],
+      "orig": "Leave Administration sends the manager a work-status notice containing only the information needed to administer schedule and attendance. The manager stores that notice in the approved location and does not reproduce it in a broad team calendar. Coworkers may be told about coverage changes, not the reason for the employee's absence.",
+      "text": "Leave Administration sends the manager a work-status notice containing only the information needed to administer schedule and attendance. The manager stores that notice in the approved location and does not reproduce it in a broad team calendar. Coworkers may be told about coverage changes, not the reason for the employee's absence."
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 320.37899999999996,
+            "r": 172.03349999999998,
+            "b": 310.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "Changes During Review",
+      "text": "Changes During Review",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 300.7994,
+            "r": 451.94969999999955,
+            "b": 270.80189999999993,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            303
+          ]
+        }
+      ],
+      "orig": "The employee reports a changed start date, expected duration, frequency, or contact method using the case reference. A material change may require an updated review. The manager forwards conflicting schedule information to Leave Administration instead of attempting to resolve eligibility independently.",
+      "text": "The employee reports a changed start date, expected duration, frequency, or contact method using the case reference. A material change may require an updated review. The manager forwards conflicting schedule information to Leave Administration instead of attempting to resolve eligibility independently."
+    },
+    {
+      "self_ref": "#/texts/36",
       "parent": {
         "$ref": "#/body"
       },
@@ -796,7 +1367,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/37",
       "parent": {
         "$ref": "#/body"
       },
@@ -823,7 +1394,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/38",
       "parent": {
         "$ref": "#/body"
       },
@@ -850,7 +1421,7 @@
       "text": "NSH-HR-330"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/39",
       "parent": {
         "$ref": "#/body"
       },
@@ -877,7 +1448,7 @@
       "text": "Leave of Absence and PTO Coordination"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/40",
       "parent": {
         "$ref": "#/body"
       },
@@ -889,9 +1460,9 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 374.4150000000001,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 354.4779999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -900,12 +1471,12 @@
           ]
         }
       ],
-      "orig": "Leave of Absence and PTO Coordination - 3",
-      "text": "Leave of Absence and PTO Coordination - 3",
+      "orig": "Leave Coordination - Time and Pay Records",
+      "text": "Leave Coordination - Time and Pay Records",
       "level": 1
     },
     {
-      "self_ref": "#/texts/26",
+      "self_ref": "#/texts/41",
       "parent": {
         "$ref": "#/body"
       },
@@ -917,23 +1488,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 200.058,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            27
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "Separate Absence Categories",
+      "text": "Separate Absence Categories",
       "level": 1
     },
     {
-      "self_ref": "#/texts/27",
+      "self_ref": "#/texts/42",
       "parent": {
         "$ref": "#/body"
       },
@@ -945,50 +1516,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 462.2707999999999,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 481.4312999999996,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            584
+            314
           ]
         }
       ],
-      "orig": "Questions use ticket category HR-LEAVE rather than the payroll queue. This section is identified as NSH-HR-330-P03-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Questions use ticket category HR-LEAVE rather than the payroll queue. This section is identified as NSH-HR-330-P03-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "LOA time is recorded separately from PTO and must not be entered as vacation. The distinction allows the company to administer eligibility, attendance, pay sources, and reporting accurately. A manager should not convert an LOA absence into a vacation entry merely because the employee has an available PTO balance.",
+      "text": "LOA time is recorded separately from PTO and must not be entered as vacation. The distinction allows the company to administer eligibility, attendance, pay sources, and reporting accurately. A manager should not convert an LOA absence into a vacation entry merely because the employee has an available PTO balance."
     },
     {
-      "self_ref": "#/texts/28",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 3,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 146.544,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            16
-          ]
-        }
-      ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/43",
       "parent": {
         "$ref": "#/body"
       },
@@ -1000,22 +1543,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 492.3548,
-            "b": 505.6956,
+            "t": 668.3593999999999,
+            "r": 471.3052999999996,
+            "b": 638.3619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            569
+            318
           ]
         }
       ],
-      "orig": "Employees start a leave request with form NSH-FRM-330. This section is identified as NSH-HR-330-P03-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Employees start a leave request with form NSH-FRM-330. This section is identified as NSH-HR-330-P03-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Leave Administration supplies the time-entry code or directs the employee and manager to the function that does. Instructions may vary by leave type, pay status, location, and whether the arrangement is continuous or intermittent. The written case instruction controls over an informal example from an earlier absence.",
+      "text": "Leave Administration supplies the time-entry code or directs the employee and manager to the function that does. Instructions may vary by leave type, pay status, location, and whether the arrangement is continuous or intermittent. The written case instruction controls over an informal example from an earlier absence."
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/44",
       "parent": {
         "$ref": "#/body"
       },
@@ -1027,9 +1570,255 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 107.84399999999998,
-            "b": 483.516,
+            "t": 632.499,
+            "r": 155.68500000000003,
+            "b": 622.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Interaction With PTO",
+      "text": "Interaction With PTO",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 612.9194,
+            "r": 472.2099999999997,
+            "b": 571.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            353
+          ]
+        }
+      ],
+      "orig": "Available PTO may be used during a leave when the applicable program, location rules, and written determination allow or require it. Use of PTO can affect pay during an absence without changing the underlying LOA status. The employee should not assume that choosing PTO in the timekeeping system satisfies a notice or supporting-information requirement.",
+      "text": "Available PTO may be used during a leave when the applicable program, location rules, and written determination allow or require it. Use of PTO can affect pay during an absence without changing the underlying LOA status. The employee should not assume that choosing PTO in the timekeeping system satisfies a notice or supporting-information requirement."
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 564.3194,
+            "r": 480.0866999999996,
+            "b": 534.3218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            284
+          ]
+        }
+      ],
+      "orig": "When PTO and LOA run together, the time record should show the approved leave category and the authorized pay treatment. If the system uses linked entries, the employee and manager follow the instructions issued for the case. Any uncertainty is raised before the timecard is approved.",
+      "text": "When PTO and LOA run together, the time record should show the approved leave category and the authorized pay treatment. If the system uses linked entries, the employee and manager follow the instructions issued for the case. Any uncertainty is raised before the timecard is approved."
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 528.459,
+            "r": 180.7905,
+            "b": 518.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "Intermittent Leave Entries",
+      "text": "Intermittent Leave Entries",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 508.87940000000003,
+            "r": 472.68309999999957,
+            "b": 467.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            334
+          ]
+        }
+      ],
+      "orig": "For an approved intermittent arrangement, the employee reports each covered occurrence through the notification method stated in the determination. The time entry reflects the actual amount of approved absence. Managers review timing and duration for scheduling accuracy but do not request the confidential reason for each occurrence.",
+      "text": "For an approved intermittent arrangement, the employee reports each covered occurrence through the notification method stated in the determination. The time entry reflects the actual amount of approved absence. Managers review timing and duration for scheduling accuracy but do not request the confidential reason for each occurrence."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 460.2794,
+            "r": 476.36829999999964,
+            "b": 430.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            286
+          ]
+        }
+      ],
+      "orig": "An occurrence outside the approved frequency or duration is sent to Leave Administration for review. The manager should not label it misconduct or ordinary vacation until the responsible function provides direction. The employee remains responsible for timely notice and accurate entry.",
+      "text": "An occurrence outside the approved frequency or duration is sent to Leave Administration for review. The manager should not label it misconduct or ordinary vacation until the responsible function provides direction. The employee remains responsible for timely notice and accurate entry."
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 424.419,
+            "r": 155.1075,
+            "b": 414.7065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Payroll Coordination",
+      "text": "Payroll Coordination",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 404.8394,
+            "r": 463.0052999999997,
+            "b": 374.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            322
+          ]
+        }
+      ],
+      "orig": "Payroll calculates pay from approved time and pay codes; it does not decide LOA eligibility. A question about whether an absence is covered belongs with Leave Administration, while a question about a posted payment or deduction belongs with Payroll Support. Sending an eligibility question to Payroll may delay the answer.",
+      "text": "Payroll calculates pay from approved time and pay codes; it does not decide LOA eligibility. A question about whether an absence is covered belongs with Leave Administration, while a question about a posted payment or deduction belongs with Payroll Support. Sending an eligibility question to Payroll may delay the answer."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 367.3994,
+            "r": 467.6117999999997,
+            "b": 337.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            277
+          ]
+        }
+      ],
+      "orig": "Questions use ticket category HR-LEAVE rather than the payroll queue. The ticket should include the leave case reference, the relevant dates, and a concise description of the administrative issue. Confidential attachments must be placed only in the approved secure intake area.",
+      "text": "Questions use ticket category HR-LEAVE rather than the payroll queue. The ticket should include the leave case reference, the relevant dates, and a concise description of the administrative issue. Confidential attachments must be placed only in the approved secure intake area."
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 331.539,
+            "r": 110.76599999999999,
+            "b": 321.8265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1038,12 +1827,12 @@
           ]
         }
       ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
+      "orig": "Corrections",
+      "text": "Corrections",
       "level": 1
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/54",
       "parent": {
         "$ref": "#/body"
       },
@@ -1055,22 +1844,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 487.2672000000002,
-            "b": 395.5356,
+            "t": 311.9594,
+            "r": 479.1321999999996,
+            "b": 270.80189999999993,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            592
+            351
           ]
         }
       ],
-      "orig": "LOA time is recorded separately from PTO and must not be entered as vacation. This section is identified as NSH-HR-330-P03-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "LOA time is recorded separately from PTO and must not be entered as vacation. This section is identified as NSH-HR-330-P03-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "If leave time was entered as vacation, the employee or manager requests correction under the timekeeping process and references the written leave instruction. Leave Administration confirms the correct category; Payroll processes resulting pay adjustments after the authorized record is updated. A correction should preserve the original audit history.",
+      "text": "If leave time was entered as vacation, the employee or manager requests correction under the timekeeping process and references the written leave instruction. Leave Administration confirms the correct category; Payroll processes resulting pay adjustments after the authorized record is updated. A correction should preserve the original audit history."
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/55",
       "parent": {
         "$ref": "#/body"
       },
@@ -1097,7 +1886,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/56",
       "parent": {
         "$ref": "#/body"
       },
@@ -1124,7 +1913,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/57",
       "parent": {
         "$ref": "#/body"
       },
@@ -1151,7 +1940,7 @@
       "text": "NSH-HR-330"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/58",
       "parent": {
         "$ref": "#/body"
       },
@@ -1178,7 +1967,7 @@
       "text": "Leave of Absence and PTO Coordination"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/59",
       "parent": {
         "$ref": "#/body"
       },
@@ -1190,23 +1979,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 374.4150000000001,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 367.69399999999985,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            41
+            44
           ]
         }
       ],
-      "orig": "Leave of Absence and PTO Coordination - 4",
-      "text": "Leave of Absence and PTO Coordination - 4",
+      "orig": "Leave Coordination - Active Leave and Return",
+      "text": "Leave Coordination - Active Leave and Return",
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/60",
       "parent": {
         "$ref": "#/body"
       },
@@ -1218,23 +2007,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 184.88550000000004,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            15
+            25
           ]
         }
       ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
+      "orig": "Employee Responsibilities",
+      "text": "Employee Responsibilities",
       "level": 1
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/61",
       "parent": {
         "$ref": "#/body"
       },
@@ -1246,50 +2035,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 492.3548,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 459.29519999999974,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            569
+            313
           ]
         }
       ],
-      "orig": "Employees start a leave request with form NSH-FRM-330. This section is identified as NSH-HR-330-P04-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Employees start a leave request with form NSH-FRM-330. This section is identified as NSH-HR-330-P04-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The employee provides timely and accurate information, observes response dates, reports schedule changes, follows call-in requirements, and uses the assigned case reference. The employee should keep contact details current during an extended absence and review notices sent through the designated delivery method.",
+      "text": "The employee provides timely and accurate information, observes response dates, reports schedule changes, follows call-in requirements, and uses the assigned case reference. The employee should keep contact details current during an extended absence and review notices sent through the designated delivery method."
     },
     {
-      "self_ref": "#/texts/39",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            16
-          ]
-        }
-      ],
-      "orig": "Related policies",
-      "text": "Related policies",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/62",
       "parent": {
         "$ref": "#/body"
       },
@@ -1301,22 +2062,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 486.7612000000002,
-            "b": 505.6956,
+            "t": 668.3593999999999,
+            "r": 483.28219999999953,
+            "b": 638.3619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            592
+            331
           ]
         }
       ],
-      "orig": "LOA time is recorded separately from PTO and must not be entered as vacation. This section is identified as NSH-HR-330-P04-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "LOA time is recorded separately from PTO and must not be entered as vacation. This section is identified as NSH-HR-330-P04-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "An employee should not perform work during a period recorded as full leave unless Leave Administration and the manager have confirmed a return or schedule change. Access to email does not mean work is authorized. Questions about benefit premiums, pay, or system access should be sent to the function identified in the leave notice.",
+      "text": "An employee should not perform work during a period recorded as full leave unless Leave Administration and the manager have confirmed a return or schedule change. Access to email does not mean work is authorized. Questions about benefit premiums, pay, or system access should be sent to the function identified in the leave notice."
     },
     {
-      "self_ref": "#/texts/41",
+      "self_ref": "#/texts/63",
       "parent": {
         "$ref": "#/body"
       },
@@ -1328,23 +2089,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
+            "t": 632.499,
+            "r": 178.45950000000005,
+            "b": 622.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            20
+            24
           ]
         }
       ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
+      "orig": "Manager Responsibilities",
+      "text": "Manager Responsibilities",
       "level": 1
     },
     {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/64",
       "parent": {
         "$ref": "#/body"
       },
@@ -1356,22 +2117,323 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 462.2707999999999,
-            "b": 395.5356,
+            "t": 612.9194,
+            "r": 469.17219999999946,
+            "b": 582.9218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            584
+            315
           ]
         }
       ],
-      "orig": "Questions use ticket category HR-LEAVE rather than the payroll queue. This section is identified as NSH-HR-330-P04-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Questions use ticket category HR-LEAVE rather than the payroll queue. This section is identified as NSH-HR-330-P04-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The manager plans coverage, protects the employee's privacy, follows the work-status notice, and approves time entries consistent with written instructions. Managers may discuss expected work availability and operational handoffs, but they may not seek supporting details, promise approval, or discourage a request.",
+      "text": "The manager plans coverage, protects the employee's privacy, follows the work-status notice, and approves time entries consistent with written instructions. Managers may discuss expected work availability and operational handoffs, but they may not seek supporting details, promise approval, or discourage a request."
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 575.4793999999999,
+            "r": 467.6200999999997,
+            "b": 545.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            239
+          ]
+        }
+      ],
+      "orig": "When an intermittent absence affects staffing, the manager may develop neutral coverage procedures that apply whenever a role is unexpectedly unavailable. The procedure should not single out the employee or reveal leave status to the team.",
+      "text": "When an intermittent absence affects staffing, the manager may develop neutral coverage procedures that apply whenever a role is unexpectedly unavailable. The procedure should not single out the employee or reveal leave status to the team."
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 539.619,
+            "r": 242.05800000000005,
+            "b": 529.9065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            37
+          ]
+        }
+      ],
+      "orig": "Leave Administration Responsibilities",
+      "text": "Leave Administration Responsibilities",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 520.0394,
+            "r": 480.51829999999956,
+            "b": 490.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            267
+          ]
+        }
+      ],
+      "orig": "Leave Administration maintains the case, communicates status, coordinates authorized reviews, provides timekeeping direction, and monitors required updates. It answers process questions and sends the manager revised work-status information when approved terms change.",
+      "text": "Leave Administration maintains the case, communicates status, coordinates authorized reviews, provides timekeeping direction, and monitors required updates. It answers process questions and sends the manager revised work-status information when approved terms change."
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 482.5994,
+            "r": 442.7034999999996,
+            "b": 463.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            175
+          ]
+        }
+      ],
+      "orig": "The function also coordinates the administrative return. It does not ask an operations manager to interpret confidential materials or make an independent eligibility decision.",
+      "text": "The function also coordinates the administrative return. It does not ask an operations manager to interpret confidential materials or make an independent eligibility decision."
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 457.899,
+            "r": 197.07600000000005,
+            "b": 448.1865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "Return-to-Work Coordination",
+      "text": "Return-to-Work Coordination",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 438.31940000000003,
+            "r": 476.3848999999996,
+            "b": 397.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            347
+          ]
+        }
+      ],
+      "orig": "Before the scheduled return, the employee follows any instructions in the determination and confirms the expected date with Leave Administration. The manager receives a return status and schedule information. If the employee cannot return as planned, the employee contacts Leave Administration and the manager promptly so the case can be reviewed.",
+      "text": "Before the scheduled return, the employee follows any instructions in the determination and confirms the expected date with Leave Administration. The manager receives a return status and schedule information. If the employee cannot return as planned, the employee contacts Leave Administration and the manager promptly so the case can be reviewed."
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 389.7194,
+            "r": 462.5487999999995,
+            "b": 359.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            287
+          ]
+        }
+      ],
+      "orig": "Access or equipment that was changed during leave is restored only through the responsible IT or Facilities process. The manager should submit needed requests with the authorized return date but should not reactivate access through another person's credentials or an informal workaround.",
+      "text": "Access or equipment that was changed during leave is restored only through the responsible IT or Facilities process. The manager should submit needed requests with the authorized return date but should not reactivate access through another person's credentials or an informal workaround."
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 353.859,
+            "r": 192.44549999999998,
+            "b": 344.1465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "Restrictions or Adjustments",
+      "text": "Restrictions or Adjustments",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 334.2794,
+            "r": 477.7626999999997,
+            "b": 293.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            356
+          ]
+        }
+      ],
+      "orig": "A request involving work restrictions or a workplace adjustment is routed to the appropriate confidential People Operations process. The manager may supply information about job duties and operating conditions. Any approved terms are communicated in a way that identifies what the manager must implement without disclosing unnecessary personal information.",
+      "text": "A request involving work restrictions or a workplace adjustment is routed to the appropriate confidential People Operations process. The manager may supply information about job duties and operating conditions. Any approved terms are communicated in a way that identifies what the manager must implement without disclosing unnecessary personal information."
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 287.259,
+            "r": 212.8575,
+            "b": 277.54650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "No-Contact and Critical Updates",
+      "text": "No-Contact and Critical Updates",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 267.6794,
+            "r": 478.2191999999996,
+            "b": 226.52189999999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            347
+          ]
+        }
+      ],
+      "orig": "If the employee misses a required response, Leave Administration uses the contact methods on file and documents the attempts. Managers report a lack of expected schedule communication, but they do not initiate a separate investigation while the leave team is attempting contact. Urgent safety information follows the appropriate emergency channel.",
+      "text": "If the employee misses a required response, Leave Administration uses the contact methods on file and documents the attempts. Managers report a lack of expected schedule communication, but they do not initiate a separate investigation while the leave team is attempting contact. Urgent safety information follows the appropriate emergency channel."
+    },
+    {
+      "self_ref": "#/texts/76",
       "parent": {
         "$ref": "#/body"
       },
@@ -1398,7 +2460,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/77",
       "parent": {
         "$ref": "#/body"
       },
@@ -1425,7 +2487,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/78",
       "parent": {
         "$ref": "#/body"
       },
@@ -1452,7 +2514,7 @@
       "text": "NSH-HR-330"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/79",
       "parent": {
         "$ref": "#/body"
       },
@@ -1479,7 +2541,7 @@
       "text": "Leave of Absence and PTO Coordination"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/80",
       "parent": {
         "$ref": "#/body"
       },
@@ -1491,23 +2553,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 374.4150000000001,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 392.5999999999998,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            41
+            46
           ]
         }
       ],
-      "orig": "Leave of Absence and PTO Coordination - 5",
-      "text": "Leave of Absence and PTO Coordination - 5",
+      "orig": "Leave Coordination - Exceptions and Governance",
+      "text": "Leave Coordination - Exceptions and Governance",
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/81",
       "parent": {
         "$ref": "#/body"
       },
@@ -1519,9 +2581,91 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 184.88549999999998,
+            "b": 715.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Exceptions and Escalation",
+      "text": "Exceptions and Escalation",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 705.7994,
+            "r": 483.30709999999965,
+            "b": 675.8018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            326
+          ]
+        }
+      ],
+      "orig": "An employee who cannot meet an administrative deadline should contact Leave Administration before the date when possible and explain the barrier. The responsible reviewer decides whether an extension or alternate method is available. A manager cannot waive a deadline or supporting requirement on behalf of the leave function.",
+      "text": "An employee who cannot meet an administrative deadline should contact Leave Administration before the date when possible and explain the barrier. The responsible reviewer decides whether an extension or alternate method is available. A manager cannot waive a deadline or supporting requirement on behalf of the leave function."
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 668.3593999999999,
+            "r": 475.4469999999996,
+            "b": 638.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            305
+          ]
+        }
+      ],
+      "orig": "Process concerns are escalated through the People Operations service lead. Timekeeping access issues go to the system support route identified in the case instructions. A suspected privacy breach involving leave material is reported promptly to the Privacy Officer through the designated incident channel.",
+      "text": "Process concerns are escalated through the People Operations service lead. Timekeeping access issues go to the system support route identified in the case instructions. A suspected privacy breach involving leave material is reported promptly to the Privacy Officer through the designated incident channel."
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 632.499,
+            "r": 191.28000000000006,
+            "b": 622.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1530,12 +2674,12 @@
           ]
         }
       ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
+      "orig": "Records and Confidentiality",
+      "text": "Records and Confidentiality",
       "level": 1
     },
     {
-      "self_ref": "#/texts/49",
+      "self_ref": "#/texts/85",
       "parent": {
         "$ref": "#/body"
       },
@@ -1547,22 +2691,49 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 486.7612000000002,
-            "b": 615.8556,
+            "t": 612.9194,
+            "r": 479.58039999999966,
+            "b": 582.9218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            592
+            294
           ]
         }
       ],
-      "orig": "LOA time is recorded separately from PTO and must not be entered as vacation. This section is identified as NSH-HR-330-P05-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "LOA time is recorded separately from PTO and must not be entered as vacation. This section is identified as NSH-HR-330-P05-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "NSH-FRM-330, supporting material, determinations, and case correspondence are retained in the confidential leave system. Scheduling notices sent to managers are stored separately from ordinary team documents. Time entries remain in the timekeeping system, and pay evidence remains with Payroll.",
+      "text": "NSH-FRM-330, supporting material, determinations, and case correspondence are retained in the confidential leave system. Scheduling notices sent to managers are stored separately from ordinary team documents. Time entries remain in the timekeeping system, and pay evidence remains with Payroll."
     },
     {
-      "self_ref": "#/texts/50",
+      "self_ref": "#/texts/86",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 575.4793999999999,
+            "r": 485.12479999999954,
+            "b": 545.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            258
+          ]
+        }
+      ],
+      "orig": "Records should reference the case without reproducing confidential content. Managers must not keep private shadow files, download supporting documents, or place leave reasons in shared schedules. Access is removed when a role no longer needs the information.",
+      "text": "Records should reference the case without reproducing confidential content. Managers must not keep private shadow files, download supporting documents, or place leave reasons in shared schedules. Access is removed when a role no longer needs the information."
+    },
+    {
+      "self_ref": "#/texts/87",
       "parent": {
         "$ref": "#/body"
       },
@@ -1574,50 +2745,197 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
+            "t": 539.619,
+            "r": 149.8575,
+            "b": 529.9065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            14
+            17
           ]
         }
       ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
+      "orig": "Related Documents",
+      "text": "Related Documents",
       "level": 1
     },
     {
-      "self_ref": "#/texts/51",
+      "self_ref": "#/texts/88",
       "parent": {
-        "$ref": "#/body"
+        "$ref": "#/groups/0"
       },
       "children": [],
       "content_layer": "body",
-      "label": "text",
+      "label": "list_item",
       "prov": [
         {
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 462.2707999999999,
-            "b": 505.6956,
+            "t": 520.0394,
+            "r": 211.09200000000007,
+            "b": 512.3619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            584
+            36
           ]
         }
       ],
-      "orig": "Questions use ticket category HR-LEAVE rather than the payroll queue. This section is identified as NSH-HR-330-P05-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Questions use ticket category HR-LEAVE rather than the payroll queue. This section is identified as NSH-HR-330-P05-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "- NSH-HR-101, Employee Handbook 2026",
+      "text": "NSH-HR-101, Employee Handbook 2026",
+      "enumerated": false,
+      "marker": "-"
     },
     {
-      "self_ref": "#/texts/52",
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 504.9194,
+            "r": 231.8503000000001,
+            "b": 497.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "- NSH-HR-240, Employee Offboarding Standard",
+      "text": "NSH-HR-240, Employee Offboarding Standard",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 489.7994,
+            "r": 218.93550000000008,
+            "b": 482.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            39
+          ]
+        }
+      ],
+      "orig": "- NSH-FRM-330, Leave of Absence Request",
+      "text": "NSH-FRM-330, Leave of Absence Request",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 474.67940000000004,
+            "r": 131.75230000000005,
+            "b": 467.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "- Timekeeping Guide",
+      "text": "Timekeeping Guide",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 459.55940000000004,
+            "r": 183.4115000000001,
+            "b": 451.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            32
+          ]
+        }
+      ],
+      "orig": "- Workplace Adjustment Procedure",
+      "text": "Workplace Adjustment Procedure",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 444.43940000000003,
+            "r": 186.20030000000008,
+            "b": 436.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            35
+          ]
+        }
+      ],
+      "orig": "- Applicable benefit plan documents",
+      "text": "Applicable benefit plan documents",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/94",
       "parent": {
         "$ref": "#/body"
       },
@@ -1629,23 +2947,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 183.19199999999995,
-            "b": 483.516,
+            "t": 430.899,
+            "r": 93.26249999999997,
+            "b": 421.1865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            21
+            8
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "Training",
+      "text": "Training",
       "level": 1
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/95",
       "parent": {
         "$ref": "#/body"
       },
@@ -1657,22 +2975,187 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 492.86080000000004,
-            "b": 395.5356,
+            "t": 411.31940000000003,
+            "r": 448.6628999999995,
+            "b": 370.1619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            569
+            344
           ]
         }
       ],
-      "orig": "Employees start a leave request with form NSH-FRM-330. This section is identified as NSH-HR-330-P05-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Employees start a leave request with form NSH-FRM-330. This section is identified as NSH-HR-330-P05-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "People Operations trains Leave Administration staff on intake, eligibility administration, confidentiality, communication, and timekeeping coordination. Managers receive practical instruction on referral, coverage, privacy, and the limits of their role. Payroll staff are trained to process authorized codes without making leave determinations.",
+      "text": "People Operations trains Leave Administration staff on intake, eligibility administration, confidentiality, communication, and timekeeping coordination. Managers receive practical instruction on referral, coverage, privacy, and the limits of their role. Payroll staff are trained to process authorized codes without making leave determinations."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 362.7194,
+            "r": 478.64249999999964,
+            "b": 343.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            208
+          ]
+        }
+      ],
+      "orig": "Refresher communication is issued after a material process or system change. Examples used in training should be treated as illustrations; an employee's written determination controls for the individual case.",
+      "text": "Refresher communication is issued after a material process or system change. Examples used in training should be treated as illustrations; an employee's written determination controls for the individual case."
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 338.019,
+            "r": 166.79399999999998,
+            "b": 328.3065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Ownership and Review",
+      "text": "Ownership and Review",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 318.43940000000003,
+            "r": 462.52389999999986,
+            "b": 288.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            313
+          ]
+        }
+      ],
+      "orig": "The Director of People Operations owns this policy. Leave Administration, Payroll, Legal, Privacy, and timekeeping support review it annually and after a significant change in law, program design, or system workflow. Updates are published with an effective date and communicated to managers before implementation.",
+      "text": "The Director of People Operations owns this policy. Leave Administration, Payroll, Legal, Privacy, and timekeeping support review it annually and after a significant change in law, program design, or system workflow. Updates are published with an effective date and communicated to managers before implementation."
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 282.579,
+            "r": 134.69549999999998,
+            "b": 272.8665000000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Revision History",
+      "text": "Revision History",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/100",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 217.61900000000003,
+            "r": 92.08649999999999,
+            "b": 207.90650000000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            7
+          ]
+        }
+      ],
+      "orig": "Support",
+      "text": "Support",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/101",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 198.0394,
+            "r": 466.21739999999943,
+            "b": 156.88189999999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            327
+          ]
+        }
+      ],
+      "orig": "Employees use HR-LEAVE for process and case questions. Managers use the same category for schedule-administration guidance. Payroll Support handles posted pay results only. Access failures affecting the secure form should be reported to the service desk without placing confidential attachments in an ordinary technical ticket.",
+      "text": "Employees use HR-LEAVE for process and case questions. Managers use the same category for schedule-administration guidance. Payroll Support handles posted pay results only. Access failures affecting the secure form should be reported to the service desk without placing confidential attachments in an ordinary technical ticket."
+    },
+    {
+      "self_ref": "#/texts/102",
       "parent": {
         "$ref": "#/body"
       },
@@ -1699,7 +3182,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/103",
       "parent": {
         "$ref": "#/body"
       },
@@ -1727,7 +3210,370 @@
     }
   ],
   "pictures": [],
-  "tables": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.118534088134766,
+            "t": 258.34765625,
+            "r": 561.53076171875,
+            "b": 210.37451171875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 539.793,
+              "r": 79.76100000000001,
+              "b": 545.8054999999999,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 539.793,
+              "r": 221.3035,
+              "b": 545.8054999999999,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 539.793,
+              "r": 336.807,
+              "b": 545.8054999999999,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Summary",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 539.793,
+              "r": 455.2225,
+              "b": 545.8054999999999,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Owner",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 553.093,
+              "r": 74.71700000000001,
+              "b": 559.1055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2026.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 553.093,
+              "r": 215.161,
+              "b": 559.1055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2026-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 553.093,
+              "r": 408.333,
+              "b": 573.7055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Established NSH-FRM-330 intake, separate LOA timekeeping, and HR-LEAVE support routing.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 553.093,
+              "r": 521.6980000000001,
+              "b": 559.1055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Director of People Operations",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 4,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 539.793,
+                "r": 79.76100000000001,
+                "b": 545.8054999999999,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 539.793,
+                "r": 221.3035,
+                "b": 545.8054999999999,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 539.793,
+                "r": 336.807,
+                "b": 545.8054999999999,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Summary",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 539.793,
+                "r": 455.2225,
+                "b": 545.8054999999999,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Owner",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 553.093,
+                "r": 74.71700000000001,
+                "b": 559.1055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2026.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 553.093,
+                "r": 215.161,
+                "b": 559.1055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2026-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 553.093,
+                "r": 408.333,
+                "b": 573.7055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Established NSH-FRM-330 intake, separate LOA timekeeping, and HR-LEAVE support routing.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 553.093,
+                "r": 521.6980000000001,
+                "b": 559.1055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Director of People Operations",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
   "key_value_items": [],
   "form_items": [],
   "pages": {

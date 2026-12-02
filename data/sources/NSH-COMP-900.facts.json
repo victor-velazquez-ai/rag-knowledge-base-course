@@ -1,0 +1,20 @@
+[
+  {
+    "fact_id": "NSH-COMP-900-F01",
+    "statement": "Audit response workspaces are opened under restricted case type AUD-RED.",
+    "value": "AUD-RED",
+    "section": "Case workspace"
+  },
+  {
+    "fact_id": "NSH-COMP-900-F02",
+    "statement": "Only compliance staff may retrieve the evidence-map procedure.",
+    "value": "compliance staff",
+    "section": "Purpose and restriction"
+  },
+  {
+    "fact_id": "NSH-COMP-900-F03",
+    "statement": "Public replies must never confirm the existence of a restricted audit package.",
+    "value": "never confirm the existence of a restricted audit package",
+    "section": "Confidentiality rule"
+  }
+]

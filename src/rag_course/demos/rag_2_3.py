@@ -9,6 +9,7 @@ from collections.abc import Sequence
 from rag_course.capture import write_capture_package
 from rag_course.cli import demo_parser
 from rag_course.demos._group1 import frozen_demo_command, stable_chunk_comparison
+from rag_course.heavy import guarded_heavy
 from rag_course.ingestion.chunk import ChunkRecord, build_chunks_from_cache
 
 LESSON_ID = "rag-2-3"
@@ -26,7 +27,7 @@ def select_samples(chunks: Sequence[ChunkRecord]) -> list[ChunkRecord]:
     return [manual[0], manual[-1], tables[0]]
 
 
-def build_evidence(*, validate_v2_size: bool = False) -> dict:
+def build_evidence(*, validate_corpus_size: bool = False) -> dict:
     first_records = build_chunks_from_cache()
     second_records = build_chunks_from_cache()
     first = [record.model_dump() for record in first_records]
@@ -34,10 +35,9 @@ def build_evidence(*, validate_v2_size: bool = False) -> dict:
     comparison = stable_chunk_comparison(first, second)
     if not comparison["same_ids"] or not comparison["same_page_content"]:
         raise ValueError("HybridChunker no produjo chunks estables.")
-    if validate_v2_size and not 700 <= comparison["first_count"] <= 1200:
+    if validate_corpus_size and not 700 <= comparison["first_count"] <= 1200:
         raise ValueError(
-            "El corpus v2 debe producir entre 700 y 1200 chunks; "
-            f"produjo {comparison['first_count']}."
+            f"El corpus debe producir entre 700 y 1200 chunks; produjo {comparison['first_count']}."
         )
     samples = [record.model_dump() for record in select_samples(first_records)]
     return {
@@ -66,11 +66,12 @@ def render(evidence: dict) -> str:
     )
 
 
+@guarded_heavy(LESSON_ID)
 def main() -> None:
     parser = demo_parser(LESSON_ID)
     args = parser.parse_args()
     started = time.perf_counter()
-    evidence = build_evidence(validate_v2_size=True)
+    evidence = build_evidence(validate_corpus_size=True)
     stdout = render(evidence)
     table = evidence["table_chunk"]
     write_capture_package(

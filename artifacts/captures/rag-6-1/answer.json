@@ -1,5 +1,5 @@
 {
-  "answer": "MFA-042 significa que el reloj del autenticador registrado está fuera de la ventana aceptada.",
+  "answer": "MFA-042 significa que el reloj del autenticador registrado está fuera de la ventana aceptada. Los códigos basados en tiempo requieren que el autenticador y el servicio de identidad coincidan en la hora actual. No indica que la contraseña del usuario sea incorrecta y normalmente no obliga a eliminar el método. Para resolverlo, el usuario activa la fecha, hora y zona horaria automáticas en el dispositivo, confirma que hay acceso a la hora de red y prueba un código recién generado. Si el desfase persiste tras sincronizar, Service Desk registra el tipo de dispositivo y el error observado y envía el caso a revisión del autenticador.",
   "citation_report": {
     "citation_coverage": 1.0,
     "citation_validity": 1.0,
@@ -14,17 +14,49 @@
           "page": 1,
           "ref": "S1",
           "revision": "2026.1",
-          "span_id": "northstar-health:NSH-IT-240:2026.1:123814f7860e:0000"
-        },
-        {
-          "document_id": "NSH-IT-240",
-          "page": 5,
-          "ref": "S2",
-          "revision": "2026.1",
-          "span_id": "northstar-health:NSH-IT-240:2026.1:06e0205c9eeb:0014"
+          "span_id": "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002"
         }
       ],
       "text": "MFA-042 significa que el reloj del autenticador registrado está fuera de la ventana aceptada.",
+      "verifiable": true
+    },
+    {
+      "citations": [
+        {
+          "document_id": "NSH-IT-240",
+          "page": 1,
+          "ref": "S1",
+          "revision": "2026.1",
+          "span_id": "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002"
+        }
+      ],
+      "text": "Los códigos basados en tiempo requieren que el autenticador y el servicio de identidad coincidan en la hora actual, y MFA-042 no indica que la contraseña del usuario sea incorrecta ni normalmente obliga a eliminar el método.",
+      "verifiable": true
+    },
+    {
+      "citations": [
+        {
+          "document_id": "NSH-IT-240",
+          "page": 1,
+          "ref": "S1",
+          "revision": "2026.1",
+          "span_id": "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002"
+        }
+      ],
+      "text": "Para resolverlo, el usuario activa la fecha, hora y zona horaria automáticas en el dispositivo, confirma que hay acceso a la hora de red y prueba un código recién generado.",
+      "verifiable": true
+    },
+    {
+      "citations": [
+        {
+          "document_id": "NSH-IT-240",
+          "page": 1,
+          "ref": "S1",
+          "revision": "2026.1",
+          "span_id": "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002"
+        }
+      ],
+      "text": "Si el desfase persiste tras la sincronización, Service Desk registra el tipo de dispositivo y el error observado y envía el caso a revisión del autenticador.",
       "verifiable": true
     }
   ],

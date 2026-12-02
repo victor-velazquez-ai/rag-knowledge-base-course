@@ -22,7 +22,7 @@ from ._group2_postgres import (
     hybrid_postgres_rank,
     raw_psycopg_uri,
 )
-from ._group2_runtime import capture, evaluate_rows, hit_json, print_ranking
+from ._group2_runtime import capture, evaluate_rows, guarded_capture, hit_json, print_ranking
 from ._group2_support import RankedHit, load_embedding_map, load_golden_rows, rrf_fuse
 from .rag_3_3 import MODEL_ID as RERANKER_MODEL_ID
 from .rag_3_3 import QUALITY_SHORTLIST_K, _rerank
@@ -84,10 +84,12 @@ def _load_or_generate(
     path = capture_dir / "rewrites.json"
     if offline:
         if not path.exists():
-            raise FileNotFoundError("No existe rewrites.json v2; produce primero la captura live.")
+            raise FileNotFoundError(
+                "No existe rewrites.json actual; produce primero la captura live."
+            )
         cases = list(json.loads(path.read_text(encoding="utf-8"))["cases"])
         if [case["query_id"] for case in cases] != [row["query_id"] for row in rows]:
-            raise ValueError("La caché de rewrites no corresponde al gold v2 actual.")
+            raise ValueError("La caché de rewrites no corresponde al gold actual.")
         return cases
     return _generate_cases(rows)
 
@@ -122,6 +124,7 @@ def _multi_query(
     return rrf_fuse(rankings, limit=QUALITY_SHORTLIST_K)
 
 
+@guarded_capture(LESSON_ID)
 def main() -> None:
     args = demo_parser(LESSON_ID, accepts_provider=True).parse_args()
     if args.provider not in (None, "openai"):
@@ -131,7 +134,7 @@ def main() -> None:
     questions = load_golden_rows()
     selected = [row for row in questions if _is_ambiguous(row)]
     if not selected:
-        raise ValueError("El gold v2 debe contener preguntas ambiguous/underspecified.")
+        raise ValueError("El gold debe contener preguntas ambiguous/underspecified.")
     cases = _load_or_generate(selected, offline=args.offline, capture_dir=args.capture_dir)
     cases_by_id = {str(case["query_id"]): case for case in cases}
     openai_cost = sum(float(case["cost_usd"]) for case in cases)

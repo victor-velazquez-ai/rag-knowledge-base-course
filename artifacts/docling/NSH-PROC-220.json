@@ -4,7 +4,7 @@
   "name": "NSH-PROC-220",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 10017978123482589465,
+    "binary_hash": 6440799528774529907,
     "filename": "NSH-PROC-220.pdf"
   },
   "furniture": {
@@ -39,19 +39,7 @@
         "$ref": "#/texts/6"
       },
       {
-        "$ref": "#/texts/7"
-      },
-      {
-        "$ref": "#/texts/8"
-      },
-      {
-        "$ref": "#/texts/9"
-      },
-      {
-        "$ref": "#/texts/10"
-      },
-      {
-        "$ref": "#/texts/11"
+        "$ref": "#/groups/0"
       },
       {
         "$ref": "#/texts/12"
@@ -102,6 +90,9 @@
         "$ref": "#/texts/27"
       },
       {
+        "$ref": "#/tables/0"
+      },
+      {
         "$ref": "#/texts/28"
       },
       {
@@ -115,9 +106,6 @@
       },
       {
         "$ref": "#/texts/32"
-      },
-      {
-        "$ref": "#/tables/0"
       },
       {
         "$ref": "#/texts/33"
@@ -168,6 +156,9 @@
         "$ref": "#/texts/48"
       },
       {
+        "$ref": "#/tables/1"
+      },
+      {
         "$ref": "#/texts/49"
       },
       {
@@ -190,13 +181,204 @@
       },
       {
         "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/texts/87"
+      },
+      {
+        "$ref": "#/texts/88"
+      },
+      {
+        "$ref": "#/texts/89"
+      },
+      {
+        "$ref": "#/texts/90"
+      },
+      {
+        "$ref": "#/texts/91"
+      },
+      {
+        "$ref": "#/texts/92"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/98"
+      },
+      {
+        "$ref": "#/texts/99"
+      },
+      {
+        "$ref": "#/texts/100"
+      },
+      {
+        "$ref": "#/texts/101"
+      },
+      {
+        "$ref": "#/tables/2"
+      },
+      {
+        "$ref": "#/texts/102"
+      },
+      {
+        "$ref": "#/texts/103"
+      },
+      {
+        "$ref": "#/texts/104"
+      },
+      {
+        "$ref": "#/texts/105"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/7"
+        },
+        {
+          "$ref": "#/texts/8"
+        },
+        {
+          "$ref": "#/texts/9"
+        },
+        {
+          "$ref": "#/texts/10"
+        },
+        {
+          "$ref": "#/texts/11"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/93"
+        },
+        {
+          "$ref": "#/texts/94"
+        },
+        {
+          "$ref": "#/texts/95"
+        },
+        {
+          "$ref": "#/texts/96"
+        },
+        {
+          "$ref": "#/texts/97"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -265,9 +447,9 @@
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -293,9 +475,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 716.37,
-            "r": 310.2299999999999,
-            "b": 702.495,
+            "t": 725.0120000000001,
+            "r": 293.00399999999996,
+            "b": 712.062,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -321,19 +503,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 704.499,
+            "r": 93.85049999999998,
+            "b": 694.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            7
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Purpose",
+      "text": "Purpose",
       "level": 1
     },
     {
@@ -349,19 +531,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 664.6856,
-            "r": 493.4128000000001,
-            "b": 591.3756,
+            "t": 684.9194,
+            "r": 468.5330999999995,
+            "b": 643.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            574
+            365
           ]
         }
       ],
-      "orig": "The matrix controls routing by amount band and purchase type. This section is identified as NSH-PROC-220-P01-A. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The matrix controls routing by amount band and purchase type. This section is identified as NSH-PROC-220-P01-A. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This matrix tells requesters and buyers which approval role and workflow route apply to a Northstar Health purchase. It is used with NSH-FIN-210, which defines financial authority and preapproval requirements. The matrix controls routing by amount band and purchase type. It does not grant contract-signature authority or make an unapproved vendor eligible for use.",
+      "text": "This matrix tells requesters and buyers which approval role and workflow route apply to a Northstar Health purchase. It is used with NSH-FIN-210, which defines financial authority and preapproval requirements. The matrix controls routing by amount band and purchase type. It does not grant contract-signature authority or make an unapproved vendor eligible for use."
     },
     {
       "self_ref": "#/texts/6",
@@ -376,23 +558,168 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
+            "t": 637.899,
+            "r": 161.52299999999997,
+            "b": 628.1865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            22
+            21
           ]
         }
       ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
+      "orig": "How to Use the Matrix",
+      "text": "How to Use the Matrix",
       "level": 1
     },
     {
       "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 618.3194,
+            "r": 455.1285999999997,
+            "b": 599.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            153
+          ]
+        }
+      ],
+      "orig": "1. Determine the entire purchase value before tax, including committed term, setup, delivery, implementation, and options reasonably expected to be used.",
+      "text": "Determine the entire purchase value before tax, including committed term, setup, delivery, implementation, and options reasonably expected to be used.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 592.0394,
+            "r": 286.32320000000004,
+            "b": 584.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            64
+          ]
+        }
+      ],
+      "orig": "2. Select the purchase type that best describes the transaction.",
+      "text": "Select the purchase type that best describes the transaction.",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 576.9194,
+            "r": 231.4270000000001,
+            "b": 569.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            48
+          ]
+        }
+      ],
+      "orig": "3. Find the value in the applicable amount band.",
+      "text": "Find the value in the applicable amount band.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 561.7994,
+            "r": 269.2501000000001,
+            "b": 554.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            60
+          ]
+        }
+      ],
+      "orig": "4. Route the requisition under the code in the final column.",
+      "text": "Route the requisition under the code in the final column.",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 546.6794,
+            "r": 347.1871,
+            "b": 539.0019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            76
+          ]
+        }
+      ],
+      "orig": "5. Obtain every approval and prerequisite shown before a commitment is made.",
+      "text": "Obtain every approval and prerequisite shown before a commitment is made.",
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/12",
       "parent": {
         "$ref": "#/body"
       },
@@ -404,22 +731,22 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 499.5307999999999,
-            "b": 481.2156,
+            "t": 531.5594,
+            "r": 482.8256999999995,
+            "b": 501.5619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            562
+            252
           ]
         }
       ],
-      "orig": "Emergency facilities purchases use route FAC-EXP. This section is identified as NSH-PROC-220-P01-B. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Emergency facilities purchases use route FAC-EXP. This section is identified as NSH-PROC-220-P01-B. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The amount bands are inclusive at their stated endpoints. A standard purchase of exactly USD 5,000 belongs in the first row; a purchase of USD 5,001 begins the next row. \"Above USD 25,000\" means any value greater than USD 25,000, without rounding down.",
+      "text": "The amount bands are inclusive at their stated endpoints. A standard purchase of exactly USD 5,000 belongs in the first row; a purchase of USD 5,001 begins the next row. \"Above USD 25,000\" means any value greater than USD 25,000, without rounding down."
     },
     {
-      "self_ref": "#/texts/8",
+      "self_ref": "#/texts/13",
       "parent": {
         "$ref": "#/body"
       },
@@ -431,155 +758,20 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
+            "t": 495.699,
+            "r": 194.22,
+            "b": 485.98650000000004,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            36
+            26
           ]
         }
       ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
+      "orig": "Determining Purchase Value",
+      "text": "Determining Purchase Value",
       "level": 1
-    },
-    {
-      "self_ref": "#/texts/9",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 1,
-          "bbox": {
-            "l": 54.72,
-            "t": 444.3656,
-            "r": 500.54280000000006,
-            "b": 371.05559999999997,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            548
-          ]
-        }
-      ],
-      "orig": "Software renewals use route SW-REN. This section is identified as NSH-PROC-220-P01-C. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Software renewals use route SW-REN. This section is identified as NSH-PROC-220-P01-C. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/10",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "furniture",
-      "label": "page_footer",
-      "prov": [
-        {
-          "page_no": 1,
-          "bbox": {
-            "l": 46.8,
-            "t": 39.37059999999997,
-            "r": 340.126,
-            "b": 33.17309999999998,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            73
-          ]
-        }
-      ],
-      "orig": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
-      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
-    },
-    {
-      "self_ref": "#/texts/11",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "furniture",
-      "label": "page_footer",
-      "prov": [
-        {
-          "page_no": 1,
-          "bbox": {
-            "l": 529.824,
-            "t": 39.37059999999997,
-            "r": 565.1999999999999,
-            "b": 33.17309999999998,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            11
-          ]
-        }
-      ],
-      "orig": "Page 1 of 5",
-      "text": "Page 1 of 5"
-    },
-    {
-      "self_ref": "#/texts/12",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "furniture",
-      "label": "page_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 46.8,
-            "t": 763.902,
-            "r": 112.80600000000001,
-            "b": 755.577,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            12
-          ]
-        }
-      ],
-      "orig": "NSH-PROC-220",
-      "text": "NSH-PROC-220"
-    },
-    {
-      "self_ref": "#/texts/13",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "furniture",
-      "label": "page_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 438.504,
-            "t": 763.1840000000001,
-            "r": 565.1999999999997,
-            "b": 755.7840000000001,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            34
-          ]
-        }
-      ],
-      "orig": "Procurement Approval Limits Matrix",
-      "text": "Procurement Approval Limits Matrix"
     },
     {
       "self_ref": "#/texts/14",
@@ -588,26 +780,25 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "section_header",
+      "label": "text",
       "prov": [
         {
-          "page_no": 2,
+          "page_no": 1,
           "bbox": {
-            "l": 51.84,
-            "t": 740.85,
-            "r": 341.9099999999999,
-            "b": 726.975,
+            "l": 54.72,
+            "t": 476.11940000000004,
+            "r": 474.9821999999997,
+            "b": 446.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            38
+            319
           ]
         }
       ],
-      "orig": "Procurement Approval Limits Matrix - 2",
-      "text": "Procurement Approval Limits Matrix - 2",
-      "level": 1
+      "orig": "Value is based on the expected company obligation, not the first invoice. A twelve-month service billed monthly is valued at the twelve-month commitment. Related goods and services serving one need are combined. A change order is added to the existing commitment when selecting the approval level for the revised total.",
+      "text": "Value is based on the expected company obligation, not the first invoice. A twelve-month service billed monthly is valued at the twelve-month commitment. Related goods and services serving one need are combined. A change order is added to the existing commitment when selecting the approval level for the revised total."
     },
     {
       "self_ref": "#/texts/15",
@@ -616,26 +807,25 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "section_header",
+      "label": "text",
       "prov": [
         {
-          "page_no": 2,
+          "page_no": 1,
           "bbox": {
-            "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
+            "l": 54.72,
+            "t": 438.67940000000004,
+            "r": 461.5859999999995,
+            "b": 408.6819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            23
+            274
           ]
         }
       ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
-      "level": 1
+      "orig": "Requesters must not divide a purchase across requisitions, dates, suppliers, departments, cards, or invoices to reach a lower band. Procurement may combine related activity based on common scope, supplier, timing, or intended use and reroute it to the appropriate authority.",
+      "text": "Requesters must not divide a purchase across requisitions, dates, suppliers, departments, cards, or invoices to reach a lower band. Procurement may combine related activity based on common scope, supplier, timing, or intended use and reroute it to the appropriate authority."
     },
     {
       "self_ref": "#/texts/16",
@@ -644,25 +834,26 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "text",
+      "label": "section_header",
       "prov": [
         {
-          "page_no": 2,
+          "page_no": 1,
           "bbox": {
-            "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 499.5307999999999,
-            "b": 615.8556,
+            "l": 51.84,
+            "t": 402.81899999999996,
+            "r": 176.13899999999998,
+            "b": 393.1065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            562
+            23
           ]
         }
       ],
-      "orig": "Emergency facilities purchases use route FAC-EXP. This section is identified as NSH-PROC-220-P02-A. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Emergency facilities purchases use route FAC-EXP. This section is identified as NSH-PROC-220-P02-A. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Selecting Purchase Type",
+      "text": "Selecting Purchase Type",
+      "level": 1
     },
     {
       "self_ref": "#/texts/17",
@@ -671,26 +862,25 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "section_header",
+      "label": "text",
       "prov": [
         {
-          "page_no": 2,
+          "page_no": 1,
           "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
+            "l": 54.72,
+            "t": 383.2394,
+            "r": 465.28779999999966,
+            "b": 342.0819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            17
+            384
           ]
         }
       ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
-      "level": 1
+      "orig": "Use Standard for ordinary goods and services, including routine supplies, professional services, equipment, and nonemergency facilities work. Use Emergency facilities only when delay would create an immediate building, safety, security, or continuity risk. Software renewals use a specialized route because notice dates, usage, licensing, security, and contract terms must be checked.",
+      "text": "Use Standard for ordinary goods and services, including routine supplies, professional services, equipment, and nonemergency facilities work. Use Emergency facilities only when delay would create an immediate building, safety, security, or continuity risk. Software renewals use a specialized route because notice dates, usage, licensing, security, and contract terms must be checked."
     },
     {
       "self_ref": "#/texts/18",
@@ -702,22 +892,22 @@
       "label": "text",
       "prov": [
         {
-          "page_no": 2,
+          "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 500.0368,
-            "b": 505.6956,
+            "t": 334.6394,
+            "r": 483.28219999999965,
+            "b": 315.8019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            548
+            207
           ]
         }
       ],
-      "orig": "Software renewals use route SW-REN. This section is identified as NSH-PROC-220-P02-B. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Software renewals use route SW-REN. This section is identified as NSH-PROC-220-P02-B. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "When a request could fit more than one type, ask Procurement before submission. The more specific approved route controls. A requester may not label a standard purchase as emergency merely to shorten review.",
+      "text": "When a request could fit more than one type, ask Procurement before submission. The more specific approved route controls. A requester may not label a standard purchase as emergency merely to shorten review."
     },
     {
       "self_ref": "#/texts/19",
@@ -729,22 +919,22 @@
       "label": "section_header",
       "prov": [
         {
-          "page_no": 2,
+          "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 228.53999999999996,
-            "b": 483.516,
+            "t": 309.93899999999996,
+            "r": 174.354,
+            "b": 300.2265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            25
           ]
         }
       ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
+      "orig": "Controls That Still Apply",
+      "text": "Controls That Still Apply",
       "level": 1
     },
     {
@@ -757,22 +947,22 @@
       "label": "text",
       "prov": [
         {
-          "page_no": 2,
+          "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 493.9188000000001,
-            "b": 395.5356,
+            "t": 290.3594,
+            "r": 462.9886999999997,
+            "b": 260.3619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            574
+            333
           ]
         }
       ],
-      "orig": "The matrix controls routing by amount band and purchase type. This section is identified as NSH-PROC-220-P02-C. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The matrix controls routing by amount band and purchase type. This section is identified as NSH-PROC-220-P02-C. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The matrix does not replace budget availability, vendor onboarding, due diligence, competition, contract review, technology assessment, facilities coordination, or purchase-order issuance. Approval under a route is one part of the buying process. The requisition record should link the supporting decisions required for its category.",
+      "text": "The matrix does not replace budget availability, vendor onboarding, due diligence, competition, contract review, technology assessment, facilities coordination, or purchase-order issuance. Approval under a route is one part of the buying process. The requisition record should link the supporting decisions required for its category."
     },
     {
       "self_ref": "#/texts/21",
@@ -784,7 +974,7 @@
       "label": "page_footer",
       "prov": [
         {
-          "page_no": 2,
+          "page_no": 1,
           "bbox": {
             "l": 46.8,
             "t": 39.37059999999997,
@@ -811,7 +1001,7 @@
       "label": "page_footer",
       "prov": [
         {
-          "page_no": 2,
+          "page_no": 1,
           "bbox": {
             "l": 529.824,
             "t": 39.37059999999997,
@@ -825,8 +1015,8 @@
           ]
         }
       ],
-      "orig": "Page 2 of 5",
-      "text": "Page 2 of 5"
+      "orig": "Page 1 of 5",
+      "text": "Page 1 of 5"
     },
     {
       "self_ref": "#/texts/23",
@@ -838,7 +1028,7 @@
       "label": "page_header",
       "prov": [
         {
-          "page_no": 3,
+          "page_no": 2,
           "bbox": {
             "l": 46.8,
             "t": 763.902,
@@ -865,7 +1055,7 @@
       "label": "page_header",
       "prov": [
         {
-          "page_no": 3,
+          "page_no": 2,
           "bbox": {
             "l": 438.504,
             "t": 763.1840000000001,
@@ -892,22 +1082,22 @@
       "label": "section_header",
       "prov": [
         {
-          "page_no": 3,
+          "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 341.9099999999999,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 429.90999999999974,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            38
+            54
           ]
         }
       ],
-      "orig": "Procurement Approval Limits Matrix - 3",
-      "text": "Procurement Approval Limits Matrix - 3",
+      "orig": "Procurement Approval Limits Matrix - Controlling Table",
+      "text": "Procurement Approval Limits Matrix - Controlling Table",
       "level": 1
     },
     {
@@ -920,22 +1110,22 @@
       "label": "section_header",
       "prov": [
         {
-          "page_no": 3,
+          "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 260.16,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            40
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "Standard and Emergency Facilities Limits",
+      "text": "Standard and Emergency Facilities Limits",
       "level": 1
     },
     {
@@ -948,22 +1138,22 @@
       "label": "text",
       "prov": [
         {
-          "page_no": 3,
+          "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 500.0368,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 454.22389999999956,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            548
+            301
           ]
         }
       ],
-      "orig": "Software renewals use route SW-REN. This section is identified as NSH-PROC-220-P03-A. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Software renewals use route SW-REN. This section is identified as NSH-PROC-220-P03-A. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The following table is the controlling routing matrix for the listed purchase types. Read across a single row: amount band, purchase type, required approver, then workflow route. A role shown in the approver column is required even if the requester reports to a more senior person in another function.",
+      "text": "The following table is the controlling routing matrix for the listed purchase types. Read across a single row: amount band, purchase type, required approver, then workflow route. A role shown in the approver column is required even if the requester reports to a more senior person in another function."
     },
     {
       "self_ref": "#/texts/28",
@@ -975,22 +1165,22 @@
       "label": "section_header",
       "prov": [
         {
-          "page_no": 3,
+          "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 146.544,
-            "b": 593.6759999999999,
+            "t": 597.679,
+            "r": 191.28,
+            "b": 587.9665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            25
           ]
         }
       ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
+      "orig": "Reading the Standard Rows",
+      "text": "Reading the Standard Rows",
       "level": 1
     },
     {
@@ -1003,22 +1193,22 @@
       "label": "text",
       "prov": [
         {
-          "page_no": 3,
+          "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 493.4128000000001,
-            "b": 505.6956,
+            "t": 578.0994,
+            "r": 480.5431999999997,
+            "b": 548.1019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            574
+            254
           ]
         }
       ],
-      "orig": "The matrix controls routing by amount band and purchase type. This section is identified as NSH-PROC-220-P03-B. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The matrix controls routing by amount band and purchase type. This section is identified as NSH-PROC-220-P03-B. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The Department Manager row applies only when the approving manager controls the benefiting budget and the total does not exceed USD 5,000. It does not permit self-approval, a conflict of interest, or a purchase outside the manager's delegated department.",
+      "text": "The Department Manager row applies only when the approving manager controls the benefiting budget and the total does not exceed USD 5,000. It does not permit self-approval, a conflict of interest, or a purchase outside the manager's delegated department."
     },
     {
       "self_ref": "#/texts/30",
@@ -1027,26 +1217,25 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "section_header",
+      "label": "text",
       "prov": [
         {
-          "page_no": 3,
+          "page_no": 2,
           "bbox": {
-            "l": 51.84,
-            "t": 494.616,
-            "r": 107.84399999999998,
-            "b": 483.516,
+            "l": 54.72,
+            "t": 540.6594,
+            "r": 476.3599999999995,
+            "b": 499.50190000000003,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            11
+            350
           ]
         }
       ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
-      "level": 1
+      "orig": "The Finance Manager row covers a standard purchase whose total falls from USD 5,001 through USD 25,000. The Finance manager cell is the required financial approver for that band. Procurement involvement may still be required for sourcing, contracting, vendor status, or purchase-order creation even though the approver cell does not list Procurement.",
+      "text": "The Finance Manager row covers a standard purchase whose total falls from USD 5,001 through USD 25,000. The Finance manager cell is the required financial approver for that band. Procurement involvement may still be required for sourcing, contracting, vendor status, or purchase-order creation even though the approver cell does not list Procurement."
     },
     {
       "self_ref": "#/texts/31",
@@ -1058,22 +1247,22 @@
       "label": "text",
       "prov": [
         {
-          "page_no": 3,
+          "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 500.0367999999999,
-            "b": 395.5356,
+            "t": 492.05940000000004,
+            "r": 467.1386999999995,
+            "b": 462.0619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            562
+            275
           ]
         }
       ],
-      "orig": "Emergency facilities purchases use route FAC-EXP. This section is identified as NSH-PROC-220-P03-C. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Emergency facilities purchases use route FAC-EXP. This section is identified as NSH-PROC-220-P03-C. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The Finance Director and Procurement row applies when a standard purchase is greater than USD 25,000. Both functions must complete their designated actions. Finance Director approval addresses financial authority; Procurement approval addresses the buying and contract route.",
+      "text": "The Finance Director and Procurement row applies when a standard purchase is greater than USD 25,000. Both functions must complete their designated actions. Finance Director approval addresses financial authority; Procurement approval addresses the buying and contract route."
     },
     {
       "self_ref": "#/texts/32",
@@ -1085,26 +1274,680 @@
       "label": "section_header",
       "prov": [
         {
-          "page_no": 3,
+          "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 384.45599999999996,
-            "r": 147.17999999999998,
-            "b": 373.356,
+            "t": 456.199,
+            "r": 196.54049999999998,
+            "b": 446.48650000000004,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            17
+            25
           ]
         }
       ],
-      "orig": "Controlling table",
-      "text": "Controlling table",
+      "orig": "Reading the Emergency Row",
+      "text": "Reading the Emergency Row",
       "level": 1
     },
     {
       "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 436.61940000000004,
+            "r": 472.6581999999997,
+            "b": 406.6219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            289
+          ]
+        }
+      ],
+      "orig": "The emergency-facilities row applies only to a qualifying event and only up to USD 10,000. The Facilities Director approves the immediate stabilization purchase. The route does not cover elective improvements, planned maintenance, routine stock replenishment, or an avoidable late request.",
+      "text": "The emergency-facilities row applies only to a qualifying event and only up to USD 10,000. The Facilities Director approves the immediate stabilization purchase. The route does not cover elective improvements, planned maintenance, routine stock replenishment, or an avoidable late request."
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 399.17940000000004,
+            "r": 460.66469999999964,
+            "b": 369.1819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            262
+          ]
+        }
+      ],
+      "orig": "If the expected emergency commitment exceeds USD 10,000, Facilities contacts Procurement and Finance for escalated direction before committing funds whenever circumstances allow. The requester does not split the response into smaller orders to remain in FAC-EXP.",
+      "text": "If the expected emergency commitment exceeds USD 10,000, Facilities contacts Procurement and Finance for escalated direction before committing funds whenever circumstances allow. The requester does not split the response into smaller orders to remain in FAC-EXP."
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 363.31899999999996,
+            "r": 195.36450000000002,
+            "b": 353.6065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Boundary and Change Rules",
+      "text": "Boundary and Change Rules",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 343.7394,
+            "r": 463.4617999999996,
+            "b": 313.7419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            279
+          ]
+        }
+      ],
+      "orig": "Use the value known at the time approval is requested. If the value later increases beyond the selected band, pause the commitment and reroute the revised total. A decrease does not erase the earlier approval record; the final purchase should reflect the lower authorized amount.",
+      "text": "Use the value known at the time approval is requested. If the value later increases beyond the selected band, pause the commitment and reroute the revised total. A decrease does not erase the earlier approval record; the final purchase should reflect the lower authorized amount."
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 306.2994,
+            "r": 490.1794999999997,
+            "b": 276.30189999999993,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            261
+          ]
+        }
+      ],
+      "orig": "Taxes that are recoverable may be excluded when Finance instructs. Freight, setup, mandatory support, and implementation remain part of value. When valuation is uncertain, use the reasonable maximum expected commitment and describe the basis in the requisition.",
+      "text": "Taxes that are recoverable may be excluded when Finance instructs. Freight, setup, mandatory support, and implementation remain part of value. When valuation is uncertain, use the reasonable maximum expected commitment and describe the basis in the requisition."
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 46.8,
+            "t": 39.37059999999997,
+            "r": 340.126,
+            "b": 33.17309999999998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            73
+          ]
+        }
+      ],
+      "orig": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
+      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 529.824,
+            "t": 39.37059999999997,
+            "r": 565.1999999999999,
+            "b": 33.17309999999998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Page 2 of 5",
+      "text": "Page 2 of 5"
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 46.8,
+            "t": 763.902,
+            "r": 112.80600000000001,
+            "b": 755.577,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "NSH-PROC-220",
+      "text": "NSH-PROC-220"
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 438.504,
+            "t": 763.1840000000001,
+            "r": 565.1999999999997,
+            "b": 755.7840000000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "Procurement Approval Limits Matrix",
+      "text": "Procurement Approval Limits Matrix"
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 745.892,
+            "r": 442.3839999999998,
+            "b": 732.942,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            55
+          ]
+        }
+      ],
+      "orig": "Procurement Approval Limits Matrix - Specialized Routes",
+      "text": "Procurement Approval Limits Matrix - Specialized Routes",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 725.379,
+            "r": 188.97000000000003,
+            "b": 715.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "Emergency Facilities Route",
+      "text": "Emergency Facilities Route",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 705.7994,
+            "r": 470.80729999999966,
+            "b": 664.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            360
+          ]
+        }
+      ],
+      "orig": "Emergency facilities purchases use route FAC-EXP. The requester records the event, affected site, immediate risk, supplier, estimated value, and stabilization scope. The Facilities Director provides the decision for commitments within the matrix band. Procurement is contacted as soon as conditions allow to coordinate supplier and purchase-order requirements.",
+      "text": "Emergency facilities purchases use route FAC-EXP. The requester records the event, affected site, immediate risk, supplier, estimated value, and stabilization scope. The Facilities Director provides the decision for commitments within the matrix band. Procurement is contacted as soon as conditions allow to coordinate supplier and purchase-order requirements."
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 473.1395999999998,
+            "b": 627.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            296
+          ]
+        }
+      ],
+      "orig": "FAC-EXP should buy only what is needed to control the immediate condition. Permanent replacement, expansion, aesthetic work, and unrelated deferred maintenance return to the standard route after the site is stable. An emergency caused by a missed internal deadline does not automatically qualify.",
+      "text": "FAC-EXP should buy only what is needed to control the immediate condition. Permanent replacement, expansion, aesthetic work, and unrelated deferred maintenance return to the standard route after the site is stable. An emergency caused by a missed internal deadline does not automatically qualify."
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 619.7593999999999,
+            "r": 467.12209999999953,
+            "b": 578.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            350
+          ]
+        }
+      ],
+      "orig": "The Facilities requester completes the purchase record after an urgent verbal authorization when system access was not practical. The record identifies who authorized the action, the time, the value known at that point, and why ordinary routing could not be completed. Receipts, service reports, and invoices are attached through the approved system.",
+      "text": "The Facilities requester completes the purchase record after an urgent verbal authorization when system access was not practical. The record identifies who authorized the action, the time, the value known at that point, and why ordinary routing could not be completed. Receipts, service reports, and invoices are attached through the approved system."
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 572.739,
+            "r": 174.36450000000002,
+            "b": 563.0265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Software Renewal Route",
+      "text": "Software Renewal Route",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 553.1594,
+            "r": 478.65079999999955,
+            "b": 523.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            298
+          ]
+        }
+      ],
+      "orig": "Software renewals use route SW-REN. This route applies when Northstar Health is deciding whether to continue an existing software license, subscription, hosted service, or support agreement. It begins early enough to meet the contract's notice deadline and does not wait for the supplier's invoice.",
+      "text": "Software renewals use route SW-REN. This route applies when Northstar Health is deciding whether to continue an existing software license, subscription, hosted service, or support agreement. It begins early enough to meet the contract's notice deadline and does not wait for the supplier's invoice."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 476.05940000000004,
+            "r": 460.68959999999964,
+            "b": 468.38190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            107
+          ]
+        }
+      ],
+      "orig": "The business owner supplies current use, requested license count, continued need, and known service issues.",
+      "text": "The business owner supplies current use, requested license count, continued need, and known service issues."
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 464.8994,
+            "r": 458.83039999999977,
+            "b": 434.9019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            244
+          ]
+        }
+      ],
+      "orig": "Procurement checks renewal and cancellation terms. IT or Security reviews material changes to access, integration, information handling, or service risk. Finance applies the amount-band approver from the standard rows to the full renewal value.",
+      "text": "Procurement checks renewal and cancellation terms. IT or Security reviews material changes to access, integration, information handling, or service risk. Finance applies the amount-band approver from the standard rows to the full renewal value."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 427.4594,
+            "r": 467.6117999999997,
+            "b": 397.4619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            250
+          ]
+        }
+      ],
+      "orig": "SW-REN changes the review path, not the financial threshold. A USD 4,000 renewal still requires the applicable amount-band decision; a renewal above USD 25,000 still requires the highest standard financial route in addition to the specialized review.",
+      "text": "SW-REN changes the review path, not the financial threshold. A USD 4,000 renewal still requires the applicable amount-band decision; a renewal above USD 25,000 still requires the highest standard financial route in addition to the specialized review."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 391.599,
+            "r": 195.98399999999998,
+            "b": 381.8865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "Other Specialized Purchases",
+      "text": "Other Specialized Purchases",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 372.0194,
+            "r": 472.67479999999944,
+            "b": 330.8619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            349
+          ]
+        }
+      ],
+      "orig": "If another controlled matrix or category-specific workflow exists, the requisition uses that route and references this matrix only for financial authority where directed. Examples may include construction projects, leased equipment, or transactions governed by a treasury standard. Procurement confirms the correct path before the requester commits.",
+      "text": "If another controlled matrix or category-specific workflow exists, the requisition uses that route and references this matrix only for financial authority where directed. Examples may include construction projects, leased equipment, or transactions governed by a treasury standard. Procurement confirms the correct path before the requester commits."
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 324.99899999999997,
+            "r": 129.43499999999997,
+            "b": 315.2865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "Incorrect Route",
+      "text": "Incorrect Route",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 305.4194,
+            "r": 462.98039999999963,
+            "b": 275.42190000000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            281
+          ]
+        }
+      ],
+      "orig": "When a request arrives under the wrong code, Procurement returns or reroutes it with a note explaining the correct purchase type and value. Prior activity in the wrong workflow does not count as approval. The requester checks that linked documents remain available after rerouting.",
+      "text": "When a request arrives under the wrong code, Procurement returns or reroutes it with a note explaining the correct purchase type and value. Prior activity in the wrong workflow does not count as approval. The requester checks that linked documents remain available after rerouting."
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 267.97939999999994,
+            "r": 469.8776999999998,
+            "b": 249.14190000000008,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            213
+          ]
+        }
+      ],
+      "orig": "Suspected deliberate misclassification is escalated to Procurement leadership and Finance. System limitations or an honest selection error are corrected in the record without concealing the original route history.",
+      "text": "Suspected deliberate misclassification is escalated to Procurement leadership and Finance. System limitations or an honest selection error are corrected in the record without concealing the original route history."
+    },
+    {
+      "self_ref": "#/texts/57",
       "parent": {
         "$ref": "#/body"
       },
@@ -1131,7 +1974,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/58",
       "parent": {
         "$ref": "#/body"
       },
@@ -1158,7 +2001,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/59",
       "parent": {
         "$ref": "#/body"
       },
@@ -1185,7 +2028,7 @@
       "text": "NSH-PROC-220"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/60",
       "parent": {
         "$ref": "#/body"
       },
@@ -1212,7 +2055,7 @@
       "text": "Procurement Approval Limits Matrix"
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/61",
       "parent": {
         "$ref": "#/body"
       },
@@ -1224,23 +2067,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 341.9099999999999,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 460.2759999999998,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            38
+            57
           ]
         }
       ],
-      "orig": "Procurement Approval Limits Matrix - 4",
-      "text": "Procurement Approval Limits Matrix - 4",
+      "orig": "Procurement Approval Limits Matrix - Application Examples",
+      "text": "Procurement Approval Limits Matrix - Application Examples",
       "level": 1
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/62",
       "parent": {
         "$ref": "#/body"
       },
@@ -1252,23 +2095,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 199.48049999999998,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            15
+            26
           ]
         }
       ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
+      "orig": "Standard Purchase Examples",
+      "text": "Standard Purchase Examples",
       "level": 1
     },
     {
-      "self_ref": "#/texts/39",
+      "self_ref": "#/texts/63",
       "parent": {
         "$ref": "#/body"
       },
@@ -1280,50 +2123,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 493.4128000000001,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 477.74609999999956,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            574
+            268
           ]
         }
       ],
-      "orig": "The matrix controls routing by amount band and purchase type. This section is identified as NSH-PROC-220-P04-A. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The matrix controls routing by amount band and purchase type. This section is identified as NSH-PROC-220-P04-A. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Example 1: A department requests USD 4,000 of ordinary office equipment from an active supplier. The transaction falls in USD 0-5,000, so the required approver is the Department Manager and the route is STD-MGR. Vendor, budget, and purchase-order controls still apply.",
+      "text": "Example 1: A department requests USD 4,000 of ordinary office equipment from an active supplier. The transaction falls in USD 0-5,000, so the required approver is the Department Manager and the route is STD-MGR. Vendor, budget, and purchase-order controls still apply."
     },
     {
-      "self_ref": "#/texts/40",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            16
-          ]
-        }
-      ],
-      "orig": "Related policies",
-      "text": "Related policies",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/41",
+      "self_ref": "#/texts/64",
       "parent": {
         "$ref": "#/body"
       },
@@ -1335,50 +2150,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 499.5307999999999,
-            "b": 505.6956,
+            "t": 668.3593999999999,
+            "r": 472.68309999999957,
+            "b": 638.3619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            562
+            233
           ]
         }
       ],
-      "orig": "Emergency facilities purchases use route FAC-EXP. This section is identified as NSH-PROC-220-P04-B. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Emergency facilities purchases use route FAC-EXP. This section is identified as NSH-PROC-220-P04-B. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Example 2: A professional-services engagement is valued at USD 18,500. It belongs in USD 5,001-25,000, which routes to Finance Manager under STD-FIN. Contract review and supplier due diligence may add work without changing that cell.",
+      "text": "Example 2: A professional-services engagement is valued at USD 18,500. It belongs in USD 5,001-25,000, which routes to Finance Manager under STD-FIN. Contract review and supplier due diligence may add work without changing that cell."
     },
     {
-      "self_ref": "#/texts/42",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            20
-          ]
-        }
-      ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/65",
       "parent": {
         "$ref": "#/body"
       },
@@ -1390,22 +2177,350 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 500.54280000000006,
-            "b": 395.5356,
+            "t": 630.9194,
+            "r": 470.8321999999996,
+            "b": 612.0818999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            548
+            211
           ]
         }
       ],
-      "orig": "Software renewals use route SW-REN. This section is identified as NSH-PROC-220-P04-C. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Software renewals use route SW-REN. This section is identified as NSH-PROC-220-P04-C. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Example 3: Equipment, delivery, and installation total USD 27,400. All components serve one requirement, so the purchase is Above USD 25,000. It uses STD-DIR and needs Finance Director plus Procurement approval.",
+      "text": "Example 3: Equipment, delivery, and installation total USD 27,400. All components serve one requirement, so the purchase is Above USD 25,000. It uses STD-DIR and needs Finance Director plus Procurement approval."
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 606.2189999999999,
+            "r": 196.56150000000002,
+            "b": 596.5065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Term and Renewal Examples",
+      "text": "Term and Renewal Examples",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 586.6393999999999,
+            "r": 490.2043999999995,
+            "b": 556.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            254
+          ]
+        }
+      ],
+      "orig": "Example 4: A hosted service costs USD 2,000 per month for a noncancelable twelve-month term. The purchase value is USD 24,000, not USD 2,000. Because it is a renewal, the request uses SW-REN and the Finance Manager authority applicable to the value band.",
+      "text": "Example 4: A hosted service costs USD 2,000 per month for a noncancelable twelve-month term. The purchase value is USD 24,000, not USD 2,000. Because it is a renewal, the request uses SW-REN and the Finance Manager authority applicable to the value band."
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 549.1994,
+            "r": 480.99139999999966,
+            "b": 519.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            248
+          ]
+        }
+      ],
+      "orig": "Example 5: A software agreement renews for USD 4,800 but has a cancellation notice due in 45 days. The business owner begins SW-REN before the notice deadline. A low total does not justify allowing automatic renewal without use and contract review.",
+      "text": "Example 5: A software agreement renews for USD 4,800 but has a cancellation notice due in 45 days. The business owner begins SW-REN before the notice deadline. A low total does not justify allowing automatic renewal without use and contract review."
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 513.339,
+            "r": 160.389,
+            "b": 503.6265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "Emergency Examples",
+      "text": "Emergency Examples",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 493.7594,
+            "r": 470.3175999999997,
+            "b": 463.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            268
+          ]
+        }
+      ],
+      "orig": "Example 6: A building-control failure requires an immediate USD 7,500 repair to prevent further damage. Facilities documents the condition and uses FAC-EXP with Facilities Director approval. Permanent improvements proposed after stabilization use the standard process.",
+      "text": "Example 6: A building-control failure requires an immediate USD 7,500 repair to prevent further damage. Facilities documents the condition and uses FAC-EXP with Facilities Director approval. Permanent improvements proposed after stabilization use the standard process."
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 456.31940000000003,
+            "r": 470.3590999999994,
+            "b": 426.3219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            290
+          ]
+        }
+      ],
+      "orig": "Example 7: A department forgot to order chairs before a planned opening and wants to call the delay an emergency. The request is operationally urgent but does not present the risk required for FAC-EXP. Procurement selects the standard amount route and helps identify available alternatives.",
+      "text": "Example 7: A department forgot to order chairs before a planned opening and wants to call the delay an emergency. The request is operationally urgent but does not present the risk required for FAC-EXP. Procurement selects the standard amount route and helps identify available alternatives."
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 420.459,
+            "r": 172.02299999999997,
+            "b": 410.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Changes After Approval",
+      "text": "Changes After Approval",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 400.87940000000003,
+            "r": 474.94899999999956,
+            "b": 370.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            248
+          ]
+        }
+      ],
+      "orig": "Example 8: A USD 24,000 service receives an approved change that raises the total to USD 28,000. Work on the change pauses while the request moves from STD-FIN to STD-DIR. The requester retains the earlier approval and adds the new scope and value.",
+      "text": "Example 8: A USD 24,000 service receives an approved change that raises the total to USD 28,000. Work on the change pauses while the request moves from STD-FIN to STD-DIR. The requester retains the earlier approval and adds the new scope and value."
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 363.43940000000003,
+            "r": 502.6377999999996,
+            "b": 333.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            240
+          ]
+        }
+      ],
+      "orig": "Example 9: Two departments each request USD 3,000 from the same supplier for one coordinated implementation. Procurement aggregates the USD 6,000 commitment. The combined transaction belongs in STD-FIN, not two Department Manager approvals.",
+      "text": "Example 9: Two departments each request USD 3,000 from the same supplier for one coordinated implementation. Procurement aggregates the USD 6,000 commitment. The combined transaction belongs in STD-FIN, not two Department Manager approvals."
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 327.579,
+            "r": 180.21299999999997,
+            "b": 317.86650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Questions and Escalation",
+      "text": "Questions and Escalation",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 307.99940000000004,
+            "r": 455.58509999999967,
+            "b": 278.0019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            314
+          ]
+        }
+      ],
+      "orig": "Valuation questions go to Finance. Purchase-type, route, sourcing, and purchase-order questions go to Procurement. A qualifying active facilities event goes first to the Facilities Director and designated emergency contact. Suspected conflict or circumvention is reported through the appropriate oversight channel.",
+      "text": "Valuation questions go to Finance. Purchase-type, route, sourcing, and purchase-order questions go to Procurement. A qualifying active facilities event goes first to the Facilities Director and designated emergency contact. Suspected conflict or circumvention is reported through the appropriate oversight channel."
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 270.5594000000001,
+            "r": 455.17009999999965,
+            "b": 251.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            142
+          ]
+        }
+      ],
+      "orig": "If an approver is absent, the requester uses an active written delegate or escalates to Finance. Job title alone does not establish authority.",
+      "text": "If an approver is absent, the requester uses an active written delegate or escalates to Finance. Job title alone does not establish authority."
+    },
+    {
+      "self_ref": "#/texts/78",
       "parent": {
         "$ref": "#/body"
       },
@@ -1432,7 +2547,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/79",
       "parent": {
         "$ref": "#/body"
       },
@@ -1459,7 +2574,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/80",
       "parent": {
         "$ref": "#/body"
       },
@@ -1486,7 +2601,7 @@
       "text": "NSH-PROC-220"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/81",
       "parent": {
         "$ref": "#/body"
       },
@@ -1513,7 +2628,7 @@
       "text": "Procurement Approval Limits Matrix"
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/82",
       "parent": {
         "$ref": "#/body"
       },
@@ -1525,23 +2640,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 341.9099999999999,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 395.70799999999986,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            38
+            47
           ]
         }
       ],
-      "orig": "Procurement Approval Limits Matrix - 5",
-      "text": "Procurement Approval Limits Matrix - 5",
+      "orig": "Procurement Approval Limits Matrix - Governance",
+      "text": "Procurement Approval Limits Matrix - Governance",
       "level": 1
     },
     {
-      "self_ref": "#/texts/49",
+      "self_ref": "#/texts/83",
       "parent": {
         "$ref": "#/body"
       },
@@ -1553,23 +2668,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 93.85050000000001,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            27
+            7
           ]
         }
       ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
+      "orig": "Records",
+      "text": "Records",
       "level": 1
     },
     {
-      "self_ref": "#/texts/50",
+      "self_ref": "#/texts/84",
       "parent": {
         "$ref": "#/body"
       },
@@ -1581,50 +2696,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 499.5307999999999,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 475.4386999999995,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            562
+            333
           ]
         }
       ],
-      "orig": "Emergency facilities purchases use route FAC-EXP. This section is identified as NSH-PROC-220-P05-A. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Emergency facilities purchases use route FAC-EXP. This section is identified as NSH-PROC-220-P05-A. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The requisition retains the selected route, purchase type, value calculation, approver decision, supporting documents, and links to vendor, contract, and purchase-order records. FAC-EXP records include the condition and urgent authorization. SW-REN records include usage, notice date, price and license analysis, and review statuses.",
+      "text": "The requisition retains the selected route, purchase type, value calculation, approver decision, supporting documents, and links to vendor, contract, and purchase-order records. FAC-EXP records include the condition and urgent authorization. SW-REN records include usage, notice date, price and license analysis, and review statuses."
     },
     {
-      "self_ref": "#/texts/51",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 5,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            14
-          ]
-        }
-      ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/52",
+      "self_ref": "#/texts/85",
       "parent": {
         "$ref": "#/body"
       },
@@ -1636,22 +2723,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 500.0368,
-            "b": 505.6956,
+            "t": 657.1994,
+            "r": 466.2090999999997,
+            "b": 627.2018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            548
+            266
           ]
         }
       ],
-      "orig": "Software renewals use route SW-REN. This section is identified as NSH-PROC-220-P05-B. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Software renewals use route SW-REN. This section is identified as NSH-PROC-220-P05-B. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Approvers should enter decisions in the purchasing system rather than relying on chat or isolated email. When a system outage requires an alternate approval method, the record is attached promptly after service returns and identifies the decision time and authority.",
+      "text": "Approvers should enter decisions in the purchasing system rather than relying on chat or isolated email. When a system outage requires an alternate approval method, the record is attached promptly after service returns and identifies the decision time and authority."
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/86",
       "parent": {
         "$ref": "#/body"
       },
@@ -1663,23 +2750,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 183.19199999999995,
-            "b": 483.516,
+            "t": 621.3389999999999,
+            "r": 106.08299999999997,
+            "b": 611.6265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            21
+            10
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "Monitoring",
+      "text": "Monitoring",
       "level": 1
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/87",
       "parent": {
         "$ref": "#/body"
       },
@@ -1691,22 +2778,469 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 493.9188000000001,
-            "b": 395.5356,
+            "t": 601.7593999999999,
+            "r": 469.90259999999967,
+            "b": 560.6019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            574
+            368
           ]
         }
       ],
-      "orig": "The matrix controls routing by amount band and purchase type. This section is identified as NSH-PROC-220-P05-C. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The matrix controls routing by amount band and purchase type. This section is identified as NSH-PROC-220-P05-C. The procurement owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Procurement and Finance review threshold clustering, split transactions, frequent rerouting, emergency usage, late renewals, delegation, and commitments that precede approval. Repeated routing errors may indicate unclear training, poor system design, or attempted circumvention. Review findings should identify evidence and corrective action rather than assume motive.",
+      "text": "Procurement and Finance review threshold clustering, split transactions, frequent rerouting, emergency usage, late renewals, delegation, and commitments that precede approval. Repeated routing errors may indicate unclear training, poor system design, or attempted circumvention. Review findings should identify evidence and corrective action rather than assume motive."
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/88",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 553.1594,
+            "r": 450.03239999999977,
+            "b": 534.3218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            201
+          ]
+        }
+      ],
+      "orig": "Facilities reviews use of FAC-EXP for event eligibility and stabilization scope. Technology stakeholders may review SW-REN lead time, unused licenses, material service changes, and missed notice dates.",
+      "text": "Facilities reviews use of FAC-EXP for event eligibility and stabilization scope. Technology stakeholders may review SW-REN lead time, unused licenses, material service changes, and missed notice dates."
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 528.459,
+            "r": 107.85749999999996,
+            "b": 518.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "Exceptions",
+      "text": "Exceptions",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 508.87940000000003,
+            "r": 468.98959999999965,
+            "b": 467.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            333
+          ]
+        }
+      ],
+      "orig": "An exception to routing requires written approval from the function that owns the affected control before commitment. The request identifies the transaction, requirement, business reason, value, duration, and proposed safeguards. No exception may be used to conceal true value, avoid a conflict review, or create signature authority.",
+      "text": "An exception to routing requires written approval from the function that owns the affected control before commitment. The request identifies the transaction, requirement, business reason, value, duration, and proposed safeguards. No exception may be used to conceal true value, avoid a conflict review, or create signature authority."
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 460.2794,
+            "r": 465.32099999999963,
+            "b": 430.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            235
+          ]
+        }
+      ],
+      "orig": "Approved exceptions apply only to the described transaction. They do not change a table cell or establish a new amount band. A permanent change requires a controlled revision to this matrix and any corresponding workflow configuration.",
+      "text": "Approved exceptions apply only to the described transaction. They do not change a table cell or establish a new amount band. A permanent change requires a controlled revision to this matrix and any corresponding workflow configuration."
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 424.419,
+            "r": 149.8575,
+            "b": 414.7065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Related Documents",
+      "text": "Related Documents",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 404.8394,
+            "r": 241.54470000000012,
+            "b": 397.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            46
+          ]
+        }
+      ],
+      "orig": "- NSH-FIN-210, Purchase Approval Standard 2026",
+      "text": "NSH-FIN-210, Purchase Approval Standard 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 389.7194,
+            "r": 238.30770000000012,
+            "b": 382.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "- NSH-PROC-110, Vendor Onboarding Procedure",
+      "text": "NSH-PROC-110, Vendor Onboarding Procedure",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 374.5994,
+            "r": 242.91420000000014,
+            "b": 366.9219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            45
+          ]
+        }
+      ],
+      "orig": "- NSH-COMP-450, Vendor Due Diligence Standard",
+      "text": "NSH-COMP-450, Vendor Due Diligence Standard",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 359.4794,
+            "r": 218.4541000000001,
+            "b": 351.8019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            39
+          ]
+        }
+      ],
+      "orig": "- NSH-FRM-210, Purchase Approval Record",
+      "text": "NSH-FRM-210, Purchase Approval Record",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 344.3594,
+            "r": 238.29110000000017,
+            "b": 336.6819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            50
+          ]
+        }
+      ],
+      "orig": "- Facilities emergency purchasing work instruction",
+      "text": "Facilities emergency purchasing work instruction",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 330.81899999999996,
+            "r": 166.79399999999998,
+            "b": 321.1065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Ownership and Review",
+      "text": "Ownership and Review",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 311.2394,
+            "r": 478.16939999999965,
+            "b": 281.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            316
+          ]
+        }
+      ],
+      "orig": "The Head of Procurement owns the matrix with the Finance Director. Facilities owns the operational definition supporting FAC-EXP, while Procurement controls the route. Technology and Procurement jointly maintain SW-REN review inputs. The matrix is reviewed annually and after a material authority or workflow change.",
+      "text": "The Head of Procurement owns the matrix with the Finance Director. Facilities owns the operational definition supporting FAC-EXP, while Procurement controls the route. Technology and Procurement jointly maintain SW-REN review inputs. The matrix is reviewed annually and after a material authority or workflow change."
+    },
+    {
+      "self_ref": "#/texts/100",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 273.7994,
+            "r": 448.2312999999997,
+            "b": 254.9619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            190
+          ]
+        }
+      ],
+      "orig": "Updated routes and limits become effective only through an approved revision. Local guides may link to the matrix and show system-navigation steps, but they must not reproduce altered cells.",
+      "text": "Updated routes and limits become effective only through an approved revision. Local guides may link to the matrix and show system-navigation steps, but they must not reproduce altered cells."
+    },
+    {
+      "self_ref": "#/texts/101",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 249.09899999999993,
+            "r": 134.69549999999998,
+            "b": 239.38650000000007,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Revision History",
+      "text": "Revision History",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/102",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 191.43899999999996,
+            "r": 92.08649999999999,
+            "b": 181.7265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            7
+          ]
+        }
+      ],
+      "orig": "Support",
+      "text": "Support",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/103",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 171.85940000000005,
+            "r": 481.4395999999997,
+            "b": 141.8619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            281
+          ]
+        }
+      ],
+      "orig": "Users who cannot access a route should contact purchasing-system support and provide the requisition number and error text. Supplier banking, tax, and confidential due-diligence material must remain in their secured systems and should not be pasted into a technical support ticket.",
+      "text": "Users who cannot access a route should contact purchasing-system support and provide the requisition number and error text. Supplier banking, tax, and confidential due-diligence material must remain in their secured systems and should not be pasted into a technical support ticket."
+    },
+    {
+      "self_ref": "#/texts/104",
       "parent": {
         "$ref": "#/body"
       },
@@ -1733,7 +3267,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/56",
+      "self_ref": "#/texts/105",
       "parent": {
         "$ref": "#/body"
       },
@@ -1772,12 +3306,12 @@
       "label": "table",
       "prov": [
         {
-          "page_no": 3,
+          "page_no": 2,
           "bbox": {
-            "l": 50.259666442871094,
-            "t": 353.8771057128906,
-            "r": 492.09918212890625,
-            "b": 251.47576904296875,
+            "l": 50.084224700927734,
+            "t": 663.3714752197266,
+            "r": 561.3509521484375,
+            "b": 594.995361328125,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1793,10 +3327,10 @@
         "table_cells": [
           {
             "bbox": {
-              "l": 55.84,
-              "t": 446.0068,
-              "r": 103.52560000000001,
-              "b": 452.8518,
+              "l": 54.84,
+              "t": 134.433,
+              "r": 93.50200000000001,
+              "b": 140.44549999999992,
               "coord_origin": "TOPLEFT"
             },
             "row_span": 1,
@@ -1813,10 +3347,10 @@
           },
           {
             "bbox": {
-              "l": 131.44,
-              "t": 446.0068,
-              "r": 182.02640000000002,
-              "b": 452.8518,
+              "l": 181.92000000000002,
+              "t": 134.433,
+              "r": 223.46800000000002,
+              "b": 140.44549999999992,
               "coord_origin": "TOPLEFT"
             },
             "row_span": 1,
@@ -1833,10 +3367,10 @@
           },
           {
             "bbox": {
-              "l": 210.64000000000001,
-              "t": 446.0068,
-              "r": 276.4334,
-              "b": 452.8518,
+              "l": 309.0,
+              "t": 134.433,
+              "r": 362.8265,
+              "b": 140.44549999999992,
               "coord_origin": "TOPLEFT"
             },
             "row_span": 1,
@@ -1853,10 +3387,10 @@
           },
           {
             "bbox": {
-              "l": 311.44000000000005,
-              "t": 446.0068,
-              "r": 332.40419999999995,
-              "b": 452.8518,
+              "l": 436.08000000000004,
+              "t": 134.433,
+              "r": 453.422,
+              "b": 140.44549999999992,
               "coord_origin": "TOPLEFT"
             },
             "row_span": 1,
@@ -1873,10 +3407,10 @@
           },
           {
             "bbox": {
-              "l": 55.84,
-              "t": 466.0068,
-              "r": 100.26220000000002,
-              "b": 472.8518,
+              "l": 54.84,
+              "t": 147.73300000000006,
+              "r": 93.8595,
+              "b": 153.7455,
               "coord_origin": "TOPLEFT"
             },
             "row_span": 1,
@@ -1893,10 +3427,10 @@
           },
           {
             "bbox": {
-              "l": 131.44,
-              "t": 466.0068,
-              "r": 161.4692,
-              "b": 472.8518,
+              "l": 181.92000000000002,
+              "t": 147.73300000000006,
+              "r": 208.29700000000003,
+              "b": 153.7455,
               "coord_origin": "TOPLEFT"
             },
             "row_span": 1,
@@ -1913,10 +3447,10 @@
           },
           {
             "bbox": {
-              "l": 210.64000000000001,
-              "t": 466.0068,
-              "r": 280.5551999999999,
-              "b": 472.8518,
+              "l": 309.0,
+              "t": 147.73300000000006,
+              "r": 370.412,
+              "b": 153.7455,
               "coord_origin": "TOPLEFT"
             },
             "row_span": 1,
@@ -1933,10 +3467,10 @@
           },
           {
             "bbox": {
-              "l": 311.44000000000005,
-              "t": 466.0068,
-              "r": 345.9684,
-              "b": 472.8518,
+              "l": 436.08000000000004,
+              "t": 147.73300000000006,
+              "r": 466.40900000000005,
+              "b": 153.7455,
               "coord_origin": "TOPLEFT"
             },
             "row_span": 1,
@@ -1953,10 +3487,10 @@
           },
           {
             "bbox": {
-              "l": 55.84,
-              "t": 486.0068,
-              "r": 118.77700000000003,
-              "b": 492.85179999999997,
+              "l": 54.84,
+              "t": 161.03300000000002,
+              "r": 110.1225,
+              "b": 167.04549999999995,
               "coord_origin": "TOPLEFT"
             },
             "row_span": 1,
@@ -1973,10 +3507,10 @@
           },
           {
             "bbox": {
-              "l": 131.44,
-              "t": 486.0068,
-              "r": 161.4692,
-              "b": 492.85179999999997,
+              "l": 181.92000000000002,
+              "t": 161.03300000000002,
+              "r": 208.29700000000003,
+              "b": 167.04549999999995,
               "coord_origin": "TOPLEFT"
             },
             "row_span": 1,
@@ -1993,10 +3527,10 @@
           },
           {
             "bbox": {
-              "l": 210.64000000000001,
-              "t": 486.0068,
-              "r": 268.2193999999999,
-              "b": 492.85179999999997,
+              "l": 309.0,
+              "t": 161.03300000000002,
+              "r": 359.5765,
+              "b": 167.04549999999995,
               "coord_origin": "TOPLEFT"
             },
             "row_span": 1,
@@ -2013,10 +3547,10 @@
           },
           {
             "bbox": {
-              "l": 311.44000000000005,
-              "t": 486.0068,
-              "r": 340.62559999999996,
-              "b": 492.85179999999997,
+              "l": 436.08000000000004,
+              "t": 161.03300000000002,
+              "r": 461.716,
+              "b": 167.04549999999995,
               "coord_origin": "TOPLEFT"
             },
             "row_span": 1,
@@ -2033,10 +3567,10 @@
           },
           {
             "bbox": {
-              "l": 55.84,
-              "t": 506.0068,
-              "r": 119.18400000000003,
-              "b": 512.8517999999999,
+              "l": 54.84,
+              "t": 174.33300000000008,
+              "r": 110.47999999999999,
+              "b": 180.34550000000002,
               "coord_origin": "TOPLEFT"
             },
             "row_span": 1,
@@ -2053,10 +3587,10 @@
           },
           {
             "bbox": {
-              "l": 131.44,
-              "t": 506.0068,
-              "r": 161.4692,
-              "b": 512.8517999999999,
+              "l": 181.92000000000002,
+              "t": 174.33300000000008,
+              "r": 208.29700000000003,
+              "b": 180.34550000000002,
               "coord_origin": "TOPLEFT"
             },
             "row_span": 1,
@@ -2073,10 +3607,10 @@
           },
           {
             "bbox": {
-              "l": 210.64000000000001,
-              "t": 506.0068,
-              "r": 341.447,
-              "b": 512.8517999999999,
+              "l": 309.0,
+              "t": 174.33300000000008,
+              "r": 400.21450000000004,
+              "b": 180.34550000000002,
               "coord_origin": "TOPLEFT"
             },
             "row_span": 1,
@@ -2085,7 +3619,7 @@
             "end_row_offset_idx": 4,
             "start_col_offset_idx": 2,
             "end_col_offset_idx": 3,
-            "text": "Finance director + ProcurementSTD-DIR",
+            "text": "Finance director + Procurement",
             "column_header": false,
             "row_header": false,
             "row_section": false,
@@ -2093,10 +3627,30 @@
           },
           {
             "bbox": {
-              "l": 55.84,
-              "t": 526.0068,
-              "r": 104.37660000000002,
-              "b": 532.8517999999999,
+              "l": 436.08000000000004,
+              "t": 174.33300000000008,
+              "r": 462.43750000000006,
+              "b": 180.34550000000002,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "STD-DIR",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 187.63300000000004,
+              "r": 97.4735,
+              "b": 193.64549999999997,
               "coord_origin": "TOPLEFT"
             },
             "row_span": 1,
@@ -2113,10 +3667,10 @@
           },
           {
             "bbox": {
-              "l": 131.44,
-              "t": 526.0068,
-              "r": 197.23339999999996,
-              "b": 532.8517999999999,
+              "l": 181.92000000000002,
+              "t": 187.63300000000004,
+              "r": 239.7115,
+              "b": 193.64549999999997,
               "coord_origin": "TOPLEFT"
             },
             "row_span": 1,
@@ -2133,10 +3687,10 @@
           },
           {
             "bbox": {
-              "l": 210.64000000000001,
-              "t": 526.0068,
-              "r": 266.1473999999999,
-              "b": 532.8517999999999,
+              "l": 309.0,
+              "t": 187.63300000000004,
+              "r": 357.7565,
+              "b": 193.64549999999997,
               "coord_origin": "TOPLEFT"
             },
             "row_span": 1,
@@ -2153,10 +3707,10 @@
           },
           {
             "bbox": {
-              "l": 311.44000000000005,
-              "t": 526.0068,
-              "r": 343.51159999999993,
-              "b": 532.8517999999999,
+              "l": 436.08000000000004,
+              "t": 187.63300000000004,
+              "r": 464.25100000000003,
+              "b": 193.64549999999997,
               "coord_origin": "TOPLEFT"
             },
             "row_span": 1,
@@ -2179,10 +3733,10 @@
           [
             {
               "bbox": {
-                "l": 55.84,
-                "t": 446.0068,
-                "r": 103.52560000000001,
-                "b": 452.8518,
+                "l": 54.84,
+                "t": 134.433,
+                "r": 93.50200000000001,
+                "b": 140.44549999999992,
                 "coord_origin": "TOPLEFT"
               },
               "row_span": 1,
@@ -2199,10 +3753,10 @@
             },
             {
               "bbox": {
-                "l": 131.44,
-                "t": 446.0068,
-                "r": 182.02640000000002,
-                "b": 452.8518,
+                "l": 181.92000000000002,
+                "t": 134.433,
+                "r": 223.46800000000002,
+                "b": 140.44549999999992,
                 "coord_origin": "TOPLEFT"
               },
               "row_span": 1,
@@ -2219,10 +3773,10 @@
             },
             {
               "bbox": {
-                "l": 210.64000000000001,
-                "t": 446.0068,
-                "r": 276.4334,
-                "b": 452.8518,
+                "l": 309.0,
+                "t": 134.433,
+                "r": 362.8265,
+                "b": 140.44549999999992,
                 "coord_origin": "TOPLEFT"
               },
               "row_span": 1,
@@ -2239,10 +3793,10 @@
             },
             {
               "bbox": {
-                "l": 311.44000000000005,
-                "t": 446.0068,
-                "r": 332.40419999999995,
-                "b": 452.8518,
+                "l": 436.08000000000004,
+                "t": 134.433,
+                "r": 453.422,
+                "b": 140.44549999999992,
                 "coord_origin": "TOPLEFT"
               },
               "row_span": 1,
@@ -2261,10 +3815,10 @@
           [
             {
               "bbox": {
-                "l": 55.84,
-                "t": 466.0068,
-                "r": 100.26220000000002,
-                "b": 472.8518,
+                "l": 54.84,
+                "t": 147.73300000000006,
+                "r": 93.8595,
+                "b": 153.7455,
                 "coord_origin": "TOPLEFT"
               },
               "row_span": 1,
@@ -2281,10 +3835,10 @@
             },
             {
               "bbox": {
-                "l": 131.44,
-                "t": 466.0068,
-                "r": 161.4692,
-                "b": 472.8518,
+                "l": 181.92000000000002,
+                "t": 147.73300000000006,
+                "r": 208.29700000000003,
+                "b": 153.7455,
                 "coord_origin": "TOPLEFT"
               },
               "row_span": 1,
@@ -2301,10 +3855,10 @@
             },
             {
               "bbox": {
-                "l": 210.64000000000001,
-                "t": 466.0068,
-                "r": 280.5551999999999,
-                "b": 472.8518,
+                "l": 309.0,
+                "t": 147.73300000000006,
+                "r": 370.412,
+                "b": 153.7455,
                 "coord_origin": "TOPLEFT"
               },
               "row_span": 1,
@@ -2321,10 +3875,10 @@
             },
             {
               "bbox": {
-                "l": 311.44000000000005,
-                "t": 466.0068,
-                "r": 345.9684,
-                "b": 472.8518,
+                "l": 436.08000000000004,
+                "t": 147.73300000000006,
+                "r": 466.40900000000005,
+                "b": 153.7455,
                 "coord_origin": "TOPLEFT"
               },
               "row_span": 1,
@@ -2343,10 +3897,10 @@
           [
             {
               "bbox": {
-                "l": 55.84,
-                "t": 486.0068,
-                "r": 118.77700000000003,
-                "b": 492.85179999999997,
+                "l": 54.84,
+                "t": 161.03300000000002,
+                "r": 110.1225,
+                "b": 167.04549999999995,
                 "coord_origin": "TOPLEFT"
               },
               "row_span": 1,
@@ -2363,10 +3917,10 @@
             },
             {
               "bbox": {
-                "l": 131.44,
-                "t": 486.0068,
-                "r": 161.4692,
-                "b": 492.85179999999997,
+                "l": 181.92000000000002,
+                "t": 161.03300000000002,
+                "r": 208.29700000000003,
+                "b": 167.04549999999995,
                 "coord_origin": "TOPLEFT"
               },
               "row_span": 1,
@@ -2383,10 +3937,10 @@
             },
             {
               "bbox": {
-                "l": 210.64000000000001,
-                "t": 486.0068,
-                "r": 268.2193999999999,
-                "b": 492.85179999999997,
+                "l": 309.0,
+                "t": 161.03300000000002,
+                "r": 359.5765,
+                "b": 167.04549999999995,
                 "coord_origin": "TOPLEFT"
               },
               "row_span": 1,
@@ -2403,10 +3957,10 @@
             },
             {
               "bbox": {
-                "l": 311.44000000000005,
-                "t": 486.0068,
-                "r": 340.62559999999996,
-                "b": 492.85179999999997,
+                "l": 436.08000000000004,
+                "t": 161.03300000000002,
+                "r": 461.716,
+                "b": 167.04549999999995,
                 "coord_origin": "TOPLEFT"
               },
               "row_span": 1,
@@ -2425,10 +3979,10 @@
           [
             {
               "bbox": {
-                "l": 55.84,
-                "t": 506.0068,
-                "r": 119.18400000000003,
-                "b": 512.8517999999999,
+                "l": 54.84,
+                "t": 174.33300000000008,
+                "r": 110.47999999999999,
+                "b": 180.34550000000002,
                 "coord_origin": "TOPLEFT"
               },
               "row_span": 1,
@@ -2445,10 +3999,10 @@
             },
             {
               "bbox": {
-                "l": 131.44,
-                "t": 506.0068,
-                "r": 161.4692,
-                "b": 512.8517999999999,
+                "l": 181.92000000000002,
+                "t": 174.33300000000008,
+                "r": 208.29700000000003,
+                "b": 180.34550000000002,
                 "coord_origin": "TOPLEFT"
               },
               "row_span": 1,
@@ -2465,10 +4019,10 @@
             },
             {
               "bbox": {
-                "l": 210.64000000000001,
-                "t": 506.0068,
-                "r": 341.447,
-                "b": 512.8517999999999,
+                "l": 309.0,
+                "t": 174.33300000000008,
+                "r": 400.21450000000004,
+                "b": 180.34550000000002,
                 "coord_origin": "TOPLEFT"
               },
               "row_span": 1,
@@ -2477,20 +4031,27 @@
               "end_row_offset_idx": 4,
               "start_col_offset_idx": 2,
               "end_col_offset_idx": 3,
-              "text": "Finance director + ProcurementSTD-DIR",
+              "text": "Finance director + Procurement",
               "column_header": false,
               "row_header": false,
               "row_section": false,
               "fillable": false
             },
             {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 174.33300000000008,
+                "r": 462.43750000000006,
+                "b": 180.34550000000002,
+                "coord_origin": "TOPLEFT"
+              },
               "row_span": 1,
               "col_span": 1,
               "start_row_offset_idx": 3,
               "end_row_offset_idx": 4,
               "start_col_offset_idx": 3,
               "end_col_offset_idx": 4,
-              "text": "",
+              "text": "STD-DIR",
               "column_header": false,
               "row_header": false,
               "row_section": false,
@@ -2500,10 +4061,10 @@
           [
             {
               "bbox": {
-                "l": 55.84,
-                "t": 526.0068,
-                "r": 104.37660000000002,
-                "b": 532.8517999999999,
+                "l": 54.84,
+                "t": 187.63300000000004,
+                "r": 97.4735,
+                "b": 193.64549999999997,
                 "coord_origin": "TOPLEFT"
               },
               "row_span": 1,
@@ -2520,10 +4081,10 @@
             },
             {
               "bbox": {
-                "l": 131.44,
-                "t": 526.0068,
-                "r": 197.23339999999996,
-                "b": 532.8517999999999,
+                "l": 181.92000000000002,
+                "t": 187.63300000000004,
+                "r": 239.7115,
+                "b": 193.64549999999997,
                 "coord_origin": "TOPLEFT"
               },
               "row_span": 1,
@@ -2540,10 +4101,10 @@
             },
             {
               "bbox": {
-                "l": 210.64000000000001,
-                "t": 526.0068,
-                "r": 266.1473999999999,
-                "b": 532.8517999999999,
+                "l": 309.0,
+                "t": 187.63300000000004,
+                "r": 357.7565,
+                "b": 193.64549999999997,
                 "coord_origin": "TOPLEFT"
               },
               "row_span": 1,
@@ -2560,10 +4121,10 @@
             },
             {
               "bbox": {
-                "l": 311.44000000000005,
-                "t": 526.0068,
-                "r": 343.51159999999993,
-                "b": 532.8517999999999,
+                "l": 436.08000000000004,
+                "t": 187.63300000000004,
+                "r": 464.25100000000003,
+                "b": 193.64549999999997,
                 "coord_origin": "TOPLEFT"
               },
               "row_span": 1,
@@ -2573,6 +4134,730 @@
               "start_col_offset_idx": 3,
               "end_col_offset_idx": 4,
               "text": "FAC-EXP",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    },
+    {
+      "self_ref": "#/tables/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 49.89829635620117,
+            "t": 510.9880065917969,
+            "r": 561.44580078125,
+            "b": 475.0467529296875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 287.073,
+              "r": 72.182,
+              "b": 293.08549999999997,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Route",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 287.073,
+              "r": 223.46800000000002,
+              "b": 293.08549999999997,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Purchase type",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 287.073,
+              "r": 375.105,
+              "b": 293.08549999999997,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Required review inputs",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 287.073,
+              "r": 489.5425,
+              "b": 293.08549999999997,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Financial approver",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 300.373,
+              "r": 81.1975,
+              "b": 306.3855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "SW-REN",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 300.373,
+              "r": 232.1325,
+              "b": 306.3855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Software renewal",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 300.373,
+              "r": 428.58050000000003,
+              "b": 313.6855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Usage, license count, price change, term, notice date, contract and security status",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 300.373,
+              "r": 528.2045,
+              "b": 313.6855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Amount-band approver from the controlling table",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 4,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 287.073,
+                "r": 72.182,
+                "b": 293.08549999999997,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Route",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 287.073,
+                "r": 223.46800000000002,
+                "b": 293.08549999999997,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Purchase type",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 287.073,
+                "r": 375.105,
+                "b": 293.08549999999997,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Required review inputs",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 287.073,
+                "r": 489.5425,
+                "b": 293.08549999999997,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Financial approver",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 300.373,
+                "r": 81.1975,
+                "b": 306.3855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "SW-REN",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 300.373,
+                "r": 232.1325,
+                "b": 306.3855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Software renewal",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 300.373,
+                "r": 428.58050000000003,
+                "b": 313.6855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Usage, license count, price change, term, notice date, contract and security status",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 300.373,
+                "r": 528.2045,
+                "b": 313.6855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Amount-band approver from the controlling table",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    },
+    {
+      "self_ref": "#/tables/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.07775115966797,
+            "t": 224.68414306640625,
+            "r": 561.5015869140625,
+            "b": 187.84954833984375,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 573.273,
+              "r": 79.76100000000001,
+              "b": 579.2855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 573.273,
+              "r": 221.3035,
+              "b": 579.2855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 573.273,
+              "r": 336.807,
+              "b": 579.2855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Summary",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 573.273,
+              "r": 455.2225,
+              "b": 579.2855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Owner",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 586.573,
+              "r": 74.71700000000001,
+              "b": 592.5855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2026.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 586.573,
+              "r": 215.161,
+              "b": 592.5855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2026-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 586.573,
+              "r": 414.5015,
+              "b": 599.8855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Established standard amount bands, FAC-EXP, and SW-REN routing.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 586.573,
+              "r": 497.856,
+              "b": 592.5855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Head of Procurement",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 4,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 573.273,
+                "r": 79.76100000000001,
+                "b": 579.2855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 573.273,
+                "r": 221.3035,
+                "b": 579.2855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 573.273,
+                "r": 336.807,
+                "b": 579.2855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Summary",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 573.273,
+                "r": 455.2225,
+                "b": 579.2855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Owner",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 586.573,
+                "r": 74.71700000000001,
+                "b": 592.5855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2026.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 586.573,
+                "r": 215.161,
+                "b": 592.5855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2026-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 586.573,
+                "r": 414.5015,
+                "b": 599.8855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Established standard amount bands, FAC-EXP, and SW-REN routing.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 586.573,
+                "r": 497.856,
+                "b": 592.5855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Head of Procurement",
               "column_header": false,
               "row_header": false,
               "row_section": false,

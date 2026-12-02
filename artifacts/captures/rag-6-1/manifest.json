@@ -1,9 +1,9 @@
 {
   "files": [
     {
-      "bytes": 944,
+      "bytes": 2735,
       "path": "answer.json",
-      "sha256": "f09ad81f7b9cd5d17c1c8fbb7fb8edd8441b86639b525f5707a657820f77879f"
+      "sha256": "b8f2b7e89627243c2423c451e459c18a8654bf8db672d1a462842b8423dbc1c0"
     },
     {
       "bytes": 184,
@@ -16,24 +16,34 @@
       "sha256": "180f4bc61bd4517b5324893a45d271a361aac63bc28475a3c3d97c01f123a4b2"
     },
     {
-      "bytes": 2652,
+      "bytes": 2953,
       "path": "context-manifest.json",
-      "sha256": "a62c8dd0e4dc307ac3fa2dce0556bf86e6cef1bd893fdde7da264b7b15140ad9"
+      "sha256": "3020a85ca08ca0e3af509e19b62fbfa6c6a01df8b092ec11db1006155831e8b5"
     },
     {
       "bytes": 2765,
       "path": "eval.json",
-      "sha256": "f31dab42333465f755c5b8e3f4c41da62ac1ccf739a64701ce1b2756912d1066"
+      "sha256": "e64b543ac83efc8eb0c2d48459c7ace00330bde2160dcdf644b1e13bd6028297"
     },
     {
-      "bytes": 58098,
+      "bytes": 640,
+      "path": "prompt-correction.json",
+      "sha256": "a028eae6ac10b30d4d451a49be5bbbba00d9ded64c66b5b02a60ba14a9feb294"
+    },
+    {
+      "bytes": 67457,
       "path": "rankings.json",
-      "sha256": "925c065ea141d86e1f0ffd8220c4ee8e8dae8d5b2e7d94aaca515bd8e88a53b9"
+      "sha256": "4a50a53cdfb03a7384264e9bfc0f287029c4b063f7ac69eb57f7b7d47bc2f11e"
     },
     {
-      "bytes": 1695,
+      "bytes": 3,
+      "path": "rejected-generation-attempts.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "bytes": 1765,
       "path": "run.json",
-      "sha256": "d92cb05b06dcaeb1eb7a86b3278da57ddbc7a1b63fc7fdd70bb79a42f415309b"
+      "sha256": "3912fbeed3d81a55c57799dfd7cce942caf8e9929ef5d681e368256ea423a10c"
     },
     {
       "bytes": 0,
@@ -41,16 +51,16 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "bytes": 328,
+      "bytes": 445,
       "path": "stdout.ansi",
-      "sha256": "e1a960935f8c07357069ef651abef2fd23dc8efd321e8bdfa95dce814eaa6e2f"
+      "sha256": "a0f01098772b2f4ef066899795696cc69d7158605862e0131a2461e185e7f6fe"
     },
     {
-      "bytes": 284,
+      "bytes": 392,
       "path": "stdout.txt",
-      "sha256": "c6ad5f09c2f73b57929e0eb0c55a4b2c1f884992f5a55d9441e588f11513f380"
+      "sha256": "a92389c91aeb6ca4df6f96422961c7629a10b853bb74833d0525758a22bbded4"
     }
   ],
-  "package_sha256": "ed759ebbd4fa67455a6451e3beab0c095f82efa56394f62655cadbc26f62f8e7",
+  "package_sha256": "104ab140ab726c910e73f3b6639415c14dcbf33e55a6339017395e04621b6773",
   "schema_version": 1
 }

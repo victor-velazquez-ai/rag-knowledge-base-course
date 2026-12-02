@@ -1,0 +1,54 @@
+{
+  "auxiliary_final_rows": {
+    "northstar_health.raptor_nodes": 0,
+    "northstar_health.update_demo_chunks": 0,
+    "northstar_health.update_demo_revisions": 0
+  },
+  "cleared_auxiliary_v2_rows": {
+    "northstar_health.raptor_nodes": 0,
+    "northstar_health.update_demo_chunks": 0,
+    "northstar_health.update_demo_revisions": 2
+  },
+  "database": {
+    "lifecycle": "reused-running-server",
+    "pgdata": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\.cache\\pgdata",
+    "pgvector_extversion": "0.8.6",
+    "pid": 22108,
+    "server_version": "18.6"
+  },
+  "final_rows": {
+    "northstar-health": 618,
+    "pinebridge-care": 181
+  },
+  "fts": {
+    "northstar-health": {
+      "gin_index": true,
+      "non_null_rows": 618
+    },
+    "pinebridge-care": {
+      "gin_index": true,
+      "non_null_rows": 181
+    }
+  },
+  "memory_gate": {
+    "available_memory_mb": 4427.2,
+    "lock_path": ".coord/heavy.lock",
+    "minimum_available_mb": 4000.0,
+    "operation": "postgres-replace-reconcile-v3"
+  },
+  "peak_postgres_process_tree_rss_mb": 174.027,
+  "previous_v2_rows_replaced": {
+    "northstar-health": 634,
+    "pinebridge-care": 151
+  },
+  "reconciliation": {
+    "errors": [],
+    "expected_rows": 799,
+    "inserted": 799,
+    "reconciled_rows": 799
+  },
+  "schema_version": 3,
+  "server_started": false,
+  "server_stopped": false,
+  "timestamp_utc": "2026-12-02T07:15:21.287109+00:00"
+}

@@ -13,8 +13,9 @@ from fastembed.rerank.cross_encoder import TextCrossEncoder
 
 from rag_course.budget import budgeted_openai_chat
 from rag_course.cli import demo_parser
-from rag_course.config import CACHE_ROOT, OPENAI_CHAT_MODEL
+from rag_course.config import CACHE_ROOT, DATA_ROOT, OPENAI_CHAT_MODEL
 from rag_course.db import database, server_info, wait_for_memory
+from rag_course.manifests import sha256_file
 from rag_course.retrieval.models import RetrievalCandidate
 from rag_course.retrieval.rerank import (
     cross_encoder_rerank,
@@ -27,7 +28,7 @@ from ._group2_postgres import (
     hybrid_postgres_rank,
     raw_psycopg_uri,
 )
-from ._group2_runtime import capture, evaluate_rows, hit_json, print_ranking
+from ._group2_runtime import capture, evaluate_rows, guarded_capture, hit_json, print_ranking
 from ._group2_support import RankedHit, load_embedding_map, load_golden_rows
 
 LESSON_ID = "rag-3-3"
@@ -35,7 +36,8 @@ MODEL_ID = "Xenova/ms-marco-MiniLM-L-6-v2"
 QUALITY_SHORTLIST_K = 10
 BENCHMARK_SHORTLIST_K = 12
 LISTWISE_PASSAGE_CHARS = 1400
-HARDWARE_FOOTPRINT_PATH = Path("artifacts/benchmarks/cross-encoder-12.json")
+HARDWARE_FOOTPRINT_PATH = Path("artifacts/benchmarks/cross-encoder-12-v3.json")
+SANITY_PATH = Path("artifacts/benchmarks/cross-encoder-sanity-v3.json")
 
 
 def _as_candidate(hit: RankedHit) -> RetrievalCandidate:
@@ -77,21 +79,47 @@ def _text_content(content: Any) -> str:
 
 
 def _load_hardware_footprint() -> dict[str, Any]:
-    """Reutiliza la huella: el contrato de 12 candidatos no cambió en v2."""
+    """Carga la medición v3 producida antes de la captura de la lección."""
     measured = json.loads(HARDWARE_FOOTPRINT_PATH.read_text(encoding="utf-8"))
+    corpus_hash = json.loads((DATA_ROOT / "corpus-manifest.json").read_text(encoding="utf-8"))[
+        "corpus_hash"
+    ]
+    eval_hash = sha256_file(DATA_ROOT / "eval" / "golden.jsonl")
     if (
         measured.get("model_id") != MODEL_ID
         or measured.get("candidate_count") != BENCHMARK_SHORTLIST_K
         or measured.get("warm_repetitions") != 30
+        or measured.get("corpus_hash") != corpus_hash
+        or measured.get("eval_hash") != eval_hash
     ):
-        raise ValueError("La huella compartida no coincide con el benchmark de 12 candidatos.")
-    if measured.get("v1_chunk_ids_included") or measured.get("ranking_scores_included"):
-        raise ValueError("La huella reutilizable no puede contener rankings ni IDs v1.")
+        raise ValueError("La huella no coincide con el benchmark v3 de 12 candidatos.")
+    if measured.get("cross_encoder_input") != "query-vs-page_content-passage":
+        raise ValueError("La huella v3 no usa passage text como entrada del cross-encoder.")
     return {
         **measured,
         "measurement_reused": True,
-        "reused_reason": "shortlist benchmark unchanged: 12 candidates",
+        "reused_reason": "measured earlier in v3 under the shared heavy lock",
     }
+
+
+def _load_sanity_check() -> dict[str, Any]:
+    report = json.loads(SANITY_PATH.read_text(encoding="utf-8"))
+    corpus_hash = json.loads((DATA_ROOT / "corpus-manifest.json").read_text(encoding="utf-8"))[
+        "corpus_hash"
+    ]
+    eval_hash = sha256_file(DATA_ROOT / "eval" / "golden.jsonl")
+    if report.get("model_id") != MODEL_ID:
+        raise ValueError("La sanity check no usa el cross-encoder aprobado.")
+    if report.get("corpus_hash") != corpus_hash or report.get("eval_hash") != eval_hash:
+        raise ValueError("La sanity check no corresponde al corpus/eval v3 actual.")
+    contract = report.get("input_contract") or {}
+    if contract.get("right") != "page_content passage text" or contract.get(
+        "embedding_context_used"
+    ):
+        raise ValueError("La sanity check no usó pares query/passage text.")
+    if report.get("pair_count") != 3 or not report.get("all_separated"):
+        raise ValueError("La sanity check debe separar los tres pares gold/unrelated.")
+    return report
 
 
 def _ordered_hits(hits: list[RankedHit], order: list[str]) -> list[RankedHit]:
@@ -104,7 +132,7 @@ def _ordered_hits(hits: list[RankedHit], order: list[str]) -> list[RankedHit]:
 def _load_listwise(capture_dir: Path) -> list[dict[str, Any]]:
     path = capture_dir / "listwise.json"
     if not path.exists():
-        raise FileNotFoundError("No existe listwise.json v2; produce primero la captura live.")
+        raise FileNotFoundError("No existe listwise.json actual; produce primero la captura live.")
     return list(json.loads(path.read_text(encoding="utf-8"))["cases"])
 
 
@@ -120,7 +148,7 @@ def _listwise_cases(
         for case in cases:
             current = [hit.chunk_id for hit in candidates[str(case["query_id"])]]
             if current != case["candidate_chunk_ids"]:
-                raise ValueError("La caché listwise no corresponde al shortlist v2 actual.")
+                raise ValueError("La caché listwise no corresponde al shortlist actual.")
         return cases
 
     cases: list[dict[str, Any]] = []
@@ -200,11 +228,13 @@ def _listwise_cases(
     return cases
 
 
+@guarded_capture(LESSON_ID)
 def main() -> None:
     args = demo_parser(LESSON_ID, accepts_provider=True).parse_args()
     if args.provider not in (None, "openai"):
         raise ValueError("rag-3-3 usa OpenAI únicamente para el reranking listwise.")
     started = time.perf_counter()
+    sanity = _load_sanity_check()
     embeddings = load_embedding_map()
     questions = load_golden_rows()
     answerable = [row for row in questions if row["expected_status"] == "answered"]
@@ -279,11 +309,23 @@ def main() -> None:
     lines = [
         f"{MODEL_ID} · cross-encoder reranker (CPU)",
         (
+            "sanity_v3=query vs page_content passage text; "
+            f"gold_separated={sanity['separated_count']}/{sanity['pair_count']}"
+        ),
+        *[
+            (
+                f"  {case['query_id']} gold_raw={case['gold_raw_score']:.6f} "
+                f"unrelated_raw={case['unrelated_raw_score']:.6f} "
+                f"margin={case['margin']:+.6f}"
+            )
+            for case in sanity["cases"]
+        ],
+        (
             f"quality_shortlist={QUALITY_SHORTLIST_K} "
             "backend=PostgreSQL pgvector + FTS + RRF; mismo pool para ambos rerankers"
         ),
         (
-            "hardware_benchmark=reused; shortlist contract unchanged at 12 candidates; "
+            "hardware_benchmark=v3 premeasured; shortlist contract=12 candidates; "
             f"warm_p95_ms={footprint['warm_p95_ms']} "
             f"incremental_peak_rss_mb={footprint['incremental_peak_rss_mb']}"
         ),
@@ -304,7 +346,7 @@ def main() -> None:
             f"listwise={listwise_aggregate['document_mrr_at_10']:.6f} "
             f"n={cross_aggregate['document_mrr_at_10_n']}"
         ),
-        f"v2_listwise_ledger_cost_usd={listwise_cost:.10f}",
+        f"listwise_ledger_cost_usd={listwise_cost:.10f}",
     ]
     capture(
         LESSON_ID,
@@ -313,6 +355,8 @@ def main() -> None:
         duration_seconds=time.perf_counter() - started,
         key_values={
             "benchmark_reused": True,
+            "sanity_pairs_n": sanity["pair_count"],
+            "sanity_separated_n": sanity["separated_count"],
             "benchmark_candidate_count": BENCHMARK_SHORTLIST_K,
             "warm_p95_ms": footprint["warm_p95_ms"],
             "incremental_peak_rss_mb": footprint["incremental_peak_rss_mb"],
@@ -326,7 +370,7 @@ def main() -> None:
                 listwise_aggregate["mrr_at_10"] - cross_aggregate["mrr_at_10"]
             ),
             "answerable_n": len(answerable),
-            "v2_listwise_cost_usd": round(listwise_cost, 10),
+            "listwise_cost_usd": round(listwise_cost, 10),
         },
         artifacts={
             "rankings.json": {
@@ -336,6 +380,7 @@ def main() -> None:
                 "listwise": [hit_json(hit) for hit in listwise_by_id[shown_id]],
             },
             "memory.json": footprint,
+            "cross-encoder-sanity-v3.json": SANITY_PATH,
             "listwise.json": {"cases": listwise_cases},
             "eval.json": cross_report,
             "listwise-eval.json": listwise_report,
@@ -349,8 +394,11 @@ def main() -> None:
             "retrieval_backend": "postgresql-pgvector-fts-rrf",
             "authorization": "sql-prefilter-tenant-and-role",
             "quality_shortlist_k": QUALITY_SHORTLIST_K,
+            "listwise_input": "query-vs-page_content-passage",
             "listwise_passage_char_limit": LISTWISE_PASSAGE_CHARS,
             "hardware_measurement_reused": True,
+            "cross_encoder_input": "query-vs-page_content-passage",
+            "sanity_check": "three-predeclared-gold-vs-unrelated-pairs",
         },
         command_args=("--provider", args.provider) if args.provider else (),
     )

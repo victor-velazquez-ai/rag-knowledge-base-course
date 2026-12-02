@@ -1,42 +1,46 @@
 {
   "authorization": "sql-prefilter-tenant-and-role",
   "command": "uv run --frozen python -m rag_course.demos.rag_3_3 --capture-dir artifacts\\captures\\rag-3-3 --provider openai",
-  "commit": "a0a655aaf9f08c85cc60cac87c4cc09e682f07c1",
-  "corpus_hash": "dd82329f397d286b491bf30a730281ee99e764411f7444ebb3761416a1d5ca25",
+  "commit": "842cdd79e4f1f546f4fd254c92fa3e74998f6caa",
+  "corpus_hash": "c40b45bd9344075dd0ff9b0ad95c29257030135d27f486aef5b90b4242024e53",
+  "cross_encoder_input": "query-vs-page_content-passage",
   "database": {
     "pgdata": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\.cache\\pgdata",
     "pgvector_extversion": "0.8.6",
     "pid": 22108,
-    "postmaster_rss_mb": 21.656,
+    "postmaster_rss_mb": 21.574,
     "process_count": 10,
-    "row_count": 785,
-    "rss_mb": 141.824,
+    "row_count": 799,
+    "rss_mb": 143.789,
     "server_version": "18.6",
     "tables": {
-      "northstar_health.knowledge_chunks": 634,
-      "pinebridge_care.knowledge_chunks": 151
+      "northstar_health.knowledge_chunks": 618,
+      "pinebridge_care.knowledge_chunks": 181
     }
   },
   "dirty": true,
-  "duration_seconds": 20.811235,
-  "eval_hash": "de9476828718035e0b53d8d0d53eb3406774c9c09deba22fd1efd889d14558f6",
+  "duration_seconds": 35.137267,
+  "eval_hash": "c773b5e11da2fb1de2728111eb07dd723f1ead3d1b2f4b3d935b91b120630bed",
   "hardware_measurement_reused": true,
   "key_values": {
     "answerable_n": 38,
     "benchmark_candidate_count": 12,
     "benchmark_reused": true,
-    "cross_encoder_document_mrr_at_10": 0.7748538011695906,
-    "cross_encoder_mrr_at_10": 0.5774436090225564,
+    "cross_encoder_document_mrr_at_10": 0.7976190476190477,
+    "cross_encoder_mrr_at_10": 0.452109440267335,
     "cross_encoder_mrr_at_10_n": 38,
-    "incremental_peak_rss_mb": 185.785,
-    "listwise_document_mrr_at_10": 0.8947368421052632,
-    "listwise_minus_cross_mrr": 0.1769423558897243,
-    "listwise_mrr_at_10": 0.7543859649122807,
+    "incremental_peak_rss_mb": 320.766,
+    "listwise_cost_usd": 0.015039,
+    "listwise_document_mrr_at_10": 0.8552631578947368,
+    "listwise_minus_cross_mrr": 0.28473266499582284,
+    "listwise_mrr_at_10": 0.7368421052631579,
     "listwise_mrr_at_10_n": 38,
-    "v2_listwise_cost_usd": 0.0128298,
-    "warm_p95_ms": 67.922
+    "sanity_pairs_n": 3,
+    "sanity_separated_n": 3,
+    "warm_p95_ms": 175.208
   },
   "lesson_id": "rag-3-3",
+  "listwise_input": "query-vs-page_content-passage",
   "listwise_passage_char_limit": 1400,
   "model_id": "gpt-6-luna",
   "package_versions": {
@@ -58,6 +62,7 @@
   "quality_shortlist_k": 10,
   "reranker_model_id": "Xenova/ms-marco-MiniLM-L-6-v2",
   "retrieval_backend": "postgresql-pgvector-fts-rrf",
+  "sanity_check": "three-predeclared-gold-vs-unrelated-pairs",
   "schema_version": 1,
-  "timestamp_utc": "2026-12-02T06:25:47.885352+00:00"
+  "timestamp_utc": "2026-12-02T07:39:52.426472+00:00"
 }

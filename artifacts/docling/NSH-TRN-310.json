@@ -4,7 +4,7 @@
   "name": "NSH-TRN-310",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 12996561451557219253,
+    "binary_hash": 5294194354926173222,
     "filename": "NSH-TRN-310.pdf"
   },
   "furniture": {
@@ -184,13 +184,202 @@
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/texts/87"
+      },
+      {
+        "$ref": "#/texts/88"
+      },
+      {
+        "$ref": "#/texts/89"
+      },
+      {
+        "$ref": "#/texts/90"
+      },
+      {
+        "$ref": "#/texts/91"
+      },
+      {
+        "$ref": "#/texts/92"
+      },
+      {
+        "$ref": "#/texts/93"
+      },
+      {
+        "$ref": "#/texts/94"
+      },
+      {
+        "$ref": "#/texts/95"
+      },
+      {
+        "$ref": "#/texts/96"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/102"
+      },
+      {
+        "$ref": "#/texts/103"
+      },
+      {
+        "$ref": "#/texts/104"
+      },
+      {
+        "$ref": "#/texts/105"
+      },
+      {
+        "$ref": "#/texts/106"
+      },
+      {
+        "$ref": "#/texts/107"
+      },
+      {
+        "$ref": "#/texts/108"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/109"
+      },
+      {
+        "$ref": "#/texts/110"
+      },
+      {
+        "$ref": "#/texts/111"
+      },
+      {
+        "$ref": "#/texts/112"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/97"
+        },
+        {
+          "$ref": "#/texts/98"
+        },
+        {
+          "$ref": "#/texts/99"
+        },
+        {
+          "$ref": "#/texts/100"
+        },
+        {
+          "$ref": "#/texts/101"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -259,9 +448,9 @@
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -287,9 +476,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 716.37,
-            "r": 221.03999999999996,
-            "b": 702.495,
+            "t": 725.0120000000001,
+            "r": 209.76,
+            "b": 712.062,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -315,19 +504,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 704.499,
+            "r": 93.85049999999998,
+            "b": 694.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            7
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Purpose",
+      "text": "Purpose",
       "level": 1
     },
     {
@@ -343,19 +532,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 664.6856,
-            "r": 464.2672,
-            "b": 591.3756,
+            "t": 684.9194,
+            "r": 470.35909999999956,
+            "b": 643.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            566
+            337
           ]
         }
       ],
-      "orig": "The new-hire learning path is opened in portal LEARN-HUB. This section is identified as NSH-TRN-310-P01-A. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The new-hire learning path is opened in portal LEARN-HUB. This section is identified as NSH-TRN-310-P01-A. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This standard organizes the learning assigned when a person joins Northstar Health or moves into a substantially different role. It gives the new employee one place to see required orientation, companywide courses, role modules, and manager-led activities. Source policies continue to control their own deadlines and completion criteria.",
+      "text": "This standard organizes the learning assigned when a person joins Northstar Health or moves into a substantially different role. It gives the new employee one place to see required orientation, companywide courses, role modules, and manager-led activities. Source policies continue to control their own deadlines and completion criteria."
     },
     {
       "self_ref": "#/texts/6",
@@ -370,19 +559,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
+            "t": 637.899,
+            "r": 83.35049999999998,
+            "b": 628.1865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            22
+            5
           ]
         }
       ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
+      "orig": "Scope",
+      "text": "Scope",
       "level": 1
     },
     {
@@ -398,19 +587,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 464.2672,
-            "b": 481.2156,
+            "t": 618.3194,
+            "r": 472.21829999999966,
+            "b": 577.1619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            575
+            355
           ]
         }
       ],
-      "orig": "Managers assign role modules by the employee's third business day. This section is identified as NSH-TRN-310-P01-B. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Managers assign role modules by the employee's third business day. This section is identified as NSH-TRN-310-P01-B. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The learning path applies to employees and other workforce members included in the onboarding feed. Transfers, rehires, temporary assignments, and conversions from contractor to employee are reviewed to determine which parts apply. Vendor training and optional professional development are not included unless they are expressly assigned through the path.",
+      "text": "The learning path applies to employees and other workforce members included in the onboarding feed. Transfers, rehires, temporary assignments, and conversions from contractor to employee are reviewed to determine which parts apply. Vendor training and optional professional development are not included unless they are expressly assigned through the path."
     },
     {
       "self_ref": "#/texts/8",
@@ -425,19 +614,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
+            "t": 571.299,
+            "r": 81.597,
+            "b": 561.5865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            36
+            6
           ]
         }
       ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
+      "orig": "Portal",
+      "text": "Portal",
       "level": 1
     },
     {
@@ -453,22 +642,241 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 444.3656,
-            "r": 466.82480000000004,
-            "b": 371.05559999999997,
+            "t": 551.7194,
+            "r": 471.7451999999998,
+            "b": 521.7219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            586
+            305
           ]
         }
       ],
-      "orig": "The learning path links to TRN-SEC-4 but does not change its 14-day deadline. This section is identified as NSH-TRN-310-P01-C. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The learning path links to TRN-SEC-4 but does not change its 14-day deadline. This section is identified as NSH-TRN-310-P01-C. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The new-hire learning path is opened in portal LEARN-HUB. Learning Administration creates the learner profile from the approved employment record and assigns the companywide collection. The employee reaches the portal through the approved sign-in page and should not share enrollment links or credentials.",
+      "text": "The new-hire learning path is opened in portal LEARN-HUB. Learning Administration creates the learner profile from the approved employment record and assigns the companywide collection. The employee reaches the portal through the approved sign-in page and should not share enrollment links or credentials."
     },
     {
       "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 514.2794,
+            "r": 460.69789999999944,
+            "b": 484.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            318
+          ]
+        }
+      ],
+      "orig": "LEARN-HUB displays course title, code when applicable, assigned date, due date, status, and support route. It also contains links to manager-led tasks that are confirmed outside the course player. The portal is the learning record, not the authoritative source for payroll, benefits, device, or building-access status.",
+      "text": "LEARN-HUB displays course title, code when applicable, assigned date, due date, status, and support route. It also contains links to manager-led tasks that are confirmed outside the course player. The portal is the learning record, not the authoritative source for payroll, benefits, device, or building-access status."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 478.419,
+            "r": 188.93849999999998,
+            "b": 468.7065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Learning Path Components",
+      "text": "Learning Path Components",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 458.8394,
+            "r": 466.68219999999974,
+            "b": 417.6819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            390
+          ]
+        }
+      ],
+      "orig": "The path contains four kinds of activity: company orientation, mandatory companywide learning, role-specific modules, and local guided practice. Orientation introduces the organization and employee resources. Mandatory learning covers subjects required for broad populations. Role modules address job responsibilities, while local practice helps the employee learn site and team procedures.",
+      "text": "The path contains four kinds of activity: company orientation, mandatory companywide learning, role-specific modules, and local guided practice. Orientation introduces the organization and employee resources. Mandatory learning covers subjects required for broad populations. Role modules address job responsibilities, while local practice helps the employee learn site and team procedures."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 410.2394,
+            "r": 469.47929999999974,
+            "b": 391.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            222
+          ]
+        }
+      ],
+      "orig": "Items may have different owners and deadlines. A path showing an overall target date does not extend a shorter deadline attached to a specific course. The employee should open each item and plan from the earliest due date.",
+      "text": "Items may have different owners and deadlines. A path showing an overall target date does not extend a shorter deadline attached to a specific course. The employee should open each item and plan from the earliest due date."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 385.539,
+            "r": 94.4385,
+            "b": 375.8265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "Timeline",
+      "text": "Timeline",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 365.9594,
+            "r": 463.44519999999955,
+            "b": 324.8019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            369
+          ]
+        }
+      ],
+      "orig": "Before the start date, Learning Administration prepares the profile and manager checklist. On the first business day, the manager confirms access and explains the path. During the first three business days, role modules are selected. The employee then completes items according to their individual due dates and discusses practical questions with the appropriate owner.",
+      "text": "Before the start date, Learning Administration prepares the profile and manager checklist. On the first business day, the manager confirms access and explains the path. During the first three business days, role modules are selected. The employee then completes items according to their individual due dates and discusses practical questions with the appropriate owner."
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 318.93899999999996,
+            "r": 80.4315,
+            "b": 309.2265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            5
+          ]
+        }
+      ],
+      "orig": "Roles",
+      "text": "Roles",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 299.3594,
+            "r": 484.63509999999985,
+            "b": 258.2019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            375
+          ]
+        }
+      ],
+      "orig": "Learning Administration maintains LEARN-HUB, companywide assignments, and completion evidence. The manager selects role learning and schedules local practice. Course owners maintain content and deadlines. The employee completes assigned work personally and raises access or mapping errors. People Operations supplies accurate start, manager, department, and role information.",
+      "text": "Learning Administration maintains LEARN-HUB, companywide assignments, and completion evidence. The manager selects role learning and schedules local practice. Course owners maintain content and deadlines. The employee completes assigned work personally and raises access or mapping errors. People Operations supplies accurate start, manager, department, and role information."
+    },
+    {
+      "self_ref": "#/texts/18",
       "parent": {
         "$ref": "#/body"
       },
@@ -495,7 +903,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/19",
       "parent": {
         "$ref": "#/body"
       },
@@ -522,7 +930,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/20",
       "parent": {
         "$ref": "#/body"
       },
@@ -549,7 +957,7 @@
       "text": "NSH-TRN-310"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/21",
       "parent": {
         "$ref": "#/body"
       },
@@ -576,7 +984,7 @@
       "text": "New-Hire Learning Path"
     },
     {
-      "self_ref": "#/texts/14",
+      "self_ref": "#/texts/22",
       "parent": {
         "$ref": "#/body"
       },
@@ -588,9 +996,37 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 252.71999999999994,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 331.8959999999999,
+            "b": 732.942,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            38
+          ]
+        }
+      ],
+      "orig": "New-Hire Learning Path - Manager Setup",
+      "text": "New-Hire Learning Path - Manager Setup",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 725.379,
+            "r": 188.9595,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -599,40 +1035,12 @@
           ]
         }
       ],
-      "orig": "New-Hire Learning Path - 2",
-      "text": "New-Hire Learning Path - 2",
+      "orig": "Before the Employee Starts",
+      "text": "Before the Employee Starts",
       "level": 1
     },
     {
-      "self_ref": "#/texts/15",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            23
-          ]
-        }
-      ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/16",
+      "self_ref": "#/texts/24",
       "parent": {
         "$ref": "#/body"
       },
@@ -644,50 +1052,22 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 464.2672,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 472.2016999999996,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            575
+            357
           ]
         }
       ],
-      "orig": "Managers assign role modules by the employee's third business day. This section is identified as NSH-TRN-310-P02-A. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Managers assign role modules by the employee's third business day. This section is identified as NSH-TRN-310-P02-A. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The manager reviews the position, assigned site, expected systems, equipment, recurring operational duties, and required role knowledge. The manager identifies a trained team contact for local orientation and reserves work time for mandatory learning. Access and equipment requests follow their own processes; selecting a module does not provision a system.",
+      "text": "The manager reviews the position, assigned site, expected systems, equipment, recurring operational duties, and required role knowledge. The manager identifies a trained team contact for local orientation and reserves work time for mandatory learning. Access and equipment requests follow their own processes; selecting a module does not provision a system."
     },
     {
-      "self_ref": "#/texts/17",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            17
-          ]
-        }
-      ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/18",
+      "self_ref": "#/texts/25",
       "parent": {
         "$ref": "#/body"
       },
@@ -699,22 +1079,22 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 466.31880000000007,
-            "b": 505.6956,
+            "t": 657.1994,
+            "r": 480.06179999999966,
+            "b": 627.2018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            586
+            284
           ]
         }
       ],
-      "orig": "The learning path links to TRN-SEC-4 but does not change its 14-day deadline. This section is identified as NSH-TRN-310-P02-B. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The learning path links to TRN-SEC-4 but does not change its 14-day deadline. This section is identified as NSH-TRN-310-P02-B. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The manager should avoid assigning every course associated with the department. Role learning is based on duties the employee will perform. If a responsibility is uncertain, the manager consults the course owner or Learning Administration before adding restricted or advanced content.",
+      "text": "The manager should avoid assigning every course associated with the department. Role learning is based on duties the employee will perform. If a responsibility is uncertain, the manager consults the course owner or Learning Administration before adding restricted or advanced content."
     },
     {
-      "self_ref": "#/texts/19",
+      "self_ref": "#/texts/26",
       "parent": {
         "$ref": "#/body"
       },
@@ -726,23 +1106,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 228.53999999999996,
-            "b": 483.516,
+            "t": 621.3389999999999,
+            "r": 186.62849999999995,
+            "b": 611.6265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            25
           ]
         }
       ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
+      "orig": "First-Business-Day Review",
+      "text": "First-Business-Day Review",
       "level": 1
     },
     {
-      "self_ref": "#/texts/20",
+      "self_ref": "#/texts/27",
       "parent": {
         "$ref": "#/body"
       },
@@ -754,22 +1134,323 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 464.7732,
-            "b": 395.5356,
+            "t": 601.7593999999999,
+            "r": 485.58129999999954,
+            "b": 571.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            566
+            300
           ]
         }
       ],
-      "orig": "The new-hire learning path is opened in portal LEARN-HUB. This section is identified as NSH-TRN-310-P02-C. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The new-hire learning path is opened in portal LEARN-HUB. This section is identified as NSH-TRN-310-P02-C. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The manager confirms that the employee can sign in to LEARN-HUB and sees the expected companywide collection. Together they review due dates, work schedule, support routes, and the distinction between self-paced courses and manager-led tasks. The manager schedules training within recorded work time.",
+      "text": "The manager confirms that the employee can sign in to LEARN-HUB and sees the expected companywide collection. Together they review due dates, work schedule, support routes, and the distinction between self-paced courses and manager-led tasks. The manager schedules training within recorded work time."
     },
     {
-      "self_ref": "#/texts/21",
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 564.3194,
+            "r": 459.31179999999966,
+            "b": 534.3218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            262
+          ]
+        }
+      ],
+      "orig": "If the employee cannot access the portal, the manager reports the issue that day. The employee may attend planned introductions and nonrestricted orientation while the problem is corrected, but the manager should not record those activities as completed courses.",
+      "text": "If the employee cannot access the portal, the manager reports the issue that day. The employee may attend planned introductions and nonrestricted orientation while the problem is corrected, but the manager should not record those activities as completed courses."
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 528.459,
+            "r": 177.85049999999998,
+            "b": 518.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Role-Module Assignment",
+      "text": "Role-Module Assignment",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 508.87940000000003,
+            "r": 469.6120999999996,
+            "b": 478.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            298
+          ]
+        }
+      ],
+      "orig": "Managers assign role modules by the employee's third business day. The assignment is made in LEARN-HUB or through the approved manager workflow and should reflect the employee's actual responsibilities. The manager checks department, location, job family, and any elevated duties before submitting.",
+      "text": "Managers assign role modules by the employee's third business day. The assignment is made in LEARN-HUB or through the approved manager workflow and should reflect the employee's actual responsibilities. The manager checks department, location, job family, and any elevated duties before submitting."
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 471.43940000000003,
+            "r": 460.68129999999957,
+            "b": 441.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            275
+          ]
+        }
+      ],
+      "orig": "Role modules may address scheduling, records, purchasing, facilities coordination, incident intake, systems administration, or other operational work. A module intended for a restricted function is assigned only when the employee holds the corresponding role and access need.",
+      "text": "Role modules may address scheduling, records, purchasing, facilities coordination, incident intake, systems administration, or other operational work. A module intended for a restricted function is assigned only when the employee holds the corresponding role and access need."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 435.579,
+            "r": 163.28700000000003,
+            "b": 425.86650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Local Orientation Plan",
+      "text": "Local Orientation Plan",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 415.99940000000004,
+            "r": 472.65819999999957,
+            "b": 386.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            283
+          ]
+        }
+      ],
+      "orig": "The manager schedules introductions, workspace orientation, communication practices, escalation contacts, team calendars, and supervised walkthroughs. Local content should identify where the employee finds the controlled procedure rather than reproduce numeric rules that may change.",
+      "text": "The manager schedules introductions, workspace orientation, communication practices, escalation contacts, team calendars, and supervised walkthroughs. Local content should identify where the employee finds the controlled procedure rather than reproduce numeric rules that may change."
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 378.55940000000004,
+            "r": 475.8951999999998,
+            "b": 348.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            304
+          ]
+        }
+      ],
+      "orig": "Hands-on activities use fictional or approved training records. A new employee is not asked to practice by changing a live business record without authorization and supervision. Completion means the employee performed or discussed the stated task to the required level, not merely that time was reserved.",
+      "text": "Hands-on activities use fictional or approved training records. A new employee is not asked to practice by changing a live business record without authorization and supervision. Completion means the employee performed or discussed the stated task to the required level, not merely that time was reserved."
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 342.699,
+            "r": 163.266,
+            "b": 332.98650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Manager Confirmation",
+      "text": "Manager Confirmation",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 323.11940000000004,
+            "r": 473.1395999999997,
+            "b": 293.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            331
+          ]
+        }
+      ],
+      "orig": "By the end of the setup period, the manager confirms that role assignments are complete, obvious mapping errors have been reported, and local sessions have owners and dates. This confirmation does not mark future courses complete. Learning Administration may return a confirmation when required modules appear missing for the role.",
+      "text": "By the end of the setup period, the manager confirms that role assignments are complete, obvious mapping errors have been reported, and local sessions have owners and dates. This confirmation does not mark future courses complete. Learning Administration may return a confirmation when required modules appear missing for the role."
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 287.259,
+            "r": 155.68499999999997,
+            "b": 277.54650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Changes After Setup",
+      "text": "Changes After Setup",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 267.6794,
+            "r": 482.40239999999966,
+            "b": 237.68190000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            292
+          ]
+        }
+      ],
+      "orig": "If duties change during onboarding, the manager updates the role assignment promptly. Added modules use the due date set by their source standard or assignment notice. Removed duties do not erase legitimate completion history, and a course should not be deleted merely to improve a dashboard.",
+      "text": "If duties change during onboarding, the manager updates the role assignment promptly. Added modules use the due date set by their source standard or assignment notice. Removed duties do not erase legitimate completion history, and a course should not be deleted merely to improve a dashboard."
+    },
+    {
+      "self_ref": "#/texts/39",
       "parent": {
         "$ref": "#/body"
       },
@@ -796,7 +1477,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/40",
       "parent": {
         "$ref": "#/body"
       },
@@ -823,7 +1504,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/41",
       "parent": {
         "$ref": "#/body"
       },
@@ -850,7 +1531,7 @@
       "text": "NSH-TRN-310"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/42",
       "parent": {
         "$ref": "#/body"
       },
@@ -877,7 +1558,7 @@
       "text": "New-Hire Learning Path"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/43",
       "parent": {
         "$ref": "#/body"
       },
@@ -889,23 +1570,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 252.71999999999994,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 367.7079999999998,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            26
+            42
           ]
         }
       ],
-      "orig": "New-Hire Learning Path - 3",
-      "text": "New-Hire Learning Path - 3",
+      "orig": "New-Hire Learning Path - Employee Sequence",
+      "text": "New-Hire Learning Path - Employee Sequence",
       "level": 1
     },
     {
-      "self_ref": "#/texts/26",
+      "self_ref": "#/texts/44",
       "parent": {
         "$ref": "#/body"
       },
@@ -917,9 +1598,173 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 135.85049999999998,
+            "b": 715.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Starting the Path",
+      "text": "Starting the Path",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 705.7994,
+            "r": 475.4220999999997,
+            "b": 675.8018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            279
+          ]
+        }
+      ],
+      "orig": "The employee opens LEARN-HUB, reviews the full assignment list, and identifies the earliest deadlines. Questions about why a course applies go to the manager or course owner. Questions about a missing item, duplicate identity, or incorrect due date go to Learning Administration.",
+      "text": "The employee opens LEARN-HUB, reviews the full assignment list, and identifies the earliest deadlines. Questions about why a course applies go to the manager or course owner. Questions about a missing item, duplicate identity, or incorrect due date go to Learning Administration."
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 668.3593999999999,
+            "r": 482.1035999999997,
+            "b": 638.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            271
+          ]
+        }
+      ],
+      "orig": "The employee completes courses under the assigned profile. Another person may not take an assessment or acknowledgment on the employee's behalf. Group discussion is encouraged when a module permits it, but individual evidence must still be produced for required learning.",
+      "text": "The employee completes courses under the assigned profile. Another person may not take an assessment or acknowledgment on the employee's behalf. Group discussion is encouraged when a module permits it, but individual evidence must still be produced for required learning."
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 632.499,
+            "r": 158.604,
+            "b": 622.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Company Orientation",
+      "text": "Company Orientation",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 612.9194,
+            "r": 469.4294999999998,
+            "b": 582.9218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            299
+          ]
+        }
+      ],
+      "orig": "Orientation explains the organization, workplace expectations, employee resources, timekeeping, communication channels, and where controlled documents are published. It directs the employee to People Operations, IT, Facilities, Compliance, Finance, Procurement, or Training according to the subject.",
+      "text": "Orientation explains the organization, workplace expectations, employee resources, timekeeping, communication channels, and where controlled documents are published. It directs the employee to People Operations, IT, Facilities, Compliance, Finance, Procurement, or Training according to the subject."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 575.4793999999999,
+            "r": 455.5767999999996,
+            "b": 556.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            205
+          ]
+        }
+      ],
+      "orig": "Orientation summaries are navigation aids. When a slide or spoken example conflicts with a controlled policy, the employee follows the current source document and reports the outdated material to Training.",
+      "text": "Orientation summaries are navigation aids. When a slide or spoken example conflicts with a controlled policy, the employee follows the current source document and reports the outdated material to Training."
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 550.779,
+            "r": 212.30100000000004,
+            "b": 541.0665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -928,12 +1773,12 @@
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "Security Awareness Connection",
+      "text": "Security Awareness Connection",
       "level": 1
     },
     {
-      "self_ref": "#/texts/27",
+      "self_ref": "#/texts/51",
       "parent": {
         "$ref": "#/body"
       },
@@ -945,22 +1790,49 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 466.31880000000007,
-            "b": 615.8556,
+            "t": 531.1994,
+            "r": 488.3451999999997,
+            "b": 501.2019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            586
+            271
           ]
         }
       ],
-      "orig": "The learning path links to TRN-SEC-4 but does not change its 14-day deadline. This section is identified as NSH-TRN-310-P03-A. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The learning path links to TRN-SEC-4 but does not change its 14-day deadline. This section is identified as NSH-TRN-310-P03-A. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The learning path links to TRN-SEC-4 but does not change its 14-day deadline. The security course remains governed by NSH-TRN-110, including assignment, knowledge check, evidence, and remediation. A manager must not move the course to the end of a longer onboarding plan.",
+      "text": "The learning path links to TRN-SEC-4 but does not change its 14-day deadline. The security course remains governed by NSH-TRN-110, including assignment, knowledge check, evidence, and remediation. A manager must not move the course to the end of a longer onboarding plan."
     },
     {
-      "self_ref": "#/texts/28",
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 493.7594,
+            "r": 478.22749999999957,
+            "b": 463.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            239
+          ]
+        }
+      ],
+      "orig": "The employee should verify an unexpected learning notification through the approved portal. A suspicious message is reported through the security channel; after the assignment is confirmed, it still must be completed by the valid deadline.",
+      "text": "The employee should verify an unexpected learning notification through the approved portal. A suspicious message is reported through the security channel; after the assignment is confirmed, it still must be completed by the valid deadline."
+    },
+    {
+      "self_ref": "#/texts/53",
       "parent": {
         "$ref": "#/body"
       },
@@ -972,23 +1844,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 146.544,
-            "b": 593.6759999999999,
+            "t": 457.899,
+            "r": 121.85399999999997,
+            "b": 448.1865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            13
           ]
         }
       ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
+      "orig": "Role Learning",
+      "text": "Role Learning",
       "level": 1
     },
     {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/54",
       "parent": {
         "$ref": "#/body"
       },
@@ -1000,22 +1872,49 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 464.2672,
-            "b": 505.6956,
+            "t": 438.31940000000003,
+            "r": 472.21829999999966,
+            "b": 408.3219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            566
+            303
           ]
         }
       ],
-      "orig": "The new-hire learning path is opened in portal LEARN-HUB. This section is identified as NSH-TRN-310-P03-B. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The new-hire learning path is opened in portal LEARN-HUB. This section is identified as NSH-TRN-310-P03-B. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Role modules build the knowledge needed for assigned work. The employee should review the related procedure, practice in an approved environment, and ask the designated subject-matter role to clarify uncertainty. Completion of a course does not grant purchasing, contract, access, or approval authority.",
+      "text": "Role modules build the knowledge needed for assigned work. The employee should review the related procedure, practice in an approved environment, and ask the designated subject-matter role to clarify uncertainty. Completion of a course does not grant purchasing, contract, access, or approval authority."
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 400.87940000000003,
+            "r": 468.5247999999995,
+            "b": 382.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            202
+          ]
+        }
+      ],
+      "orig": "Where supervised practice is required, the assigned coach observes the task and records the defined result. The coach should not certify performance that was only discussed or completed by someone else.",
+      "text": "Where supervised practice is required, the assigned coach observes the task and records the defined result. The coach should not certify performance that was only discussed or completed by someone else."
+    },
+    {
+      "self_ref": "#/texts/56",
       "parent": {
         "$ref": "#/body"
       },
@@ -1027,23 +1926,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 107.84399999999998,
-            "b": 483.516,
+            "t": 376.179,
+            "r": 202.97699999999998,
+            "b": 366.4665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            11
+            30
           ]
         }
       ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
+      "orig": "Local Site and Team Activities",
+      "text": "Local Site and Team Activities",
       "level": 1
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/57",
       "parent": {
         "$ref": "#/body"
       },
@@ -1055,22 +1954,104 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 464.7732,
-            "b": 395.5356,
+            "t": 356.5994,
+            "r": 465.7193999999996,
+            "b": 326.6019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            575
+            314
           ]
         }
       ],
-      "orig": "Managers assign role modules by the employee's third business day. This section is identified as NSH-TRN-310-P03-C. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Managers assign role modules by the employee's third business day. This section is identified as NSH-TRN-310-P03-C. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Site orientation may include entrances, emergency communications, workspace rules, supply locations, facilities contacts, equipment handoff, downtime materials, and operating schedules. It is limited to logistics and internal operations. Training materials do not provide clinical decisions or medical instruction.",
+      "text": "Site orientation may include entrances, emergency communications, workspace rules, supply locations, facilities contacts, equipment handoff, downtime materials, and operating schedules. It is limited to logistics and internal operations. Training materials do not provide clinical decisions or medical instruction."
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 319.1594,
+            "r": 474.96559999999965,
+            "b": 300.3219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            209
+          ]
+        }
+      ],
+      "orig": "Team activities cover handoffs, meeting rhythms, work queues, escalation, and record locations. Managers protect confidential business information and use approved sample material when demonstrating a process.",
+      "text": "Team activities cover handoffs, meeting rhythms, work queues, escalation, and record locations. Managers protect confidential business information and use approved sample material when demonstrating a process."
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 294.459,
+            "r": 136.4595,
+            "b": 284.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "Progress Review",
+      "text": "Progress Review",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 274.87940000000003,
+            "r": 474.98219999999975,
+            "b": 244.88189999999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            276
+          ]
+        }
+      ],
+      "orig": "The employee and manager review progress during regular onboarding check-ins. They focus on approaching due dates, access barriers, unclear responsibilities, and practice still needed. A check-in note may summarize progress but does not replace completion events in LEARN-HUB.",
+      "text": "The employee and manager review progress during regular onboarding check-ins. They focus on approaching due dates, access barriers, unclear responsibilities, and practice still needed. A check-in note may summarize progress but does not replace completion events in LEARN-HUB."
+    },
+    {
+      "self_ref": "#/texts/61",
       "parent": {
         "$ref": "#/body"
       },
@@ -1097,7 +2078,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/62",
       "parent": {
         "$ref": "#/body"
       },
@@ -1124,7 +2105,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/63",
       "parent": {
         "$ref": "#/body"
       },
@@ -1151,7 +2132,7 @@
       "text": "NSH-TRN-310"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/64",
       "parent": {
         "$ref": "#/body"
       },
@@ -1178,7 +2159,7 @@
       "text": "New-Hire Learning Path"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/65",
       "parent": {
         "$ref": "#/body"
       },
@@ -1190,23 +2171,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 252.71999999999994,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 379.35599999999977,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            26
+            45
           ]
         }
       ],
-      "orig": "New-Hire Learning Path - 4",
-      "text": "New-Hire Learning Path - 4",
+      "orig": "New-Hire Learning Path - Evidence and Support",
+      "text": "New-Hire Learning Path - Evidence and Support",
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/66",
       "parent": {
         "$ref": "#/body"
       },
@@ -1218,23 +2199,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 158.6145,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            15
+            19
           ]
         }
       ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
+      "orig": "Completion Evidence",
+      "text": "Completion Evidence",
       "level": 1
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/67",
       "parent": {
         "$ref": "#/body"
       },
@@ -1246,50 +2227,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 464.2672,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 469.4543999999995,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            566
+            352
           ]
         }
       ],
-      "orig": "The new-hire learning path is opened in portal LEARN-HUB. This section is identified as NSH-TRN-310-P04-A. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The new-hire learning path is opened in portal LEARN-HUB. This section is identified as NSH-TRN-310-P04-A. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "LEARN-HUB is the authoritative record for assigned learning, due date, course version, attempts, result, acknowledgment, and completion time. Manager-led tasks record the activity, date, employee, verifier, and result through the designated checklist. An email saying \"done\" is not enough when the activity requires a system event or observed practice.",
+      "text": "LEARN-HUB is the authoritative record for assigned learning, due date, course version, attempts, result, acknowledgment, and completion time. Manager-led tasks record the activity, date, employee, verifier, and result through the designated checklist. An email saying \"done\" is not enough when the activity requires a system event or observed practice."
     },
     {
-      "self_ref": "#/texts/39",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            16
-          ]
-        }
-      ],
-      "orig": "Related policies",
-      "text": "Related policies",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/68",
       "parent": {
         "$ref": "#/body"
       },
@@ -1301,22 +2254,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 464.2672,
-            "b": 505.6956,
+            "t": 657.1994,
+            "r": 454.19069999999977,
+            "b": 627.2018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            575
+            255
           ]
         }
       ],
-      "orig": "Managers assign role modules by the employee's third business day. This section is identified as NSH-TRN-310-P04-B. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Managers assign role modules by the employee's third business day. This section is identified as NSH-TRN-310-P04-B. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Learning Administration resolves missing completion by reviewing platform events, enrollment, and approved alternate-delivery evidence. A screenshot may help locate the event but should not be used to invent a result that the source system cannot support.",
+      "text": "Learning Administration resolves missing completion by reviewing platform events, enrollment, and approved alternate-delivery evidence. A screenshot may help locate the event but should not be used to invent a result that the source system cannot support."
     },
     {
-      "self_ref": "#/texts/41",
+      "self_ref": "#/texts/69",
       "parent": {
         "$ref": "#/body"
       },
@@ -1328,23 +2281,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
+            "t": 621.3389999999999,
+            "r": 152.7765,
+            "b": 611.6265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            20
+            17
           ]
         }
       ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
+      "orig": "Manager Dashboard",
+      "text": "Manager Dashboard",
       "level": 1
     },
     {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/70",
       "parent": {
         "$ref": "#/body"
       },
@@ -1356,22 +2309,350 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 466.82480000000004,
-            "b": 395.5356,
+            "t": 601.7593999999999,
+            "r": 485.6144999999997,
+            "b": 571.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            586
+            275
           ]
         }
       ],
-      "orig": "The learning path links to TRN-SEC-4 but does not change its 14-day deadline. This section is identified as NSH-TRN-310-P04-C. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The learning path links to TRN-SEC-4 but does not change its 14-day deadline. This section is identified as NSH-TRN-310-P04-C. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Managers see the onboarding status of their assigned employees and follow up on due or overdue work. They should not download broad learner data or retain private shadow trackers. Restricted course titles and results are visible only when the manager has an operational need.",
+      "text": "Managers see the onboarding status of their assigned employees and follow up on due or overdue work. They should not download broad learner data or retain private shadow trackers. Restricted course titles and results are visible only when the manager has an operational need."
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 564.3194,
+            "r": 474.5422999999997,
+            "b": 545.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            217
+          ]
+        }
+      ],
+      "orig": "The dashboard distinguishes not started, in progress, complete, overdue, exempt, and pending support. Managers should read the status rather than infer completion from the amount of time an employee spent in a course.",
+      "text": "The dashboard distinguishes not started, in progress, complete, overdue, exempt, and pending support. Managers should read the status rather than infer completion from the amount of time an employee spent in a course."
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 539.619,
+            "r": 143.44199999999998,
+            "b": 529.9065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Technical Support",
+      "text": "Technical Support",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 520.0394,
+            "r": 475.4552999999996,
+            "b": 490.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            241
+          ]
+        }
+      ],
+      "orig": "Authentication, device, and browser failures go to the IT Service Desk. The ticket includes the portal name, time, device type, and nonsecret error message. Passwords, authentication codes, and confidential course content are never included.",
+      "text": "Authentication, device, and browser failures go to the IT Service Desk. The ticket includes the portal name, time, device type, and nonsecret error message. Passwords, authentication codes, and confidential course content are never included."
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 482.5994,
+            "r": 461.1460999999997,
+            "b": 452.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            258
+          ]
+        }
+      ],
+      "orig": "Learning Administration handles assignment, course launch, duplicate profile, due date, and completion-record issues. The employee reports a problem promptly instead of waiting for the due date. Support tickets identify the affected item and assignment date.",
+      "text": "Learning Administration handles assignment, course launch, duplicate profile, due date, and completion-record issues. The employee reports a problem promptly instead of waiting for the due date. Support tickets identify the affected item and assignment date."
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 446.739,
+            "r": 156.85049999999998,
+            "b": 437.0265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Mapping Corrections",
+      "text": "Mapping Corrections",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 427.1594,
+            "r": 467.60349999999966,
+            "b": 397.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            300
+          ]
+        }
+      ],
+      "orig": "If the wrong manager, department, site, or role appears, People Operations corrects the employment source and Learning Administration refreshes the path. A local portal edit should not conceal an incorrect source record. The employee may continue valid companywide learning while mapping is resolved.",
+      "text": "If the wrong manager, department, site, or role appears, People Operations corrects the employment source and Learning Administration refreshes the path. A local portal edit should not conceal an incorrect source record. The employee may continue valid companywide learning while mapping is resolved."
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 389.7194,
+            "r": 437.1258999999996,
+            "b": 359.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            228
+          ]
+        }
+      ],
+      "orig": "If a restricted module was assigned in error, the learner stops and contacts support without sharing its content. Learning Administration removes access, preserves the administrative history, and confirms the corrected role map.",
+      "text": "If a restricted module was assigned in error, the learner stops and contacts support without sharing its content. Learning Administration removes access, preserves the administrative history, and confirms the corrected role map."
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 353.859,
+            "r": 107.85749999999999,
+            "b": 344.1465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "Extensions",
+      "text": "Extensions",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/79",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 334.2794,
+            "r": 458.84699999999964,
+            "b": 304.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            283
+          ]
+        }
+      ],
+      "orig": "Extensions follow the owner standard for the affected course. Leave, accessibility needs, delayed assignment, platform outage, or another documented barrier may support review. A manager cannot extend a security or compliance deadline merely by changing an overall onboarding target.",
+      "text": "Extensions follow the owner standard for the affected course. Leave, accessibility needs, delayed assignment, platform outage, or another documented barrier may support review. A manager cannot extend a security or compliance deadline merely by changing an overall onboarding target."
+    },
+    {
+      "self_ref": "#/texts/80",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 296.8394,
+            "r": 462.0922999999996,
+            "b": 278.0019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            175
+          ]
+        }
+      ],
+      "orig": "Approved changes record the new date and decision authority. Confidential reasons are kept in the appropriate People Operations process rather than the learning comment field.",
+      "text": "Approved changes record the new date and decision authority. Confidential reasons are kept in the appropriate People Operations process rather than the learning comment field."
+    },
+    {
+      "self_ref": "#/texts/81",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 272.139,
+            "r": 123.60749999999999,
+            "b": 262.42650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Overdue Work",
+      "text": "Overdue Work",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 252.55939999999998,
+            "r": 485.1330999999998,
+            "b": 222.56190000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            323
+          ]
+        }
+      ],
+      "orig": "Learning Administration sends reminders and escalates persistent noncompletion to the employee and manager. The course owner determines any further action under its standard. Reports distinguish individual delay from assignment failure, ended employment, approved absence, duplicate identity, or unresolved technical error.",
+      "text": "Learning Administration sends reminders and escalates persistent noncompletion to the employee and manager. The course owner determines any further action under its standard. Reports distinguish individual delay from assignment failure, ended employment, approved absence, duplicate identity, or unresolved technical error."
+    },
+    {
+      "self_ref": "#/texts/83",
       "parent": {
         "$ref": "#/body"
       },
@@ -1398,7 +2679,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/84",
       "parent": {
         "$ref": "#/body"
       },
@@ -1425,7 +2706,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/85",
       "parent": {
         "$ref": "#/body"
       },
@@ -1452,7 +2733,7 @@
       "text": "NSH-TRN-310"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/86",
       "parent": {
         "$ref": "#/body"
       },
@@ -1479,7 +2760,7 @@
       "text": "New-Hire Learning Path"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/87",
       "parent": {
         "$ref": "#/body"
       },
@@ -1491,23 +2772,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 252.71999999999994,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 312.46399999999994,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            26
+            35
           ]
         }
       ],
-      "orig": "New-Hire Learning Path - 5",
-      "text": "New-Hire Learning Path - 5",
+      "orig": "New-Hire Learning Path - Governance",
+      "text": "New-Hire Learning Path - Governance",
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/88",
       "parent": {
         "$ref": "#/body"
       },
@@ -1519,23 +2800,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 166.7625,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            27
+            22
           ]
         }
       ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
+      "orig": "Completion of the Path",
+      "text": "Completion of the Path",
       "level": 1
     },
     {
-      "self_ref": "#/texts/49",
+      "self_ref": "#/texts/89",
       "parent": {
         "$ref": "#/body"
       },
@@ -1547,50 +2828,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 464.2672,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 462.9886999999998,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            575
+            274
           ]
         }
       ],
-      "orig": "Managers assign role modules by the employee's third business day. This section is identified as NSH-TRN-310-P05-A. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Managers assign role modules by the employee's third business day. This section is identified as NSH-TRN-310-P05-A. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The onboarding path is complete when required companywide learning, assigned role modules, and mandatory manager-led activities show an acceptable status. Completion does not end continuing annual or periodic training. Items assigned later are managed under their own dates.",
+      "text": "The onboarding path is complete when required companywide learning, assigned role modules, and mandatory manager-led activities show an acceptable status. Completion does not end continuing annual or periodic training. Items assigned later are managed under their own dates."
     },
     {
-      "self_ref": "#/texts/50",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 5,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            14
-          ]
-        }
-      ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/51",
+      "self_ref": "#/texts/90",
       "parent": {
         "$ref": "#/body"
       },
@@ -1602,22 +2855,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 466.31880000000007,
-            "b": 505.6956,
+            "t": 668.3593999999999,
+            "r": 481.43959999999976,
+            "b": 649.5219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            586
+            214
           ]
         }
       ],
-      "orig": "The learning path links to TRN-SEC-4 but does not change its 14-day deadline. This section is identified as NSH-TRN-310-P05-B. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The learning path links to TRN-SEC-4 but does not change its 14-day deadline. This section is identified as NSH-TRN-310-P05-B. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The manager holds a closing conversation to review remaining development needs, source procedures, and support contacts. Optional development may continue without keeping the mandatory onboarding path falsely open.",
+      "text": "The manager holds a closing conversation to review remaining development needs, source procedures, and support contacts. Optional development may continue without keeping the mandatory onboarding path falsely open."
     },
     {
-      "self_ref": "#/texts/52",
+      "self_ref": "#/texts/91",
       "parent": {
         "$ref": "#/body"
       },
@@ -1629,23 +2882,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 183.19199999999995,
-            "b": 483.516,
+            "t": 643.659,
+            "r": 235.06500000000003,
+            "b": 633.9465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            21
+            35
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "Transfers, Rehires, and Conversions",
+      "text": "Transfers, Rehires, and Conversions",
       "level": 1
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/92",
       "parent": {
         "$ref": "#/body"
       },
@@ -1657,22 +2910,525 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 464.7732,
-            "b": 395.5356,
+            "t": 624.0794,
+            "r": 456.97949999999963,
+            "b": 594.0818999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            566
+            313
           ]
         }
       ],
-      "orig": "The new-hire learning path is opened in portal LEARN-HUB. This section is identified as NSH-TRN-310-P05-C. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The new-hire learning path is opened in portal LEARN-HUB. This section is identified as NSH-TRN-310-P05-C. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Learning Administration compares prior completion with the current role and curriculum. Current equivalent modules may carry forward. Changed, expired, or newly required content is assigned again. A rehire does not automatically receive credit for every prior item, and valid historical completion is not deleted.",
+      "text": "Learning Administration compares prior completion with the current role and curriculum. Current equivalent modules may carry forward. Changed, expired, or newly required content is assigned again. A rehire does not automatically receive credit for every prior item, and valid historical completion is not deleted."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 586.6393999999999,
+            "r": 462.0590999999997,
+            "b": 567.8018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            215
+          ]
+        }
+      ],
+      "orig": "For a transfer, the old manager closes local tasks tied to the former role and the new manager assigns learning for new duties. System and facilities access remain separate and are changed by their owning functions.",
+      "text": "For a transfer, the old manager closes local tasks tied to the former role and the new manager assigns learning for new duties. System and facilities access remain separate and are changed by their owning functions."
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 561.939,
+            "r": 155.12849999999997,
+            "b": 552.2265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "Records and Access",
+      "text": "Records and Access",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 542.3593999999999,
+            "r": 468.9563999999996,
+            "b": 512.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            279
+          ]
+        }
+      ],
+      "orig": "Course content, versions, role maps, assignments, completions, support corrections, and manager checklists are retained in approved systems. Access follows job responsibility. Learning data is not used as a general directory of employees or placed in an unrestricted team folder.",
+      "text": "Course content, versions, role maps, assignments, completions, support corrections, and manager checklists are retained in approved systems. Access follows job responsibility. Learning data is not used as a general directory of employees or placed in an unrestricted team folder."
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 506.49899999999997,
+            "r": 149.8575,
+            "b": 496.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Related Documents",
+      "text": "Related Documents",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 486.9194,
+            "r": 259.97070000000014,
+            "b": 479.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            51
+          ]
+        }
+      ],
+      "orig": "- NSH-TRN-110, Security Awareness Training Standard",
+      "text": "NSH-TRN-110, Security Awareness Training Standard",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 471.7994,
+            "r": 230.4476000000001,
+            "b": 464.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "- NSH-TRN-210, Compliance Training Standard",
+      "text": "NSH-TRN-210, Compliance Training Standard",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 456.67940000000004,
+            "r": 211.09200000000007,
+            "b": 449.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "- NSH-HR-101, Employee Handbook 2026",
+      "text": "NSH-HR-101, Employee Handbook 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/100",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 441.55940000000004,
+            "r": 231.8503000000001,
+            "b": 433.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "- NSH-HR-240, Employee Offboarding Standard",
+      "text": "NSH-HR-240, Employee Offboarding Standard",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/101",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 426.43940000000003,
+            "r": 188.0263000000001,
+            "b": 418.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "- Role-specific operating procedures",
+      "text": "Role-specific operating procedures",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/102",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 412.899,
+            "r": 144.04049999999995,
+            "b": 403.1865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Quality Assurance",
+      "text": "Quality Assurance",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/103",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 393.31940000000003,
+            "r": 471.2637999999997,
+            "b": 363.3219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            308
+          ]
+        }
+      ],
+      "orig": "Training tests the onboarding feed, portal access, role mapping, due dates, dashboard status, and manager checklist. Sample paths are reviewed for missing required learning, unnecessary restricted modules, unsupported completion, and stale local links. Defects receive an owner, correction, and verification.",
+      "text": "Training tests the onboarding feed, portal access, role mapping, due dates, dashboard status, and manager checklist. Sample paths are reviewed for missing required learning, unnecessary restricted modules, unsupported completion, and stale local links. Defects receive an owner, correction, and verification."
+    },
+    {
+      "self_ref": "#/texts/104",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 357.459,
+            "r": 166.79399999999998,
+            "b": 347.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Ownership and Review",
+      "text": "Ownership and Review",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/105",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 337.87940000000003,
+            "r": 486.0460999999997,
+            "b": 307.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            317
+          ]
+        }
+      ],
+      "orig": "The Training Manager owns the learning path. People Operations owns employment-source data, managers own role selection and local activities, and course owners control curriculum requirements. The standard is reviewed annually and after a material change in onboarding, the portal, role structure, or source policies.",
+      "text": "The Training Manager owns the learning path. People Operations owns employment-source data, managers own role selection and local activities, and course owners control curriculum requirements. The standard is reviewed annually and after a material change in onboarding, the portal, role structure, or source policies."
+    },
+    {
+      "self_ref": "#/texts/106",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 302.019,
+            "r": 107.85749999999996,
+            "b": 292.3065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "Exceptions",
+      "text": "Exceptions",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/107",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 282.43940000000003,
+            "r": 470.1017999999997,
+            "b": 252.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            282
+          ]
+        }
+      ],
+      "orig": "An exception to path structure or role assignment requires Training approval and the course owner's concurrence when a mandatory item is affected. The decision identifies population, period, alternative, and evidence. It cannot extend a deadline that the approving roles do not own.",
+      "text": "An exception to path structure or role assignment requires Training approval and the course owner's concurrence when a mandatory item is affected. The decision identifies population, period, alternative, and evidence. It cannot extend a deadline that the approving roles do not own."
+    },
+    {
+      "self_ref": "#/texts/108",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 246.57899999999995,
+            "r": 134.69549999999998,
+            "b": 236.86649999999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Revision History",
+      "text": "Revision History",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/109",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 181.61900000000003,
+            "r": 92.08649999999999,
+            "b": 171.90650000000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            7
+          ]
+        }
+      ],
+      "orig": "Support",
+      "text": "Support",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/110",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 162.0394,
+            "r": 470.10179999999957,
+            "b": 132.04189999999994,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            261
+          ]
+        }
+      ],
+      "orig": "Employees use Learning Administration for path and record questions. Managers use the same route for role mapping and checklist support. Technical access goes to the IT Service Desk. Questions about a module's policy content go to the owner named in the course.",
+      "text": "Employees use Learning Administration for path and record questions. Managers use the same route for role mapping and checklist support. Technical access goes to the IT Service Desk. Questions about a module's policy content go to the owner named in the course."
+    },
+    {
+      "self_ref": "#/texts/111",
       "parent": {
         "$ref": "#/body"
       },
@@ -1699,7 +3455,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/112",
       "parent": {
         "$ref": "#/body"
       },
@@ -1727,7 +3483,370 @@
     }
   ],
   "pictures": [],
-  "tables": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.05323791503906,
+            "t": 222.4254150390625,
+            "r": 561.4510498046875,
+            "b": 177.6580810546875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 575.793,
+              "r": 79.76100000000001,
+              "b": 581.8054999999999,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 575.793,
+              "r": 221.3035,
+              "b": 581.8054999999999,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 575.793,
+              "r": 336.807,
+              "b": 581.8054999999999,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Summary",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 575.793,
+              "r": 455.2225,
+              "b": 581.8054999999999,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Owner",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 589.093,
+              "r": 74.71700000000001,
+              "b": 595.1055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2026.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 589.093,
+              "r": 215.161,
+              "b": 595.1055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2026-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 589.093,
+              "r": 424.23850000000004,
+              "b": 609.7055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Established LEARN-HUB, third-business-day role assignment, and preserved the TRN-SEC-4 deadline.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 589.093,
+              "r": 487.014,
+              "b": 595.1055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Training Manager",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 4,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 575.793,
+                "r": 79.76100000000001,
+                "b": 581.8054999999999,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 575.793,
+                "r": 221.3035,
+                "b": 581.8054999999999,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 575.793,
+                "r": 336.807,
+                "b": 581.8054999999999,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Summary",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 575.793,
+                "r": 455.2225,
+                "b": 581.8054999999999,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Owner",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 589.093,
+                "r": 74.71700000000001,
+                "b": 595.1055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2026.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 589.093,
+                "r": 215.161,
+                "b": 595.1055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2026-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 589.093,
+                "r": 424.23850000000004,
+                "b": 609.7055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Established LEARN-HUB, third-business-day role assignment, and preserved the TRN-SEC-4 deadline.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 589.093,
+                "r": 487.014,
+                "b": 595.1055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Training Manager",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
   "key_value_items": [],
   "form_items": [],
   "pages": {

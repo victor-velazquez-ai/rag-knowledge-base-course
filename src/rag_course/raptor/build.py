@@ -15,7 +15,7 @@ from sklearn.cluster import AgglomerativeClustering
 from rag_course.budget import budgeted_openai_chat, budgeted_openai_embeddings
 from rag_course.manifests import sha256_text
 
-PROMPT_VERSION = "raptor-summary-v2"
+PROMPT_VERSION = "raptor-summary-v3"
 
 
 class SourcePage(BaseModel):

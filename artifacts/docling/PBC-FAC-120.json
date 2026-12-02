@@ -4,7 +4,7 @@
   "name": "PBC-FAC-120",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 11868378214385625587,
+    "binary_hash": 748953424650234291,
     "filename": "PBC-FAC-120.pdf"
   },
   "furniture": {
@@ -90,7 +90,7 @@
         "$ref": "#/texts/23"
       },
       {
-        "$ref": "#/texts/24"
+        "$ref": "#/groups/0"
       },
       {
         "$ref": "#/texts/25"
@@ -184,13 +184,180 @@
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/texts/87"
+      },
+      {
+        "$ref": "#/texts/88"
+      },
+      {
+        "$ref": "#/texts/89"
+      },
+      {
+        "$ref": "#/texts/90"
+      },
+      {
+        "$ref": "#/texts/91"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/96"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/97"
+      },
+      {
+        "$ref": "#/texts/98"
+      },
+      {
+        "$ref": "#/texts/99"
+      },
+      {
+        "$ref": "#/texts/100"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/24"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/92"
+        },
+        {
+          "$ref": "#/texts/93"
+        },
+        {
+          "$ref": "#/texts/94"
+        },
+        {
+          "$ref": "#/texts/95"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -253,15 +420,15 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "text",
+      "label": "section_header",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -271,7 +438,8 @@
         }
       ],
       "orig": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
-      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
+      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
+      "level": 1
     },
     {
       "self_ref": "#/texts/3",
@@ -286,9 +454,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 716.37,
-            "r": 279.435,
-            "b": 702.495,
+            "t": 725.0120000000001,
+            "r": 264.26199999999994,
+            "b": 712.062,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -314,19 +482,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 704.499,
+            "r": 149.868,
+            "b": 694.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            17
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Purpose and Scope",
+      "text": "Purpose and Scope",
       "level": 1
     },
     {
@@ -342,50 +510,22 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 664.6856,
-            "r": 468.3427999999999,
-            "b": 591.3756,
+            "t": 684.9194,
+            "r": 461.5859999999996,
+            "b": 654.9218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            586
+            300
           ]
         }
       ],
-      "orig": "PBC-FAC-AMBER means restrict entry and call the Pinebridge facilities lead. This section is identified as PBC-FAC-120-P01-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "PBC-FAC-AMBER means restrict entry and call the Pinebridge facilities lead. This section is identified as PBC-FAC-120-P01-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This procedure directs Pinebridge Care personnel during urgent building conditions that may affect safe entry, routine occupancy, utilities, rooms, supplies, or administrative work. It applies at leased and company-operated sites during open hours, setup, closeout, and approved after-hours activity.",
+      "text": "This procedure directs Pinebridge Care personnel during urgent building conditions that may affect safe entry, routine occupancy, utilities, rooms, supplies, or administrative work. It applies at leased and company-operated sites during open hours, setup, closeout, and approved after-hours activity."
     },
     {
       "self_ref": "#/texts/6",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 1,
-          "bbox": {
-            "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            22
-          ]
-        }
-      ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/7",
       "parent": {
         "$ref": "#/body"
       },
@@ -397,22 +537,22 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 480.67080000000004,
-            "b": 481.2156,
+            "t": 647.4793999999999,
+            "r": 450.0904999999996,
+            "b": 606.3218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            549
+            344
           ]
         }
       ],
-      "orig": "Urgent building tickets use PBC-FAC-1. This section is identified as PBC-FAC-120-P01-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Urgent building tickets use PBC-FAC-1. This section is identified as PBC-FAC-120-P01-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The document contains operational coordination only. It does not instruct anyone to diagnose injuries, make clinical decisions, enter a hazardous area, or perform technical repairs outside their assigned qualifications. Public emergency instructions and directions from fire, police, utility, or building authorities take priority at the scene.",
+      "text": "The document contains operational coordination only. It does not instruct anyone to diagnose injuries, make clinical decisions, enter a hazardous area, or perform technical repairs outside their assigned qualifications. Public emergency instructions and directions from fire, police, utility, or building authorities take priority at the scene."
     },
     {
-      "self_ref": "#/texts/8",
+      "self_ref": "#/texts/7",
       "parent": {
         "$ref": "#/body"
       },
@@ -424,20 +564,47 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
+            "t": 600.459,
+            "r": 142.875,
+            "b": 590.7465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            36
+            16
           ]
         }
       ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
+      "orig": "Emergency Signal",
+      "text": "Emergency Signal",
       "level": 1
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 580.8793999999999,
+            "r": 469.93579999999963,
+            "b": 550.8819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            311
+          ]
+        }
+      ],
+      "orig": "PBC-FAC-AMBER means restrict entry and call the Pinebridge facilities lead. The code may be issued for a suspected unsafe building condition whose extent has not yet been established, including smoke odor, significant water intrusion, damaged access points, unstable power, or a report from property management.",
+      "text": "PBC-FAC-AMBER means restrict entry and call the Pinebridge facilities lead. The code may be issued for a suspected unsafe building condition whose extent has not yet been established, including smoke odor, significant water intrusion, damaged access points, unstable power, or a report from property management."
     },
     {
       "self_ref": "#/texts/9",
@@ -452,22 +619,186 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 444.3656,
-            "r": 478.60079999999977,
-            "b": 371.05559999999997,
+            "t": 543.4394,
+            "r": 451.8998999999998,
+            "b": 513.4418999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            563
+            273
           ]
         }
       ],
-      "orig": "The document contains operational coordination only. This section is identified as PBC-FAC-120-P01-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The document contains operational coordination only. This section is identified as PBC-FAC-120-P01-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "\"Restrict entry\" means keep staff, visitors, and vendors from entering the affected area while allowing people already inside to follow posted evacuation or shelter instructions. It does not authorize an employee to block emergency responders or physically confront anyone.",
+      "text": "\"Restrict entry\" means keep staff, visitors, and vendors from entering the affected area while allowing people already inside to follow posted evacuation or shelter instructions. It does not authorize an employee to block emergency responders or physically confront anyone."
     },
     {
       "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 507.579,
+            "r": 128.84699999999998,
+            "b": 497.86650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Initial Authority",
+      "text": "Initial Authority",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 487.99940000000004,
+            "r": 478.66739999999976,
+            "b": 446.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            356
+          ]
+        }
+      ],
+      "orig": "Any staff member may announce the code when observable conditions reasonably suggest immediate building risk. The most senior operations employee present becomes the site coordinator until the Facilities Lead or public authority assumes coordination. Waiting for management approval is not required before calling emergency services for an imminent threat.",
+      "text": "Any staff member may announce the code when observable conditions reasonably suggest immediate building risk. The most senior operations employee present becomes the site coordinator until the Facilities Lead or public authority assumes coordination. Waiting for management approval is not required before calling emergency services for an imminent threat."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 440.979,
+            "r": 121.28699999999998,
+            "b": 431.2665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Preparedness",
+      "text": "Preparedness",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 421.3994,
+            "r": 480.9581999999995,
+            "b": 380.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            367
+          ]
+        }
+      ],
+      "orig": "Site leaders keep current emergency contacts, property-management details, utility shutoff locations, assembly information, and an accessible staff roster in the approved site binder. Doors, aisles, panels, and marked emergency equipment must remain unobstructed. Staff should know two exit routes from their normal work area and the location used for accountability.",
+      "text": "Site leaders keep current emergency contacts, property-management details, utility shutoff locations, assembly information, and an accessible staff roster in the approved site binder. Doors, aisles, panels, and marked emergency equipment must remain unobstructed. Staff should know two exit routes from their normal work area and the location used for accountability."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 372.7994,
+            "r": 472.2099999999996,
+            "b": 342.8019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            297
+          ]
+        }
+      ],
+      "orig": "Facilities maintains vendor contact lists and after-hours access arrangements. Only trained and authorized personnel may reset building equipment, operate a shutoff, or enter a mechanical area. A temporary improvement or improvised repair may not be used when it creates an unreviewed safety risk.",
+      "text": "Facilities maintains vendor contact lists and after-hours access arrangements. Only trained and authorized personnel may reset building equipment, operate a shutoff, or enter a mechanical area. A temporary improvement or improvised repair may not be used when it creates an unreviewed safety risk."
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 335.3594,
+            "r": 451.43509999999964,
+            "b": 305.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            237
+          ]
+        }
+      ],
+      "orig": "Each site posts the local address and access instructions where a caller can relay them quickly. Site leaders review changes in entrances, construction, assembly areas, or property contacts with Facilities before the change takes effect.",
+      "text": "Each site posts the local address and access instructions where a caller can relay them quickly. Site leaders review changes in entrances, construction, assembly areas, or property contacts with Facilities before the change takes effect."
+    },
+    {
+      "self_ref": "#/texts/16",
       "parent": {
         "$ref": "#/body"
       },
@@ -494,7 +825,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/17",
       "parent": {
         "$ref": "#/body"
       },
@@ -521,7 +852,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/18",
       "parent": {
         "$ref": "#/body"
       },
@@ -548,7 +879,7 @@
       "text": "PBC-FAC-120"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/19",
       "parent": {
         "$ref": "#/body"
       },
@@ -575,200 +906,446 @@
       "text": "Facilities Emergency Procedure"
     },
     {
-      "self_ref": "#/texts/14",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 740.85,
-            "r": 311.115,
-            "b": 726.975,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            34
-          ]
-        }
-      ],
-      "orig": "Facilities Emergency Procedure - 2",
-      "text": "Facilities Emergency Procedure - 2",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/15",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            23
-          ]
-        }
-      ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/16",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 480.67080000000004,
-            "b": 615.8556,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            549
-          ]
-        }
-      ],
-      "orig": "Urgent building tickets use PBC-FAC-1. This section is identified as PBC-FAC-120-P02-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Urgent building tickets use PBC-FAC-1. This section is identified as PBC-FAC-120-P02-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/17",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            17
-          ]
-        }
-      ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/18",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 579.0056,
-            "r": 478.09479999999974,
-            "b": 505.6956,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            563
-          ]
-        }
-      ],
-      "orig": "The document contains operational coordination only. This section is identified as PBC-FAC-120-P02-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The document contains operational coordination only. This section is identified as PBC-FAC-120-P02-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/19",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 494.616,
-            "r": 228.53999999999996,
-            "b": 483.516,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            29
-          ]
-        }
-      ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
-      "level": 1
-    },
-    {
       "self_ref": "#/texts/20",
       "parent": {
         "$ref": "#/body"
       },
       "children": [],
       "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 745.892,
+            "r": 191.882,
+            "b": 732.942,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "Immediate Response",
+      "text": "Immediate Response",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 725.379,
+            "r": 288.13200000000006,
+            "b": 715.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            46
+          ]
+        }
+      ],
+      "orig": "Steps for the Person Discovering the Condition",
+      "text": "Steps for the Person Discovering the Condition",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
       "label": "text",
       "prov": [
         {
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 468.3427999999999,
-            "b": 395.5356,
+            "t": 705.7994,
+            "r": 473.7952999999996,
+            "b": 686.9618999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            586
+            121
           ]
         }
       ],
-      "orig": "PBC-FAC-AMBER means restrict entry and call the Pinebridge facilities lead. This section is identified as PBC-FAC-120-P02-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "PBC-FAC-AMBER means restrict entry and call the Pinebridge facilities lead. This section is identified as PBC-FAC-120-P02-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "1. Move away from the apparent hazard. Warn people nearby using clear words and the site's alarm method when appropriate.",
+      "text": "1. Move away from the apparent hazard. Warn people nearby using clear words and the site's alarm method when appropriate."
     },
     {
-      "self_ref": "#/texts/21",
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 679.5193999999999,
+            "r": 437.60729999999967,
+            "b": 660.6818999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            157
+          ]
+        }
+      ],
+      "orig": "2. Call 911 for fire, visible smoke, suspected gas, structural damage, a life-safety threat, or any condition that local guidance identifies as an emergency.",
+      "text": "2. Call 911 for fire, visible smoke, suspected gas, structural damage, a life-safety threat, or any condition that local guidance identifies as an emergency."
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 653.2393999999999,
+            "r": 451.0200999999997,
+            "b": 634.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            133
+          ]
+        }
+      ],
+      "orig": "3. Inform the on-duty site coordinator and state the location, what can be observed, and whether emergency services have been called.",
+      "text": "Inform the on-duty site coordinator and state the location, what can be observed, and whether emergency services have been called.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 626.9594,
+            "r": 460.6812999999997,
+            "b": 608.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            113
+          ]
+        }
+      ],
+      "orig": "4. Announce PBC-FAC-AMBER through the approved internal channel. Do not include speculation or sensitive details.",
+      "text": "4. Announce PBC-FAC-AMBER through the approved internal channel. Do not include speculation or sensitive details."
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 600.6794,
+            "r": 410.8895999999995,
+            "b": 593.0019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            100
+          ]
+        }
+      ],
+      "orig": "5. Keep people from entering the affected zone and wait at a safe location for further instructions.",
+      "text": "5. Keep people from entering the affected zone and wait at a safe location for further instructions."
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 585.5594,
+            "r": 475.44699999999955,
+            "b": 544.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            338
+          ]
+        }
+      ],
+      "orig": "Employees must never reenter to retrieve property, inspect a source, silence an alarm, or photograph a hazard. Elevators are not used during a fire alarm or when directed otherwise by responders. A person who cannot use the normal exit follows the site's posted assistance procedure and communicates their location if it is safe to do so.",
+      "text": "Employees must never reenter to retrieve property, inspect a source, silence an alarm, or photograph a hazard. Elevators are not used during a fire alarm or when directed otherwise by responders. A person who cannot use the normal exit follows the site's posted assistance procedure and communicates their location if it is safe to do so."
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 538.539,
+            "r": 175.5195,
+            "b": 528.8265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Site Coordinator Actions",
+      "text": "Site Coordinator Actions",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 518.9594,
+            "r": 486.0377999999996,
+            "b": 477.8019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            351
+          ]
+        }
+      ],
+      "orig": "The site coordinator confirms that emergency services were contacted when necessary, designates someone to bring the site binder, and starts staff accountability at the assembly location. The coordinator calls the Pinebridge Facilities Lead and provides the site, affected area, observable condition, actions already taken, and a safe callback number.",
+      "text": "The site coordinator confirms that emergency services were contacted when necessary, designates someone to bring the site binder, and starts staff accountability at the assembly location. The coordinator calls the Pinebridge Facilities Lead and provides the site, affected area, observable condition, actions already taken, and a safe callback number."
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 470.3594,
+            "r": 456.9877999999996,
+            "b": 440.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            260
+          ]
+        }
+      ],
+      "orig": "If an evacuation is ordered, department leads report whether their work areas cleared. Accountability is based on known staff and visitors; no employee goes back inside to locate a missing person. The coordinator gives missing-person information to responders.",
+      "text": "If an evacuation is ordered, department leads report whether their work areas cleared. Accountability is based on known staff and visitors; no employee goes back inside to locate a missing person. The coordinator gives missing-person information to responders."
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 434.49899999999997,
+            "r": 137.016,
+            "b": 424.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Communications",
+      "text": "Communications",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 414.9194,
+            "r": 471.7700999999997,
+            "b": 384.9219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            260
+          ]
+        }
+      ],
+      "orig": "Only the designated site coordinator sends local operational updates. Messages should identify closed entrances, temporary work locations, expected next update, and any instruction from authorities. Do not promise a reopening time until Facilities confirms it.",
+      "text": "Only the designated site coordinator sends local operational updates. Messages should identify closed entrances, temporary work locations, expected next update, and any instruction from authorities. Do not promise a reopening time until Facilities confirms it."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 377.4794,
+            "r": 454.2321999999997,
+            "b": 347.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            309
+          ]
+        }
+      ],
+      "orig": "Media, landlord, insurer, or public inquiries are forwarded to the appropriate corporate function. Photographs and social posts from the scene are prohibited unless an authorized role requests documentation from a safe location. Staff should avoid discussing possible causes while an assessment is incomplete.",
+      "text": "Media, landlord, insurer, or public inquiries are forwarded to the appropriate corporate function. Photographs and social posts from the scene are prohibited unless an authorized role requests documentation from a safe location. Staff should avoid discussing possible causes while an assessment is incomplete."
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 341.61899999999997,
+            "r": 167.928,
+            "b": 331.9065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "Handoff to Responders",
+      "text": "Handoff to Responders",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 322.0394,
+            "r": 462.55709999999965,
+            "b": 292.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            249
+          ]
+        }
+      ],
+      "orig": "The coordinator meets responders only where it is safe. Provide keys, building contacts, alarm information, known utility issues, and the last known status of the affected area. Record the responding agency and incident reference when one is issued.",
+      "text": "The coordinator meets responders only where it is safe. Provide keys, building contacts, alarm information, known utility issues, and the last known status of the affected area. Record the responding agency and incident reference when one is issued."
+    },
+    {
+      "self_ref": "#/texts/36",
       "parent": {
         "$ref": "#/body"
       },
@@ -795,7 +1372,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/37",
       "parent": {
         "$ref": "#/body"
       },
@@ -822,7 +1399,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/38",
       "parent": {
         "$ref": "#/body"
       },
@@ -849,7 +1426,7 @@
       "text": "PBC-FAC-120"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/39",
       "parent": {
         "$ref": "#/body"
       },
@@ -876,7 +1453,7 @@
       "text": "Facilities Emergency Procedure"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/40",
       "parent": {
         "$ref": "#/body"
       },
@@ -888,23 +1465,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 311.115,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 266.51599999999996,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            34
+            31
           ]
         }
       ],
-      "orig": "Facilities Emergency Procedure - 3",
-      "text": "Facilities Emergency Procedure - 3",
+      "orig": "Condition-Specific Coordination",
+      "text": "Condition-Specific Coordination",
       "level": 1
     },
     {
-      "self_ref": "#/texts/26",
+      "self_ref": "#/texts/41",
       "parent": {
         "$ref": "#/body"
       },
@@ -916,23 +1493,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 198.87150000000005,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            28
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "Fire, Smoke, or Burning Odor",
+      "text": "Fire, Smoke, or Burning Odor",
       "level": 1
     },
     {
-      "self_ref": "#/texts/27",
+      "self_ref": "#/texts/42",
       "parent": {
         "$ref": "#/body"
       },
@@ -944,22 +1521,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 478.09479999999974,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 470.1017999999995,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            563
+            302
           ]
         }
       ],
-      "orig": "The document contains operational coordination only. This section is identified as PBC-FAC-120-P03-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The document contains operational coordination only. This section is identified as PBC-FAC-120-P03-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Activate the site's alarm and evacuate using posted routes. Call emergency services from outside or another safe place. Closed doors should remain closed. Staff do not use extinguishers unless they are trained, the fire is very small, an exit remains available, and local procedure permits the attempt.",
+      "text": "Activate the site's alarm and evacuate using posted routes. Call emergency services from outside or another safe place. Closed doors should remain closed. Staff do not use extinguishers unless they are trained, the fire is very small, an exit remains available, and local procedure permits the attempt."
     },
     {
-      "self_ref": "#/texts/28",
+      "self_ref": "#/texts/43",
       "parent": {
         "$ref": "#/body"
       },
@@ -971,23 +1548,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 146.544,
-            "b": 593.6759999999999,
+            "t": 669.939,
+            "r": 128.84699999999998,
+            "b": 660.2265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            15
           ]
         }
       ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
+      "orig": "Water Intrusion",
+      "text": "Water Intrusion",
       "level": 1
     },
     {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/44",
       "parent": {
         "$ref": "#/body"
       },
@@ -999,22 +1576,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 468.3427999999999,
-            "b": 505.6956,
+            "t": 650.3593999999999,
+            "r": 466.6738999999997,
+            "b": 620.3619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            586
+            278
           ]
         }
       ],
-      "orig": "PBC-FAC-AMBER means restrict entry and call the Pinebridge facilities lead. This section is identified as PBC-FAC-120-P03-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "PBC-FAC-AMBER means restrict entry and call the Pinebridge facilities lead. This section is identified as PBC-FAC-120-P03-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Keep people away from standing water, ceiling bulges, wet electrical equipment, and slippery approaches. Move supplies only when the route and destination are safe. Facilities decides whether power isolation, property management, remediation, or a licensed contractor is needed.",
+      "text": "Keep people away from standing water, ceiling bulges, wet electrical equipment, and slippery approaches. Move supplies only when the route and destination are safe. Facilities decides whether power isolation, property management, remediation, or a licensed contractor is needed."
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/45",
       "parent": {
         "$ref": "#/body"
       },
@@ -1026,23 +1603,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 107.84399999999998,
-            "b": 483.516,
+            "t": 614.499,
+            "r": 209.97000000000003,
+            "b": 604.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            11
+            30
           ]
         }
       ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
+      "orig": "Power or Environmental Failure",
+      "text": "Power or Environmental Failure",
       "level": 1
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/46",
       "parent": {
         "$ref": "#/body"
       },
@@ -1054,22 +1631,269 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 480.67080000000004,
-            "b": 395.5356,
+            "t": 594.9194,
+            "r": 467.6117999999997,
+            "b": 553.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            549
+            353
           ]
         }
       ],
-      "orig": "Urgent building tickets use PBC-FAC-1. This section is identified as PBC-FAC-120-P03-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Urgent building tickets use PBC-FAC-1. This section is identified as PBC-FAC-120-P03-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "For a power loss, unstable lighting, extreme indoor temperature, ventilation concern, or unusual odor, stop affected administrative work and protect equipment without opening panels. Use approved flashlights rather than open flames. The site coordinator determines whether staff relocate, pause work, or leave based on Facilities and authority guidance.",
+      "text": "For a power loss, unstable lighting, extreme indoor temperature, ventilation concern, or unusual odor, stop affected administrative work and protect equipment without opening panels. Use approved flashlights rather than open flames. The site coordinator determines whether staff relocate, pause work, or leave based on Facilities and authority guidance."
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 547.899,
+            "r": 198.30449999999996,
+            "b": 538.1865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "Access or Structural Damage",
+      "text": "Access or Structural Damage",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 528.3194,
+            "r": 455.1119999999996,
+            "b": 498.3219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            269
+          ]
+        }
+      ],
+      "orig": "A broken exterior door, damaged ceiling, compromised window, or suspected structural movement requires a controlled perimeter. Do not test a damaged door or support a loose object. Facilities arranges security coverage, boarding, inspection, or other qualified service.",
+      "text": "A broken exterior door, damaged ceiling, compromised window, or suspected structural movement requires a controlled perimeter. Do not test a damaged door or support a loose object. Facilities arranges security coverage, boarding, inspection, or other qualified service."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 492.459,
+            "r": 262.4805,
+            "b": 482.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "Deliveries and Vendors During Restriction",
+      "text": "Deliveries and Vendors During Restriction",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 472.87940000000003,
+            "r": 450.05729999999966,
+            "b": 442.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            315
+          ]
+        }
+      ],
+      "orig": "Direct arriving vendors to remain off the restricted area and contact their Pinebridge business owner. Do not allow a delivery driver to enter through another door merely because the usual entrance is closed. Time-sensitive supplies may be redirected only after the site coordinator confirms a safe receiving point.",
+      "text": "Direct arriving vendors to remain off the restricted area and contact their Pinebridge business owner. Do not allow a delivery driver to enter through another door merely because the usual entrance is closed. Time-sensitive supplies may be redirected only after the site coordinator confirms a safe receiving point."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 437.019,
+            "r": 221.60399999999998,
+            "b": 427.3065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            33
+          ]
+        }
+      ],
+      "orig": "Continuity of Administrative Work",
+      "text": "Continuity of Administrative Work",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 417.43940000000003,
+            "r": 464.8146999999996,
+            "b": 387.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            305
+          ]
+        }
+      ],
+      "orig": "Clinical operations may relocate scheduling, staffing coordination, supply tracking, or downtime paperwork to an approved alternate area. No one should carry records through a hazardous zone. If systems or devices are unavailable, use the designated continuity materials and protect them from public view.",
+      "text": "Clinical operations may relocate scheduling, staffing coordination, supply tracking, or downtime paperwork to an approved alternate area. No one should carry records through a hazardous zone. If systems or devices are unavailable, use the designated continuity materials and protect them from public view."
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 381.579,
+            "r": 128.26949999999997,
+            "b": 371.86650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Status Updates",
+      "text": "Status Updates",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 361.99940000000004,
+            "r": 452.3729999999996,
+            "b": 332.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            284
+          ]
+        }
+      ],
+      "orig": "The site coordinator records material changes: responder arrival, evacuation completion, utility status, contractor arrival, operational relocation, and the authority permitting reentry. An absence of new information is communicated as such; staff should not fill gaps with estimates.",
+      "text": "The site coordinator records material changes: responder arrival, evacuation completion, utility status, contractor arrival, operational relocation, and the authority permitting reentry. An absence of new information is communicated as such; staff should not fill gaps with estimates."
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 324.55940000000004,
+            "r": 463.9099999999997,
+            "b": 294.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            245
+          ]
+        }
+      ],
+      "orig": "The Facilities Lead decides when the internal PBC-FAC-AMBER restriction can end, unless a public authority retains control. Ending the code does not itself authorize normal operations in every room. Areas may reopen in stages with posted limits.",
+      "text": "The Facilities Lead decides when the internal PBC-FAC-AMBER restriction can end, unless a public authority retains control. Ending the code does not itself authorize normal operations in every room. Areas may reopen in stages with posted limits."
+    },
+    {
+      "self_ref": "#/texts/56",
       "parent": {
         "$ref": "#/body"
       },
@@ -1096,7 +1920,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/57",
       "parent": {
         "$ref": "#/body"
       },
@@ -1123,7 +1947,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/58",
       "parent": {
         "$ref": "#/body"
       },
@@ -1150,7 +1974,7 @@
       "text": "PBC-FAC-120"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/59",
       "parent": {
         "$ref": "#/body"
       },
@@ -1177,7 +2001,7 @@
       "text": "Facilities Emergency Procedure"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/60",
       "parent": {
         "$ref": "#/body"
       },
@@ -1189,23 +2013,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 311.115,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 290.70799999999986,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            34
+            35
           ]
         }
       ],
-      "orig": "Facilities Emergency Procedure - 4",
-      "text": "Facilities Emergency Procedure - 4",
+      "orig": "Ticketing, Recovery, and Escalation",
+      "text": "Ticketing, Recovery, and Escalation",
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/61",
       "parent": {
         "$ref": "#/body"
       },
@@ -1217,9 +2041,91 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 172.62149999999997,
+            "b": 715.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Urgent Facilities Record",
+      "text": "Urgent Facilities Record",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 705.7994,
+            "r": 472.65819999999957,
+            "b": 675.8018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            290
+          ]
+        }
+      ],
+      "orig": "Urgent building tickets use PBC-FAC-1. The site coordinator opens the ticket as soon as immediate safety actions and calls allow. The record includes site, affected area, discovery time, condition observed, emergency contacts made, access restrictions, service providers, and current owner.",
+      "text": "Urgent building tickets use PBC-FAC-1. The site coordinator opens the ticket as soon as immediate safety actions and calls allow. The record includes site, affected area, discovery time, condition observed, emergency contacts made, access restrictions, service providers, and current owner."
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 668.3593999999999,
+            "r": 461.15439999999967,
+            "b": 638.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            284
+          ]
+        }
+      ],
+      "orig": "If the ticketing system is unavailable, use the approved after-hours number and keep a written event log. When service returns, create PBC-FAC-1 with the original discovery time and attach the interim log. Do not create a routine maintenance request for an active emergency condition.",
+      "text": "If the ticketing system is unavailable, use the approved after-hours number and keep a written event log. When service returns, create PBC-FAC-1 with the original discovery time and attach the interim log. Do not create a routine maintenance request for an active emergency condition."
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 632.499,
+            "r": 130.03349999999998,
+            "b": 622.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1228,12 +2134,12 @@
           ]
         }
       ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
+      "orig": "Escalation Path",
+      "text": "Escalation Path",
       "level": 1
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/65",
       "parent": {
         "$ref": "#/body"
       },
@@ -1245,50 +2151,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 468.3427999999999,
-            "b": 615.8556,
+            "t": 612.9194,
+            "r": 479.5803999999997,
+            "b": 571.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            586
+            394
           ]
         }
       ],
-      "orig": "PBC-FAC-AMBER means restrict entry and call the Pinebridge facilities lead. This section is identified as PBC-FAC-120-P04-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "PBC-FAC-AMBER means restrict entry and call the Pinebridge facilities lead. This section is identified as PBC-FAC-120-P04-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The Facilities Lead coordinates with property management and qualified vendors. The Regional Operations Director is informed when a site cannot open, must close early, or loses the use of a material work area. Information Security joins when building damage affects network rooms, devices, badges, or cabling. Compliance receives a referral when the condition meets incident-reporting criteria.",
+      "text": "The Facilities Lead coordinates with property management and qualified vendors. The Regional Operations Director is informed when a site cannot open, must close early, or loses the use of a material work area. Information Security joins when building damage affects network rooms, devices, badges, or cabling. Compliance receives a referral when the condition meets incident-reporting criteria."
     },
     {
-      "self_ref": "#/texts/39",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            16
-          ]
-        }
-      ],
-      "orig": "Related policies",
-      "text": "Related policies",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/66",
       "parent": {
         "$ref": "#/body"
       },
@@ -1300,22 +2178,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 480.67080000000004,
-            "b": 505.6956,
+            "t": 564.3194,
+            "r": 465.7774999999996,
+            "b": 534.3218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            549
+            261
           ]
         }
       ],
-      "orig": "Urgent building tickets use PBC-FAC-1. This section is identified as PBC-FAC-120-P04-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Urgent building tickets use PBC-FAC-1. This section is identified as PBC-FAC-120-P04-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "A vendor's delayed response does not reduce site precautions. Facilities seeks the next approved provider or escalates through the property contract. Staff may not hire an unapproved contractor or agree to charges unless their role carries purchasing authority.",
+      "text": "A vendor's delayed response does not reduce site precautions. Facilities seeks the next approved provider or escalates through the property contract. Staff may not hire an unapproved contractor or agree to charges unless their role carries purchasing authority."
     },
     {
-      "self_ref": "#/texts/41",
+      "self_ref": "#/texts/67",
       "parent": {
         "$ref": "#/body"
       },
@@ -1327,9 +2205,9 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
+            "t": 528.459,
+            "r": 151.03350000000003,
+            "b": 518.7465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1338,12 +2216,12 @@
           ]
         }
       ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
+      "orig": "Reentry Verification",
+      "text": "Reentry Verification",
       "level": 1
     },
     {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/68",
       "parent": {
         "$ref": "#/body"
       },
@@ -1355,22 +2233,186 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 478.60079999999977,
-            "b": 395.5356,
+            "t": 508.87940000000003,
+            "r": 466.1758999999995,
+            "b": 478.88190000000003,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            563
+            331
           ]
         }
       ],
-      "orig": "The document contains operational coordination only. This section is identified as PBC-FAC-120-P04-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The document contains operational coordination only. This section is identified as PBC-FAC-120-P04-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Reentry requires confirmation from the controlling public authority when one responded and from the Facilities Lead for Pinebridge's operational use. Facilities verifies that the route is accessible, utilities needed for occupancy are stable, alarms are restored, temporary barriers are secure, and any restricted rooms are marked.",
+      "text": "Reentry requires confirmation from the controlling public authority when one responded and from the Facilities Lead for Pinebridge's operational use. Facilities verifies that the route is accessible, utilities needed for occupancy are stable, alarms are restored, temporary barriers are secure, and any restricted rooms are marked."
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 471.43940000000003,
+            "r": 459.2868999999996,
+            "b": 441.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            231
+          ]
+        }
+      ],
+      "orig": "The site coordinator walks only the cleared areas and confirms that exits remain available, obvious debris is removed, and essential administrative work can resume. Concerns found during the check are reported before general entry.",
+      "text": "The site coordinator walks only the cleared areas and confirms that exits remain available, obvious debris is removed, and essential administrative work can resume. Concerns found during the check are reported before general entry."
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 435.579,
+            "r": 148.71300000000002,
+            "b": 425.86650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Recovery Activities",
+      "text": "Recovery Activities",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 415.99940000000004,
+            "r": 452.82949999999977,
+            "b": 386.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            280
+          ]
+        }
+      ],
+      "orig": "After reentry, departments inspect their work areas without disturbing quarantined property. Wet or damaged supplies are separated and labeled for Facilities or vendor review. Technology equipment exposed to water, smoke, heat, or impact remains powered off until IT evaluates it.",
+      "text": "After reentry, departments inspect their work areas without disturbing quarantined property. Wet or damaged supplies are separated and labeled for Facilities or vendor review. Technology equipment exposed to water, smoke, heat, or impact remains powered off until IT evaluates it."
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 378.55940000000004,
+            "r": 465.7276999999996,
+            "b": 348.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            234
+          ]
+        }
+      ],
+      "orig": "The ticket stays open until temporary controls, repair ownership, operational impacts, and next inspection needs are clear. Cosmetic restoration may continue after emergency closure if it is tracked under a linked maintenance request.",
+      "text": "The ticket stays open until temporary controls, repair ownership, operational impacts, and next inspection needs are clear. Cosmetic restoration may continue after emergency closure if it is tracked under a linked maintenance request."
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 342.699,
+            "r": 164.442,
+            "b": 332.98650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Failed Communication",
+      "text": "Failed Communication",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 323.11940000000004,
+            "r": 452.86269999999956,
+            "b": 293.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            221
+          ]
+        }
+      ],
+      "orig": "When the Facilities Lead cannot be reached, use the published secondary and after-hours contacts. The site coordinator records each attempt and continues the safer course directed by responders or site emergency guidance.",
+      "text": "When the Facilities Lead cannot be reached, use the published secondary and after-hours contacts. The site coordinator records each attempt and continues the safer course directed by responders or site emergency guidance."
+    },
+    {
+      "self_ref": "#/texts/75",
       "parent": {
         "$ref": "#/body"
       },
@@ -1397,7 +2439,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/76",
       "parent": {
         "$ref": "#/body"
       },
@@ -1424,7 +2466,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/77",
       "parent": {
         "$ref": "#/body"
       },
@@ -1451,7 +2493,7 @@
       "text": "PBC-FAC-120"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/78",
       "parent": {
         "$ref": "#/body"
       },
@@ -1478,7 +2520,7 @@
       "text": "Facilities Emergency Procedure"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/79",
       "parent": {
         "$ref": "#/body"
       },
@@ -1490,23 +2532,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 311.115,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 288.3279999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            34
+            35
           ]
         }
       ],
-      "orig": "Facilities Emergency Procedure - 5",
-      "text": "Facilities Emergency Procedure - 5",
+      "orig": "Roles, Training, and Administration",
+      "text": "Roles, Training, and Administration",
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/80",
       "parent": {
         "$ref": "#/body"
       },
@@ -1518,23 +2560,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 132.36449999999996,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            27
+            16
           ]
         }
       ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
+      "orig": "Responsibilities",
+      "text": "Responsibilities",
       "level": 1
     },
     {
-      "self_ref": "#/texts/49",
+      "self_ref": "#/texts/81",
       "parent": {
         "$ref": "#/body"
       },
@@ -1546,50 +2588,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 480.67080000000004,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 458.81379999999973,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            549
+            300
           ]
         }
       ],
-      "orig": "Urgent building tickets use PBC-FAC-1. This section is identified as PBC-FAC-120-P05-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Urgent building tickets use PBC-FAC-1. This section is identified as PBC-FAC-120-P05-A. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "All staff report observable hazards, follow evacuation or access instructions, and remain outside restricted areas. Site coordinators direct local communications, accountability, and continuity arrangements. Department leads account for their teams and identify work that must be relocated or paused.",
+      "text": "All staff report observable hazards, follow evacuation or access instructions, and remain outside restricted areas. Site coordinators direct local communications, accountability, and continuity arrangements. Department leads account for their teams and identify work that must be relocated or paused."
     },
     {
-      "self_ref": "#/texts/50",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 5,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            14
-          ]
-        }
-      ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/51",
+      "self_ref": "#/texts/82",
       "parent": {
         "$ref": "#/body"
       },
@@ -1601,22 +2615,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 478.09479999999974,
-            "b": 505.6956,
+            "t": 668.3593999999999,
+            "r": 473.5794999999995,
+            "b": 627.2018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            563
+            362
           ]
         }
       ],
-      "orig": "The document contains operational coordination only. This section is identified as PBC-FAC-120-P05-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The document contains operational coordination only. This section is identified as PBC-FAC-120-P05-B. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The Facilities Lead manages technical assessment, property contacts, contractors, and reentry recommendations. Clinical Operations coordinates nonclinical schedules, rooms, staffing, and supplies affected by the event. Compliance determines whether a separate operational incident record is required. IT evaluates affected technology and building access systems.",
+      "text": "The Facilities Lead manages technical assessment, property contacts, contractors, and reentry recommendations. Clinical Operations coordinates nonclinical schedules, rooms, staffing, and supplies affected by the event. Compliance determines whether a separate operational incident record is required. IT evaluates affected technology and building access systems."
     },
     {
-      "self_ref": "#/texts/52",
+      "self_ref": "#/texts/83",
       "parent": {
         "$ref": "#/body"
       },
@@ -1628,23 +2642,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 183.19199999999995,
-            "b": 483.516,
+            "t": 621.3389999999999,
+            "r": 158.61450000000002,
+            "b": 611.6265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            21
+            22
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "Drills and Orientation",
+      "text": "Drills and Orientation",
       "level": 1
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/84",
       "parent": {
         "$ref": "#/body"
       },
@@ -1656,22 +2670,413 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 468.3427999999999,
-            "b": 395.5356,
+            "t": 601.7593999999999,
+            "r": 462.4989999999995,
+            "b": 571.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            586
+            312
           ]
         }
       ],
-      "orig": "PBC-FAC-AMBER means restrict entry and call the Pinebridge facilities lead. This section is identified as PBC-FAC-120-P05-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "PBC-FAC-AMBER means restrict entry and call the Pinebridge facilities lead. This section is identified as PBC-FAC-120-P05-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "New staff receive site-specific emergency orientation before working without supervision. Orientation covers alarms, exits, assembly location, the meaning of PBC-FAC-AMBER, and how to reach the site coordinator. Site leaders conduct periodic exercises appropriate to the building and review gaps with Facilities.",
+      "text": "New staff receive site-specific emergency orientation before working without supervision. Orientation covers alarms, exits, assembly location, the meaning of PBC-FAC-AMBER, and how to reach the site coordinator. Site leaders conduct periodic exercises appropriate to the building and review gaps with Facilities."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/85",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 564.3194,
+            "r": 465.73599999999965,
+            "b": 534.3218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            238
+          ]
+        }
+      ],
+      "orig": "Exercises must not simulate smoke, disable alarms, obstruct exits, or surprise public responders. A drill note records the scenario, participating functions, problems observed, and improvement owner. Actual events always stop an exercise.",
+      "text": "Exercises must not simulate smoke, disable alarms, obstruct exits, or surprise public responders. A drill note records the scenario, participating functions, problems observed, and improvement owner. Actual events always stop an exercise."
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 528.459,
+            "r": 173.808,
+            "b": 518.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Local Readiness Review",
+      "text": "Local Readiness Review",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 508.87940000000003,
+            "r": 465.73599999999965,
+            "b": 478.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            320
+          ]
+        }
+      ],
+      "orig": "The site coordinator checks emergency contact sheets, site binders, assembly information, and alternate communication methods on the locally assigned schedule. Missing or outdated material is replaced before a drill or event exposes the gap. Facilities confirms that vendor and property contacts match current contracts.",
+      "text": "The site coordinator checks emergency contact sheets, site binders, assembly information, and alternate communication methods on the locally assigned schedule. Missing or outdated material is replaced before a drill or event exposes the gap. Facilities confirms that vendor and property contacts match current contracts."
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 473.019,
+            "r": 145.7835,
+            "b": 463.3065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Post-Event Review",
+      "text": "Post-Event Review",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 453.43940000000003,
+            "r": 446.3554999999996,
+            "b": 412.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            370
+          ]
+        }
+      ],
+      "orig": "Facilities convenes a review after an evacuation, extended access restriction, major utility interruption, or significant vendor failure. The review examines warning recognition, notifications, accountability, contractor response, continuity decisions, reentry, and unfinished repairs. Corrective work is assigned to a role with a due date in the proper tracking system.",
+      "text": "Facilities convenes a review after an evacuation, extended access restriction, major utility interruption, or significant vendor failure. The review examines warning recognition, notifications, accountability, contractor response, continuity decisions, reentry, and unfinished repairs. Corrective work is assigned to a role with a due date in the proper tracking system."
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 404.8394,
+            "r": 482.3442999999997,
+            "b": 374.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            253
+          ]
+        }
+      ],
+      "orig": "Lessons are shared with other Pinebridge sites when the condition or response gap could reasonably recur elsewhere. The review avoids personal blame and focuses on observable decisions, communication flow, equipment readiness, and control effectiveness.",
+      "text": "Lessons are shared with other Pinebridge sites when the condition or response gap could reasonably recur elsewhere. The review avoids personal blame and focuses on observable decisions, communication flow, equipment readiness, and control effectiveness."
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 368.979,
+            "r": 149.8575,
+            "b": 359.2665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Related Documents",
+      "text": "Related Documents",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 349.3994,
+            "r": 281.2104000000001,
+            "b": 341.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            57
+          ]
+        }
+      ],
+      "orig": "- PBC-OPS-410, Clinic Operations Coordination Manual 2026",
+      "text": "PBC-OPS-410, Clinic Operations Coordination Manual 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 334.2794,
+            "r": 273.3752000000001,
+            "b": 326.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            56
+          ]
+        }
+      ],
+      "orig": "- PBC-COMP-310, Incident Reporting and Notification 2026",
+      "text": "PBC-COMP-310, Incident Reporting and Notification 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 319.1594,
+            "r": 224.0068000000001,
+            "b": 311.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "- PBC-IT-220, Device and Access Policy 2026",
+      "text": "PBC-IT-220, Device and Access Policy 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 304.0394,
+            "r": 287.2279000000001,
+            "b": 296.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            59
+          ]
+        }
+      ],
+      "orig": "- Site emergency contact sheet and property-management plan",
+      "text": "Site emergency contact sheet and property-management plan",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 290.49899999999997,
+            "r": 134.69549999999998,
+            "b": 280.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Revision History",
+      "text": "Revision History",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 232.83899999999994,
+            "r": 143.421,
+            "b": 223.12650000000008,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Document Control",
+      "text": "Document Control",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 213.25940000000003,
+            "r": 461.6025999999997,
+            "b": 183.26189999999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            299
+          ]
+        }
+      ],
+      "orig": "The Facilities Director owns this procedure and reviews it after material building events, changes in site arrangements, or at least annually. Printed site copies should be replaced when a revision is issued. Questions about local implementation go to the Facilities Lead before an emergency occurs.",
+      "text": "The Facilities Director owns this procedure and reviews it after material building events, changes in site arrangements, or at least annually. Printed site copies should be replaced when a revision is issued. Questions about local implementation go to the Facilities Lead before an emergency occurs."
+    },
+    {
+      "self_ref": "#/texts/99",
       "parent": {
         "$ref": "#/body"
       },
@@ -1698,7 +3103,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/100",
       "parent": {
         "$ref": "#/body"
       },
@@ -1726,7 +3131,370 @@
     }
   ],
   "pictures": [],
-  "tables": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.14468765258789,
+            "t": 266.109130859375,
+            "r": 561.3789672851562,
+            "b": 229.912109375,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 531.873,
+              "r": 79.76100000000001,
+              "b": 537.8855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 531.873,
+              "r": 221.3035,
+              "b": 537.8855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 531.873,
+              "r": 336.807,
+              "b": 537.8855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Summary",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 531.873,
+              "r": 455.2225,
+              "b": 537.8855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Owner",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 545.173,
+              "r": 74.71700000000001,
+              "b": 551.1855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2026.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 545.173,
+              "r": 215.161,
+              "b": 551.1855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2026-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 545.173,
+              "r": 428.2035,
+              "b": 558.4855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Defined PBC-FAC-AMBER response and the PBC-FAC-1 urgent ticket.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 545.173,
+              "r": 485.91550000000007,
+              "b": 551.1855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Facilities Director",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 4,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 531.873,
+                "r": 79.76100000000001,
+                "b": 537.8855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 531.873,
+                "r": 221.3035,
+                "b": 537.8855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 531.873,
+                "r": 336.807,
+                "b": 537.8855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Summary",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 531.873,
+                "r": 455.2225,
+                "b": 537.8855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Owner",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 545.173,
+                "r": 74.71700000000001,
+                "b": 551.1855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2026.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 545.173,
+                "r": 215.161,
+                "b": 551.1855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2026-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 545.173,
+                "r": 428.2035,
+                "b": 558.4855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Defined PBC-FAC-AMBER response and the PBC-FAC-1 urgent ticket.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 545.173,
+                "r": 485.91550000000007,
+                "b": 551.1855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Facilities Director",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
   "key_value_items": [],
   "form_items": [],
   "pages": {

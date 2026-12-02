@@ -17,6 +17,7 @@ from rag_course.demos._group1 import (
     validate_frozen_hashes,
 )
 from rag_course.evals.dataset import load_golden
+from rag_course.heavy import guarded_heavy
 
 LESSON_ID = "rag-1-1"
 BASELINE = PROJECT_ROOT / "artifacts" / "evals" / "demo-rag.json"
@@ -40,6 +41,7 @@ def render(matrix: list[dict]) -> str:
     return "\n".join(lines) + "\n"
 
 
+@guarded_heavy(LESSON_ID)
 def main() -> None:
     parser = demo_parser(LESSON_ID)
     parser.add_argument("--baseline", type=Path, default=BASELINE)
@@ -85,7 +87,7 @@ def main() -> None:
             "acl_filter": False,
             "tenant_filter": False,
             "abstention": False,
-            "selection": "frozen-v2-results",
+            "selection": "frozen-v3-results",
         },
     )
     print(stdout, end="")

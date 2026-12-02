@@ -15,6 +15,7 @@ from typing import Any
 import psutil
 
 from rag_course.config import CACHE_ROOT, PROJECT_ROOT, available_memory_mb
+from rag_course.heavy import heavy_lock
 from rag_course.ingestion.parse import parse_pdf
 from rag_course.manifests import sha256_file, write_json
 
@@ -26,7 +27,7 @@ BENCHMARK_PATH = PROJECT_ROOT / "artifacts" / "benchmarks" / "docling-cold-parse
 def wait_for_memory() -> float:
     while True:
         available = available_memory_mb()
-        if available < 0 or available > 3500:
+        if available < 0 or available > 4000:
             return available
         print(f"available_memory_mb={available}; waiting 60s", flush=True)
         time.sleep(60)
@@ -163,7 +164,8 @@ def main() -> None:
             raise SystemExit("--child requiere --pdf")
         print(json.dumps(parse_pdf(args.pdf, OUTPUT_ROOT), ensure_ascii=False))
         return
-    orchestrate(set(args.only) if args.only else None)
+    with heavy_lock("docling-cold-parse-v3"):
+        orchestrate(set(args.only) if args.only else None)
 
 
 if __name__ == "__main__":

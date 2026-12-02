@@ -18,13 +18,14 @@ from ._group2_postgres import (
     dense_pgvector_rank,
     raw_psycopg_uri,
 )
-from ._group2_runtime import capture, hit_json, print_ranking
+from ._group2_runtime import capture, guarded_capture, hit_json, print_ranking
 from ._group2_support import RankedHit, load_chunks, load_embedding_map, load_golden_rows
 
 LESSON_ID = "rag-4-1"
 DOCUMENT_ID = "NSH-OPS-410"
 
 
+@guarded_capture(LESSON_ID)
 def main() -> None:
     args = demo_parser(LESSON_ID).parse_args()
     started = time.perf_counter()
@@ -77,17 +78,14 @@ def main() -> None:
                 }
             )
         db = {**server_info(), **database_inventory(connection)}
-    shown = min(
-        cases,
-        key=lambda case: (
-            case["span_coverage_at_5"],
-            case["recall_at_5"],
-            case["mrr_at_10"],
-        ),
-    )
+    shown = cases[0]
     shown_hits = [RankedHit(**item) for item in shown["flat_hits"]]
     lines = [
         "Chunks planos frente a una pregunta de síntesis distante",
+        (
+            "caso mostrado=primera pregunta de síntesis en el eval congelado; "
+            "sin selección por resultado"
+        ),
         "backend=PostgreSQL + pgvector exacto; filtro de tenant/ACL/documento en SQL",
         f"db={db['server_version']} pgvector={db['pgvector_extversion']}",
         f"query_id={shown['query']['query_id']} pregunta={shown['query']['question']}",

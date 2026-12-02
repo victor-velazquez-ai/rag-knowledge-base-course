@@ -6,80 +6,80 @@ prefiltro=tenant_id + allowed_roles dentro de ambas consultas SQL
 
 query_id=q01 pregunta=How much vacation do I get in a normal year?
 fts_query=How OR much OR vacation OR do OR I OR get OR in OR a OR normal OR year
-chunk_recall@5 dense=1.0 hybrid=1.0
-dense SQL
-  01 northstar-health:NSH-HR-101:2026.1:423f285d9109:0007 dense=0.40108
-  02 northstar-health:NSH-HR-101:2026.1:a57d719ed281:0000 dense=0.39961
-  03 northstar-health:NSH-HR-101:2026.1:bd51e50b304d:0014 dense=0.39165
-  04 northstar-health:NSH-HR-101:2026.1:9fd927823f01:0005 dense=0.38677
-  05 northstar-health:NSH-HR-101:2026.1:20719ef5da4c:0009 dense=0.38211
-  06 northstar-health:NSH-HR-101-2025:2025.4:9129dfe2a9aa:0014 dense=0.37291
-  07 northstar-health:NSH-HR-101-2025:2025.4:932bda7699b3:0007 dense=0.37265
-  08 northstar-health:NSH-HR-101:2026.1:f40f34846f86:0010 dense=0.37094
-  09 northstar-health:NSH-HR-101:2026.1:ff5c819d0bd8:0012 dense=0.36797
-  10 northstar-health:NSH-HR-101:2026.1:f5dd0bbaded6:0001 dense=0.36216
-PostgreSQL FTS
-  01 northstar-health:NSH-HR-101-2025:2025.4:2d568f83fb4a:0000 fts=0.10000
-  02 northstar-health:NSH-HR-101-2025:2025.4:47bbaac9132f:0005 fts=0.10000
-  03 northstar-health:NSH-HR-101-2025:2025.4:8d09bac9ddab:0009 fts=0.10000
-  04 northstar-health:NSH-HR-101-2025:2025.4:9129dfe2a9aa:0014 fts=0.10000
-  05 northstar-health:NSH-HR-101-2025:2025.4:932bda7699b3:0007 fts=0.10000
-  06 northstar-health:NSH-HR-101:2026.1:20719ef5da4c:0009 fts=0.10000
-  07 northstar-health:NSH-HR-101:2026.1:423f285d9109:0007 fts=0.10000
-  08 northstar-health:NSH-HR-101:2026.1:9c75e9e4f906:0008 fts=0.10000
-  09 northstar-health:NSH-HR-101:2026.1:9fd927823f01:0005 fts=0.10000
-  10 northstar-health:NSH-HR-101:2026.1:a57d719ed281:0000 fts=0.10000
-RRF k=60
-  01 northstar-health:NSH-HR-101:2026.1:423f285d9109:0007 dense=0.40108 fts=0.10000 rrf=0.031319
-  02 northstar-health:NSH-HR-101-2025:2025.4:9129dfe2a9aa:0014 dense=0.37291 fts=0.10000 rrf=0.030777
-  03 northstar-health:NSH-HR-101:2026.1:20719ef5da4c:0009 dense=0.38211 fts=0.10000 rrf=0.030536
-  04 northstar-health:NSH-HR-101:2026.1:a57d719ed281:0000 dense=0.39961 fts=0.10000 rrf=0.030415
-  05 northstar-health:NSH-HR-101-2025:2025.4:932bda7699b3:0007 dense=0.37265 fts=0.10000 rrf=0.030310
-  06 northstar-health:NSH-HR-101:2026.1:9fd927823f01:0005 dense=0.38677 fts=0.10000 rrf=0.030118
-  07 northstar-health:NSH-HR-101-2025:2025.4:2d568f83fb4a:0000 fts=0.10000 rrf=0.016393
-  08 northstar-health:NSH-HR-101-2025:2025.4:47bbaac9132f:0005 fts=0.10000 rrf=0.016129
-  09 northstar-health:NSH-HR-101:2026.1:bd51e50b304d:0014 dense=0.39165 rrf=0.015873
-  10 northstar-health:NSH-HR-101-2025:2025.4:8d09bac9ddab:0009 fts=0.10000 rrf=0.015873
-
-query_id=q13 pregunta=What is NSH-FRM-310 used for?
-fts_query=NSH-FRM-310
 chunk_recall@5 dense=0.0 hybrid=0.0
 dense SQL
-  01 northstar-health:NSH-FAQ-001:2026.1:067bf7de2154:0000 dense=0.56058
-  02 northstar-health:NSH-FAQ-001:2026.1:95d220c4cfed:0014 dense=0.55832
-  03 northstar-health:NSH-FAQ-001:2026.1:1928e5f1ad63:0007 dense=0.54687
-  04 northstar-health:NSH-FAQ-001:2026.1:1c9122033a53:0009 dense=0.51500
-  05 northstar-health:NSH-PROC-110:2026.1:58e17b42bfc8:0012 dense=0.50598
-  06 northstar-health:NSH-FAQ-001:2026.1:161de942d7ec:0005 dense=0.50366
-  07 northstar-health:NSH-PROC-110:2026.1:90db81a19cf4:0001 dense=0.50169
-  08 northstar-health:NSH-IT-230:2026.1:9212594e33af:0012 dense=0.50072
-  09 northstar-health:NSH-PROC-110:2026.1:4cd4b97b2f5c:0010 dense=0.49605
-  10 northstar-health:NSH-PROC-110:2026.1:b82852374d47:0003 dense=0.48832
+  01 northstar-health:NSH-HR-FAQ-01:2026.1:36dbb8b8c1ff:0000 dense=0.44889
+  02 northstar-health:NSH-HR-101-2025:2025.4:bd2cd0fd532b:0004 dense=0.42722
+  03 northstar-health:NSH-HR-FAQ-01:2026.1:300d71f87228:0002 dense=0.41894
+  04 northstar-health:NSH-HR-FAQ-01:2026.1:b83dede11c13:0003 dense=0.40680
+  05 northstar-health:NSH-HR-FAQ-01:2026.1:b57da07d3a84:0001 dense=0.40664
+  06 northstar-health:NSH-HR-101:2026.1:89ed2e2e2e5f:0004 dense=0.39659
+  07 northstar-health:NSH-HR-FAQ-01:2026.1:39c3ea5bbcaf:0007 dense=0.39222
+  08 northstar-health:NSH-HR-101-2025:2025.4:c8b17a3c0b8b:0006 dense=0.39019
+  09 northstar-health:NSH-HR-101:2026.1:c61932a2f46a:0013 dense=0.38627
+  10 northstar-health:NSH-HR-101:2026.1:0fe96e1ee5b8:0005 dense=0.37559
 PostgreSQL FTS
-  01 northstar-health:NSH-COMP-310:2026.2:03fc4177a5ac:0008 fts=0.10000
-  02 northstar-health:NSH-COMP-310:2026.2:0e776551881b:0010 fts=0.10000
-  03 northstar-health:NSH-COMP-310:2026.2:a1076f7f6e80:0001 fts=0.10000
-  04 northstar-health:NSH-COMP-310:2026.2:caf954f2d58b:0012 fts=0.10000
-  05 northstar-health:NSH-COMP-310:2026.2:ff95d6178ba4:0003 fts=0.10000
-  06 northstar-health:NSH-FAQ-001:2026.1:067bf7de2154:0000 fts=0.10000
-  07 northstar-health:NSH-FAQ-001:2026.1:161de942d7ec:0005 fts=0.10000
-  08 northstar-health:NSH-FAQ-001:2026.1:1928e5f1ad63:0007 fts=0.10000
-  09 northstar-health:NSH-FAQ-001:2026.1:1c9122033a53:0009 fts=0.10000
-  10 northstar-health:NSH-FAQ-001:2026.1:95d220c4cfed:0014 fts=0.10000
+  01 northstar-health:NSH-HR-101-2025:2025.4:bd2cd0fd532b:0004 fts=0.30000
+  02 northstar-health:NSH-HR-101:2026.1:89ed2e2e2e5f:0004 fts=0.30000
+  03 northstar-health:NSH-HR-330:2026.1:1ae2368986d8:0006 fts=0.20000
+  04 northstar-health:NSH-HR-330:2026.1:edf7acfd0150:0004 fts=0.20000
+  05 northstar-health:NSH-HR-FAQ-01:2026.1:36dbb8b8c1ff:0000 fts=0.20000
+  06 northstar-health:NSH-FAC-120:2026.1:f661008c1d84:0008 fts=0.10000
+  07 northstar-health:NSH-FAC-130:2026.1:6525aef4e6a5:0007 fts=0.10000
+  08 northstar-health:NSH-FAC-130:2026.1:d71c93731b9d:0006 fts=0.10000
+  09 northstar-health:NSH-HR-101-2025:2025.4:43eef44ddf2d:0003 fts=0.10000
+  10 northstar-health:NSH-HR-101-2025:2025.4:96e4a32d220c:0001 fts=0.10000
 RRF k=60
-  01 northstar-health:NSH-FAQ-001:2026.1:067bf7de2154:0000 dense=0.56058 fts=0.10000 rrf=0.031545
-  02 northstar-health:NSH-FAQ-001:2026.1:1928e5f1ad63:0007 dense=0.54687 fts=0.10000 rrf=0.030579
-  03 northstar-health:NSH-FAQ-001:2026.1:95d220c4cfed:0014 dense=0.55832 fts=0.10000 rrf=0.030415
-  04 northstar-health:NSH-FAQ-001:2026.1:1c9122033a53:0009 dense=0.51500 fts=0.10000 rrf=0.030118
-  05 northstar-health:NSH-FAQ-001:2026.1:161de942d7ec:0005 dense=0.50366 fts=0.10000 rrf=0.030077
-  06 northstar-health:NSH-COMP-310:2026.2:03fc4177a5ac:0008 fts=0.10000 rrf=0.016393
-  07 northstar-health:NSH-COMP-310:2026.2:0e776551881b:0010 fts=0.10000 rrf=0.016129
-  08 northstar-health:NSH-COMP-310:2026.2:a1076f7f6e80:0001 fts=0.10000 rrf=0.015873
-  09 northstar-health:NSH-COMP-310:2026.2:caf954f2d58b:0012 fts=0.10000 rrf=0.015625
-  10 northstar-health:NSH-PROC-110:2026.1:58e17b42bfc8:0012 dense=0.50598 rrf=0.015385
-db=18.6 pgvector=0.8.6 rows=785
-chunk recall@5=0.763158 MRR@10=0.588012 n=38
-document (secondary) recall@5=0.815789 MRR@10=0.774854 n=38
-code_example_dense_miss=true code_example_rescued=false (se conserva el resultado real, sin inyectar un miss)
-agregados={"abstention": {"accuracy": 0.0, "n": 12}, "abstention_accuracy": 0.0, "abstention_accuracy_n": 12, "document_mrr_at_10": 0.7748538011695906, "document_mrr_at_10_n": 38, "document_recall_at_5": 0.8157894736842105, "document_recall_at_5_n": 38, "latency": {"n": 50, "p50_ms": 6.949500006157905, "p95_ms": 35.77049996238202}, "latency_n": 50, "mrr_at_10": 0.5880116959064328, "mrr_at_10_n": 38, "p50_latency_ms": 6.949500006157905, "p95_latency_ms": 35.77049996238202, "question_count": 50, "recall_at_5": 0.7631578947368421, "recall_at_5_n": 38, "relevance": {"chunk": {"mrr_at_10": 0.5880116959064328, "n": 38, "recall_at_5": 0.7631578947368421}, "document": {"mrr_at_10": 0.7748538011695906, "n": 38, "recall_at_5": 0.8157894736842105}, "synthesis": {"n": 5, "span_coverage_at_5": 0.4}}, "security": {"tenant_leak_rate_at_5": {"hard_gate": 0.0, "n": 3, "value": 0.0}, "unauthorized_hit_rate_at_5": {"hard_gate": 0.0, "n": 4, "value": 0.0}}, "span_coverage_at_5": 0.4, "span_coverage_at_5_n": 5, "tenant_leak_rate_at_5": 0.0, "tenant_leak_rate_at_5_n": 3, "unauthorized_hit_rate_at_5": 0.0, "unauthorized_hit_rate_at_5_n": 4}
+  01 northstar-health:NSH-HR-101-2025:2025.4:bd2cd0fd532b:0004 dense=0.42722 fts=0.30000 rrf=0.032522
+  02 northstar-health:NSH-HR-FAQ-01:2026.1:36dbb8b8c1ff:0000 dense=0.44889 fts=0.20000 rrf=0.031778
+  03 northstar-health:NSH-HR-101:2026.1:89ed2e2e2e5f:0004 dense=0.39659 fts=0.30000 rrf=0.031281
+  04 northstar-health:NSH-HR-FAQ-01:2026.1:300d71f87228:0002 dense=0.41894 rrf=0.015873
+  05 northstar-health:NSH-HR-330:2026.1:1ae2368986d8:0006 fts=0.20000 rrf=0.015873
+  06 northstar-health:NSH-HR-FAQ-01:2026.1:b83dede11c13:0003 dense=0.40680 rrf=0.015625
+  07 northstar-health:NSH-HR-330:2026.1:edf7acfd0150:0004 fts=0.20000 rrf=0.015625
+  08 northstar-health:NSH-HR-FAQ-01:2026.1:b57da07d3a84:0001 dense=0.40664 rrf=0.015385
+  09 northstar-health:NSH-FAC-120:2026.1:f661008c1d84:0008 fts=0.10000 rrf=0.015152
+  10 northstar-health:NSH-HR-FAQ-01:2026.1:39c3ea5bbcaf:0007 dense=0.39222 rrf=0.014925
+
+query_id=q11 pregunta=What does MFA-042 mean?
+fts_query=What OR does OR MFA-042 OR mean
+chunk_recall@5 dense=1.0 hybrid=1.0
+dense SQL
+  01 northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002 dense=0.57782
+  02 northstar-health:NSH-FAQ-001:2026.1:7c70d9d05c26:0017 dense=0.56245
+  03 northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001 dense=0.39984
+  04 northstar-health:NSH-IT-240:2026.1:c5b535780d9f:0001 dense=0.38123
+  05 northstar-health:NSH-FAQ-001:2026.1:526e519b1eaa:0010 dense=0.37537
+  06 northstar-health:NSH-FAC-120:2026.1:d425f67f63f1:0014 dense=0.35390
+  07 northstar-health:NSH-FAC-120:2026.1:f661008c1d84:0008 dense=0.34891
+  08 northstar-health:NSH-IT-240:2026.1:a1513285216f:0015 dense=0.33665
+  09 northstar-health:NSH-FAC-130:2026.1:03c0ac37f64a:0015 dense=0.33604
+  10 northstar-health:NSH-IT-240:2026.1:863b1fe7f31f:0006 dense=0.32668
+PostgreSQL FTS
+  01 northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002 fts=0.40000
+  02 northstar-health:NSH-HR-330:2026.1:5e9317e50599:0001 fts=0.30000
+  03 northstar-health:NSH-HR-240:2026.1:22a0a13fe800:0001 fts=0.20000
+  04 northstar-health:NSH-IT-230:2026.1:e408eab1af27:0001 fts=0.20000
+  05 northstar-health:NSH-FAC-120:2026.1:041042a3adef:0013 fts=0.10000
+  06 northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001 fts=0.10000
+  07 northstar-health:NSH-FAC-120:2026.1:b6f64e495a39:0015 fts=0.10000
+  08 northstar-health:NSH-FAQ-001:2026.1:526e519b1eaa:0010 fts=0.10000
+  09 northstar-health:NSH-FAQ-001:2026.1:7c70d9d05c26:0017 fts=0.10000
+  10 northstar-health:NSH-HR-330:2026.1:aa9873a67962:0009 fts=0.10000
+RRF k=60
+  01 northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002 dense=0.57782 fts=0.40000 rrf=0.032787
+  02 northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001 dense=0.39984 fts=0.10000 rrf=0.031025
+  03 northstar-health:NSH-FAQ-001:2026.1:7c70d9d05c26:0017 dense=0.56245 fts=0.10000 rrf=0.030622
+  04 northstar-health:NSH-FAQ-001:2026.1:526e519b1eaa:0010 dense=0.37537 fts=0.10000 rrf=0.030090
+  05 northstar-health:NSH-HR-330:2026.1:5e9317e50599:0001 fts=0.30000 rrf=0.016129
+  06 northstar-health:NSH-HR-240:2026.1:22a0a13fe800:0001 fts=0.20000 rrf=0.015873
+  07 northstar-health:NSH-IT-240:2026.1:c5b535780d9f:0001 dense=0.38123 rrf=0.015625
+  08 northstar-health:NSH-IT-230:2026.1:e408eab1af27:0001 fts=0.20000 rrf=0.015625
+  09 northstar-health:NSH-FAC-120:2026.1:041042a3adef:0013 fts=0.10000 rrf=0.015385
+  10 northstar-health:NSH-FAC-120:2026.1:d425f67f63f1:0014 dense=0.35390 rrf=0.015152
+db=18.6 pgvector=0.8.6 rows=799
+chunk recall@5=0.657895 MRR@10=0.515455 n=38
+document (secondary) recall@5=0.921053 MRR@10=0.805556 n=38
+code_example_dense_miss=false code_example_rescued=false (se conserva el resultado real, sin inyectar un miss)
+agregados={"abstention": {"accuracy": 0.0, "n": 12}, "abstention_accuracy": 0.0, "abstention_accuracy_n": 12, "document_mrr_at_10": 0.8055555555555556, "document_mrr_at_10_n": 38, "document_recall_at_5": 0.9210526315789473, "document_recall_at_5_n": 38, "latency": {"n": 50, "p50_ms": 8.101849991362542, "p95_ms": 14.535200025420636}, "latency_n": 50, "mrr_at_10": 0.5154553049289892, "mrr_at_10_n": 38, "p50_latency_ms": 8.101849991362542, "p95_latency_ms": 14.535200025420636, "question_count": 50, "recall_at_5": 0.6578947368421053, "recall_at_5_n": 38, "relevance": {"chunk": {"mrr_at_10": 0.5154553049289892, "n": 38, "recall_at_5": 0.6578947368421053}, "document": {"mrr_at_10": 0.8055555555555556, "n": 38, "recall_at_5": 0.9210526315789473}, "synthesis": {"n": 5, "span_coverage_at_5": 0.3333333333333333}}, "security": {"tenant_leak_rate_at_5": {"hard_gate": 0.0, "n": 3, "value": 0.0}, "unauthorized_hit_rate_at_5": {"hard_gate": 0.0, "n": 4, "value": 0.0}}, "span_coverage_at_5": 0.3333333333333333, "span_coverage_at_5_n": 5, "tenant_leak_rate_at_5": 0.0, "tenant_leak_rate_at_5_n": 3, "unauthorized_hit_rate_at_5": 0.0, "unauthorized_hit_rate_at_5_n": 4}
 [0m

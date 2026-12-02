@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import pytest
 
+from rag_course.demos._group2_runtime import heavy_capture_lock
 from rag_course.demos._group2_support import (
     CourseChunk,
     RankedHit,
@@ -101,3 +102,16 @@ def test_tree_rejects_incomplete_pages() -> None:
     ]
     with pytest.raises(ValueError, match="páginas"):
         validate_raptor_tree(broken, chunks)
+
+
+def test_heavy_capture_lock_es_exclusivo_y_se_limpia(tmp_path) -> None:
+    lock_path = tmp_path / "heavy.lock"
+    with heavy_capture_lock(
+        "rag-test",
+        lock_path=lock_path,
+        minimum_memory_mb=0,
+        poll_seconds=0.01,
+    ) as gate:
+        assert lock_path.exists()
+        assert gate["minimum_memory_mb"] == 0
+    assert not lock_path.exists()

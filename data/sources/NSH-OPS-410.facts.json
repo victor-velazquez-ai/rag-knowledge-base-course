@@ -1,0 +1,18 @@
+[
+  {"fact_id":"NSH-OPS-410-F01","statement":"Opening uses the designated readiness checklist.","value":"OPS-OPEN-7","section":"Opening Sequence"},
+  {"fact_id":"NSH-OPS-410-F02","statement":"Opening includes a badge-panel check.","value":"badge panel","section":"Opening Sequence"},
+  {"fact_id":"NSH-OPS-410-F03","statement":"Opening readiness is posted in the designated channel.","value":"OPS-READY","section":"Posting the Result"},
+  {"fact_id":"NSH-OPS-410-F04","statement":"Cross-team operational incidents use the designated case type.","value":"OPS-INC-3","section":"When to Open a Coordination Case"},
+  {"fact_id":"NSH-OPS-410-F05","statement":"The compliance reporting deadline remains separate from operations coordination.","value":"24 hours","section":"When to Open a Coordination Case"},
+  {"fact_id":"NSH-OPS-410-F06","statement":"The confirmed EHR outage activation threshold.","value":"8 minutes","section":"Activation Trigger"},
+  {"fact_id":"NSH-OPS-410-F07","statement":"The designated EHR downtime kit.","value":"DT-12","section":"Activation Trigger"},
+  {"fact_id":"NSH-OPS-410-F08","statement":"The designated downtime activity log.","value":"OPS-DT-LOG","section":"Activation Trigger"},
+  {"fact_id":"NSH-OPS-410-F09","statement":"The active-outage posting interval.","value":"15 minutes","section":"Activation Trigger"},
+  {"fact_id":"NSH-OPS-410-F10","statement":"The facilities alert code subject to the specified escalation.","value":"BMS-E17","section":"BMS Alert Threshold"},
+  {"fact_id":"NSH-OPS-410-F11","statement":"The missed-acknowledgment condition for the facilities alert.","value":"two 30-minute acknowledgments","section":"BMS Alert Threshold"},
+  {"fact_id":"NSH-OPS-410-F12","statement":"The role receiving the facilities alert escalation.","value":"Facilities Duty Lead","section":"BMS Alert Threshold"},
+  {"fact_id":"NSH-OPS-410-F13","statement":"The operational severity assigned to the missed facilities acknowledgments.","value":"OPS-S2","section":"BMS Alert Threshold"},
+  {"fact_id":"NSH-OPS-410-F14","statement":"The required quarterly coordinator drill.","value":"TRN-OPS-9","section":"Drill Requirement"},
+  {"fact_id":"NSH-OPS-410-F15","statement":"The closeout deadline after restoration.","value":"2 business days","section":"Closeout Deadline"},
+  {"fact_id":"NSH-OPS-410-F16","statement":"The closeout assigns a single primary accountable improvement role.","value":"one improvement owner","section":"Closeout Deadline"}
+]

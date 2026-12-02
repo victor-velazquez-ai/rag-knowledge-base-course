@@ -135,7 +135,7 @@ def generation_messages(
                     {
                         "ref": "S1",
                         "document_id": "exacto",
-                        "revision": 1,
+                        "revision": "exacta",
                         "page": 1,
                         "span_id": "exacto",
                     }
@@ -152,6 +152,8 @@ def generation_messages(
         "Responde solo con el contexto autorizado. Cada claim verificable debe citar uno o más "
         "spans usando exactamente sus metadatos. Devuelve exclusivamente JSON válido con este "
         f"contrato: {json.dumps(contract, ensure_ascii=False)}. "
+        "Copia revision exactamente como string; una revisión con punto, por ejemplo 2026.1, "
+        "debe llevar comillas JSON. "
         f"El status debe ser {expected_status}. No inventes identificadores.{conflict_rule}"
     )
     return [

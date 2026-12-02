@@ -36,14 +36,14 @@ LESSONS = (
     "rag-7-1",
     "rag-7-2",
 )
-OPENAI_PROVIDER_FLAG = {"rag-3-3", "rag-3-4", "rag-4-2", "rag-7-1"}
+OPENAI_PROVIDER_FLAG = {"rag-3-3", "rag-3-4", "rag-4-2"}
 SELECTABLE_PROVIDER_FLAG = {"rag-6-1", "rag-6-2", "rag-7-2"}
 # La comprobación es barata y evita que una captura ligera se solape por error
 # con un proceso pesado externo en la laptop de grabación.
 MEMORY_GATED = set(LESSONS)
 
 
-def wait_for_memory(minimum_mb: float = 3500.0) -> float:
+def wait_for_memory(minimum_mb: float = 4000.0) -> float:
     """Espera sin solapar benchmarks cuando la laptop tiene poca RAM libre."""
     while True:
         available = available_memory_mb()

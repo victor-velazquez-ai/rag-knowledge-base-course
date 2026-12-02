@@ -1,0 +1,366 @@
+{
+  "claude_sub_calls": 3,
+  "environment_returncode": 0,
+  "failed_lessons": [],
+  "finished_utc": "2026-12-02T07:42:20.684431+00:00",
+  "git": {
+    "commit": "842cdd79e4f1f546f4fd254c92fa3e74998f6caa",
+    "dirty": true
+  },
+  "lessons": [
+    {
+      "available_memory_mb_before": 4738.8,
+      "command": [
+        "uv",
+        "run",
+        "--frozen",
+        "python",
+        "-m",
+        "rag_course.demos.rag_1_1",
+        "--capture-dir",
+        "artifacts/captures/rag-1-1"
+      ],
+      "duration_seconds": 0.367537,
+      "lesson_id": "rag-1-1",
+      "returncode": 0
+    },
+    {
+      "available_memory_mb_before": 4739.9,
+      "command": [
+        "uv",
+        "run",
+        "--frozen",
+        "python",
+        "-m",
+        "rag_course.demos.rag_1_2",
+        "--capture-dir",
+        "artifacts/captures/rag-1-2"
+      ],
+      "duration_seconds": 0.369182,
+      "lesson_id": "rag-1-2",
+      "returncode": 0
+    },
+    {
+      "available_memory_mb_before": 4734.4,
+      "command": [
+        "uv",
+        "run",
+        "--frozen",
+        "python",
+        "-m",
+        "rag_course.demos.rag_2_1",
+        "--capture-dir",
+        "artifacts/captures/rag-2-1"
+      ],
+      "duration_seconds": 0.917943,
+      "lesson_id": "rag-2-1",
+      "returncode": 0
+    },
+    {
+      "available_memory_mb_before": 4707.2,
+      "command": [
+        "uv",
+        "run",
+        "--frozen",
+        "python",
+        "-m",
+        "rag_course.demos.rag_2_2",
+        "--capture-dir",
+        "artifacts/captures/rag-2-2"
+      ],
+      "duration_seconds": 1.015096,
+      "lesson_id": "rag-2-2",
+      "returncode": 0
+    },
+    {
+      "available_memory_mb_before": 4689.1,
+      "command": [
+        "uv",
+        "run",
+        "--frozen",
+        "python",
+        "-m",
+        "rag_course.demos.rag_2_3",
+        "--capture-dir",
+        "artifacts/captures/rag-2-3"
+      ],
+      "duration_seconds": 5.855479,
+      "lesson_id": "rag-2-3",
+      "returncode": 0
+    },
+    {
+      "available_memory_mb_before": 4713.5,
+      "command": [
+        "uv",
+        "run",
+        "--frozen",
+        "python",
+        "-m",
+        "rag_course.demos.rag_2_4",
+        "--capture-dir",
+        "artifacts/captures/rag-2-4"
+      ],
+      "duration_seconds": 6.006114,
+      "lesson_id": "rag-2-4",
+      "returncode": 0
+    },
+    {
+      "available_memory_mb_before": 4695.8,
+      "command": [
+        "uv",
+        "run",
+        "--frozen",
+        "python",
+        "-m",
+        "rag_course.demos.rag_3_1",
+        "--capture-dir",
+        "artifacts/captures/rag-3-1"
+      ],
+      "duration_seconds": 4.767005,
+      "lesson_id": "rag-3-1",
+      "returncode": 0
+    },
+    {
+      "available_memory_mb_before": 4713.2,
+      "command": [
+        "uv",
+        "run",
+        "--frozen",
+        "python",
+        "-m",
+        "rag_course.demos.rag_3_2",
+        "--capture-dir",
+        "artifacts/captures/rag-3-2"
+      ],
+      "duration_seconds": 4.908225,
+      "lesson_id": "rag-3-2",
+      "returncode": 0
+    },
+    {
+      "available_memory_mb_before": 4745.0,
+      "command": [
+        "uv",
+        "run",
+        "--frozen",
+        "python",
+        "-m",
+        "rag_course.demos.rag_3_3",
+        "--provider",
+        "openai",
+        "--capture-dir",
+        "artifacts/captures/rag-3-3"
+      ],
+      "duration_seconds": 39.844441,
+      "lesson_id": "rag-3-3",
+      "returncode": 0
+    },
+    {
+      "available_memory_mb_before": 4727.1,
+      "command": [
+        "uv",
+        "run",
+        "--frozen",
+        "python",
+        "-m",
+        "rag_course.demos.rag_3_4",
+        "--provider",
+        "openai",
+        "--capture-dir",
+        "artifacts/captures/rag-3-4"
+      ],
+      "duration_seconds": 44.113668,
+      "lesson_id": "rag-3-4",
+      "returncode": 0
+    },
+    {
+      "available_memory_mb_before": 4620.1,
+      "command": [
+        "uv",
+        "run",
+        "--frozen",
+        "python",
+        "-m",
+        "rag_course.demos.rag_3_5",
+        "--capture-dir",
+        "artifacts/captures/rag-3-5"
+      ],
+      "duration_seconds": 0.402312,
+      "lesson_id": "rag-3-5",
+      "returncode": 0
+    },
+    {
+      "available_memory_mb_before": 4653.7,
+      "command": [
+        "uv",
+        "run",
+        "--frozen",
+        "python",
+        "-m",
+        "rag_course.demos.rag_4_1",
+        "--capture-dir",
+        "artifacts/captures/rag-4-1"
+      ],
+      "duration_seconds": 4.770542,
+      "lesson_id": "rag-4-1",
+      "returncode": 0
+    },
+    {
+      "available_memory_mb_before": 4667.0,
+      "command": [
+        "uv",
+        "run",
+        "--frozen",
+        "python",
+        "-m",
+        "rag_course.demos.rag_4_2",
+        "--provider",
+        "openai",
+        "--capture-dir",
+        "artifacts/captures/rag-4-2"
+      ],
+      "duration_seconds": 8.436465,
+      "lesson_id": "rag-4-2",
+      "returncode": 0
+    },
+    {
+      "available_memory_mb_before": 4712.1,
+      "command": [
+        "uv",
+        "run",
+        "--frozen",
+        "python",
+        "-m",
+        "rag_course.demos.rag_4_3",
+        "--capture-dir",
+        "artifacts/captures/rag-4-3"
+      ],
+      "duration_seconds": 5.600279,
+      "lesson_id": "rag-4-3",
+      "returncode": 0
+    },
+    {
+      "available_memory_mb_before": 4701.7,
+      "command": [
+        "uv",
+        "run",
+        "--frozen",
+        "python",
+        "-m",
+        "rag_course.demos.rag_5_1",
+        "--capture-dir",
+        "artifacts/captures/rag-5-1"
+      ],
+      "duration_seconds": 4.554404,
+      "lesson_id": "rag-5-1",
+      "returncode": 0
+    },
+    {
+      "available_memory_mb_before": 4686.1,
+      "command": [
+        "uv",
+        "run",
+        "--frozen",
+        "python",
+        "-m",
+        "rag_course.demos.rag_5_2",
+        "--capture-dir",
+        "artifacts/captures/rag-5-2"
+      ],
+      "duration_seconds": 4.553829,
+      "lesson_id": "rag-5-2",
+      "returncode": 0
+    },
+    {
+      "available_memory_mb_before": 4690.6,
+      "command": [
+        "uv",
+        "run",
+        "--frozen",
+        "python",
+        "-m",
+        "rag_course.demos.rag_5_3",
+        "--capture-dir",
+        "artifacts/captures/rag-5-3"
+      ],
+      "duration_seconds": 5.267235,
+      "lesson_id": "rag-5-3",
+      "returncode": 0
+    },
+    {
+      "available_memory_mb_before": 4699.0,
+      "command": [
+        "uv",
+        "run",
+        "--frozen",
+        "python",
+        "-m",
+        "rag_course.demos.rag_6_1",
+        "--provider",
+        "claude-sub",
+        "--capture-dir",
+        "artifacts/captures/rag-6-1"
+      ],
+      "duration_seconds": 18.491422,
+      "lesson_id": "rag-6-1",
+      "returncode": 0
+    },
+    {
+      "available_memory_mb_before": 4745.8,
+      "command": [
+        "uv",
+        "run",
+        "--frozen",
+        "python",
+        "-m",
+        "rag_course.demos.rag_6_2",
+        "--provider",
+        "claude-sub",
+        "--capture-dir",
+        "artifacts/captures/rag-6-2"
+      ],
+      "duration_seconds": 21.918389,
+      "lesson_id": "rag-6-2",
+      "returncode": 0
+    },
+    {
+      "available_memory_mb_before": 4749.4,
+      "command": [
+        "uv",
+        "run",
+        "--frozen",
+        "python",
+        "-m",
+        "rag_course.demos.rag_7_1",
+        "--capture-dir",
+        "artifacts/captures/rag-7-1"
+      ],
+      "duration_seconds": 7.128938,
+      "lesson_id": "rag-7-1",
+      "returncode": 0
+    },
+    {
+      "available_memory_mb_before": 4729.4,
+      "command": [
+        "uv",
+        "run",
+        "--frozen",
+        "python",
+        "-m",
+        "rag_course.demos.rag_7_2",
+        "--provider",
+        "claude-sub",
+        "--capture-dir",
+        "artifacts/captures/rag-7-2"
+      ],
+      "duration_seconds": 20.383074,
+      "lesson_id": "rag-7-2",
+      "returncode": 0
+    }
+  ],
+  "openai_cost_delta_usd": 0.0,
+  "openai_ledger_total_usd": 0.0522073,
+  "openai_live_calls": 0,
+  "provider_for_generation_lessons": "claude-sub",
+  "schema_version": 1,
+  "started_utc": "2026-12-02T07:38:49.221663+00:00"
+}

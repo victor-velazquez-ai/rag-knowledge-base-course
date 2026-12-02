@@ -1,0 +1,20 @@
+[
+  {
+    "fact_id": "PBC-IT-520-F01",
+    "statement": "Pinebridge privileged recovery uses ticket PBC-PRIV-2.",
+    "value": "PBC-PRIV-2",
+    "section": "Ticket Creation"
+  },
+  {
+    "fact_id": "PBC-IT-520-F02",
+    "statement": "One security lead and one platform lead approve the envelope.",
+    "value": "One security lead and one platform lead",
+    "section": "Independent Approval"
+  },
+  {
+    "fact_id": "PBC-IT-520-F03",
+    "statement": "The runbook is restricted to Pinebridge it_admin users.",
+    "value": "it_admin",
+    "section": "Restricted Use"
+  }
+]

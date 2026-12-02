@@ -7,11 +7,14 @@ from pathlib import Path
 import pytest
 from langchain_core.documents import Document
 
+from rag_course.demos._group2_support import CourseChunk
+from rag_course.retrieval.cross_encoder_sanity_v3 import select_sanity_pairs
 from rag_course.retrieval.models import RetrievalCandidate
 from rag_course.retrieval.rerank import (
     apply_listwise,
     benchmark_cross_encoder,
     cross_encoder_rerank,
+    cross_encoder_scores,
     listwise_messages,
     parse_listwise,
 )
@@ -74,7 +77,7 @@ def test_fusion_conserva_scores_originales_y_acota_shortlist() -> None:
 class FakeEncoder:
     def rerank(self, query: str, documents: list[str]) -> list[float]:
         assert query == "question"
-        assert len(documents) == 3
+        assert documents == ["Passage a", "Passage b", "Passage c"]
         return [0.1, 0.9, 0.4]
 
 
@@ -84,6 +87,28 @@ def test_cross_encoder_reordena_el_mismo_pool() -> None:
     assert [item.chunk_id for item in result] == ["b", "c", "a"]
     assert {item.chunk_id for item in result} == {item.chunk_id for item in initial}
     assert [item.rerank_score for item in result] == [0.9, 0.4, 0.1]
+
+
+def test_cross_encoder_sanity_usa_query_con_page_content_y_expone_scores() -> None:
+    class PairEncoder:
+        def rerank(self, query: str, documents: list[str]) -> list[float]:
+            assert query == "How much vacation do I get?"
+            assert documents == ["Vacation allowance is 18 days.", "Generator inspection log."]
+            return [7.25, -4.5]
+
+    gold = candidate("gold").with_trace(
+        text="Vacation allowance is 18 days.",
+        embed_text="Employee handbook > PTO > Vacation allowance is 18 days.",
+    )
+    unrelated = candidate("unrelated").with_trace(
+        text="Generator inspection log.",
+        embed_text="Facilities > Generator inspection log.",
+    )
+    assert cross_encoder_scores(
+        "How much vacation do I get?",
+        [gold, unrelated],
+        encoder=PairEncoder(),
+    ) == [7.25, -4.5]
 
 
 def test_listwise_exige_exactamente_el_shortlist() -> None:
@@ -99,10 +124,10 @@ def test_listwise_exige_exactamente_el_shortlist() -> None:
 
 
 def test_listwise_acota_texto_pero_no_el_shortlist() -> None:
-    items = [candidate("a").with_trace(embed_text="x" * 400)]
+    items = [candidate("a").with_trace(text="x" * 400, embed_text="heading > " + "y" * 400)]
     messages = listwise_messages("question", items, max_passage_chars=200)
     payload = json.loads(messages[-1]["content"])
-    assert len(payload["passages"][0]["text"]) == 200
+    assert payload["passages"][0]["text"] == "x" * 200
     assert payload["passages"][0]["chunk_id"] == "a"
 
 
@@ -154,3 +179,55 @@ def test_benchmark_exige_y_mide_el_shortlist_editorial(tmp_path, monkeypatch) ->
     assert result.ranked_chunk_ids[0] == "c11"
     assert result.model_sha256
     assert Path(result.model_file).as_posix() == "model/model.onnx"
+
+
+def test_sanity_v3_selecciona_pares_predeclarados_sin_mirar_scores() -> None:
+    rows = [
+        {
+            "query_id": query_id,
+            "question": f"Question {query_id}",
+            "expected_status": "answered",
+            "gold_chunk_ids": [f"gold-{query_id}"],
+        }
+        for query_id in ("q01", "q02", "q03")
+    ]
+    documents = {
+        "q01": ("NSH-HR-101", "NSH-FAC-120"),
+        "q02": ("NSH-IT-220", "NSH-FIN-210"),
+        "q03": ("NSH-FAC-120", "NSH-TRN-110"),
+    }
+    chunks = []
+    for query_id, (gold_document, unrelated_document) in documents.items():
+        chunks.extend(
+            [
+                CourseChunk(
+                    f"gold-{query_id}",
+                    gold_document,
+                    "northstar-health",
+                    ("employee",),
+                    2,
+                    2,
+                    f"Gold passage {query_id}",
+                    f"Gold context {query_id}",
+                ),
+                CourseChunk(
+                    f"unrelated-{query_id}",
+                    unrelated_document,
+                    "northstar-health",
+                    ("employee",),
+                    1,
+                    1,
+                    f"Unrelated passage {query_id}",
+                    f"Unrelated context {query_id}",
+                ),
+            ]
+        )
+
+    pairs = select_sanity_pairs(rows, list(reversed(chunks)))
+    assert [pair.query_id for pair in pairs] == ["q01", "q02", "q03"]
+    assert [pair.gold.chunk_id for pair in pairs] == ["gold-q01", "gold-q02", "gold-q03"]
+    assert [pair.unrelated.document_id for pair in pairs] == [
+        "NSH-FAC-120",
+        "NSH-FIN-210",
+        "NSH-TRN-110",
+    ]

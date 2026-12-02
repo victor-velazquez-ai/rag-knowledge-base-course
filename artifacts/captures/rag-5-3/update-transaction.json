@@ -3,28 +3,29 @@
     "active_revision": "2026.2",
     "active_revision_count": 1,
     "served_chunk_ids": [
-      "northstar-health:NSH-IT-220:2026.2:00678be5aa75:0013",
-      "northstar-health:NSH-IT-220:2026.2:0269009aa512:0001",
-      "northstar-health:NSH-IT-220:2026.2:0756d2916feb:0008",
-      "northstar-health:NSH-IT-220:2026.2:16e977d44747:0002",
-      "northstar-health:NSH-IT-220:2026.2:23f2806c7f83:0005",
-      "northstar-health:NSH-IT-220:2026.2:35274813704f:0000",
-      "northstar-health:NSH-IT-220:2026.2:359869aba37a:0007",
-      "northstar-health:NSH-IT-220:2026.2:4cbc0753f5b4:0003",
-      "northstar-health:NSH-IT-220:2026.2:58993479ae91:0012",
-      "northstar-health:NSH-IT-220:2026.2:842b6203ab18:0014",
-      "northstar-health:NSH-IT-220:2026.2:8868d965a6d6:0010",
-      "northstar-health:NSH-IT-220:2026.2:8fb46cdb5b56:0006",
-      "northstar-health:NSH-IT-220:2026.2:a558062ac822:0004",
-      "northstar-health:NSH-IT-220:2026.2:b312e78321c6:0011",
-      "northstar-health:NSH-IT-220:2026.2:f48e7db9998f:0009"
+      "northstar-health:NSH-IT-220:2026.2:30b731529e70:0000",
+      "northstar-health:NSH-IT-220:2026.2:30eb07a76538:0002",
+      "northstar-health:NSH-IT-220:2026.2:56f46aee1c03:0014",
+      "northstar-health:NSH-IT-220:2026.2:5b308d262884:0012",
+      "northstar-health:NSH-IT-220:2026.2:5d56e102c3fa:0003",
+      "northstar-health:NSH-IT-220:2026.2:75a845e5b7ea:0015",
+      "northstar-health:NSH-IT-220:2026.2:79b0415caaf6:0011",
+      "northstar-health:NSH-IT-220:2026.2:917e6f708df4:0008",
+      "northstar-health:NSH-IT-220:2026.2:995b2b5c4ca7:0013",
+      "northstar-health:NSH-IT-220:2026.2:9ffd3a10e13f:0005",
+      "northstar-health:NSH-IT-220:2026.2:ad70ead4e204:0010",
+      "northstar-health:NSH-IT-220:2026.2:ca17f04a4651:0004",
+      "northstar-health:NSH-IT-220:2026.2:d18de668d222:0009",
+      "northstar-health:NSH-IT-220:2026.2:e3cedcbbc866:0006",
+      "northstar-health:NSH-IT-220:2026.2:e4371b321768:0001",
+      "northstar-health:NSH-IT-220:2026.2:eca544d4de15:0007"
     ],
     "served_revisions": [
       "2026.2"
     ],
     "states": [
       {
-        "expected_chunks": 15,
+        "expected_chunks": 16,
         "revision": "2026.2",
         "state": "active",
         "validated": true
@@ -49,7 +50,7 @@
     ],
     "states": [
       {
-        "expected_chunks": 15,
+        "expected_chunks": 16,
         "revision": "2026.2",
         "state": "retired",
         "validated": true
@@ -65,19 +66,19 @@
   "backend": "postgres",
   "base_reconciliation_after": {
     "errors": [],
-    "expected_rows": 785,
-    "reconciled_rows": 785
+    "expected_rows": 799,
+    "reconciled_rows": 799
   },
   "base_reconciliation_before": {
     "errors": [],
-    "expected_rows": 785,
-    "reconciled_rows": 785
+    "expected_rows": 799,
+    "reconciled_rows": 799
   },
   "chunk_table": "update_demo_chunks",
   "document_id": "NSH-IT-220",
   "embedding_api_calls": 0,
   "embedding_dimensions": 1536,
-  "embedding_request_hash": "d4fca95a4c5b1ff044e71e06706de6d9156bd3cccc2bd126d02b1cae68165550",
+  "embedding_request_hash": "f004c345c8b8dcd21a2f8d1cb4eada657d492007310b9fefcac10535fd6adf84",
   "fault_injected": "fault_after_insert",
   "frozen_update_chunk_ids": [
     "northstar-health:NSH-IT-220:2026.3:1b26825d8928:0000",
@@ -100,15 +101,15 @@
   },
   "revision_evidence": [
     {
-      "chunk_id": "northstar-health:NSH-IT-220:2026.2:0269009aa512:0001",
+      "chunk_id": "northstar-health:NSH-IT-220:2026.2:75a845e5b7ea:0015",
       "document_id": "NSH-IT-220",
-      "page_end": 1,
-      "page_start": 1,
+      "page_end": 5,
+      "page_start": 5,
       "revision": "2026.2",
       "section_path": [
-        "Ownership and audience"
+        "Revision history"
       ],
-      "text": "Access removal uses ticket category IAM-OFFBOARD and requires the HR case number. This section is identified as NSH-IT-220-P01-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "text": "2026.2, Effective date = 2026-01-01. 2026.2, Summary = Set the device-return period to five business days; adopted IAM-OFFBOARD and required the HR case link.. 2025.3, Effective date = 2025-03-01. 2025.3, Summary = Prior device and access policy; superseded."
     },
     {
       "chunk_id": "northstar-health:NSH-IT-220:2026.3:ea619ae88bfd:0001",
@@ -125,5 +126,5 @@
   "revision_table": "update_demo_revisions",
   "schema": "northstar_health",
   "status": "completed",
-  "update_embedding_sha256": "e87ff41df678142cd1cb409d7d63972fbfa969c2988c02d9622528e23fac62cf"
+  "update_embedding_sha256": "4fd91a561bc2df00b20f24d0e08cad3d18e0dfc721742e85c66b2d5250ed6a9e"
 }

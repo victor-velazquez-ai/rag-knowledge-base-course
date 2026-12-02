@@ -63,6 +63,37 @@ class ListwiseRanking(BaseModel):
         return self
 
 
+def cross_encoder_passage(candidate: RetrievalCandidate) -> str:
+    """Entrega el pasaje citable, no el texto contextualizado para embeddings."""
+    passage = candidate.text.strip()
+    if not passage:
+        raise ValueError(f"El candidato {candidate.chunk_id} no tiene passage text.")
+    return passage
+
+
+def cross_encoder_scores(
+    query: str,
+    candidates: Sequence[RetrievalCandidate],
+    *,
+    encoder: Any,
+) -> list[float]:
+    """Puntúa pares query/passage con la entrada para la que se entrenó el modelo."""
+    if not query.strip():
+        raise ValueError("La query del cross-encoder no puede estar vacía.")
+    if not candidates:
+        return []
+    scores = [
+        float(score)
+        for score in encoder.rerank(
+            query,
+            [cross_encoder_passage(candidate) for candidate in candidates],
+        )
+    ]
+    if len(scores) != len(candidates):
+        raise RuntimeError(f"Se esperaban {len(candidates)} scores y llegaron {len(scores)}.")
+    return scores
+
+
 def cross_encoder_rerank(
     query: str,
     candidates: Sequence[RetrievalCandidate],
@@ -72,12 +103,7 @@ def cross_encoder_rerank(
     """Reordena sin añadir ni eliminar candidatos."""
     if not candidates:
         return []
-    scores = [
-        float(score)
-        for score in encoder.rerank(query, [candidate.embed_text for candidate in candidates])
-    ]
-    if len(scores) != len(candidates):
-        raise RuntimeError(f"Se esperaban {len(candidates)} scores y llegaron {len(scores)}.")
+    scores = cross_encoder_scores(query, candidates, encoder=encoder)
     rescored = [
         candidate.with_trace(rerank_score=score)
         for candidate, score in zip(candidates, scores, strict=True)
@@ -141,7 +167,7 @@ def benchmark_cross_encoder(
     baseline_rss = process.memory_info().rss
     available_ram = psutil.virtual_memory().available / 1024**2
     cpu_percent = psutil.cpu_percent(interval=0.5)
-    documents = [candidate.embed_text for candidate in candidates]
+    documents = [cross_encoder_passage(candidate) for candidate in candidates]
 
     with _sample_peak_rss() as peak:
         cold_started = time.perf_counter()
@@ -209,9 +235,9 @@ def listwise_messages(
         {
             "chunk_id": candidate.chunk_id,
             "document_id": candidate.document_id,
-            "text": candidate.embed_text
+            "text": cross_encoder_passage(candidate)
             if max_passage_chars is None
-            else candidate.embed_text[:max_passage_chars],
+            else cross_encoder_passage(candidate)[:max_passage_chars],
         }
         for candidate in candidates
     ]

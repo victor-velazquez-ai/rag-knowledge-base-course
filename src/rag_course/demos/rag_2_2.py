@@ -3,8 +3,10 @@
 from __future__ import annotations
 
 import time
+from io import BytesIO
 from pathlib import Path
 
+import pypdfium2 as pdfium
 from docling_core.types.doc import DoclingDocument
 
 from rag_course.capture import write_capture_package
@@ -17,6 +19,7 @@ from rag_course.demos._group1 import (
     validate_docling_benchmark,
 )
 from rag_course.demos.rag_2_1 import benchmark_entry
+from rag_course.heavy import guarded_heavy
 from rag_course.ingestion.table_chunks import build_table_row_chunks, parse_table_html
 
 LESSON_ID = "rag-2-2"
@@ -78,11 +81,37 @@ def render(chunk: dict, headers: list[str], known_cell: str) -> str:
         f"documento: {metadata['document_id']} | página: {metadata['page_start']}\n"
         f"headers: {' | '.join(headers)}\n"
         f"celda localizada: {known_cell}\n"
+        "página PDF renderizada: table-page.png\n"
         f"chunk_id estable: {chunk['chunk_id']}\n"
         f"pasaje: {chunk['page_content'].splitlines()[-1]}\n"
     )
 
 
+def render_pdf_page(pdf_path: Path, page_number: int) -> bytes:
+    """Renderiza la página 1-indexada que Docling asignó a la tabla."""
+    document = pdfium.PdfDocument(pdf_path)
+    try:
+        if not 1 <= page_number <= len(document):
+            raise ValueError(
+                f"La página {page_number} no existe en {pdf_path.name} ({len(document)} páginas)."
+            )
+        page = document[page_number - 1]
+        try:
+            bitmap = page.render(scale=2)
+            try:
+                image = bitmap.to_pil()
+                output = BytesIO()
+                image.save(output, format="PNG")
+                return output.getvalue()
+            finally:
+                bitmap.close()
+        finally:
+            page.close()
+    finally:
+        document.close()
+
+
+@guarded_heavy(LESSON_ID)
 def main() -> None:
     parser = demo_parser(LESSON_ID)
     parser.add_argument("--benchmark", type=Path, default=BENCHMARK)
@@ -99,11 +128,15 @@ def main() -> None:
         explicit=args.document_json,
         document_id="NSH-COMP-320",
     )
+    record = corpus_record()
     html, chunk, headers = table_evidence(
         document_path,
         known_cell=args.known_cell,
-        record=corpus_record(),
+        record=record,
     )
+    source_pdf = PROJECT_ROOT / record["pdf_path"]
+    page_number = int(chunk["metadata"]["page_start"])
+    page_png = render_pdf_page(source_pdf, page_number)
     stdout = render(chunk, headers, args.known_cell)
     write_capture_package(
         LESSON_ID,
@@ -123,10 +156,15 @@ def main() -> None:
         },
         artifacts={
             "table.html": html,
+            "table-page.png": page_png,
             "table-row-chunk.json": chunk,
         },
         capture_dir=args.capture_dir,
-        run_extra={"source_document_json": document_path.relative_to(PROJECT_ROOT).as_posix()},
+        run_extra={
+            "source_document_json": document_path.relative_to(PROJECT_ROOT).as_posix(),
+            "source_pdf": source_pdf.relative_to(PROJECT_ROOT).as_posix(),
+            "rendered_pdf_page": page_number,
+        },
     )
     print(stdout, end="")
 

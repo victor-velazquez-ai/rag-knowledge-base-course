@@ -22,7 +22,7 @@ from rag_course.raptor.retrieve import (
 from rag_course.security.tenancy import TENANT_SCHEMAS
 
 from ._group2_postgres import raw_psycopg_uri
-from ._group2_runtime import capture, evaluate_rows
+from ._group2_runtime import capture, evaluate_rows, guarded_capture
 from ._group2_support import (
     CourseChunk,
     RankedHit,
@@ -44,6 +44,7 @@ def _hits_from_tree(result: TreeRetrieval, chunks: dict[str, CourseChunk]) -> li
     ]
 
 
+@guarded_capture(LESSON_ID)
 def main() -> None:
     args = demo_parser(LESSON_ID).parse_args()
     started = time.perf_counter()

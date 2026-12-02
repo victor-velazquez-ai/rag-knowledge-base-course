@@ -1,0 +1,83 @@
+{
+  "all_separated": true,
+  "benchmark_id": "cross-encoder-sanity-v3",
+  "cases": [
+    {
+      "gold_chunk_id": "northstar-health:NSH-HR-101:2026.1:ce16a9b73b2f:0001",
+      "gold_document_id": "NSH-HR-101",
+      "gold_passage": "People Operations classifies each position as full-time, part-time, temporary, or per diem and as exempt or nonexempt under wage-and-hour requirements. Managers may not promise a classification change. A change becomes effective only after People Operations issues written confirmation and updates the HR record.\nFull-time employees receive 18 paid-time-off days per calendar year. PTO is credited and displayed through the timekeeping system according to the employee's eligibility date. Part-time and temporary employees should consult their written eligibility notice; the full-time allowance must not be assumed for another category.",
+      "gold_raw_score": -11.140036582946777,
+      "margin": 0.08914470672607422,
+      "query_id": "q01",
+      "question": "How much vacation do I get in a normal year?",
+      "separated": true,
+      "unrelated_chunk_id": "northstar-health:NSH-FAC-120:2026.1:07c35d5a65c8:0002",
+      "unrelated_document_id": "NSH-FAC-120",
+      "unrelated_passage": "Move away from the affected area without touching leaking, damaged, sparking, overheated, or unstable equipment. Warn nearby personnel and prevent casual entry from a safe position. Report what was observed rather than guessing at the cause. Do not silence an alarm or reset a building panel unless trained and directed.\nEmployees remain available for site instructions but should not crowd the entrance or call multiple vendors. The duty lead establishes one facilities response channel and one local operations contact.",
+      "unrelated_raw_score": -11.229181289672852
+    },
+    {
+      "gold_chunk_id": "northstar-health:NSH-IT-220:2026.2:e4371b321768:0001",
+      "gold_document_id": "NSH-IT-220",
+      "gold_passage": "Assigned device means serialized equipment recorded to an individual in the asset register. Business access includes a user account, group membership, application entitlement, virtual private network profile, and any physical authenticator linked to Northstar systems. Separation is the effective end of employment or a contract, whether voluntary or involuntary. Business day excludes Saturdays, Sundays, and Northstar-observed holidays.\n\nNorthstar equipment remains company property and may be reassigned, inspected for support purposes, or recovered when business need changes. Workers must use the issued configuration, keep the device in their control, and avoid lending it to family members or coworkers. Local administrator rights require an approved technical need and expire when that need ends.\nManagers request only the access necessary for a worker's current duties. Information Technology provisions access from an approved request, associates equipment to the recipient, and supplies return instructions at separation. Assigned devices must be returned within 5 business days after separation. This return period applies even when the worker is remote, on leave during the final week, or awaiting reimbursement for unrelated expenses.",
+      "gold_raw_score": -10.350378036499023,
+      "margin": 0.9616889953613281,
+      "query_id": "q02",
+      "question": "After I leave, how fast do I hand back my work laptp?",
+      "separated": true,
+      "unrelated_chunk_id": "northstar-health:NSH-FIN-210:2026.2:045f39c7ac5a:0000",
+      "unrelated_document_id": "NSH-FIN-210",
+      "unrelated_passage": "This standard defines financial approval for Northstar Health purchases before a commitment is made to a supplier. It separates authority to request goods or services from authority to approve expenditure, issue a purchase order, validate receipt, and release payment. The controls support budget discipline, competitive sourcing, accurate accounting, and a reviewable decision record.\n\nThe standard applies to purchases made with company funds, including goods, services, subscriptions, renewals, rentals, and facilities work. It covers purchase requisitions and any other approved buying channel. Payroll, employee benefit payments, tax remittances, and transactions governed by a separate treasury authorization are outside this document.\nSplitting a requirement into smaller requisitions, invoices, payment methods, or dates to avoid an approval threshold is prohibited. Related purchases that form one business need must be evaluated together. Finance or Procurement may aggregate transactions when scope, supplier, timing, or intended use shows that they are part of a single commitment.",
+      "unrelated_raw_score": -11.312067031860352
+    },
+    {
+      "gold_chunk_id": "northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001",
+      "gold_document_id": "NSH-FAC-120",
+      "gold_passage": "FAC-RED means close the affected zone and notify the facilities duty lead. The designation is used when a facilities condition requires immediate access control and coordinated assessment. It does not describe a medical condition or authorize staff to perform technical repairs.\nBuilding events use hotline category FAC-URGENT. The caller gives the site, floor or area, visible condition, time discovered, immediate access problem, and a safe callback location. If the hotline cannot be reached, use the published backup contact and keep the area controlled.\n\nThe affected zone is the smallest area that can be closed safely while assessment begins. The Facilities duty lead is the role coordinating building response. A site coordinator manages local communications and operational relocation. Reentry is the documented decision that ordinary access may resume, sometimes with stated limitations.",
+      "gold_raw_score": 2.6898159980773926,
+      "margin": 13.849032878875732,
+      "query_id": "q03",
+      "question": "What do we do when the building gets a red facilities alert?",
+      "separated": true,
+      "unrelated_chunk_id": "northstar-health:NSH-TRN-110:2026.1:46c400c66146:0002",
+      "unrelated_document_id": "NSH-TRN-110",
+      "unrelated_passage": "Learning Administration manages enrollment, reminders, records, and reports. Information Security owns learning objectives and approves content. Managers support timely completion and provide reasonable work time. Learners complete the course personally and report access problems. IT supports authentication and platform access; it does not alter training results.\n\nEmployees may discuss general security principles, but each learner completes required interactions and checks independently. Sharing answers, impersonating another learner, or recording false completion may be referred to the manager and People Operations. Accessibility assistance is arranged without changing the learning objective.",
+      "unrelated_raw_score": -11.15921688079834
+    }
+  ],
+  "corpus_hash": "c40b45bd9344075dd0ff9b0ad95c29257030135d27f486aef5b90b4242024e53",
+  "database": {
+    "pgdata": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\.cache\\pgdata",
+    "pgvector_extversion": "0.8.6",
+    "pid": 22108,
+    "postmaster_rss_mb": 21.574,
+    "process_count": 9,
+    "rss_mb": 118.625,
+    "server_version": "18.6"
+  },
+  "eval_hash": "c773b5e11da2fb1de2728111eb07dd723f1ead3d1b2f4b3d935b91b120630bed",
+  "input_contract": {
+    "embedding_context_used": false,
+    "left": "query",
+    "manual_truncation": false,
+    "right": "page_content passage text",
+    "title_prefix": false
+  },
+  "model_id": "Xenova/ms-marco-MiniLM-L-6-v2",
+  "pair_count": 3,
+  "runtime": "cross-encoder reranker (CPU)",
+  "selection_contract": {
+    "query_ids": [
+      "q01",
+      "q02",
+      "q03"
+    ],
+    "selected_before_scores": true,
+    "unrelated_documents": {
+      "NSH-FAC-120": "NSH-TRN-110",
+      "NSH-HR-101": "NSH-FAC-120",
+      "NSH-IT-220": "NSH-FIN-210"
+    }
+  },
+  "separated_count": 3
+}

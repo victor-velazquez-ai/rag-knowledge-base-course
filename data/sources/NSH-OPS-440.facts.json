@@ -1,0 +1,6 @@
+[
+  {"fact_id":"NSH-OPS-440-F01","statement":"The downtime kit is opened after confirmed EHR unavailability reaches the activation threshold.","value":"8 minutes","section":"Activation Threshold"},
+  {"fact_id":"NSH-OPS-440-F02","statement":"The designated EHR downtime kit has a fixed identifier.","value":"DT-12","section":"Activation Threshold"},
+  {"fact_id":"NSH-OPS-440-F03","statement":"Active-outage status entries follow a fixed interval.","value":"15 minutes","section":"Status Logging Cadence"},
+  {"fact_id":"NSH-OPS-440-F04","statement":"The operations downtime activity record has a designated identifier.","value":"OPS-DT-LOG","section":"Status Logging Cadence"}
+]

@@ -11,7 +11,7 @@ from rag_course.cli import demo_parser
 from rag_course.config import DATA_ROOT
 from rag_course.manifests import sha256_file
 
-from ._group2_runtime import capture, load_json, report_path
+from ._group2_runtime import capture, guarded_capture, load_json, report_path
 
 LESSON_ID = "rag-3-5"
 
@@ -21,6 +21,7 @@ def _aggregate(path: Path) -> dict[str, Any]:
     return dict(report.get("aggregates") or report.get("aggregate") or {})
 
 
+@guarded_capture(LESSON_ID)
 def main() -> None:
     args = demo_parser(LESSON_ID).parse_args()
     started = time.perf_counter()
@@ -53,7 +54,9 @@ def main() -> None:
             "p50_latency_ms": aggregate["p50_latency_ms"],
             "p95_latency_ms": aggregate["p95_latency_ms"],
             "unauthorized_hit_rate_at_5": aggregate["unauthorized_hit_rate_at_5"],
+            "unauthorized_n": aggregate["unauthorized_hit_rate_at_5_n"],
             "tenant_leak_rate_at_5": aggregate["tenant_leak_rate_at_5"],
+            "tenant_n": aggregate["tenant_leak_rate_at_5_n"],
             "source": path.relative_to(Path.cwd()).as_posix()
             if path.is_absolute()
             else path.as_posix(),
@@ -84,7 +87,7 @@ def main() -> None:
         "Ablation · mismo corpus, gold set y gates de seguridad",
         (
             "variant                         n   recall@5  MRR@10  delta_recall  delta_MRR  "
-            "p50 ms  p95 ms  unauthorized  tenant"
+            "p50 ms  p95 ms  unauthorized(n)  tenant(n)"
         ),
     ]
     pending = [row for row in matrix if row["status"] != "measured"]
@@ -98,7 +101,8 @@ def main() -> None:
             f"{row['variant']:<31} {row['relevance_n']:<3} {row['recall_at_5']:<9.4f} "
             f"{row['mrr_at_10']:<7.4f} {recall_delta:<8} {mrr_delta:<7} "
             f"{row['p50_latency_ms']:<7.3f} {row['p95_latency_ms']:<7.3f} "
-            f"{row['unauthorized_hit_rate_at_5']:<12.4f} {row['tenant_leak_rate_at_5']:.4f}"
+            f"{row['unauthorized_hit_rate_at_5']:.4f}({row['unauthorized_n']})       "
+            f"{row['tenant_leak_rate_at_5']:.4f}({row['tenant_n']})"
         )
         if row["improves_relevance"] is False:
             lines.append(f"  resultado={row['variant']} no mejoró ambas métricas de relevancia")

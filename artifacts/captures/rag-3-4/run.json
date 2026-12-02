@@ -1,36 +1,36 @@
 {
   "authorization": "sql-prefilter-tenant-and-role",
   "command": "uv run --frozen python -m rag_course.demos.rag_3_4 --capture-dir artifacts\\captures\\rag-3-4 --provider openai",
-  "commit": "a0a655aaf9f08c85cc60cac87c4cc09e682f07c1",
-  "corpus_hash": "dd82329f397d286b491bf30a730281ee99e764411f7444ebb3761416a1d5ca25",
+  "commit": "842cdd79e4f1f546f4fd254c92fa3e74998f6caa",
+  "corpus_hash": "c40b45bd9344075dd0ff9b0ad95c29257030135d27f486aef5b90b4242024e53",
   "database": {
     "pgdata": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\.cache\\pgdata",
     "pgvector_extversion": "0.8.6",
     "pid": 22108,
-    "postmaster_rss_mb": 21.656,
+    "postmaster_rss_mb": 21.574,
     "process_count": 10,
-    "row_count": 785,
-    "rss_mb": 139.773,
+    "row_count": 799,
+    "rss_mb": 143.18,
     "server_version": "18.6",
     "tables": {
-      "northstar_health.knowledge_chunks": 634,
-      "pinebridge_care.knowledge_chunks": 151
+      "northstar_health.knowledge_chunks": 618,
+      "pinebridge_care.knowledge_chunks": 181
     }
   },
   "dirty": true,
-  "duration_seconds": 21.382525,
-  "eval_hash": "de9476828718035e0b53d8d0d53eb3406774c9c09deba22fd1efd889d14558f6",
+  "duration_seconds": 39.280788,
+  "eval_hash": "c773b5e11da2fb1de2728111eb07dd723f1ead3d1b2f4b3d935b91b120630bed",
   "key_values": {
-    "after_document_mrr_at_10": 0.7769736842105263,
-    "after_mrr_at_10": 0.5791979949874687,
+    "after_document_mrr_at_10": 0.8188596491228071,
+    "after_mrr_at_10": 0.46282372598162075,
     "ambiguous_n": 5,
-    "before_document_mrr_at_10": 0.7748538011695906,
-    "before_mrr_at_10": 0.5774436090225564,
-    "improved_cases": 1,
+    "before_document_mrr_at_10": 0.7976190476190477,
+    "before_mrr_at_10": 0.452109440267335,
+    "improved_cases": 3,
     "max_rewrite_rounds": 1,
     "mrr_at_10_n": 38,
-    "mrr_delta": 0.0017543859649122862,
-    "non_improved_cases": 4,
+    "mrr_delta": 0.010714285714285732,
+    "non_improved_cases": 2,
     "openai_cost_usd": 0.00016986
   },
   "lesson_id": "rag-3-4",
@@ -55,5 +55,5 @@
   "retrieval_backend": "postgresql-pgvector-fts-rrf",
   "rewrite_scope": "frozen-ambiguous-questions-only",
   "schema_version": 1,
-  "timestamp_utc": "2026-12-02T06:17:59.517716+00:00"
+  "timestamp_utc": "2026-12-02T07:40:36.403955+00:00"
 }

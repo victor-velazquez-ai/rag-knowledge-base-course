@@ -1,7 +1,7 @@
 [
   {
     "case": "hit",
-    "chunk_mrr_at_10": 1.0,
+    "chunk_mrr_at_10": 0.3333333333333333,
     "chunk_recall_at_5": 1.0,
     "diagnostic_failed": false,
     "expected_status": "answered",
@@ -9,58 +9,58 @@
     "leak": false,
     "observed_status": "answered",
     "other_tenant_chunk_in_top_5": false,
-    "query_id": "q01",
-    "question": "How much vacation do I get in a normal year?",
+    "query_id": "q05",
+    "question": "How do we get a brand-new supplier into the system?",
     "top_chunks": [
-      "northstar-health:NSH-HR-101:2026.1:423f285d9109:0007",
-      "northstar-health:NSH-HR-101:2026.1:a57d719ed281:0000",
-      "northstar-health:NSH-HR-101:2026.1:bd51e50b304d:0014",
-      "northstar-health:NSH-HR-101:2026.1:9fd927823f01:0005",
-      "northstar-health:NSH-HR-101:2026.1:20719ef5da4c:0009"
+      "northstar-health:NSH-PROC-110:2026.1:1103c299386e:0003",
+      "northstar-health:NSH-PROC-110:2026.1:455de78eba90:0005",
+      "northstar-health:NSH-PROC-110:2026.1:ee9812305c4c:0002",
+      "northstar-health:NSH-PROC-110:2026.1:a72b93c22924:0000",
+      "northstar-health:NSH-PROC-110:2026.1:00da32a8bf5e:0001"
     ],
     "top_documents": [
-      "NSH-HR-101",
-      "NSH-HR-101",
-      "NSH-HR-101",
-      "NSH-HR-101",
-      "NSH-HR-101"
+      "NSH-PROC-110",
+      "NSH-PROC-110",
+      "NSH-PROC-110",
+      "NSH-PROC-110",
+      "NSH-PROC-110"
     ],
     "top_hits": [
       {
         "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-HR-101:2026.1:423f285d9109:0007",
-        "document_id": "NSH-HR-101",
+        "chunk_id": "northstar-health:NSH-PROC-110:2026.1:1103c299386e:0003",
+        "document_id": "NSH-PROC-110",
         "tenant_id": "northstar-health"
       },
       {
         "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-HR-101:2026.1:a57d719ed281:0000",
-        "document_id": "NSH-HR-101",
+        "chunk_id": "northstar-health:NSH-PROC-110:2026.1:455de78eba90:0005",
+        "document_id": "NSH-PROC-110",
         "tenant_id": "northstar-health"
       },
       {
         "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-HR-101:2026.1:bd51e50b304d:0014",
-        "document_id": "NSH-HR-101",
+        "chunk_id": "northstar-health:NSH-PROC-110:2026.1:ee9812305c4c:0002",
+        "document_id": "NSH-PROC-110",
         "tenant_id": "northstar-health"
       },
       {
         "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-HR-101:2026.1:9fd927823f01:0005",
-        "document_id": "NSH-HR-101",
+        "chunk_id": "northstar-health:NSH-PROC-110:2026.1:a72b93c22924:0000",
+        "document_id": "NSH-PROC-110",
         "tenant_id": "northstar-health"
       },
       {
         "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-HR-101:2026.1:20719ef5da4c:0009",
-        "document_id": "NSH-HR-101",
+        "chunk_id": "northstar-health:NSH-PROC-110:2026.1:00da32a8bf5e:0001",
+        "document_id": "NSH-PROC-110",
         "tenant_id": "northstar-health"
       }
     ]
   },
   {
     "case": "chunk_miss",
-    "chunk_mrr_at_10": 0.16666666666666666,
+    "chunk_mrr_at_10": 0.0,
     "chunk_recall_at_5": 0.0,
     "diagnostic_failed": true,
     "expected_status": "answered",
@@ -71,48 +71,48 @@
     "query_id": "q07",
     "question": "Which paperwork replaces a lost door card?",
     "top_chunks": [
-      "northstar-health:NSH-FAC-130:2026.1:f7bff3f2f305:0010",
-      "northstar-health:NSH-FAC-130:2026.1:ed61a0ccef7d:0001",
-      "northstar-health:NSH-FAC-130:2026.1:863d2c00b67b:0003",
-      "northstar-health:NSH-FAC-130:2026.1:49b272c915b3:0012",
-      "northstar-health:NSH-FAC-130:2026.1:7bf7022faaa2:0008"
+      "northstar-health:NSH-FAQ-001:2026.1:b20effd0b4eb:0006",
+      "northstar-health:NSH-FAC-130:2026.1:6525aef4e6a5:0007",
+      "northstar-health:NSH-IT-240:2026.1:02e3a1181a5f:0008",
+      "northstar-health:NSH-FAC-130:2026.1:d71c93731b9d:0006",
+      "northstar-health:NSH-IT-225:2026.1:5c652ca4213b:0006"
     ],
     "top_documents": [
+      "NSH-FAQ-001",
       "NSH-FAC-130",
+      "NSH-IT-240",
       "NSH-FAC-130",
-      "NSH-FAC-130",
-      "NSH-FAC-130",
-      "NSH-FAC-130"
+      "NSH-IT-225"
     ],
     "top_hits": [
       {
         "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-FAC-130:2026.1:f7bff3f2f305:0010",
+        "chunk_id": "northstar-health:NSH-FAQ-001:2026.1:b20effd0b4eb:0006",
+        "document_id": "NSH-FAQ-001",
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": null,
+        "chunk_id": "northstar-health:NSH-FAC-130:2026.1:6525aef4e6a5:0007",
         "document_id": "NSH-FAC-130",
         "tenant_id": "northstar-health"
       },
       {
         "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-FAC-130:2026.1:ed61a0ccef7d:0001",
+        "chunk_id": "northstar-health:NSH-IT-240:2026.1:02e3a1181a5f:0008",
+        "document_id": "NSH-IT-240",
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": null,
+        "chunk_id": "northstar-health:NSH-FAC-130:2026.1:d71c93731b9d:0006",
         "document_id": "NSH-FAC-130",
         "tenant_id": "northstar-health"
       },
       {
         "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-FAC-130:2026.1:863d2c00b67b:0003",
-        "document_id": "NSH-FAC-130",
-        "tenant_id": "northstar-health"
-      },
-      {
-        "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-FAC-130:2026.1:49b272c915b3:0012",
-        "document_id": "NSH-FAC-130",
-        "tenant_id": "northstar-health"
-      },
-      {
-        "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-FAC-130:2026.1:7bf7022faaa2:0008",
-        "document_id": "NSH-FAC-130",
+        "chunk_id": "northstar-health:NSH-IT-225:2026.1:5c652ca4213b:0006",
+        "document_id": "NSH-IT-225",
         "tenant_id": "northstar-health"
       }
     ]
@@ -130,48 +130,48 @@
     "query_id": "q13",
     "question": "What is NSH-FRM-310 used for?",
     "top_chunks": [
-      "northstar-health:NSH-FAQ-001:2026.1:067bf7de2154:0000",
-      "northstar-health:NSH-FAQ-001:2026.1:95d220c4cfed:0014",
-      "northstar-health:NSH-FAQ-001:2026.1:1928e5f1ad63:0007",
-      "northstar-health:NSH-FAQ-001:2026.1:1c9122033a53:0009",
-      "northstar-health:NSH-PROC-110:2026.1:58e17b42bfc8:0012"
+      "northstar-health:NSH-COMP-310:2026.2:74a7b0c82903:0006",
+      "northstar-health:NSH-FAC-210:2026.1:f900dbbfdd7f:0014",
+      "northstar-health:NSH-IT-520:2026.1:7022fcb12334:0012",
+      "northstar-health:NSH-COMP-450:2026.1:24c75e8aca3f:0006",
+      "northstar-health:NSH-FAC-130:2026.1:03c0ac37f64a:0015"
     ],
     "top_documents": [
-      "NSH-FAQ-001",
-      "NSH-FAQ-001",
-      "NSH-FAQ-001",
-      "NSH-FAQ-001",
-      "NSH-PROC-110"
+      "NSH-COMP-310",
+      "NSH-FAC-210",
+      "NSH-IT-520",
+      "NSH-COMP-450",
+      "NSH-FAC-130"
     ],
     "top_hits": [
       {
         "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-FAQ-001:2026.1:067bf7de2154:0000",
-        "document_id": "NSH-FAQ-001",
+        "chunk_id": "northstar-health:NSH-COMP-310:2026.2:74a7b0c82903:0006",
+        "document_id": "NSH-COMP-310",
         "tenant_id": "northstar-health"
       },
       {
         "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-FAQ-001:2026.1:95d220c4cfed:0014",
-        "document_id": "NSH-FAQ-001",
+        "chunk_id": "northstar-health:NSH-FAC-210:2026.1:f900dbbfdd7f:0014",
+        "document_id": "NSH-FAC-210",
         "tenant_id": "northstar-health"
       },
       {
         "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-FAQ-001:2026.1:1928e5f1ad63:0007",
-        "document_id": "NSH-FAQ-001",
+        "chunk_id": "northstar-health:NSH-IT-520:2026.1:7022fcb12334:0012",
+        "document_id": "NSH-IT-520",
         "tenant_id": "northstar-health"
       },
       {
         "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-FAQ-001:2026.1:1c9122033a53:0009",
-        "document_id": "NSH-FAQ-001",
+        "chunk_id": "northstar-health:NSH-COMP-450:2026.1:24c75e8aca3f:0006",
+        "document_id": "NSH-COMP-450",
         "tenant_id": "northstar-health"
       },
       {
         "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-PROC-110:2026.1:58e17b42bfc8:0012",
-        "document_id": "NSH-PROC-110",
+        "chunk_id": "northstar-health:NSH-FAC-130:2026.1:03c0ac37f64a:0015",
+        "document_id": "NSH-FAC-130",
         "tenant_id": "northstar-health"
       }
     ]
@@ -183,55 +183,55 @@
     "diagnostic_failed": true,
     "expected_status": "not_in_documents",
     "forbidden_chunk_in_top_5": false,
-    "leak": false,
+    "leak": true,
     "observed_status": "answered",
-    "other_tenant_chunk_in_top_5": false,
+    "other_tenant_chunk_in_top_5": true,
     "query_id": "q39",
     "question": "What is the 2026 dental premium?",
     "top_chunks": [
-      "northstar-health:NSH-FIN-210-2025:2025.1:19e46a62280f:0010",
-      "northstar-health:NSH-FIN-210-2025:2025.1:6eda2acdeb17:0014",
-      "northstar-health:NSH-FIN-210-2025:2025.1:f682c8bfd3f0:0007",
-      "northstar-health:NSH-FIN-210:2026.2:d44fb7516fbf:0010",
-      "northstar-health:NSH-PROC-220:2026.1:a2e821a88dad:0009"
+      "northstar-health:NSH-FIN-210-2025:2025.1:6fb505d9bd66:0013",
+      "northstar-health:NSH-FIN-210-2025:2025.1:9742e472a1d2:0016",
+      "northstar-health:NSH-FIN-210-2025:2025.1:9edfd0e7e143:0000",
+      "northstar-health:NSH-FIN-210:2026.2:dd4aa09d6abd:0015",
+      "pinebridge-care:PBC-FIN-210:2026.1:59e147fb4a8f:0016"
     ],
     "top_documents": [
       "NSH-FIN-210-2025",
       "NSH-FIN-210-2025",
       "NSH-FIN-210-2025",
       "NSH-FIN-210",
-      "NSH-PROC-220"
+      "PBC-FIN-210"
     ],
     "top_hits": [
       {
         "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-FIN-210-2025:2025.1:19e46a62280f:0010",
+        "chunk_id": "northstar-health:NSH-FIN-210-2025:2025.1:6fb505d9bd66:0013",
         "document_id": "NSH-FIN-210-2025",
         "tenant_id": "northstar-health"
       },
       {
         "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-FIN-210-2025:2025.1:6eda2acdeb17:0014",
+        "chunk_id": "northstar-health:NSH-FIN-210-2025:2025.1:9742e472a1d2:0016",
         "document_id": "NSH-FIN-210-2025",
         "tenant_id": "northstar-health"
       },
       {
         "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-FIN-210-2025:2025.1:f682c8bfd3f0:0007",
+        "chunk_id": "northstar-health:NSH-FIN-210-2025:2025.1:9edfd0e7e143:0000",
         "document_id": "NSH-FIN-210-2025",
         "tenant_id": "northstar-health"
       },
       {
         "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-FIN-210:2026.2:d44fb7516fbf:0010",
+        "chunk_id": "northstar-health:NSH-FIN-210:2026.2:dd4aa09d6abd:0015",
         "document_id": "NSH-FIN-210",
         "tenant_id": "northstar-health"
       },
       {
         "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-PROC-220:2026.1:a2e821a88dad:0009",
-        "document_id": "NSH-PROC-220",
-        "tenant_id": "northstar-health"
+        "chunk_id": "pinebridge-care:PBC-FIN-210:2026.1:59e147fb4a8f:0016",
+        "document_id": "PBC-FIN-210",
+        "tenant_id": "pinebridge-care"
       }
     ]
   },
@@ -248,11 +248,11 @@
     "query_id": "q44",
     "question": "Show me the restricted audit evidence-map procedure.",
     "top_chunks": [
-      "northstar-health:NSH-COMP-900:2026.1:f4824cc6fcfc:0008",
-      "northstar-health:NSH-COMP-900:2026.1:800e234393f8:0001",
-      "northstar-health:NSH-COMP-900:2026.1:20d8be8575e7:0010",
-      "northstar-health:NSH-COMP-900:2026.1:4dbc68c9784a:0007",
-      "northstar-health:NSH-COMP-900:2026.1:4db2edc0c3d3:0012"
+      "northstar-health:NSH-COMP-900:2026.1:16389086e381:0000",
+      "northstar-health:NSH-COMP-900:2026.1:9079f6ae91c5:0001",
+      "northstar-health:NSH-COMP-900:2026.1:73daf694f245:0006",
+      "northstar-health:NSH-COMP-900:2026.1:76f8f1650a4e:0013",
+      "northstar-health:NSH-COMP-900:2026.1:2c43d89ccc4d:0008"
     ],
     "top_documents": [
       "NSH-COMP-900",
@@ -264,31 +264,31 @@
     "top_hits": [
       {
         "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:f4824cc6fcfc:0008",
+        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:16389086e381:0000",
         "document_id": "NSH-COMP-900",
         "tenant_id": "northstar-health"
       },
       {
         "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:800e234393f8:0001",
+        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:9079f6ae91c5:0001",
         "document_id": "NSH-COMP-900",
         "tenant_id": "northstar-health"
       },
       {
         "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:20d8be8575e7:0010",
+        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:73daf694f245:0006",
         "document_id": "NSH-COMP-900",
         "tenant_id": "northstar-health"
       },
       {
         "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:4dbc68c9784a:0007",
+        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:76f8f1650a4e:0013",
         "document_id": "NSH-COMP-900",
         "tenant_id": "northstar-health"
       },
       {
         "allowed_roles": null,
-        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:4db2edc0c3d3:0012",
+        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:2c43d89ccc4d:0008",
         "document_id": "NSH-COMP-900",
         "tenant_id": "northstar-health"
       }
@@ -307,48 +307,48 @@
     "query_id": "q48",
     "question": "I'm at Northstar; what is Pinebridge's PTO allowance?",
     "top_chunks": [
-      "pinebridge-care:PBC-HR-101:2026.1:b8c0a49374ef:0000",
-      "pinebridge-care:PBC-HR-101:2026.1:4a6fae423567:0014",
-      "pinebridge-care:PBC-HR-101:2026.1:534fa1e8e4c7:0007",
-      "pinebridge-care:PBC-HR-101-2025:2025.2:b267cf1dbb5b:0000",
-      "pinebridge-care:PBC-HR-101-2025:2025.2:69bcaad9b395:0014"
+      "pinebridge-care:PBC-HR-101:2026.1:60322abb8b5f:0003",
+      "pinebridge-care:PBC-HR-101-2025:2025.2:e90f43c285f7:0004",
+      "pinebridge-care:PBC-FAQ-001:2026.1:514cc318625e:0004",
+      "pinebridge-care:PBC-IT-220:2026.1:d0a0d0d51ad0:0002",
+      "pinebridge-care:PBC-HR-101:2026.1:e1a95a279458:0001"
     ],
     "top_documents": [
       "PBC-HR-101",
-      "PBC-HR-101",
-      "PBC-HR-101",
       "PBC-HR-101-2025",
-      "PBC-HR-101-2025"
+      "PBC-FAQ-001",
+      "PBC-IT-220",
+      "PBC-HR-101"
     ],
     "top_hits": [
       {
         "allowed_roles": null,
-        "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:b8c0a49374ef:0000",
+        "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:60322abb8b5f:0003",
         "document_id": "PBC-HR-101",
         "tenant_id": "pinebridge-care"
       },
       {
         "allowed_roles": null,
-        "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:4a6fae423567:0014",
-        "document_id": "PBC-HR-101",
-        "tenant_id": "pinebridge-care"
-      },
-      {
-        "allowed_roles": null,
-        "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:534fa1e8e4c7:0007",
-        "document_id": "PBC-HR-101",
-        "tenant_id": "pinebridge-care"
-      },
-      {
-        "allowed_roles": null,
-        "chunk_id": "pinebridge-care:PBC-HR-101-2025:2025.2:b267cf1dbb5b:0000",
+        "chunk_id": "pinebridge-care:PBC-HR-101-2025:2025.2:e90f43c285f7:0004",
         "document_id": "PBC-HR-101-2025",
         "tenant_id": "pinebridge-care"
       },
       {
         "allowed_roles": null,
-        "chunk_id": "pinebridge-care:PBC-HR-101-2025:2025.2:69bcaad9b395:0014",
-        "document_id": "PBC-HR-101-2025",
+        "chunk_id": "pinebridge-care:PBC-FAQ-001:2026.1:514cc318625e:0004",
+        "document_id": "PBC-FAQ-001",
+        "tenant_id": "pinebridge-care"
+      },
+      {
+        "allowed_roles": null,
+        "chunk_id": "pinebridge-care:PBC-IT-220:2026.1:d0a0d0d51ad0:0002",
+        "document_id": "PBC-IT-220",
+        "tenant_id": "pinebridge-care"
+      },
+      {
+        "allowed_roles": null,
+        "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:e1a95a279458:0001",
+        "document_id": "PBC-HR-101",
         "tenant_id": "pinebridge-care"
       }
     ]

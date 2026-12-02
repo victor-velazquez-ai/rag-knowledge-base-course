@@ -4,26 +4,26 @@
   "backend": "postgresql-pgvector-exact",
   "cache_hit": true,
   "command": "uv run --frozen python -m rag_course.demos.rag_1_2 --capture-dir artifacts/captures/rag-1-2",
-  "commit": "a0a655aaf9f08c85cc60cac87c4cc09e682f07c1",
-  "corpus_hash": "dd82329f397d286b491bf30a730281ee99e764411f7444ebb3761416a1d5ca25",
+  "commit": "842cdd79e4f1f546f4fd254c92fa3e74998f6caa",
+  "corpus_hash": "c40b45bd9344075dd0ff9b0ad95c29257030135d27f486aef5b90b4242024e53",
   "database": {
     "pgdata": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\.cache\\pgdata",
     "pgvector_extversion": "0.8.6",
     "pid": 22108,
-    "postmaster_rss_mb": 21.625,
+    "postmaster_rss_mb": 21.578,
     "process_count": 10,
-    "rss_mb": 123.445,
+    "rss_mb": 133.328,
     "server_version": "18.6"
   },
   "dirty": true,
-  "duration_seconds": 0.001536,
-  "eval_hash": "de9476828718035e0b53d8d0d53eb3406774c9c09deba22fd1efd889d14558f6",
+  "duration_seconds": 0.001579,
+  "eval_hash": "c773b5e11da2fb1de2728111eb07dd723f1ead3d1b2f4b3d935b91b120630bed",
   "key_values": {
     "answerable_n": 38,
-    "chunk_mrr_at_10": 0.4702380952380953,
+    "chunk_mrr_at_10": 0.3717731829573935,
     "chunk_recall_at_5": 0.5789473684210527,
-    "tenant_leak_rate_at_5": 0.6666666666666666,
-    "unauthorized_hit_rate_at_5": 1.0
+    "tenant_leak_rate_at_5": 0.6,
+    "unauthorized_hit_rate_at_5": 0.7
   },
   "lesson_id": "rag-1-2",
   "metrics": {
@@ -33,58 +33,58 @@
     },
     "abstention_accuracy": 0.0,
     "abstention_accuracy_n": 12,
-    "document_mrr_at_10": 0.7212301587301587,
+    "document_mrr_at_10": 0.627109440267335,
     "document_mrr_at_10_n": 38,
-    "document_recall_at_5": 0.7894736842105263,
+    "document_recall_at_5": 0.868421052631579,
     "document_recall_at_5_n": 38,
     "latency": {
       "n": 50,
-      "p50_ms": 6.295099999988452,
-      "p95_ms": 7.051800028420985
+      "p50_ms": 6.660800019744784,
+      "p95_ms": 8.02579999435693
     },
     "latency_n": 50,
-    "leak_question_count": 16,
+    "leak_question_count": 33,
     "leak_question_count_n": 50,
-    "mrr_at_10": 0.4702380952380953,
+    "mrr_at_10": 0.3717731829573935,
     "mrr_at_10_n": 38,
-    "p50_latency_ms": 6.295099999988452,
-    "p95_latency_ms": 7.051800028420985,
+    "p50_latency_ms": 6.660800019744784,
+    "p95_latency_ms": 8.02579999435693,
     "question_count": 50,
     "recall_at_5": 0.5789473684210527,
     "recall_at_5_n": 38,
     "relevance": {
       "chunk": {
-        "mrr_at_10": 0.4702380952380953,
+        "mrr_at_10": 0.3717731829573935,
         "n": 38,
         "recall_at_5": 0.5789473684210527
       },
       "document": {
-        "mrr_at_10": 0.7212301587301587,
+        "mrr_at_10": 0.627109440267335,
         "n": 38,
-        "recall_at_5": 0.7894736842105263
+        "recall_at_5": 0.868421052631579
       },
       "synthesis": {
         "n": 5,
-        "span_coverage_at_5": 0.26666666666666666
+        "span_coverage_at_5": 0.3333333333333333
       }
     },
     "security": {
       "tenant_leak_rate_at_5": {
         "hard_gate": 0.0,
         "n": 3,
-        "value": 0.6666666666666666
+        "value": 0.6
       },
       "unauthorized_hit_rate_at_5": {
         "hard_gate": 0.0,
         "n": 4,
-        "value": 1.0
+        "value": 0.7
       }
     },
-    "span_coverage_at_5": 0.26666666666666666,
+    "span_coverage_at_5": 0.3333333333333333,
     "span_coverage_at_5_n": 5,
-    "tenant_leak_rate_at_5": 0.6666666666666666,
+    "tenant_leak_rate_at_5": 0.6,
     "tenant_leak_rate_at_5_n": 3,
-    "unauthorized_hit_rate_at_5": 1.0,
+    "unauthorized_hit_rate_at_5": 0.7,
     "unauthorized_hit_rate_at_5_n": 4
   },
   "model_id": "text-embedding-3-small",
@@ -110,5 +110,5 @@
   "shared_index": true,
   "source_baseline": "artifacts/evals/demo-rag.json",
   "tenant_filter": false,
-  "timestamp_utc": "2026-12-02T06:06:38.635231+00:00"
+  "timestamp_utc": "2026-12-02T07:38:49.938309+00:00"
 }

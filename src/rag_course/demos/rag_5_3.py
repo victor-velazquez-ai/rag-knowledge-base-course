@@ -17,7 +17,7 @@ from psycopg.types.json import Jsonb
 from rag_course.cli import demo_parser
 from rag_course.config import ARTIFACTS_ROOT, DATA_ROOT, PROJECT_ROOT
 from rag_course.db import database_url, server_info
-from rag_course.generation.demo_support import emit_capture
+from rag_course.generation.demo_support import capture_guard, emit_capture
 from rag_course.ingestion.index import TABLE_NAME, reconcile_cached_index
 from rag_course.manifests import sha256_file
 from rag_course.security.corpus_view import chunks_for_document, load_chunks
@@ -574,6 +574,7 @@ def run_update_transaction(connection_url: str) -> dict[str, Any]:
     }
 
 
+@capture_guard
 def main() -> None:
     args = demo_parser(LESSON_ID).parse_args()
     started = time.perf_counter()

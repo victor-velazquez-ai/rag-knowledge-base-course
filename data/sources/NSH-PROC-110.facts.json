@@ -1,0 +1,32 @@
+[
+  {
+    "fact_id": "NSH-PROC-110-F01",
+    "statement": "New vendors begin in ticket category VEN-NEW.",
+    "value": "VEN-NEW",
+    "section": "Intake Category"
+  },
+  {
+    "fact_id": "NSH-PROC-110-F02",
+    "statement": "Procurement cannot activate a high-risk vendor until NSH-FRM-450 is complete.",
+    "value": "NSH-FRM-450",
+    "section": "High-Risk Vendors"
+  },
+  {
+    "fact_id": "NSH-PROC-110-F03",
+    "statement": "The activation restriction applies to a high-risk vendor.",
+    "value": "high-risk vendor",
+    "section": "High-Risk Vendors"
+  },
+  {
+    "fact_id": "NSH-PROC-110-F04",
+    "statement": "The duplicate-vendor error code is VEN-DUP-2.",
+    "value": "VEN-DUP-2",
+    "section": "Duplicate-Vendor Alert"
+  },
+  {
+    "fact_id": "NSH-PROC-110-F05",
+    "statement": "VEN-DUP-2 routes to master-data review.",
+    "value": "master-data review",
+    "section": "Duplicate-Vendor Alert"
+  }
+]

@@ -4,7 +4,7 @@
   "name": "NSH-OPS-430",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 13385146324849521188,
+    "binary_hash": 11679957938099367750,
     "filename": "NSH-OPS-430.pdf"
   },
   "furniture": {
@@ -78,22 +78,7 @@
         "$ref": "#/texts/19"
       },
       {
-        "$ref": "#/texts/20"
-      },
-      {
-        "$ref": "#/texts/21"
-      },
-      {
-        "$ref": "#/texts/22"
-      },
-      {
-        "$ref": "#/texts/23"
-      },
-      {
-        "$ref": "#/texts/24"
-      },
-      {
-        "$ref": "#/texts/25"
+        "$ref": "#/groups/0"
       },
       {
         "$ref": "#/texts/26"
@@ -150,25 +135,7 @@
         "$ref": "#/texts/43"
       },
       {
-        "$ref": "#/texts/44"
-      },
-      {
-        "$ref": "#/texts/45"
-      },
-      {
-        "$ref": "#/texts/46"
-      },
-      {
-        "$ref": "#/texts/47"
-      },
-      {
-        "$ref": "#/texts/48"
-      },
-      {
-        "$ref": "#/texts/49"
-      },
-      {
-        "$ref": "#/texts/50"
+        "$ref": "#/groups/1"
       },
       {
         "$ref": "#/texts/51"
@@ -184,13 +151,250 @@
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/groups/2"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/texts/87"
+      },
+      {
+        "$ref": "#/texts/88"
+      },
+      {
+        "$ref": "#/texts/89"
+      },
+      {
+        "$ref": "#/texts/90"
+      },
+      {
+        "$ref": "#/groups/3"
+      },
+      {
+        "$ref": "#/texts/96"
+      },
+      {
+        "$ref": "#/texts/97"
+      },
+      {
+        "$ref": "#/texts/98"
+      },
+      {
+        "$ref": "#/texts/99"
+      },
+      {
+        "$ref": "#/texts/100"
+      },
+      {
+        "$ref": "#/tables/1"
+      },
+      {
+        "$ref": "#/texts/101"
+      },
+      {
+        "$ref": "#/texts/102"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/20"
+        },
+        {
+          "$ref": "#/texts/21"
+        },
+        {
+          "$ref": "#/texts/22"
+        },
+        {
+          "$ref": "#/texts/23"
+        },
+        {
+          "$ref": "#/texts/24"
+        },
+        {
+          "$ref": "#/texts/25"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/44"
+        },
+        {
+          "$ref": "#/texts/45"
+        },
+        {
+          "$ref": "#/texts/46"
+        },
+        {
+          "$ref": "#/texts/47"
+        },
+        {
+          "$ref": "#/texts/48"
+        },
+        {
+          "$ref": "#/texts/49"
+        },
+        {
+          "$ref": "#/texts/50"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/67"
+        },
+        {
+          "$ref": "#/texts/68"
+        },
+        {
+          "$ref": "#/texts/69"
+        },
+        {
+          "$ref": "#/texts/70"
+        },
+        {
+          "$ref": "#/texts/71"
+        },
+        {
+          "$ref": "#/texts/72"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/91"
+        },
+        {
+          "$ref": "#/texts/92"
+        },
+        {
+          "$ref": "#/texts/93"
+        },
+        {
+          "$ref": "#/texts/94"
+        },
+        {
+          "$ref": "#/texts/95"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -259,9 +463,9 @@
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -287,9 +491,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 716.37,
-            "r": 341.055,
-            "b": 702.495,
+            "t": 725.0120000000001,
+            "r": 321.7739999999999,
+            "b": 712.062,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -315,19 +519,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 704.499,
+            "r": 149.868,
+            "b": 694.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            17
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Purpose and Scope",
+      "text": "Purpose and Scope",
       "level": 1
     },
     {
@@ -343,50 +547,22 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 664.6856,
-            "r": 462.2707999999999,
-            "b": 591.3756,
+            "t": 684.9194,
+            "r": 457.92569999999967,
+            "b": 643.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            590
+            403
           ]
         }
       ],
-      "orig": "The site lead opens OPS-INC-3 for cross-team operational coordination. This section is identified as NSH-OPS-430-P01-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The site lead opens OPS-INC-3 for cross-team operational coordination. This section is identified as NSH-OPS-430-P01-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This guide establishes one coordination method for disruptions that affect more than one Northstar Health operating function. It applies to site access failures, utility interruptions, supply shortages, unavailable shared systems, vendor delays, and other events that require a common operating picture. It does not replace emergency instructions, information-security response, or compliance reporting.",
+      "text": "This guide establishes one coordination method for disruptions that affect more than one Northstar Health operating function. It applies to site access failures, utility interruptions, supply shortages, unavailable shared systems, vendor delays, and other events that require a common operating picture. It does not replace emergency instructions, information-security response, or compliance reporting."
     },
     {
       "self_ref": "#/texts/6",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 1,
-          "bbox": {
-            "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            22
-          ]
-        }
-      ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/7",
       "parent": {
         "$ref": "#/body"
       },
@@ -398,22 +574,22 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 476.01560000000006,
-            "b": 481.2156,
+            "t": 636.3194,
+            "r": 460.6646999999996,
+            "b": 595.1619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            593
+            333
           ]
         }
       ],
-      "orig": "Compliance reporting still follows NSH-COMP-310 and its 24-hour deadline. This section is identified as NSH-OPS-430-P01-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Compliance reporting still follows NSH-COMP-310 and its 24-hour deadline. This section is identified as NSH-OPS-430-P01-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The guide is used by Clinic Operations Coordinators, Site Leads, Facilities Duty Leads, IT Duty Managers, and Compliance Duty staff. Routine work orders and ordinary service tickets remain in their normal queues unless their combined effect disrupts site operations. No entry in a coordination record may contain patient information.",
+      "text": "The guide is used by Clinic Operations Coordinators, Site Leads, Facilities Duty Leads, IT Duty Managers, and Compliance Duty staff. Routine work orders and ordinary service tickets remain in their normal queues unless their combined effect disrupts site operations. No entry in a coordination record may contain patient information."
     },
     {
-      "self_ref": "#/texts/8",
+      "self_ref": "#/texts/7",
       "parent": {
         "$ref": "#/body"
       },
@@ -425,20 +601,47 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
+            "t": 589.299,
+            "r": 156.2625,
+            "b": 579.5865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            36
+            19
           ]
         }
       ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
+      "orig": "Coordination Record",
+      "text": "Coordination Record",
       "level": 1
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 569.7194,
+            "r": 482.82569999999976,
+            "b": 528.5618999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            329
+          ]
+        }
+      ],
+      "orig": "The Site Lead opens OPS-INC-3 when a cross-team operational disruption needs an assigned lead, shared timeline, restoration dependency, or recurring status. The case is the operating record for decisions, owners, dependencies, and summaries. It is not the reporting form for a privacy, compliance, safety, or security obligation.",
+      "text": "The Site Lead opens OPS-INC-3 when a cross-team operational disruption needs an assigned lead, shared timeline, restoration dependency, or recurring status. The case is the operating record for decisions, owners, dependencies, and summaries. It is not the reporting form for a privacy, compliance, safety, or security obligation."
     },
     {
       "self_ref": "#/texts/9",
@@ -453,22 +656,132 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 444.3656,
-            "r": 469.8791999999999,
-            "b": 371.05559999999997,
+            "t": 521.1193999999999,
+            "r": 443.1516999999996,
+            "b": 491.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            572
+            295
           ]
         }
       ],
-      "orig": "IT security events retain their SEC-P severity code. This section is identified as NSH-OPS-430-P01-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "IT security events retain their SEC-P severity code. This section is identified as NSH-OPS-430-P01-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The initial entry identifies the affected site or service, discovery time, reporting function, present operational effect, lead role, and next review. Confirmed observations are separated from estimates. If the event began before the case was created, note both discovery and case-opening times.",
+      "text": "The initial entry identifies the affected site or service, discovery time, reporting function, present operational effect, lead role, and next review. Confirmed observations are separated from estimates. If the event began before the case was created, note both discovery and case-opening times."
     },
     {
       "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 485.259,
+            "r": 105.5265,
+            "b": 475.54650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "Key Terms",
+      "text": "Key Terms",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 465.67940000000004,
+            "r": 463.4368999999997,
+            "b": 424.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            430
+          ]
+        }
+      ],
+      "orig": "Coordination lead means the role accountable for the common operating picture. Workstream owner means the function responsible for one recovery activity. Operational effect describes a constraint on rooms, scheduling, supplies, staffing coordination, facilities, or shared business systems. Restoration means the affected function has returned to an accepted operating condition; it does not mean every follow-up task is complete.",
+      "text": "Coordination lead means the role accountable for the common operating picture. Workstream owner means the function responsible for one recovery activity. Operational effect describes a constraint on rooms, scheduling, supplies, staffing coordination, facilities, or shared business systems. Restoration means the affected function has returned to an accepted operating condition; it does not mean every follow-up task is complete."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 418.659,
+            "r": 98.50199999999998,
+            "b": 408.9465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "Authority",
+      "text": "Authority",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 399.0794,
+            "r": 483.77189999999973,
+            "b": 369.0819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            302
+          ]
+        }
+      ],
+      "orig": "The Site Lead approves local operating changes. Facilities and IT control work within their technical areas. Compliance decides reporting obligations. The coordination lead may request updates and expose dependencies but may not accept a task for another function or distribute its restricted evidence.",
+      "text": "The Site Lead approves local operating changes. Facilities and IT control work within their technical areas. Compliance decides reporting obligations. The coordination lead may request updates and expose dependencies but may not accept a task for another function or distribute its restricted evidence."
+    },
+    {
+      "self_ref": "#/texts/14",
       "parent": {
         "$ref": "#/body"
       },
@@ -495,7 +808,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/15",
       "parent": {
         "$ref": "#/body"
       },
@@ -522,7 +835,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/16",
       "parent": {
         "$ref": "#/body"
       },
@@ -549,7 +862,7 @@
       "text": "NSH-OPS-430"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/17",
       "parent": {
         "$ref": "#/body"
       },
@@ -576,7 +889,7 @@
       "text": "Operational Incident Coordination Guide"
     },
     {
-      "self_ref": "#/texts/14",
+      "self_ref": "#/texts/18",
       "parent": {
         "$ref": "#/body"
       },
@@ -588,9 +901,9 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 372.735,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 351.34199999999987,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -602,116 +915,6 @@
       "orig": "Operational Incident Coordination Guide - 2",
       "text": "Operational Incident Coordination Guide - 2",
       "level": 1
-    },
-    {
-      "self_ref": "#/texts/15",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            23
-          ]
-        }
-      ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/16",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 476.01560000000006,
-            "b": 615.8556,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            593
-          ]
-        }
-      ],
-      "orig": "Compliance reporting still follows NSH-COMP-310 and its 24-hour deadline. This section is identified as NSH-OPS-430-P02-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Compliance reporting still follows NSH-COMP-310 and its 24-hour deadline. This section is identified as NSH-OPS-430-P02-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/17",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            17
-          ]
-        }
-      ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/18",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 579.0056,
-            "r": 469.3731999999999,
-            "b": 505.6956,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            572
-          ]
-        }
-      ],
-      "orig": "IT security events retain their SEC-P severity code. This section is identified as NSH-OPS-430-P02-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "IT security events retain their SEC-P severity code. This section is identified as NSH-OPS-430-P02-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
     },
     {
       "self_ref": "#/texts/19",
@@ -726,23 +929,225 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 228.53999999999996,
-            "b": 483.516,
+            "t": 725.379,
+            "r": 180.21299999999997,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            25
           ]
         }
       ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
+      "orig": "Incident Intake Procedure",
+      "text": "Incident Intake Procedure",
       "level": 1
     },
     {
       "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 705.7994,
+            "r": 442.69519999999943,
+            "b": 686.9618999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            201
+          ]
+        }
+      ],
+      "orig": "1. Receive the report through the operations duty channel, service desk, facilities dispatch, or a direct Site Lead notification. Ask for the site, affected function, onset time, and observable impact.",
+      "text": "Receive the report through the operations duty channel, service desk, facilities dispatch, or a direct Site Lead notification. Ask for the site, affected function, onset time, and observable impact.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 679.5193999999999,
+            "r": 481.89609999999954,
+            "b": 660.6818999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            118
+          ]
+        }
+      ],
+      "orig": "2. Determine whether immediate emergency action is underway. Do not delay that response to create a coordination case.",
+      "text": "Determine whether immediate emergency action is underway. Do not delay that response to create a coordination case.",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 653.2393999999999,
+            "r": 451.92479999999955,
+            "b": 634.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            155
+          ]
+        }
+      ],
+      "orig": "3. Check active operations cases for the same occurrence. Add the report to an existing case when location, cause, and time window indicate one disruption.",
+      "text": "Check active operations cases for the same occurrence. Add the report to an existing case when location, cause, and time window indicate one disruption.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 626.9594,
+            "r": 476.3765999999996,
+            "b": 608.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            119
+          ]
+        }
+      ],
+      "orig": "4. Open OPS-INC-3 if two functions must work together, a duty role must be engaged, or a restoration dependency exists.",
+      "text": "Open OPS-INC-3 if two functions must work together, a duty role must be engaged, or a restoration dependency exists.",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 600.6794,
+            "r": 481.44789999999955,
+            "b": 593.0019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            112
+          ]
+        }
+      ],
+      "orig": "5. Assign a coordination lead and at least one workstream owner. Each function accepts and manages its own work.",
+      "text": "Assign a coordination lead and at least one workstream owner. Each function accepts and manages its own work.",
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 585.5594,
+            "r": 389.16019999999986,
+            "b": 577.8819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            89
+          ]
+        }
+      ],
+      "orig": "6. Set initial severity under NSH-OPS-470. Record the rationale and next assessment time.",
+      "text": "Set initial severity under NSH-OPS-470. Record the rationale and next assessment time.",
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 572.019,
+            "r": 170.2905,
+            "b": 562.3065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Initial Operating Picture",
+      "text": "Initial Operating Picture",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/27",
       "parent": {
         "$ref": "#/body"
       },
@@ -754,22 +1159,186 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 462.2707999999999,
-            "b": 395.5356,
+            "t": 552.4394,
+            "r": 480.5099999999997,
+            "b": 522.4418999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            590
+            309
           ]
         }
       ],
-      "orig": "The site lead opens OPS-INC-3 for cross-team operational coordination. This section is identified as NSH-OPS-430-P02-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The site lead opens OPS-INC-3 for cross-team operational coordination. This section is identified as NSH-OPS-430-P02-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The first summary should be useful to someone who has not read the message thread. It states what is unavailable, what remains available, which locations are involved, what temporary arrangement has been approved, and which function owns the limiting dependency. Use clock times with the applicable time zone.",
+      "text": "The first summary should be useful to someone who has not read the message thread. It states what is unavailable, what remains available, which locations are involved, what temporary arrangement has been approved, and which function owns the limiting dependency. Use clock times with the applicable time zone."
     },
     {
-      "self_ref": "#/texts/21",
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 514.9994,
+            "r": 466.6489999999996,
+            "b": 496.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            212
+          ]
+        }
+      ],
+      "orig": "Do not present an unverified cause as fact. Phrases such as \"under Facilities review\" distinguish ownership from diagnosis. When reports conflict, record both observations and name the role that will verify them.",
+      "text": "Do not present an unverified cause as fact. Phrases such as \"under Facilities review\" distinguish ownership from diagnosis. When reports conflict, record both observations and name the role that will verify them."
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 490.299,
+            "r": 183.699,
+            "b": 480.5865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Separate Reporting Duties",
+      "text": "Separate Reporting Duties",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 470.7194,
+            "r": 472.20999999999975,
+            "b": 440.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            284
+          ]
+        }
+      ],
+      "orig": "Compliance reporting follows NSH-COMP-310 and its deadline of 24 hours. Opening an operations case does not submit, pause, or satisfy that report. A person who identifies a potentially reportable matter sends it through the compliance channel even if the operational effect has ended.",
+      "text": "Compliance reporting follows NSH-COMP-310 and its deadline of 24 hours. Opening an operations case does not submit, pause, or satisfy that report. A person who identifies a potentially reportable matter sends it through the compliance channel even if the operational effect has ended."
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 433.2794,
+            "r": 450.5137999999998,
+            "b": 403.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            247
+          ]
+        }
+      ],
+      "orig": "Information-security events keep their SEC-P severity code and IT incident record. The operations lead may cross-reference the IT ticket, but does not convert SEC-P to an OPS-S classification. Access to technical evidence remains controlled by IT.",
+      "text": "Information-security events keep their SEC-P severity code and IT incident record. The operations lead may cross-reference the IT ticket, but does not convert SEC-P to an OPS-S classification. Access to technical evidence remains controlled by IT."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 397.419,
+            "r": 116.62499999999999,
+            "b": 387.7065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Early Review",
+      "text": "Early Review",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 377.8394,
+            "r": 461.65239999999955,
+            "b": 347.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            262
+          ]
+        }
+      ],
+      "orig": "Within the first cycle, confirm the case distribution, duty contacts, temporary arrangement, related ticket numbers, and next update. If the event crosses a shift, schedule a direct handoff rather than expecting the next coordinator to infer state from messages.",
+      "text": "Within the first cycle, confirm the case distribution, duty contacts, temporary arrangement, related ticket numbers, and next update. If the event crosses a shift, schedule a direct handoff rather than expecting the next coordinator to infer state from messages."
+    },
+    {
+      "self_ref": "#/texts/34",
       "parent": {
         "$ref": "#/body"
       },
@@ -796,7 +1365,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/35",
       "parent": {
         "$ref": "#/body"
       },
@@ -823,7 +1392,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/36",
       "parent": {
         "$ref": "#/body"
       },
@@ -850,7 +1419,7 @@
       "text": "NSH-OPS-430"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/37",
       "parent": {
         "$ref": "#/body"
       },
@@ -877,7 +1446,7 @@
       "text": "Operational Incident Coordination Guide"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/38",
       "parent": {
         "$ref": "#/body"
       },
@@ -889,9 +1458,9 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 372.735,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 351.34199999999987,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -905,7 +1474,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/26",
+      "self_ref": "#/texts/39",
       "parent": {
         "$ref": "#/body"
       },
@@ -917,23 +1486,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 182.5335,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            25
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "Active Coordination Cycle",
+      "text": "Active Coordination Cycle",
       "level": 1
     },
     {
-      "self_ref": "#/texts/27",
+      "self_ref": "#/texts/40",
       "parent": {
         "$ref": "#/body"
       },
@@ -945,22 +1514,49 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 469.3731999999999,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 458.80549999999954,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            572
+            280
           ]
         }
       ],
-      "orig": "IT security events retain their SEC-P severity code. This section is identified as NSH-OPS-430-P03-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "IT security events retain their SEC-P severity code. This section is identified as NSH-OPS-430-P03-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The lead runs a short cycle of assess, assign, confirm, and publish. At each review, workstream owners report completed actions, current constraints, expected decision points, and the next reliable update. \"No change\" is useful only when it includes the owner and next checkpoint.",
+      "text": "The lead runs a short cycle of assess, assign, confirm, and publish. At each review, workstream owners report completed actions, current constraints, expected decision points, and the next reliable update. \"No change\" is useful only when it includes the owner and next checkpoint."
     },
     {
-      "self_ref": "#/texts/28",
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 668.3593999999999,
+            "r": 466.21739999999966,
+            "b": 638.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            286
+          ]
+        }
+      ],
+      "orig": "For a multi-site event, maintain one master case when cause and recovery plan are shared. Add a location table showing open, constrained, or restored state for each site. A child case is appropriate when a location has a distinct cause, local vendor, or different restoration authority.",
+      "text": "For a multi-site event, maintain one master case when cause and recovery plan are shared. Add a location table showing open, constrained, or restored state for each site. A child case is appropriate when a location has a distinct cause, local vendor, or different restoration authority."
+    },
+    {
+      "self_ref": "#/texts/42",
       "parent": {
         "$ref": "#/body"
       },
@@ -972,23 +1568,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 146.544,
-            "b": 593.6759999999999,
+            "t": 632.499,
+            "r": 169.7025,
+            "b": 622.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            21
           ]
         }
       ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
+      "orig": "Status Message Format",
+      "text": "Status Message Format",
       "level": 1
     },
     {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/43",
       "parent": {
         "$ref": "#/body"
       },
@@ -1000,22 +1596,252 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 462.2707999999999,
-            "b": 505.6956,
+            "t": 612.9194,
+            "r": 177.4438000000001,
+            "b": 605.2419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            590
+            33
           ]
         }
       ],
-      "orig": "The site lead opens OPS-INC-3 for cross-team operational coordination. This section is identified as NSH-OPS-430-P03-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The site lead opens OPS-INC-3 for cross-team operational coordination. This section is identified as NSH-OPS-430-P03-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Each distributed update contains:",
+      "text": "Each distributed update contains:"
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 597.7994,
+            "r": 170.96980000000008,
+            "b": 590.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "- the case number and severity;",
+      "text": "the case number and severity;",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 582.6794,
+            "r": 181.57720000000006,
+            "b": 575.0019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            35
+          ]
+        }
+      ],
+      "orig": "- the timestamp and reporting role;",
+      "text": "the timestamp and reporting role;",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 567.5594,
+            "r": 169.60030000000006,
+            "b": 559.8819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            33
+          ]
+        }
+      ],
+      "orig": "- the present operational effect;",
+      "text": "the present operational effect;",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 552.4394,
+            "r": 211.1086000000001,
+            "b": 544.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "- actions completed since the prior update;",
+      "text": "actions completed since the prior update;",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 537.3194,
+            "r": 191.25500000000008,
+            "b": 529.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            35
+          ]
+        }
+      ],
+      "orig": "- open workstreams and role owners;",
+      "text": "open workstreams and role owners;",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 522.1994,
+            "r": 197.74560000000008,
+            "b": 514.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            38
+          ]
+        }
+      ],
+      "orig": "- the next decision or dependency; and",
+      "text": "the next decision or dependency; and",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 507.0794,
+            "r": 159.45770000000005,
+            "b": 499.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "- the next scheduled update.",
+      "text": "the next scheduled update.",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 491.9594,
+            "r": 456.97949999999946,
+            "b": 473.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            197
+          ]
+        }
+      ],
+      "orig": "Messages describe changes rather than reproduce the full case history. Distribution is limited to functions that need the status for operational work; broader leadership updates follow NSH-OPS-470.",
+      "text": "Messages describe changes rather than reproduce the full case history. Distribution is limited to functions that need the status for operational work; broader leadership updates follow NSH-OPS-470."
+    },
+    {
+      "self_ref": "#/texts/52",
       "parent": {
         "$ref": "#/body"
       },
@@ -1027,23 +1853,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 107.84399999999998,
-            "b": 483.516,
+            "t": 467.259,
+            "r": 176.6955,
+            "b": 457.54650000000004,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            11
+            22
           ]
         }
       ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
+      "orig": "Handoffs Between Leads",
+      "text": "Handoffs Between Leads",
       "level": 1
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/53",
       "parent": {
         "$ref": "#/body"
       },
@@ -1055,22 +1881,131 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 476.01560000000006,
-            "b": 395.5356,
+            "t": 447.67940000000004,
+            "r": 472.6747999999997,
+            "b": 406.5219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            593
+            335
           ]
         }
       ],
-      "orig": "Compliance reporting still follows NSH-COMP-310 and its 24-hour deadline. This section is identified as NSH-OPS-430-P03-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Compliance reporting still follows NSH-COMP-310 and its 24-hour deadline. This section is identified as NSH-OPS-430-P03-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Before a shift change, the outgoing lead reviews the timeline with the incoming lead. They confirm severity, open workstreams, vendor references, temporary arrangements, next update time, and any approaching reporting deadline. The incoming lead adds an acceptance entry; the outgoing lead remains responsible until that entry appears.",
+      "text": "Before a shift change, the outgoing lead reviews the timeline with the incoming lead. They confirm severity, open workstreams, vendor references, temporary arrangements, next update time, and any approaching reporting deadline. The incoming lead adds an acceptance entry; the outgoing lead remains responsible until that entry appears."
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 399.0794,
+            "r": 468.9978999999996,
+            "b": 369.0819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            298
+          ]
+        }
+      ],
+      "orig": "If a lead becomes unexpectedly unavailable, the Site Lead assigns a replacement. The replacement reconstructs the state from the case, calls each active owner, and publishes a corrected summary if the record is incomplete. Missing history is identified as a gap rather than filled with assumptions.",
+      "text": "If a lead becomes unexpectedly unavailable, the Site Lead assigns a replacement. The replacement reconstructs the state from the case, calls each active owner, and publishes a corrected summary if the record is incomplete. Missing history is identified as a gap rather than filled with assumptions."
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 363.219,
+            "r": 117.76949999999998,
+            "b": 353.5065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Decision Log",
+      "text": "Decision Log",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 343.6394,
+            "r": 466.21739999999954,
+            "b": 302.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            340
+          ]
+        }
+      ],
+      "orig": "Record decisions that change site hours, room availability, vendor access, supply allocation, or update cadence. Each entry includes the approving role, effective time, basis, and reversal condition. Technical remediation stays in the Facilities or IT system; the operations case captures the dependency and outcome needed for coordination.",
+      "text": "Record decisions that change site hours, room availability, vendor access, supply allocation, or update cadence. Each entry includes the approving role, effective time, basis, and reversal condition. Technical remediation stays in the Facilities or IT system; the operations case captures the dependency and outcome needed for coordination."
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 295.0394,
+            "r": 459.28689999999966,
+            "b": 276.2019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            143
+          ]
+        }
+      ],
+      "orig": "When severity changes, preserve the earlier classification and time. Add the new level, reason, accepting role, and next required notification.",
+      "text": "When severity changes, preserve the earlier classification and time. Add the new level, reason, accepting role, and next required notification."
+    },
+    {
+      "self_ref": "#/texts/58",
       "parent": {
         "$ref": "#/body"
       },
@@ -1097,7 +2032,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/59",
       "parent": {
         "$ref": "#/body"
       },
@@ -1124,7 +2059,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/60",
       "parent": {
         "$ref": "#/body"
       },
@@ -1151,7 +2086,7 @@
       "text": "NSH-OPS-430"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/61",
       "parent": {
         "$ref": "#/body"
       },
@@ -1178,7 +2113,7 @@
       "text": "Operational Incident Coordination Guide"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/62",
       "parent": {
         "$ref": "#/body"
       },
@@ -1190,9 +2125,9 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 372.735,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 351.34199999999987,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1206,7 +2141,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/63",
       "parent": {
         "$ref": "#/body"
       },
@@ -1218,23 +2153,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 170.28,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            15
+            24
           ]
         }
       ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
+      "orig": "Restoration Verification",
+      "text": "Restoration Verification",
       "level": 1
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/64",
       "parent": {
         "$ref": "#/body"
       },
@@ -1246,22 +2181,49 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 462.2707999999999,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 459.2868999999996,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            590
+            370
           ]
         }
       ],
-      "orig": "The site lead opens OPS-INC-3 for cross-team operational coordination. This section is identified as NSH-OPS-430-P04-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The site lead opens OPS-INC-3 for cross-team operational coordination. This section is identified as NSH-OPS-430-P04-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Do not close the case on the first report that service has returned. The responsible owner confirms restoration, and a site role verifies that the operational effect has ended. For shared applications, verification may include a standard non-patient workflow. For facilities, it may include an occupied-area check, access-panel confirmation, or vendor completion notice.",
+      "text": "Do not close the case on the first report that service has returned. The responsible owner confirms restoration, and a site role verifies that the operational effect has ended. For shared applications, verification may include a standard non-patient workflow. For facilities, it may include an occupied-area check, access-panel confirmation, or vendor completion notice."
     },
     {
-      "self_ref": "#/texts/39",
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 481.8545999999994,
+            "b": 627.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            270
+          ]
+        }
+      ],
+      "orig": "Remove temporary workarounds deliberately. The owner states what signs, routing messages, materials, or trackers were deployed and who will retrieve or reconcile them. If an arrangement continues after service returns, it becomes an open closeout action with a due date.",
+      "text": "Remove temporary workarounds deliberately. The owner states what signs, routing messages, materials, or trackers were deployed and who will retrieve or reconcile them. If an arrangement continues after service returns, it becomes an open closeout action with a due date."
+    },
+    {
+      "self_ref": "#/texts/66",
       "parent": {
         "$ref": "#/body"
       },
@@ -1273,50 +2235,197 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
+            "t": 621.3389999999999,
+            "r": 179.62499999999994,
+            "b": 611.6265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            23
           ]
         }
       ],
-      "orig": "Related policies",
-      "text": "Related policies",
+      "orig": "Case Closeout Procedure",
+      "text": "Case Closeout Procedure",
       "level": 1
     },
     {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/67",
       "parent": {
-        "$ref": "#/body"
+        "$ref": "#/groups/2"
       },
       "children": [],
       "content_layer": "body",
-      "label": "text",
+      "label": "list_item",
       "prov": [
         {
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 476.01560000000006,
-            "b": 505.6956,
+            "t": 601.7593999999999,
+            "r": 421.9368999999997,
+            "b": 594.0818999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            593
+            100
           ]
         }
       ],
-      "orig": "Compliance reporting still follows NSH-COMP-310 and its 24-hour deadline. This section is identified as NSH-OPS-430-P04-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Compliance reporting still follows NSH-COMP-310 and its 24-hour deadline. This section is identified as NSH-OPS-430-P04-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "1. Confirm every affected location has accepted restoration or has a separately approved constraint.",
+      "text": "Confirm every affected location has accepted restoration or has a separately approved constraint.",
+      "enumerated": true,
+      "marker": "1."
     },
     {
-      "self_ref": "#/texts/41",
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 586.6393999999999,
+            "r": 344.8879999999999,
+            "b": 578.9618999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            81
+          ]
+        }
+      ],
+      "orig": "2. Record restoration time and the roles that supplied and verified confirmation.",
+      "text": "Record restoration time and the roles that supplied and verified confirmation.",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 571.5193999999999,
+            "r": 370.70099999999985,
+            "b": 563.8418999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            87
+          ]
+        }
+      ],
+      "orig": "3. Reconcile action items, related tickets, vendor references, and temporary materials.",
+      "text": "Reconcile action items, related tickets, vendor references, and temporary materials.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 556.3994,
+            "r": 433.8888999999995,
+            "b": 537.5618999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            114
+          ]
+        }
+      ],
+      "orig": "4. Confirm required compliance or security records were routed to their owners. Do not attach restricted evidence.",
+      "text": "Confirm required compliance or security records were routed to their owners. Do not attach restricted evidence.",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 530.1193999999999,
+            "r": 448.6877999999997,
+            "b": 522.4418999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            107
+          ]
+        }
+      ],
+      "orig": "5. Publish a final summary stating duration, operational effect, resolved dependencies, and remaining work.",
+      "text": "Publish a final summary stating duration, operational effect, resolved dependencies, and remaining work.",
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 514.9994,
+            "r": 377.19989999999984,
+            "b": 507.3219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            85
+          ]
+        }
+      ],
+      "orig": "6. Assign one owner and date for each unfinished improvement before closing the case.",
+      "text": "Assign one owner and date for each unfinished improvement before closing the case.",
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/73",
       "parent": {
         "$ref": "#/body"
       },
@@ -1328,23 +2437,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
+            "t": 501.459,
+            "r": 188.37149999999994,
+            "b": 491.7465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            20
+            24
           ]
         }
       ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
+      "orig": "Reopening and Recurrence",
+      "text": "Reopening and Recurrence",
       "level": 1
     },
     {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/74",
       "parent": {
         "$ref": "#/body"
       },
@@ -1356,22 +2465,104 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 469.8791999999999,
-            "b": 395.5356,
+            "t": 481.87940000000003,
+            "r": 478.6507999999994,
+            "b": 440.7219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            572
+            339
           ]
         }
       ],
-      "orig": "IT security events retain their SEC-P severity code. This section is identified as NSH-OPS-430-P04-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "IT security events retain their SEC-P severity code. This section is identified as NSH-OPS-430-P04-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Reopen OPS-INC-3 when the same disruption returns before closeout is complete and the service, location, and likely cause remain connected. Add a recurrence timestamp and reassess severity. Start a new case when the prior event was closed and the new occurrence needs a distinct timeline. Cross-reference the earlier case for trend review.",
+      "text": "Reopen OPS-INC-3 when the same disruption returns before closeout is complete and the service, location, and likely cause remain connected. Add a recurrence timestamp and reassess severity. Start a new case when the prior event was closed and the new occurrence needs a distinct timeline. Cross-reference the earlier case for trend review."
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 434.859,
+            "r": 126.52649999999997,
+            "b": 425.1465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Record Quality",
+      "text": "Record Quality",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 415.2794,
+            "r": 470.8404999999995,
+            "b": 385.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            320
+          ]
+        }
+      ],
+      "orig": "Use role titles rather than employee names in broadly distributed summaries. Corrections are entered as new timestamped notes that identify the superseded statement. Attachments may include operational artifacts such as facility maps, vendor work confirmations, or blank downtime inventories; patient data is prohibited.",
+      "text": "Use role titles rather than employee names in broadly distributed summaries. Corrections are entered as new timestamped notes that identify the superseded statement. Attachments may include operational artifacts such as facility maps, vendor work confirmations, or blank downtime inventories; patient data is prohibited."
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 377.8394,
+            "r": 478.6341999999996,
+            "b": 359.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            204
+          ]
+        }
+      ],
+      "orig": "The Clinical Operations Manager samples closed cases monthly for missing owners, unexplained severity changes, overdue actions, and incomplete handoffs. Repeated findings become quarterly drill scenarios.",
+      "text": "The Clinical Operations Manager samples closed cases monthly for missing owners, unexplained severity changes, overdue actions, and incomplete handoffs. Repeated findings become quarterly drill scenarios."
+    },
+    {
+      "self_ref": "#/texts/78",
       "parent": {
         "$ref": "#/body"
       },
@@ -1398,7 +2589,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/79",
       "parent": {
         "$ref": "#/body"
       },
@@ -1425,7 +2616,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/80",
       "parent": {
         "$ref": "#/body"
       },
@@ -1452,7 +2643,7 @@
       "text": "NSH-OPS-430"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/81",
       "parent": {
         "$ref": "#/body"
       },
@@ -1479,7 +2670,7 @@
       "text": "Operational Incident Coordination Guide"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/82",
       "parent": {
         "$ref": "#/body"
       },
@@ -1491,9 +2682,9 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 372.735,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 351.34199999999987,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1507,7 +2698,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/83",
       "parent": {
         "$ref": "#/body"
       },
@@ -1519,50 +2710,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 185.46300000000005,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            27
+            26
           ]
         }
       ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
+      "orig": "Roles and Responsibilities",
+      "text": "Roles and Responsibilities",
       "level": 1
     },
     {
-      "self_ref": "#/texts/49",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 5,
-          "bbox": {
-            "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 476.01560000000006,
-            "b": 615.8556,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            593
-          ]
-        }
-      ],
-      "orig": "Compliance reporting still follows NSH-COMP-310 and its 24-hour deadline. This section is identified as NSH-OPS-430-P05-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Compliance reporting still follows NSH-COMP-310 and its 24-hour deadline. This section is identified as NSH-OPS-430-P05-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/50",
+      "self_ref": "#/texts/84",
       "parent": {
         "$ref": "#/body"
       },
@@ -1574,23 +2738,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
+            "t": 601.2189999999999,
+            "r": 169.1145,
+            "b": 591.5065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            14
+            22
           ]
         }
       ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
+      "orig": "Escalation and Support",
+      "text": "Escalation and Support",
       "level": 1
     },
     {
-      "self_ref": "#/texts/51",
+      "self_ref": "#/texts/85",
       "parent": {
         "$ref": "#/body"
       },
@@ -1602,22 +2766,49 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 469.3731999999999,
-            "b": 505.6956,
+            "t": 581.6393999999999,
+            "r": 502.6211999999996,
+            "b": 551.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            572
+            255
           ]
         }
       ],
-      "orig": "IT security events retain their SEC-P severity code. This section is identified as NSH-OPS-430-P05-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "IT security events retain their SEC-P severity code. This section is identified as NSH-OPS-430-P05-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Use NSH-OPS-470 for operational severity and acknowledgment timing. Use NSH-OPS-460 to locate primary and backup functions for the current week. A missed acknowledgment is escalated to the backup while the original request and elapsed time remain visible.",
+      "text": "Use NSH-OPS-470 for operational severity and acknowledgment timing. Use NSH-OPS-460 to locate primary and backup functions for the current week. A missed acknowledgment is escalated to the backup while the original request and elapsed time remain visible."
     },
     {
-      "self_ref": "#/texts/52",
+      "self_ref": "#/texts/86",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 544.1994,
+            "r": 459.29519999999957,
+            "b": 514.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            240
+          ]
+        }
+      ],
+      "orig": "Facilities requests continue in the facilities work-order system; technology requests stay in IT service channels. A vendor may provide information to a Northstar owner but does not direct site operations or publish internal status updates.",
+      "text": "Facilities requests continue in the facilities work-order system; technology requests stay in IT service channels. A vendor may provide information to a Northstar owner but does not direct site operations or publish internal status updates."
+    },
+    {
+      "self_ref": "#/texts/87",
       "parent": {
         "$ref": "#/body"
       },
@@ -1629,23 +2820,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 183.19199999999995,
-            "b": 483.516,
+            "t": 508.339,
+            "r": 153.95249999999996,
+            "b": 498.6265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            21
+            19
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "Training and Review",
+      "text": "Training and Review",
       "level": 1
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/88",
       "parent": {
         "$ref": "#/body"
       },
@@ -1657,22 +2848,359 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 462.2707999999999,
-            "b": 395.5356,
+            "t": 488.7594,
+            "r": 464.3747999999997,
+            "b": 458.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            590
+            245
           ]
         }
       ],
-      "orig": "The site lead opens OPS-INC-3 for cross-team operational coordination. This section is identified as NSH-OPS-430-P05-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The site lead opens OPS-INC-3 for cross-team operational coordination. This section is identified as NSH-OPS-430-P05-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "New leads review one completed case and observe one active or simulated cycle before leading independently. Quarterly drills include case creation, classification, a mid-event handoff, conflicting reports, restoration verification, and closeout.",
+      "text": "New leads review one completed case and observe one active or simulated cycle before leading independently. Quarterly drills include case creation, classification, a mid-event handoff, conflicting reports, restoration verification, and closeout."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 451.31940000000003,
+            "r": 445.9155999999996,
+            "b": 421.3219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            233
+          ]
+        }
+      ],
+      "orig": "The Director of Clinical Operations owns this guide and reviews it annually and after an event that exposes unclear authority, failed handoff, or conflict with another policy. Changes are reviewed with Facilities, IT, and Compliance.",
+      "text": "The Director of Clinical Operations owns this guide and reviews it annually and after an event that exposes unclear authority, failed handoff, or conflict with another policy. Changes are reviewed with Facilities, IT, and Compliance."
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 415.459,
+            "r": 149.8575,
+            "b": 405.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Related Documents",
+      "text": "Related Documents",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 395.87940000000003,
+            "r": 281.6669000000001,
+            "b": 388.2019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            57
+          ]
+        }
+      ],
+      "orig": "- NSH-OPS-410, Clinic Operations Coordination Manual 2026",
+      "text": "NSH-OPS-410, Clinic Operations Coordination Manual 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 380.7594,
+            "r": 207.3902000000001,
+            "b": 373.0819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            38
+          ]
+        }
+      ],
+      "orig": "- NSH-OPS-460, Functional On-Call Rota",
+      "text": "NSH-OPS-460, Functional On-Call Rota",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 365.6394,
+            "r": 227.22720000000015,
+            "b": 357.9619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "- NSH-OPS-470, Operational Escalation Matrix",
+      "text": "NSH-OPS-470, Operational Escalation Matrix",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 350.5194,
+            "r": 214.3207000000001,
+            "b": 342.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            39
+          ]
+        }
+      ],
+      "orig": "- NSH-COMP-310, Incident Reporting 2026",
+      "text": "NSH-COMP-310, Incident Reporting 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 335.3994,
+            "r": 209.7059000000001,
+            "b": 327.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            40
+          ]
+        }
+      ],
+      "orig": "- NSH-IT-310, Security Incident Response",
+      "text": "NSH-IT-310, Security Incident Response",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 321.859,
+            "r": 134.69549999999998,
+            "b": 312.1465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Revision History",
+      "text": "Revision History",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 303.859,
+            "r": 158.60399999999998,
+            "b": 294.1465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Guide Administration",
+      "text": "Guide Administration",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 284.2794,
+            "r": 461.6108999999997,
+            "b": 243.12189999999998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            372
+          ]
+        }
+      ],
+      "orig": "Site Leads keep the current guide accessible from the operations repository and remove printed copies when a revision changes. A locally printed job aid may summarize contact routes, but it may not change case criteria, reporting boundaries, or severity rules. Questions received during an event are recorded with the decision they affected and reviewed after restoration.",
+      "text": "Site Leads keep the current guide accessible from the operations repository and remove printed copies when a revision changes. A locally printed job aid may summarize contact routes, but it may not change case criteria, reporting boundaries, or severity rules. Questions received during an event are recorded with the decision they affected and reviewed after restoration."
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 235.6794,
+            "r": 470.81559999999956,
+            "b": 194.52189999999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            429
+          ]
+        }
+      ],
+      "orig": "An annual review samples events from different sites and disruption types. Reviewers compare discovery, case opening, ownership acceptance, status quality, handoff, restoration evidence, and follow-up. They also confirm that separate compliance and security work remained in the proper systems. Findings that concern another policy are sent to that document owner instead of being resolved through an informal edit to this guide.",
+      "text": "An annual review samples events from different sites and disruption types. Reviewers compare discovery, case opening, ownership acceptance, status quality, handoff, restoration evidence, and follow-up. They also confirm that separate compliance and security work remained in the proper systems. Findings that concern another policy are sent to that document owner instead of being resolved through an informal edit to this guide."
+    },
+    {
+      "self_ref": "#/texts/100",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 187.07939999999996,
+            "r": 467.6117999999997,
+            "b": 145.92190000000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            366
+          ]
+        }
+      ],
+      "orig": "When the case platform is unavailable, the lead uses the approved continuity worksheet and maintains the same required fields. After service returns, the worksheet is entered or attached according to repository instructions, and the original is handled under the operations record schedule. The temporary method does not relax the prohibition on patient information.",
+      "text": "When the case platform is unavailable, the lead uses the approved continuity worksheet and maintains the same required fields. After service returns, the worksheet is entered or attached according to repository instructions, and the original is handled under the operations record schedule. The temporary method does not relax the prohibition on patient information."
+    },
+    {
+      "self_ref": "#/texts/101",
       "parent": {
         "$ref": "#/body"
       },
@@ -1699,7 +3227,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/102",
       "parent": {
         "$ref": "#/body"
       },
@@ -1727,7 +3255,902 @@
     }
   ],
   "pictures": [],
-  "tables": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.489768981933594,
+            "t": 700.9035873413086,
+            "r": 561.1315307617188,
+            "b": 598.9900970458984,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 96.99299999999994,
+              "r": 68.20400000000001,
+              "b": 103.00549999999987,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Role",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 96.99299999999994,
+              "r": 354.149,
+              "b": 103.00549999999987,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Responsibilities",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 110.293,
+              "r": 82.30250000000001,
+              "b": 116.30549999999994,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Site Lead",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 110.29299999999989,
+              "r": 541.297,
+              "b": 123.60549999999989,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Opens or authorizes the case, confirms local impact, approves site changes, and accepts restoration.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 130.89299999999992,
+              "r": 107.9515,
+              "b": 136.90549999999985,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Coordination Lead",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 130.89299999999992,
+              "r": 521.043,
+              "b": 136.90549999999985,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Maintains the timeline, conducts review cycles, and publishes summaries.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 144.19299999999998,
+              "r": 111.5525,
+              "b": 150.20549999999992,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Facilities Duty Lead",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 144.19299999999998,
+              "r": 531.1700000000001,
+              "b": 150.20549999999992,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Owns facilities diagnosis, dispatch, vendor direction, and facilities restoration.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 157.49299999999994,
+              "r": 103.24549999999999,
+              "b": 163.50549999999987,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "IT Duty Manager",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 157.49299999999994,
+              "r": 542.7334999999999,
+              "b": 163.50549999999987,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Owns technology diagnosis, technical ticketing, recovery, and system restoration.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 170.793,
+              "r": 104.3245,
+              "b": 176.80549999999994,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 5,
+            "end_row_offset_idx": 6,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Compliance Duty",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 170.793,
+              "r": 502.2775000000001,
+              "b": 176.80549999999994,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 5,
+            "end_row_offset_idx": 6,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Advises on reporting obligations and manages compliance records.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 184.09299999999996,
+              "r": 110.818,
+              "b": 190.1054999999999,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 6,
+            "end_row_offset_idx": 7,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Workstream Owner",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 184.09299999999996,
+              "r": 539.8605000000001,
+              "b": 190.1054999999999,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 6,
+            "end_row_offset_idx": 7,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Accepts a defined action, reports constraints, and supplies completion evidence.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 7,
+        "num_cols": 2,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 96.99299999999994,
+                "r": 68.20400000000001,
+                "b": 103.00549999999987,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Role",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 96.99299999999994,
+                "r": 354.149,
+                "b": 103.00549999999987,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Responsibilities",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 110.293,
+                "r": 82.30250000000001,
+                "b": 116.30549999999994,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Site Lead",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 110.29299999999989,
+                "r": 541.297,
+                "b": 123.60549999999989,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Opens or authorizes the case, confirms local impact, approves site changes, and accepts restoration.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 130.89299999999992,
+                "r": 107.9515,
+                "b": 136.90549999999985,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Coordination Lead",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 130.89299999999992,
+                "r": 521.043,
+                "b": 136.90549999999985,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Maintains the timeline, conducts review cycles, and publishes summaries.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 144.19299999999998,
+                "r": 111.5525,
+                "b": 150.20549999999992,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Facilities Duty Lead",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 144.19299999999998,
+                "r": 531.1700000000001,
+                "b": 150.20549999999992,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Owns facilities diagnosis, dispatch, vendor direction, and facilities restoration.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 157.49299999999994,
+                "r": 103.24549999999999,
+                "b": 163.50549999999987,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "IT Duty Manager",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 157.49299999999994,
+                "r": 542.7334999999999,
+                "b": 163.50549999999987,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Owns technology diagnosis, technical ticketing, recovery, and system restoration.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 170.793,
+                "r": 104.3245,
+                "b": 176.80549999999994,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Compliance Duty",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 170.793,
+                "r": 502.2775000000001,
+                "b": 176.80549999999994,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Advises on reporting obligations and manages compliance records.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 184.09299999999996,
+                "r": 110.818,
+                "b": 190.1054999999999,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 6,
+              "end_row_offset_idx": 7,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Workstream Owner",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 184.09299999999996,
+                "r": 539.8605000000001,
+                "b": 190.1054999999999,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 6,
+              "end_row_offset_idx": 7,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Accepts a defined action, reports constraints, and supplies completion evidence.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    },
+    {
+      "self_ref": "#/tables/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.2870979309082,
+            "t": 133.6334228515625,
+            "r": 561.0474853515625,
+            "b": 98.41668701171875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 664.313,
+              "r": 79.76100000000001,
+              "b": 670.3255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 664.313,
+              "r": 263.6635,
+              "b": 670.3255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 664.313,
+              "r": 421.52700000000004,
+              "b": 670.3255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Summary",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 677.613,
+              "r": 74.71700000000001,
+              "b": 683.6255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2026.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 677.613,
+              "r": 257.521,
+              "b": 683.6255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2026-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 677.613,
+              "r": 545.4560000000001,
+              "b": 690.9255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Established the active cross-team incident guide and clarified separate reporting duties.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 3,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 664.313,
+                "r": 79.76100000000001,
+                "b": 670.3255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 664.313,
+                "r": 263.6635,
+                "b": 670.3255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 664.313,
+                "r": 421.52700000000004,
+                "b": 670.3255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Summary",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 677.613,
+                "r": 74.71700000000001,
+                "b": 683.6255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2026.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 677.613,
+                "r": 257.521,
+                "b": 683.6255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2026-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 677.613,
+                "r": 545.4560000000001,
+                "b": 690.9255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Established the active cross-team incident guide and clarified separate reporting duties.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
   "key_value_items": [],
   "form_items": [],
   "pages": {

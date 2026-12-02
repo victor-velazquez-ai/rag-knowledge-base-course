@@ -1,17 +1,17 @@
 {
   "command": "uv run --frozen python -m rag_course.demos.rag_2_2 --capture-dir artifacts/captures/rag-2-2",
-  "commit": "a0a655aaf9f08c85cc60cac87c4cc09e682f07c1",
-  "corpus_hash": "dd82329f397d286b491bf30a730281ee99e764411f7444ebb3761416a1d5ca25",
+  "commit": "842cdd79e4f1f546f4fd254c92fa3e74998f6caa",
+  "corpus_hash": "c40b45bd9344075dd0ff9b0ad95c29257030135d27f486aef5b90b4242024e53",
   "database": null,
   "dirty": true,
-  "duration_seconds": 0.033199,
-  "eval_hash": "de9476828718035e0b53d8d0d53eb3406774c9c09deba22fd1efd889d14558f6",
+  "duration_seconds": 0.075658,
+  "eval_hash": "c773b5e11da2fb1de2728111eb07dd723f1ead3d1b2f4b3d935b91b120630bed",
   "key_values": {
     "chunk_id": "northstar-health:NSH-COMP-320:2026.1:68ed10b5481b:0000",
     "document_id": "NSH-COMP-320",
     "header_count": 4,
     "known_cell": "7 years",
-    "page": 3
+    "page": 2
   },
   "lesson_id": "rag-2-2",
   "model_id": null,
@@ -31,7 +31,9 @@
     "scikit-learn": "1.9.1"
   },
   "provider": "none",
+  "rendered_pdf_page": 2,
   "schema_version": 1,
   "source_document_json": "artifacts/docling/NSH-COMP-320.json",
-  "timestamp_utc": "2026-12-02T06:06:50.216250+00:00"
+  "source_pdf": "data/pdfs/northstar-health/NSH-COMP-320.pdf",
+  "timestamp_utc": "2026-12-02T07:38:51.779304+00:00"
 }

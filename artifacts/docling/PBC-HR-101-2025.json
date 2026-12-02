@@ -4,7 +4,7 @@
   "name": "PBC-HR-101-2025",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 7584741063040428889,
+    "binary_hash": 10773948879248232073,
     "filename": "PBC-HR-101-2025.pdf"
   },
   "furniture": {
@@ -184,13 +184,172 @@
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/texts/87"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/92"
+      },
+      {
+        "$ref": "#/texts/93"
+      },
+      {
+        "$ref": "#/texts/94"
+      },
+      {
+        "$ref": "#/texts/95"
+      },
+      {
+        "$ref": "#/texts/96"
+      },
+      {
+        "$ref": "#/texts/97"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/98"
+      },
+      {
+        "$ref": "#/texts/99"
+      },
+      {
+        "$ref": "#/texts/100"
+      },
+      {
+        "$ref": "#/texts/101"
+      },
+      {
+        "$ref": "#/texts/102"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/88"
+        },
+        {
+          "$ref": "#/texts/89"
+        },
+        {
+          "$ref": "#/texts/90"
+        },
+        {
+          "$ref": "#/texts/91"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -259,9 +418,9 @@
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -281,26 +440,25 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "section_header",
+      "label": "text",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
-            "l": 51.84,
-            "t": 716.37,
-            "r": 346.93499999999995,
-            "b": 702.495,
+            "l": 54.72,
+            "t": 720.9194,
+            "r": 280.77050000000014,
+            "b": 713.2419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            35
+            56
           ]
         }
       ],
-      "orig": "Employee Handbook 2025 - Superseded",
-      "text": "Employee Handbook 2025 - Superseded",
-      "level": 1
+      "orig": "Superseded by PBC-HR-101 rev 2026.1 effective 2026-01-01",
+      "text": "Superseded by PBC-HR-101 rev 2026.1 effective 2026-01-01"
     },
     {
       "self_ref": "#/texts/4",
@@ -315,19 +473,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 709.892,
+            "r": 327.2619999999999,
+            "b": 696.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            35
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Employee Handbook 2025 - Superseded",
+      "text": "Employee Handbook 2025 - Superseded",
       "level": 1
     },
     {
@@ -337,25 +495,26 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "text",
+      "label": "section_header",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
-            "l": 54.72,
-            "t": 664.6856,
-            "r": 473.47640000000007,
-            "b": 591.3756,
+            "l": 51.84,
+            "t": 689.379,
+            "r": 134.69549999999998,
+            "b": 679.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            572
+            17
           ]
         }
       ],
-      "orig": "The superseded Pinebridge PTO allowance was 10 days. This section is identified as PBC-HR-101-2025-P01-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The superseded Pinebridge PTO allowance was 10 days. This section is identified as PBC-HR-101-2025-P01-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Historical Status",
+      "text": "Historical Status",
+      "level": 1
     },
     {
       "self_ref": "#/texts/6",
@@ -364,26 +523,25 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "section_header",
+      "label": "text",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
-            "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
+            "l": 54.72,
+            "t": 669.7994,
+            "r": 489.3162999999996,
+            "b": 628.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            22
+            371
           ]
         }
       ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
-      "level": 1
+      "orig": "This revision is retained only for historical reference. It describes Pinebridge Care workplace practices that applied under revision 2025.2 beginning January 1, 2025. Employees and managers must use the active handbook for present-day decisions, requests, balances, or scheduling. Nothing in this archived copy extends an expired entitlement or overrides a later policy.",
+      "text": "This revision is retained only for historical reference. It describes Pinebridge Care workplace practices that applied under revision 2025.2 beginning January 1, 2025. Employees and managers must use the active handbook for present-day decisions, requests, balances, or scheduling. Nothing in this archived copy extends an expired entitlement or overrides a later policy."
     },
     {
       "self_ref": "#/texts/7",
@@ -392,28 +550,56 @@
       },
       "children": [],
       "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 622.779,
+            "r": 93.85049999999998,
+            "b": 613.0665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            7
+          ]
+        }
+      ],
+      "orig": "Purpose",
+      "text": "Purpose",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
       "label": "text",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 464.30400000000003,
-            "b": 481.2156,
+            "t": 603.1994,
+            "r": 495.27569999999963,
+            "b": 573.2018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            557
+            335
           ]
         }
       ],
-      "orig": "The former carryover limit was 1 day. This section is identified as PBC-HR-101-2025-P01-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The former carryover limit was 1 day. This section is identified as PBC-HR-101-2025-P01-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The handbook explained common employment practices and the responsibilities shared by employees and managers. It was intended as a practical guide, not an employment contract or a complete statement of every benefit, legal right, or local requirement. Separate plans and policies controlled when their terms differed from this summary.",
+      "text": "The handbook explained common employment practices and the responsibilities shared by employees and managers. It was intended as a practical guide, not an employment contract or a complete statement of every benefit, legal right, or local requirement. Separate plans and policies controlled when their terms differed from this summary."
     },
     {
-      "self_ref": "#/texts/8",
+      "self_ref": "#/texts/9",
       "parent": {
         "$ref": "#/body"
       },
@@ -425,23 +611,23 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
+            "t": 567.3389999999999,
+            "r": 83.35049999999998,
+            "b": 557.6265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            36
+            5
           ]
         }
       ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
+      "orig": "Scope",
+      "text": "Scope",
       "level": 1
     },
     {
-      "self_ref": "#/texts/9",
+      "self_ref": "#/texts/10",
       "parent": {
         "$ref": "#/body"
       },
@@ -453,22 +639,214 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 444.3656,
-            "r": 473.98240000000004,
-            "b": 371.05559999999997,
+            "t": 547.7593999999999,
+            "r": 462.05909999999966,
+            "b": 506.6019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            576
+            358
           ]
         }
       ],
-      "orig": "This revision is retained only for historical reference. This section is identified as PBC-HR-101-2025-P01-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "This revision is retained only for historical reference. This section is identified as PBC-HR-101-2025-P01-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The handbook applied to Pinebridge employees unless a written employment term, collective requirement, or location-specific rule stated otherwise. Contractors, agency workers, vendors, and visitors followed the provisions relevant to workplace conduct, safety, security, and company property, but did not receive employee programs by virtue of this document.",
+      "text": "The handbook applied to Pinebridge employees unless a written employment term, collective requirement, or location-specific rule stated otherwise. Contractors, agency workers, vendors, and visitors followed the provisions relevant to workplace conduct, safety, security, and company property, but did not receive employee programs by virtue of this document."
     },
     {
-      "self_ref": "#/texts/10",
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 500.739,
+            "r": 250.7835,
+            "b": 491.0265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            37
+          ]
+        }
+      ],
+      "orig": "Equal Opportunity and Respectful Work",
+      "text": "Equal Opportunity and Respectful Work",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 481.1594,
+            "r": 468.9978999999998,
+            "b": 440.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            343
+          ]
+        }
+      ],
+      "orig": "Pinebridge expected decisions about work to be based on legitimate business considerations and applicable law. Discrimination, harassment, retaliation, threats, and abusive conduct were prohibited. An employee could raise a concern with a manager, the Director of People Operations, or Compliance without first confronting the person involved.",
+      "text": "Pinebridge expected decisions about work to be based on legitimate business considerations and applicable law. Discrimination, harassment, retaliation, threats, and abusive conduct were prohibited. An employee could raise a concern with a manager, the Director of People Operations, or Compliance without first confronting the person involved."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 432.55940000000004,
+            "r": 447.2933999999996,
+            "b": 402.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            315
+          ]
+        }
+      ],
+      "orig": "Managers receiving a concern were expected to forward it promptly to the proper review function and avoid promises about outcome or confidentiality. Information was shared with roles that needed it to assess and address the matter. Good-faith reporting and participation in a review were protected from retaliation.",
+      "text": "Managers receiving a concern were expected to forward it promptly to the proper review function and avoid promises about outcome or confidentiality. Information was shared with roles that needed it to assess and address the matter. Good-faith reporting and participation in a review were protected from retaliation."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 396.699,
+            "r": 159.78,
+            "b": 386.98650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "Employment Records",
+      "text": "Employment Records",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 377.11940000000004,
+            "r": 470.3673999999996,
+            "b": 335.9619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            335
+          ]
+        }
+      ],
+      "orig": "Employees kept their mailing address, emergency contact, tax elections, and other workforce details current through approved channels. Sensitive documents belonged in the workforce system, not ordinary email or shared team folders. Suspected errors were reported to People Operations rather than corrected through informal workarounds.",
+      "text": "Employees kept their mailing address, emergency contact, tax elections, and other workforce details current through approved channels. Sensitive documents belonged in the workforce system, not ordinary email or shared team folders. Suspected errors were reported to People Operations rather than corrected through informal workarounds."
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 330.099,
+            "r": 202.368,
+            "b": 320.3865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "Questions About This Archive",
+      "text": "Questions About This Archive",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 310.5194,
+            "r": 471.3384999999995,
+            "b": 280.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            250
+          ]
+        }
+      ],
+      "orig": "People Operations may explain what the 2025 language meant for a historical transaction. It will not use the archive to decide a 2026 request. When a question spans both periods, the effective date of the event determines which revision is consulted.",
+      "text": "People Operations may explain what the 2025 language meant for a historical transaction. It will not use the archive to decide a 2026 request. When a question spans both periods, the effective date of the event determines which revision is consulted."
+    },
+    {
+      "self_ref": "#/texts/18",
       "parent": {
         "$ref": "#/body"
       },
@@ -495,7 +873,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/19",
       "parent": {
         "$ref": "#/body"
       },
@@ -522,7 +900,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/20",
       "parent": {
         "$ref": "#/body"
       },
@@ -549,7 +927,7 @@
       "text": "PBC-HR-101-2025"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/21",
       "parent": {
         "$ref": "#/body"
       },
@@ -576,7 +954,7 @@
       "text": "Employee Handbook 2025 - Superseded"
     },
     {
-      "self_ref": "#/texts/14",
+      "self_ref": "#/texts/22",
       "parent": {
         "$ref": "#/body"
       },
@@ -588,23 +966,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 378.61499999999995,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 308.58599999999984,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            39
+            37
           ]
         }
       ],
-      "orig": "Employee Handbook 2025 - Superseded - 2",
-      "text": "Employee Handbook 2025 - Superseded - 2",
+      "orig": "Paid Time Off Under the 2025 Revision",
+      "text": "Paid Time Off Under the 2025 Revision",
       "level": 1
     },
     {
-      "self_ref": "#/texts/15",
+      "self_ref": "#/texts/23",
       "parent": {
         "$ref": "#/body"
       },
@@ -616,23 +994,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 142.27649999999997,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            23
+            16
           ]
         }
       ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
+      "orig": "Annual Allowance",
+      "text": "Annual Allowance",
       "level": 1
     },
     {
-      "self_ref": "#/texts/16",
+      "self_ref": "#/texts/24",
       "parent": {
         "$ref": "#/body"
       },
@@ -644,50 +1022,22 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 464.30400000000003,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 474.0442999999998,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            557
+            383
           ]
         }
       ],
-      "orig": "The former carryover limit was 1 day. This section is identified as PBC-HR-101-2025-P02-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The former carryover limit was 1 day. This section is identified as PBC-HR-101-2025-P02-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The superseded Pinebridge PTO allowance was 10 days. The allowance applied to eligible full-time employees for the calendar year and was recorded in the workforce system. Eligibility and available balance were checked at the time of a request. A displayed balance did not guarantee that a particular absence could be approved when coverage or prior commitments required another date.",
+      "text": "The superseded Pinebridge PTO allowance was 10 days. The allowance applied to eligible full-time employees for the calendar year and was recorded in the workforce system. Eligibility and available balance were checked at the time of a request. A displayed balance did not guarantee that a particular absence could be approved when coverage or prior commitments required another date."
     },
     {
-      "self_ref": "#/texts/17",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            17
-          ]
-        }
-      ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/18",
+      "self_ref": "#/texts/25",
       "parent": {
         "$ref": "#/body"
       },
@@ -699,22 +1049,22 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 473.47640000000007,
-            "b": 505.6956,
+            "t": 657.1994,
+            "r": 460.70619999999974,
+            "b": 627.2018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            576
+            276
           ]
         }
       ],
-      "orig": "This revision is retained only for historical reference. This section is identified as PBC-HR-101-2025-P02-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "This revision is retained only for historical reference. This section is identified as PBC-HR-101-2025-P02-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "PTO could be used for vacation, personal needs, and other eligible absences described by People Operations. Employees were expected to request foreseeable time in advance and give enough information for scheduling without disclosing private details unnecessary to the request.",
+      "text": "PTO could be used for vacation, personal needs, and other eligible absences described by People Operations. Employees were expected to request foreseeable time in advance and give enough information for scheduling without disclosing private details unnecessary to the request."
     },
     {
-      "self_ref": "#/texts/19",
+      "self_ref": "#/texts/26",
       "parent": {
         "$ref": "#/body"
       },
@@ -726,23 +1076,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 228.53999999999996,
-            "b": 483.516,
+            "t": 621.3389999999999,
+            "r": 163.2765,
+            "b": 611.6265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            20
           ]
         }
       ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
+      "orig": "Request and Approval",
+      "text": "Request and Approval",
       "level": 1
     },
     {
-      "self_ref": "#/texts/20",
+      "self_ref": "#/texts/27",
       "parent": {
         "$ref": "#/body"
       },
@@ -754,22 +1104,241 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 473.98240000000004,
-            "b": 395.5356,
+            "t": 601.7593999999999,
+            "r": 494.37099999999964,
+            "b": 560.6019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            572
+            356
           ]
         }
       ],
-      "orig": "The superseded Pinebridge PTO allowance was 10 days. This section is identified as PBC-HR-101-2025-P02-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The superseded Pinebridge PTO allowance was 10 days. This section is identified as PBC-HR-101-2025-P02-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Employees submitted requests through the workforce tool and waited for recorded approval before making nonrefundable plans. Managers considered business coverage, previously approved absences, seasonal workload, and fair access within the team. A manager could propose alternate dates when granting the original period would leave essential work uncovered.",
+      "text": "Employees submitted requests through the workforce tool and waited for recorded approval before making nonrefundable plans. Managers considered business coverage, previously approved absences, seasonal workload, and fair access within the team. A manager could propose alternate dates when granting the original period would leave essential work uncovered."
     },
     {
-      "self_ref": "#/texts/21",
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 553.1594,
+            "r": 464.83129999999954,
+            "b": 523.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            292
+          ]
+        }
+      ],
+      "orig": "Unexpected absences were reported using the department call-in route as soon as practical. Entering PTO later did not replace the duty to notify the manager. Repeated failure to follow call-in expectations could be addressed as an attendance matter independent of whether paid hours remained.",
+      "text": "Unexpected absences were reported using the department call-in route as soon as practical. Entering PTO later did not replace the duty to notify the manager. Repeated failure to follow call-in expectations could be addressed as an attendance matter independent of whether paid hours remained."
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 517.299,
+            "r": 101.44200000000002,
+            "b": 507.5865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "Carryover",
+      "text": "Carryover",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 497.7194,
+            "r": 475.43039999999974,
+            "b": 467.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            308
+          ]
+        }
+      ],
+      "orig": "The former carryover limit was 1 day. Unused time above that limit did not move into the next calendar year under this revision unless a separate written requirement applied. Employees were encouraged to review balances early enough to request usable dates, but operational needs could still affect approval.",
+      "text": "The former carryover limit was 1 day. Unused time above that limit did not move into the next calendar year under this revision unless a separate written requirement applied. Employees were encouraged to review balances early enough to request usable dates, but operational needs could still affect approval."
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 460.2794,
+            "r": 459.31179999999966,
+            "b": 430.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            282
+          ]
+        }
+      ],
+      "orig": "Carryover was not a cash account and could not be transferred to another employee. Treatment at separation, leave, or status change followed the terms and law applicable at the time. Employees with a balance question contacted People Operations before relying on a payroll estimate.",
+      "text": "Carryover was not a cash account and could not be transferred to another employee. Treatment at separation, leave, or status change followed the terms and law applicable at the time. Employees with a balance question contacted People Operations before relying on a payroll estimate."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 424.419,
+            "r": 165.6075,
+            "b": 414.7065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "Recording Corrections",
+      "text": "Recording Corrections",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 404.8394,
+            "r": 464.82299999999964,
+            "b": 374.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            289
+          ]
+        }
+      ],
+      "orig": "A correction request identified the affected date, amount, approval, and visible workforce entry. Managers confirmed scheduling facts; People Operations determined whether the record required adjustment. Neither role created a duplicate entry merely to make the displayed total look right.",
+      "text": "A correction request identified the affected date, amount, approval, and visible workforce entry. Managers confirmed scheduling facts; People Operations determined whether the record required adjustment. Neither role created a duplicate entry merely to make the displayed total look right."
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 368.979,
+            "r": 121.86449999999999,
+            "b": 359.2665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Historical Use",
+      "text": "Historical Use",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 349.3994,
+            "r": 468.0599999999996,
+            "b": 330.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            205
+          ]
+        }
+      ],
+      "orig": "This page may be used to interpret a time-off record from the covered period. Current balances and requests are governed by PBC-HR-101 revision 2026.1, which contains different annual and carryover values.",
+      "text": "This page may be used to interpret a time-off record from the covered period. Current balances and requests are governed by PBC-HR-101 revision 2026.1, which contains different annual and carryover values."
+    },
+    {
+      "self_ref": "#/texts/36",
       "parent": {
         "$ref": "#/body"
       },
@@ -796,7 +1365,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/37",
       "parent": {
         "$ref": "#/body"
       },
@@ -823,7 +1392,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/38",
       "parent": {
         "$ref": "#/body"
       },
@@ -850,7 +1419,7 @@
       "text": "PBC-HR-101-2025"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/39",
       "parent": {
         "$ref": "#/body"
       },
@@ -877,7 +1446,7 @@
       "text": "Employee Handbook 2025 - Superseded"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/40",
       "parent": {
         "$ref": "#/body"
       },
@@ -889,23 +1458,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 378.61499999999995,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 343.5719999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            39
+            38
           ]
         }
       ],
-      "orig": "Employee Handbook 2025 - Superseded - 3",
-      "text": "Employee Handbook 2025 - Superseded - 3",
+      "orig": "Work Schedules and Remote Arrangements",
+      "text": "Work Schedules and Remote Arrangements",
       "level": 1
     },
     {
-      "self_ref": "#/texts/26",
+      "self_ref": "#/texts/41",
       "parent": {
         "$ref": "#/body"
       },
@@ -917,23 +1486,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 133.53,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            14
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "Work Schedules",
+      "text": "Work Schedules",
       "level": 1
     },
     {
-      "self_ref": "#/texts/27",
+      "self_ref": "#/texts/42",
       "parent": {
         "$ref": "#/body"
       },
@@ -945,50 +1514,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 473.47640000000007,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 459.96749999999975,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            576
+            329
           ]
         }
       ],
-      "orig": "This revision is retained only for historical reference. This section is identified as PBC-HR-101-2025-P03-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "This revision is retained only for historical reference. This section is identified as PBC-HR-101-2025-P03-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Managers established schedules that supported staffing, administrative coverage, room readiness, supply coordination, and vendor activity. Employees were expected to be ready at the assigned start time and to communicate anticipated lateness through the department's call-in route. Schedule changes required manager coordination.",
+      "text": "Managers established schedules that supported staffing, administrative coverage, room readiness, supply coordination, and vendor activity. Employees were expected to be ready at the assigned start time and to communicate anticipated lateness through the department's call-in route. Schedule changes required manager coordination."
     },
     {
-      "self_ref": "#/texts/28",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 3,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 146.544,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            16
-          ]
-        }
-      ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/43",
       "parent": {
         "$ref": "#/body"
       },
@@ -1000,22 +1541,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 473.47640000000007,
-            "b": 505.6956,
+            "t": 657.1994,
+            "r": 464.3913999999996,
+            "b": 627.2018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            572
+            274
           ]
         }
       ],
-      "orig": "The superseded Pinebridge PTO allowance was 10 days. This section is identified as PBC-HR-101-2025-P03-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The superseded Pinebridge PTO allowance was 10 days. This section is identified as PBC-HR-101-2025-P03-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Time records had to reflect hours actually worked and approved paid absence. Employees could not perform unrecorded work, ask another person to enter time, or alter a record to conceal an attendance issue. Suspected mistakes were raised promptly with the manager or Payroll.",
+      "text": "Time records had to reflect hours actually worked and approved paid absence. Employees could not perform unrecorded work, ask another person to enter time, or alter a record to conceal an attendance issue. Suspected mistakes were raised promptly with the manager or Payroll."
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/44",
       "parent": {
         "$ref": "#/body"
       },
@@ -1027,9 +1568,64 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 107.84399999999998,
-            "b": 483.516,
+            "t": 621.3389999999999,
+            "r": 163.87499999999994,
+            "b": 611.6265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "Meal and Rest Periods",
+      "text": "Meal and Rest Periods",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 601.7593999999999,
+            "r": 469.90259999999967,
+            "b": 571.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            265
+          ]
+        }
+      ],
+      "orig": "Applicable schedules and local requirements determined meal and rest periods. Managers arranged coverage so employees could take required breaks. Work demands did not authorize an employee to skip a required period or continue work without recording time correctly.",
+      "text": "Applicable schedules and local requirements determined meal and rest periods. Managers arranged coverage so employees could take required breaks. Work demands did not authorize an employee to skip a required period or continue work without recording time correctly."
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 565.899,
+            "r": 119.51249999999999,
+            "b": 556.1865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1038,12 +1634,12 @@
           ]
         }
       ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
+      "orig": "Remote Work",
+      "text": "Remote Work",
       "level": 1
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/47",
       "parent": {
         "$ref": "#/body"
       },
@@ -1055,22 +1651,241 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 464.30400000000003,
-            "b": 395.5356,
+            "t": 546.3194,
+            "r": 466.2422999999996,
+            "b": 516.3218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            557
+            267
           ]
         }
       ],
-      "orig": "The former carryover limit was 1 day. This section is identified as PBC-HR-101-2025-P03-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The former carryover limit was 1 day. This section is identified as PBC-HR-101-2025-P03-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Remote work under this revision was a management-approved arrangement based on role duties, performance, information handling, equipment, workspace, and on-site coverage. It was not an automatic benefit and could be changed when operational needs required attendance.",
+      "text": "Remote work under this revision was a management-approved arrangement based on role duties, performance, information handling, equipment, workspace, and on-site coverage. It was not an automatic benefit and could be changed when operational needs required attendance."
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 508.87940000000003,
+            "r": 492.95169999999956,
+            "b": 478.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            313
+          ]
+        }
+      ],
+      "orig": "Employees working remotely used Pinebridge-approved devices and access methods, maintained a private workspace, remained reachable during scheduled hours, and protected company information from household members or visitors. Public computers, shared personal accounts, and unattended printing were not acceptable.",
+      "text": "Employees working remotely used Pinebridge-approved devices and access methods, maintained a private workspace, remained reachable during scheduled hours, and protected company information from household members or visitors. Public computers, shared personal accounts, and unattended printing were not acceptable."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 473.019,
+            "r": 157.449,
+            "b": 463.3065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "On-Site Expectations",
+      "text": "On-Site Expectations",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 453.43940000000003,
+            "r": 469.89429999999953,
+            "b": 423.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            327
+          ]
+        }
+      ],
+      "orig": "Employees followed badge, visitor, emergency, and workspace rules at every Pinebridge site. Doors could not be propped open, badges could not be lent, and unknown visitors were directed to the proper reception process. Building conditions were reported to the site lead or Facilities rather than repaired without authorization.",
+      "text": "Employees followed badge, visitor, emergency, and workspace rules at every Pinebridge site. Doors could not be propped open, badges could not be lent, and unknown visitors were directed to the proper reception process. Building conditions were reported to the site lead or Facilities rather than repaired without authorization."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 415.99940000000004,
+            "r": 445.46739999999954,
+            "b": 397.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            208
+          ]
+        }
+      ],
+      "orig": "Site instructions could differ by building configuration. Employees were expected to review the posted evacuation and assembly information whenever they began work at a location that was not their usual site.",
+      "text": "Site instructions could differ by building configuration. Employees were expected to review the posted evacuation and assembly information whenever they began work at a location that was not their usual site."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 391.299,
+            "r": 174.36450000000002,
+            "b": 381.5865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Equipment and Supplies",
+      "text": "Equipment and Supplies",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 371.7194,
+            "r": 495.27569999999963,
+            "b": 341.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            252
+          ]
+        }
+      ],
+      "orig": "Company equipment remained Pinebridge property. Employees protected devices from loss, damage, and unauthorized use and reported problems to the IT Service Desk. Supplies were used for legitimate business activity and were not removed for personal use.",
+      "text": "Company equipment remained Pinebridge property. Employees protected devices from loss, damage, and unauthorized use and reported problems to the IT Service Desk. Supplies were used for legitimate business activity and were not removed for personal use."
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 335.859,
+            "r": 192.4455,
+            "b": 326.1465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "Weather and Site Disruption",
+      "text": "Weather and Site Disruption",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 316.2794,
+            "r": 474.5173999999997,
+            "b": 275.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            332
+          ]
+        }
+      ],
+      "orig": "Pinebridge communicated site closures, delayed openings, relocation, or remote-work instructions through approved channels. Employees did not assume a site was closed based on local conditions or social media. When travel was unsafe or impossible, the employee contacted the manager to discuss the available work or absence options.",
+      "text": "Pinebridge communicated site closures, delayed openings, relocation, or remote-work instructions through approved channels. Employees did not assume a site was closed based on local conditions or social media. When travel was unsafe or impossible, the employee contacted the manager to discuss the available work or absence options."
+    },
+    {
+      "self_ref": "#/texts/56",
       "parent": {
         "$ref": "#/body"
       },
@@ -1097,7 +1912,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/57",
       "parent": {
         "$ref": "#/body"
       },
@@ -1124,7 +1939,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/58",
       "parent": {
         "$ref": "#/body"
       },
@@ -1151,7 +1966,7 @@
       "text": "PBC-HR-101-2025"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/59",
       "parent": {
         "$ref": "#/body"
       },
@@ -1178,7 +1993,7 @@
       "text": "Employee Handbook 2025 - Superseded"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/60",
       "parent": {
         "$ref": "#/body"
       },
@@ -1190,23 +2005,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 378.61499999999995,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 355.2059999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            39
+            42
           ]
         }
       ],
-      "orig": "Employee Handbook 2025 - Superseded - 4",
-      "text": "Employee Handbook 2025 - Superseded - 4",
+      "orig": "Conduct, Information, and Company Property",
+      "text": "Conduct, Information, and Company Property",
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/61",
       "parent": {
         "$ref": "#/body"
       },
@@ -1218,119 +2033,9 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            15
-          ]
-        }
-      ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/38",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 473.47640000000007,
-            "b": 615.8556,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            572
-          ]
-        }
-      ],
-      "orig": "The superseded Pinebridge PTO allowance was 10 days. This section is identified as PBC-HR-101-2025-P04-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The superseded Pinebridge PTO allowance was 10 days. This section is identified as PBC-HR-101-2025-P04-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/39",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            16
-          ]
-        }
-      ],
-      "orig": "Related policies",
-      "text": "Related policies",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/40",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 54.72,
-            "t": 579.0056,
-            "r": 464.30400000000003,
-            "b": 505.6956,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            557
-          ]
-        }
-      ],
-      "orig": "The former carryover limit was 1 day. This section is identified as PBC-HR-101-2025-P04-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The former carryover limit was 1 day. This section is identified as PBC-HR-101-2025-P04-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/41",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
+            "t": 725.379,
+            "r": 160.3575,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1339,12 +2044,12 @@
           ]
         }
       ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
+      "orig": "Professional Conduct",
+      "text": "Professional Conduct",
       "level": 1
     },
     {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/62",
       "parent": {
         "$ref": "#/body"
       },
@@ -1356,22 +2061,378 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 473.98240000000004,
-            "b": 395.5356,
+            "t": 705.7994,
+            "r": 456.5312999999996,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            576
+            286
           ]
         }
       ],
-      "orig": "This revision is retained only for historical reference. This section is identified as PBC-HR-101-2025-P04-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "This revision is retained only for historical reference. This section is identified as PBC-HR-101-2025-P04-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Employees were expected to act honestly, treat coworkers and business partners respectfully, follow lawful instructions, and avoid conduct that disrupted operations. Concerns about workload, supervision, or decisions could be raised through management, People Operations, or Compliance.",
+      "text": "Employees were expected to act honestly, treat coworkers and business partners respectfully, follow lawful instructions, and avoid conduct that disrupted operations. Concerns about workload, supervision, or decisions could be raised through management, People Operations, or Compliance."
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 669.939,
+            "r": 173.17799999999997,
+            "b": 660.2265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Confidential Information",
+      "text": "Confidential Information",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 650.3593999999999,
+            "r": 477.7377999999994,
+            "b": 620.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            317
+          ]
+        }
+      ],
+      "orig": "Company, employee, vendor, and operational information was used only for authorized work. Access did not permit curiosity viewing, personal use, or disclosure to someone without a business need. Employees stored records in approved locations and discussed sensitive matters where conversations could not be overheard.",
+      "text": "Company, employee, vendor, and operational information was used only for authorized work. Access did not permit curiosity viewing, personal use, or disclosure to someone without a business need. Employees stored records in approved locations and discussed sensitive matters where conversations could not be overheard."
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 612.9194,
+            "r": 454.65549999999956,
+            "b": 582.9218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            250
+          ]
+        }
+      ],
+      "orig": "This handbook did not authorize the use of patient information for training examples, ordinary operations messages, or informal troubleshooting. Questions involving sensitive information were directed to the Privacy Officer through approved channels.",
+      "text": "This handbook did not authorize the use of patient information for training examples, ordinary operations messages, or informal troubleshooting. Questions involving sensitive information were directed to the Privacy Officer through approved channels."
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 577.059,
+            "r": 132.94199999999995,
+            "b": 567.3465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Technology Use",
+      "text": "Technology Use",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 557.4793999999999,
+            "r": 476.35169999999954,
+            "b": 527.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            274
+          ]
+        }
+      ],
+      "orig": "Pinebridge systems and devices supported company business. Limited incidental use could not interfere with work, consume unreasonable resources, expose Pinebridge to risk, or violate another policy. Passwords and authentication factors were individual and were never shared.",
+      "text": "Pinebridge systems and devices supported company business. Limited incidental use could not interfere with work, consume unreasonable resources, expose Pinebridge to risk, or violate another policy. Passwords and authentication factors were individual and were never shared."
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 520.0394,
+            "r": 467.1718999999996,
+            "b": 490.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            288
+          ]
+        }
+      ],
+      "orig": "Employees reported suspected phishing, unexpected authentication requests, lost devices, and unusual account activity to the IT Service Desk or Information Security. They did not investigate by opening suspicious links, forwarding unknown files broadly, or attempting unauthorized access.",
+      "text": "Employees reported suspected phishing, unexpected authentication requests, lost devices, and unusual account activity to the IT Service Desk or Information Security. They did not investigate by opening suspicious links, forwarding unknown files broadly, or attempting unauthorized access."
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 484.179,
+            "r": 145.18499999999997,
+            "b": 474.4665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Conflicts and Gifts",
+      "text": "Conflicts and Gifts",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 464.5994,
+            "r": 493.4330999999997,
+            "b": 434.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            334
+          ]
+        }
+      ],
+      "orig": "Employees disclosed outside interests or relationships that could affect an objective business decision. Gifts, favors, and entertainment could not be requested or accepted when they created an obligation or appearance of improper influence. Procurement and Compliance answered questions before an employee accepted an uncertain item.",
+      "text": "Employees disclosed outside interests or relationships that could affect an objective business decision. Gifts, favors, and entertainment could not be requested or accepted when they created an obligation or appearance of improper influence. Procurement and Compliance answered questions before an employee accepted an uncertain item."
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 428.739,
+            "r": 215.2095,
+            "b": 419.0265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "Company Property at Separation",
+      "text": "Company Property at Separation",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 409.1594,
+            "r": 474.5256999999996,
+            "b": 379.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            323
+          ]
+        }
+      ],
+      "orig": "Separating employees returned devices, badges, keys, documents, and other company property using instructions provided by People Operations and the responsible support function. Employees did not erase, retain, or send company files to personal storage. Managers identified shared work and records that needed reassignment.",
+      "text": "Separating employees returned devices, badges, keys, documents, and other company property using instructions provided by People Operations and the responsible support function. Employees did not erase, retain, or send company files to personal storage. Managers identified shared work and records that needed reassignment."
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 373.299,
+            "r": 152.76599999999996,
+            "b": 363.5865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "Reporting Concerns",
+      "text": "Reporting Concerns",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 353.7194,
+            "r": 468.05999999999966,
+            "b": 323.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            272
+          ]
+        }
+      ],
+      "orig": "Potential policy violations could be reported to a manager, People Operations, Compliance, Information Security, or another designated channel. Reports were expected to be truthful and made in good faith. Retaliation for raising or assisting with a concern was prohibited.",
+      "text": "Potential policy violations could be reported to a manager, People Operations, Compliance, Information Security, or another designated channel. Reports were expected to be truthful and made in good faith. Retaliation for raising or assisting with a concern was prohibited."
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 316.2794,
+            "r": 474.0442999999997,
+            "b": 297.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            214
+          ]
+        }
+      ],
+      "orig": "Employees were encouraged to preserve relevant workplace messages or records and avoid conducting their own interviews. The receiving function decided what review steps and information protections were appropriate.",
+      "text": "Employees were encouraged to preserve relevant workplace messages or records and avoid conducting their own interviews. The receiving function decided what review steps and information protections were appropriate."
+    },
+    {
+      "self_ref": "#/texts/76",
       "parent": {
         "$ref": "#/body"
       },
@@ -1398,7 +2459,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/77",
       "parent": {
         "$ref": "#/body"
       },
@@ -1425,7 +2486,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/78",
       "parent": {
         "$ref": "#/body"
       },
@@ -1452,7 +2513,7 @@
       "text": "PBC-HR-101-2025"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/79",
       "parent": {
         "$ref": "#/body"
       },
@@ -1479,7 +2540,7 @@
       "text": "Employee Handbook 2025 - Superseded"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/80",
       "parent": {
         "$ref": "#/body"
       },
@@ -1491,23 +2552,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 378.61499999999995,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 348.9899999999998,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            39
+            41
           ]
         }
       ],
-      "orig": "Employee Handbook 2025 - Superseded - 5",
-      "text": "Employee Handbook 2025 - Superseded - 5",
+      "orig": "Administration of the Superseded Handbook",
+      "text": "Administration of the Superseded Handbook",
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/81",
       "parent": {
         "$ref": "#/body"
       },
@@ -1519,23 +2580,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 178.45950000000005,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            27
+            24
           ]
         }
       ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
+      "orig": "Manager Responsibilities",
+      "text": "Manager Responsibilities",
       "level": 1
     },
     {
-      "self_ref": "#/texts/49",
+      "self_ref": "#/texts/82",
       "parent": {
         "$ref": "#/body"
       },
@@ -1547,22 +2608,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 464.30400000000003,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 482.82569999999976,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            557
+            312
           ]
         }
       ],
-      "orig": "The former carryover limit was 1 day. This section is identified as PBC-HR-101-2025-P05-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The former carryover limit was 1 day. This section is identified as PBC-HR-101-2025-P05-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Managers applied the 2025 provisions consistently during their effective period, planned coverage, approved or declined requests in the workforce system, and consulted People Operations about unusual circumstances. They did not promise exceptions, future balances, or employment outcomes outside their authority.",
+      "text": "Managers applied the 2025 provisions consistently during their effective period, planned coverage, approved or declined requests in the workforce system, and consulted People Operations about unusual circumstances. They did not promise exceptions, future balances, or employment outcomes outside their authority."
     },
     {
-      "self_ref": "#/texts/50",
+      "self_ref": "#/texts/83",
       "parent": {
         "$ref": "#/body"
       },
@@ -1574,23 +2635,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
+            "t": 669.939,
+            "r": 184.88550000000004,
+            "b": 660.2265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            14
+            25
           ]
         }
       ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
+      "orig": "Employee Responsibilities",
+      "text": "Employee Responsibilities",
       "level": 1
     },
     {
-      "self_ref": "#/texts/51",
+      "self_ref": "#/texts/84",
       "parent": {
         "$ref": "#/body"
       },
@@ -1602,22 +2663,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 473.47640000000007,
-            "b": 505.6956,
+            "t": 650.3593999999999,
+            "r": 471.75349999999963,
+            "b": 620.3619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            576
+            302
           ]
         }
       ],
-      "orig": "This revision is retained only for historical reference. This section is identified as PBC-HR-101-2025-P05-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "This revision is retained only for historical reference. This section is identified as PBC-HR-101-2025-P05-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Employees were responsible for reading the handbook, asking questions, recording time accurately, safeguarding information and property, and following applicable departmental procedures. Acknowledgement confirmed receipt and understanding; it did not waive a right or turn the handbook into a contract.",
+      "text": "Employees were responsible for reading the handbook, asking questions, recording time accurately, safeguarding information and property, and following applicable departmental procedures. Acknowledgement confirmed receipt and understanding; it did not waive a right or turn the handbook into a contract."
     },
     {
-      "self_ref": "#/texts/52",
+      "self_ref": "#/texts/85",
       "parent": {
         "$ref": "#/body"
       },
@@ -1629,9 +2690,208 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 183.19199999999995,
-            "b": 483.516,
+            "t": 614.499,
+            "r": 107.85749999999996,
+            "b": 604.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "Exceptions",
+      "text": "Exceptions",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 594.9194,
+            "r": 468.9812999999996,
+            "b": 553.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            334
+          ]
+        }
+      ],
+      "orig": "Only the Director of People Operations could approve an exception to an administrative process described in this handbook. Any exception had to be written, limited to the stated circumstance, and consistent with law and controlling plan terms. A past accommodation or informal practice did not automatically apply to another employee.",
+      "text": "Only the Director of People Operations could approve an exception to an administrative process described in this handbook. Any exception had to be written, limited to the stated circumstance, and consistent with law and controlling plan terms. A past accommodation or informal practice did not automatically apply to another employee."
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 547.899,
+            "r": 149.8575,
+            "b": 538.1865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Related Documents",
+      "text": "Related Documents",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 528.3194,
+            "r": 203.2402000000001,
+            "b": 520.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            38
+          ]
+        }
+      ],
+      "orig": "- PBC-IT-220, Device and Access Policy",
+      "text": "PBC-IT-220, Device and Access Policy",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 513.1994,
+            "r": 252.60860000000014,
+            "b": 505.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            51
+          ]
+        }
+      ],
+      "orig": "- PBC-COMP-310, Incident Reporting and Notification",
+      "text": "PBC-COMP-310, Incident Reporting and Notification",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 498.0794,
+            "r": 234.5976000000001,
+            "b": 490.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            45
+          ]
+        }
+      ],
+      "orig": "- PBC-FAC-120, Facilities Emergency Procedure",
+      "text": "PBC-FAC-120, Facilities Emergency Procedure",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 482.9594,
+            "r": 300.5909000000001,
+            "b": 475.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            65
+          ]
+        }
+      ],
+      "orig": "- Applicable workforce-system job aids and benefit plan documents",
+      "text": "Applicable workforce-system job aids and benefit plan documents",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 469.419,
+            "r": 171.4665,
+            "b": 459.7065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1640,12 +2900,12 @@
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "Supersession Guidance",
+      "text": "Supersession Guidance",
       "level": 1
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/93",
       "parent": {
         "$ref": "#/body"
       },
@@ -1657,22 +2917,213 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 473.98240000000004,
-            "b": 395.5356,
+            "t": 449.8394,
+            "r": 474.5422999999997,
+            "b": 431.00190000000003,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            572
+            211
           ]
         }
       ],
-      "orig": "The superseded Pinebridge PTO allowance was 10 days. This section is identified as PBC-HR-101-2025-P05-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The superseded Pinebridge PTO allowance was 10 days. This section is identified as PBC-HR-101-2025-P05-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "For events on or after January 1, 2026, use PBC-HR-101 revision 2026.1. That active handbook changed the PTO allowance and carryover limit and should be consulted directly rather than inferred from this archive.",
+      "text": "For events on or after January 1, 2026, use PBC-HR-101 revision 2026.1. That active handbook changed the PTO allowance and carryover limit and should be consulted directly rather than inferred from this archive."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 427.5194,
+            "r": 432.9758999999996,
+            "b": 419.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            106
+          ]
+        }
+      ],
+      "orig": "Historical payroll or workforce questions remain tied to the rule effective when the transaction occurred.",
+      "text": "Historical payroll or workforce questions remain tied to the rule effective when the transaction occurred."
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 412.3994,
+            "r": 475.4469999999996,
+            "b": 393.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            186
+          ]
+        }
+      ],
+      "orig": "The superseding reference is PBC-HR-101 rev 2026.1 effective 2026-01-01. People Operations uses that identifier when redirecting a current question that arrived through an archived link.",
+      "text": "The superseding reference is PBC-HR-101 rev 2026.1 effective 2026-01-01. People Operations uses that identifier when redirecting a current question that arrived through an archived link."
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 386.11940000000004,
+            "r": 458.8469999999996,
+            "b": 367.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            221
+          ]
+        }
+      ],
+      "orig": "Printed copies of this revision should display the superseded status. A department retaining a copy for audit or historical support must not place it in a current-policy binder or link it as the default employee resource.",
+      "text": "Printed copies of this revision should display the superseded status. A department retaining a copy for audit or historical support must not place it in a current-policy binder or link it as the default employee resource."
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 361.419,
+            "r": 134.69549999999998,
+            "b": 351.7065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Revision History",
+      "text": "Revision History",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 303.759,
+            "r": 160.3575,
+            "b": 294.04650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "Document Ownership",
+      "text": "Document Ownership",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 284.17940000000004,
+            "r": 457.9256999999996,
+            "b": 254.18190000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            265
+          ]
+        }
+      ],
+      "orig": "The Director of People Operations is the owner of the historical record. Requests to interpret a 2025 event should identify the event date and the specific workforce record at issue. Requests about present employment practices are answered from the active handbook.",
+      "text": "The Director of People Operations is the owner of the historical record. Requests to interpret a 2025 event should identify the event date and the specific workforce record at issue. Requests about present employment practices are answered from the active handbook."
+    },
+    {
+      "self_ref": "#/texts/100",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 246.73939999999993,
+            "r": 474.51739999999955,
+            "b": 216.7419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            257
+          ]
+        }
+      ],
+      "orig": "Archived acknowledgements and distribution records remain part of the historical workforce file. They show which handbook was provided during the period but do not make a superseded provision current. Access remains limited to authorized workforce purposes.",
+      "text": "Archived acknowledgements and distribution records remain part of the historical workforce file. They show which handbook was provided during the period but do not make a superseded provision current. Access remains limited to authorized workforce purposes."
+    },
+    {
+      "self_ref": "#/texts/101",
       "parent": {
         "$ref": "#/body"
       },
@@ -1699,7 +3150,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/102",
       "parent": {
         "$ref": "#/body"
       },
@@ -1727,7 +3178,370 @@
     }
   ],
   "pictures": [],
-  "tables": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.091064453125,
+            "t": 337.0304870605469,
+            "r": 561.6146240234375,
+            "b": 298.6559143066406,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 460.953,
+              "r": 79.76100000000001,
+              "b": 466.96549999999996,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 460.953,
+              "r": 221.3035,
+              "b": 466.96549999999996,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 460.953,
+              "r": 327.4275,
+              "b": 466.96549999999996,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Status",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 460.953,
+              "r": 463.88700000000006,
+              "b": 466.96549999999996,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Summary",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 474.253,
+              "r": 74.71700000000001,
+              "b": 480.2655,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2025.2",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 474.253,
+              "r": 215.161,
+              "b": 480.2655,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2025-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 474.253,
+              "r": 344.048,
+              "b": 480.2655,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Superseded",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 474.253,
+              "r": 540.4960000000001,
+              "b": 487.5655,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Stated a 10-day PTO allowance and 1-day carryover limit.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 4,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 460.953,
+                "r": 79.76100000000001,
+                "b": 466.96549999999996,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 460.953,
+                "r": 221.3035,
+                "b": 466.96549999999996,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 460.953,
+                "r": 327.4275,
+                "b": 466.96549999999996,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Status",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 460.953,
+                "r": 463.88700000000006,
+                "b": 466.96549999999996,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Summary",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 474.253,
+                "r": 74.71700000000001,
+                "b": 480.2655,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2025.2",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 474.253,
+                "r": 215.161,
+                "b": 480.2655,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2025-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 474.253,
+                "r": 344.048,
+                "b": 480.2655,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Superseded",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 474.253,
+                "r": 540.4960000000001,
+                "b": 487.5655,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Stated a 10-day PTO allowance and 1-day carryover limit.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
   "key_value_items": [],
   "form_items": [],
   "pages": {

@@ -10,6 +10,7 @@ from rag_course.cli import demo_parser
 from rag_course.config import OPENAI_EMBEDDING_DIMENSIONS, OPENAI_EMBEDDING_MODEL
 from rag_course.db import database, monitor_postgres_rss, server_info
 from rag_course.demos._group1 import frozen_demo_command
+from rag_course.heavy import guarded_heavy
 from rag_course.ingestion.index import load_cached_chunks_and_embeddings, load_cached_index
 
 LESSON_ID = "rag-2-4"
@@ -30,6 +31,7 @@ def render(result: dict[str, Any], db_info: dict[str, Any]) -> str:
     )
 
 
+@guarded_heavy(LESSON_ID)
 def main() -> None:
     parser = demo_parser(LESSON_ID)
     args = parser.parse_args()

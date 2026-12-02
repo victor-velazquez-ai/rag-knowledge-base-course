@@ -1,0 +1,37 @@
+{
+  "banned_meta_words": [],
+  "corpus_version": "v3",
+  "counts_ok": true,
+  "document_count": 44,
+  "fact_count": 223,
+  "facts_failures": [],
+  "facts_file_count": 44,
+  "generic_headings": [],
+  "notice_failures": [],
+  "passed": true,
+  "repetition": {
+    "chunk_count": 799,
+    "chunks_with_any_repeated_sentence": 4,
+    "corpus_violations": [],
+    "document_violations": [],
+    "long_sentence_count": 5918,
+    "max_corpus_chunk_count": 2,
+    "repeated_chunk_share": 0.00500626,
+    "repeated_sentence_count": 2,
+    "target_share_lt_0_05": true
+  },
+  "repetition_basis": "hybrid_chunks",
+  "schema_version": 1,
+  "source_dir": "data/sources",
+  "source_repetition": {
+    "chunk_count": 1392,
+    "chunks_with_any_repeated_sentence": 4,
+    "corpus_violations": [],
+    "document_violations": [],
+    "long_sentence_count": 5881,
+    "max_corpus_chunk_count": 2,
+    "repeated_chunk_share": 0.00287356,
+    "repeated_sentence_count": 2,
+    "target_share_lt_0_05": true
+  }
+}

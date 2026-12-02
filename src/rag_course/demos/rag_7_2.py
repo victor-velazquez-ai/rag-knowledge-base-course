@@ -1,4 +1,4 @@
-"""rag-7-2: matriz final sobre el corpus/eval v2 y PostgreSQL activo."""
+"""rag-7-2: matriz final sobre el corpus/eval v3 y PostgreSQL activo."""
 
 from __future__ import annotations
 
@@ -11,13 +11,10 @@ from typing import Any
 import psycopg
 
 from rag_course.cli import demo_parser
-from rag_course.config import ARTIFACTS_ROOT
 from rag_course.db import database_url, server_info
-from rag_course.generation.answer import AnswerResult, generate_grounded_answer
-from rag_course.generation.citations import Citation, Claim, validate_citations
+from rag_course.generation.answer import generate_grounded_answer
 from rag_course.generation.context import Passage, build_context, estimate_tokens
-from rag_course.generation.demo_support import emit_capture
-from rag_course.manifests import sha256_file
+from rag_course.generation.demo_support import capture_guard, emit_capture
 from rag_course.providers import choose_provider, create_chat_model, provider_identity
 from rag_course.security.corpus_view import load_chunks
 from rag_course.testing import DeterministicChat
@@ -85,10 +82,7 @@ def _catalog(chunks: Sequence[dict[str, Any]]) -> list[dict[str, Any]]:
             },
         )
         entry["allowed_roles"].update(str(role) for role in metadata.get("allowed_roles", ()))
-        lead_sentence = str(chunk.get("page_content", "")).split(" This section is identified", 1)[
-            0
-        ]
-        entry["evidence_tokens"].update(_tokens(lead_sentence))
+        entry["evidence_tokens"].update(_tokens(str(chunk.get("page_content", ""))))
     return [
         {
             **entry,
@@ -182,61 +176,22 @@ def _offline_payload(context) -> str:
 
 def _generated_answer(question: str, context, model):
     last_error: Exception | None = None
+    rejected = []
     for attempt in range(1, 4):
         try:
             result = generate_grounded_answer(question, context, model)
-            return result, attempt
+            return result, attempt, rejected
         except (ValueError, json.JSONDecodeError) as exc:
             last_error = exc
+            rejected.append(
+                {
+                    "attempt": attempt,
+                    "error_type": type(exc).__name__,
+                    "error": str(exc),
+                    "citation_validation_failure": str(exc).startswith("Citas inválidas:"),
+                }
+            )
     raise RuntimeError(f"La respuesta capstone falló tras dos reintentos: {last_error}")
-
-
-def _verified_live_replay(query_id: str, context) -> tuple[AnswerResult, dict[str, Any]] | None:
-    """Reutiliza una respuesta Claude solo si la solicitud y las citas ya están verificadas."""
-    source_dir = ARTIFACTS_ROOT / "captures" / "rag-6-1"
-    required = {
-        name: source_dir / name
-        for name in ("run.json", "answer.json", "context-manifest.json", "manifest.json")
-    }
-    if not all(path.exists() for path in required.values()):
-        return None
-    run = json.loads(required["run.json"].read_text(encoding="utf-8"))
-    source_context = json.loads(required["context-manifest.json"].read_text(encoding="utf-8"))
-    payload = json.loads(required["answer.json"].read_text(encoding="utf-8"))
-    if run.get("provider") != "claude-sub" or run.get("key_values", {}).get("query_id") != query_id:
-        return None
-    if source_context.get("included") != context.as_dict().get("included"):
-        return None
-    claims = tuple(
-        Claim(
-            item["text"],
-            tuple(Citation(**citation) for citation in item["citations"]),
-        )
-        for item in payload["claims"]
-    )
-    citation_report = validate_citations(claims, context)
-    if not citation_report.valid:
-        return None
-    answer = AnswerResult(
-        status=payload["status"],
-        answer=payload["answer"],
-        claims=claims,
-        citation_report=citation_report,
-        generator_called=True,
-        model_id=payload["model_id"],
-    )
-    provenance = {
-        "kind": "verified-live-request-cache",
-        "source_lesson": "rag-6-1",
-        "source_provider": run["provider"],
-        "source_model_id": run["model_id"],
-        "source_generation_attempts": run.get("generation_attempts"),
-        "same_query_id": True,
-        "same_included_context": True,
-        "citations_revalidated_in_current_context": citation_report.valid,
-        "source_manifest_sha256": sha256_file(required["manifest.json"]),
-    }
-    return answer, provenance
 
 
 def _exact_answerable(questions):
@@ -251,6 +206,7 @@ def _exact_answerable(questions):
     )
 
 
+@capture_guard
 def main() -> None:
     parser = demo_parser(LESSON_ID, accepts_provider=True)
     args = parser.parse_args()
@@ -301,52 +257,36 @@ def main() -> None:
     if not live_hits:
         raise AssertionError("La respuesta autorizada no tiene evidencia PostgreSQL.")
     generation_passages = [Passage.from_mapping(hit.as_chunk()) for hit in live_hits]
-    rejected_context = build_context(generation_passages, token_budget=1200)
-    replay_budget = max(
+    generation_budget = max(
         200,
         sum(estimate_tokens(item.text) + 50 for item in generation_passages[:2]),
     )
     generation_context = build_context(
         generation_passages,
-        token_budget=replay_budget,
+        token_budget=generation_budget,
     )
     provider = "offline-fake"
     generation_provenance: dict[str, Any] = {"kind": "offline-test-fixture"}
     if args.offline:
         model = DeterministicChat((_offline_payload(generation_context),))
-        answer, attempts = _generated_answer(
+        answer, attempts, rejected_attempts = _generated_answer(
             live_question.question,
             generation_context,
             model,
         )
     else:
         provider = choose_provider(args.provider)
-        replay = _verified_live_replay(live_question.query_id, generation_context)
-        if replay is None:
-            model = create_chat_model(provider, max_tokens=512)
-            answer, attempts = _generated_answer(
-                live_question.question,
-                generation_context,
-                model,
-            )
-            generation_provenance = {"kind": "live-call"}
-        else:
-            answer, generation_provenance = replay
-            attempts = 0
-
-    rejected_live_generation = {
-        "attempts": 0 if args.offline else 3,
-        "provider": None if args.offline else "claude-sub",
-        "model_id": None if args.offline else "claude-haiku-5-5",
-        "context": rejected_context.as_dict(),
-        "observed_terminal_error": (
-            None if args.offline else "Citas inválidas: claim 1: metadatos no coinciden para S1"
-        ),
-        "decision": (
-            "La corrida LIVE agotó dos reintentos. La captura reutiliza la solicitud LIVE "
-            "idéntica ya validada en rag-6-1: misma q11 y mismos spans incluidos."
-        ),
-    }
+        model = create_chat_model(provider, max_tokens=512)
+        answer, attempts, rejected_attempts = _generated_answer(
+            live_question.question,
+            generation_context,
+            model,
+        )
+        generation_provenance = {
+            "kind": "lesson-live-call",
+            "lesson_id": LESSON_ID,
+            "attempts": attempts,
+        }
 
     compliance_question = next(
         question
@@ -481,7 +421,7 @@ def main() -> None:
             "database": database,
         },
         "routing_policy": {
-            "dense_threshold_fixed_before_v2_capture": ABSTAIN_DENSE_THRESHOLD,
+            "predeclared_dense_threshold": ABSTAIN_DENSE_THRESHOLD,
             "strict_fts_fallback": True,
             "trusted_tenant_and_acl_catalog": True,
         },
@@ -491,11 +431,11 @@ def main() -> None:
     model_id = answer.model_id or str(identity.get("model") or "deterministic-fake")
     chunk_metrics = aggregates["relevance"]["chunk"]
     lines = [
-        ("bold", "rag-7-2 · Matriz empresarial final v2"),
+        ("bold", "rag-7-2 · Matriz empresarial final v3"),
         ("green", f"usuarios: {len(rows)} · gates: {sum(gates.values())}/{len(gates)}"),
         (
             "yellow",
-            "generación: caché LIVE verificada de rag-6-1; intento capstone inválido conservado",
+            f"generación propia de la lección: {provider} · intentos: {attempts}",
         ),
         (
             None,
@@ -520,6 +460,7 @@ def main() -> None:
             None,
             f"revisión activa observada en Postgres: {active_state['active_revision']}",
         ),
+        (None, f"intentos rechazados conservados: {len(rejected_attempts)}"),
     ]
     emit_capture(
         LESSON_ID,
@@ -538,7 +479,7 @@ def main() -> None:
             "answer.json": answer.as_dict(),
             "context-manifest.json": generation_context.as_dict(),
             "generation-provenance.json": generation_provenance,
-            "rejected-live-generation.json": rejected_live_generation,
+            "rejected-live-generation.json": rejected_attempts,
         },
         key_values={
             "backend": "postgres-pgvector-fts-rrf",
@@ -557,7 +498,7 @@ def main() -> None:
             "abstention_accuracy_n": abstention["n"],
             "active_revision": active_state["active_revision"],
             "generation_source": generation_provenance["kind"],
-            "rejected_live_generation_attempts": rejected_live_generation["attempts"],
+            "rejected_live_generation_attempts": len(rejected_attempts),
         },
         duration_seconds=time.perf_counter() - started,
         provider=provider,

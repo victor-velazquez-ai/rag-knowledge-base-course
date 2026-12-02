@@ -3,13 +3,17 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
+import time
 from collections.abc import Mapping, Sequence
+from functools import wraps
 from pathlib import Path
 from typing import Any
 
 from rag_course.capture import write_capture_package
+from rag_course.config import PROJECT_ROOT, available_memory_mb
 
 ANSI = {
     "green": "\x1b[32m",
@@ -20,6 +24,74 @@ ANSI = {
 }
 RESET = "\x1b[0m"
 ANSI_RE = re.compile(r"\x1b\[[0-9;]*m")
+HEAVY_LOCK = PROJECT_ROOT / ".coord" / "heavy.lock"
+HEAVY_LOCK_STALE_SECONDS = 30 * 60
+MIN_CAPTURE_MEMORY_MB = 4000.0
+
+
+def _acquire_heavy_lock() -> str:
+    """Serializa las capturas pesadas y recupera solo locks realmente vencidos."""
+    HEAVY_LOCK.parent.mkdir(parents=True, exist_ok=True)
+    token = f"{os.getpid()}:{time.time_ns()}"
+    while True:
+        try:
+            descriptor = os.open(HEAVY_LOCK, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+        except FileExistsError:
+            try:
+                age_seconds = time.time() - HEAVY_LOCK.stat().st_mtime
+            except FileNotFoundError:
+                continue
+            if age_seconds > HEAVY_LOCK_STALE_SECONDS:
+                try:
+                    HEAVY_LOCK.unlink()
+                except FileNotFoundError:
+                    pass
+                else:
+                    print("heavy.lock vencido (>30 min): eliminado", flush=True)
+                continue
+            print(f"heavy.lock ocupado; reintento en 30 s ({age_seconds:.0f} s)", flush=True)
+            time.sleep(30)
+            continue
+        with os.fdopen(descriptor, "w", encoding="utf-8", newline="\n") as stream:
+            json.dump({"token": token, "pid": os.getpid(), "created_unix": time.time()}, stream)
+            stream.write("\n")
+        return token
+
+
+def _release_heavy_lock(token: str) -> None:
+    try:
+        payload = json.loads(HEAVY_LOCK.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return
+    if payload.get("token") == token:
+        HEAVY_LOCK.unlink(missing_ok=True)
+
+
+def _wait_for_capture_memory() -> float:
+    while True:
+        available = available_memory_mb()
+        if available < 0:
+            raise RuntimeError("psutil no pudo medir la memoria disponible para la captura.")
+        if available > MIN_CAPTURE_MEMORY_MB:
+            return available
+        print(f"RAM disponible: {available:.1f} MiB; reintento en 60 s", flush=True)
+        time.sleep(60)
+
+
+def capture_guard(function):
+    """Mantiene el lock y el gate de RAM durante toda una captura."""
+
+    @wraps(function)
+    def guarded(*args, **kwargs):
+        token = _acquire_heavy_lock()
+        try:
+            available = _wait_for_capture_memory()
+            print(f"heavy.lock adquirido · RAM disponible: {available:.1f} MiB", flush=True)
+            return function(*args, **kwargs)
+        finally:
+            _release_heavy_lock(token)
+
+    return guarded
 
 
 def terminal_output(lines: Sequence[tuple[str | None, str]]) -> tuple[str, str]:

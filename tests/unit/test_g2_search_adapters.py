@@ -11,6 +11,7 @@ from rag_course.demos._group2_postgres import (
     fts_sql,
     hybrid_postgres_rank,
 )
+from rag_course.demos.rag_3_2 import _examples
 from rag_course.retrieval.dense import dense_search
 from rag_course.retrieval.lexical import lexical_search, lexical_sql
 
@@ -232,6 +233,30 @@ def test_preparacion_fts_acota_codigos_frases_y_prosa() -> None:
     assert fts_query_text("Use NSH-IT-520-R4 now") == "NSH-IT-520-R4"
     assert fts_query_text("When is NORTHSTAR AMBER used?") == '"NORTHSTAR AMBER"'
     assert fts_query_text("paid time off allowance") == "paid OR time OR off OR allowance"
+
+
+def test_ejemplos_hibridos_se_eligen_por_orden_congelado_no_por_resultado() -> None:
+    rows = [
+        {
+            "query_id": "semantic-first",
+            "question": "How fast do I return the laptop?",
+            "category": "vocabulary_mismatch",
+            "expected_status": "answered",
+        },
+        {
+            "query_id": "code-first",
+            "question": "Where is NSH-FRM-310?",
+            "category": "exact_code_form",
+            "expected_status": "answered",
+        },
+        {
+            "query_id": "code-second",
+            "question": "Where is NSH-FRM-999?",
+            "category": "exact_code_form",
+            "expected_status": "answered",
+        },
+    ]
+    assert [row["query_id"] for row in _examples(rows)] == ["semantic-first", "code-first"]
 
 
 @pytest.mark.parametrize("builder", [dense_sql, fts_sql])

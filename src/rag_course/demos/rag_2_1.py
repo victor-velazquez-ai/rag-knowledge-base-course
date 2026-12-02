@@ -18,6 +18,7 @@ from rag_course.demos._group1 import (
     resolve_document_json,
     validate_docling_benchmark,
 )
+from rag_course.heavy import guarded_heavy
 from rag_course.manifests import canonical_json_bytes, sha256_bytes, sha256_file
 
 LESSON_ID = "rag-2-1"
@@ -101,7 +102,7 @@ def _integer(benchmark: dict[str, Any], *names: str) -> int | None:
 def render(result: dict[str, Any], benchmark: dict[str, Any]) -> str:
     return (
         "RAG 2.1 | DoclingDocument canónico (sin segundo parse frío)\n"
-        f"PDFs del parse frío v2: {len(benchmark.get('pdfs', []))}\n"
+        f"PDFs del parse frío v3: {len(benchmark.get('pdfs', []))}\n"
         f"tiempo total registrado: {cold_parse_seconds(benchmark)} s\n"
         f"pico RSS registrado: {peak_rss_mb(benchmark)} MiB\n"
         "bytes de modelos registrados: "
@@ -114,6 +115,7 @@ def render(result: dict[str, Any], benchmark: dict[str, Any]) -> str:
     )
 
 
+@guarded_heavy(LESSON_ID)
 def main() -> None:
     parser = demo_parser(LESSON_ID)
     parser.add_argument("--benchmark", type=Path, default=BENCHMARK)

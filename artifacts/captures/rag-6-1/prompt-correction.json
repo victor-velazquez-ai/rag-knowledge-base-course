@@ -1,0 +1,10 @@
+{
+  "attempts": 3,
+  "capture_gap": "The initial validation path raised before emit_capture; no raw provider payload was written. This summary does not reconstruct or fabricate that payload.",
+  "failure_stage": "AnswerPayload schema validation",
+  "observed_error": "Dotted revision 2026.1 was emitted as a JSON number instead of a JSON string.",
+  "principled_change": "The JSON contract now models revision as a string and explicitly requires dotted revisions to be quoted. Retrieval, question, context, and metrics are unchanged.",
+  "provider": "claude-sub",
+  "raw_provider_payload_persisted": false,
+  "run": "v3-initial-live-run"
+}

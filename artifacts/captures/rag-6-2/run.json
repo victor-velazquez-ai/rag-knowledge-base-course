@@ -1,19 +1,19 @@
 {
-  "command": "uv run --frozen python -m rag_course.demos.rag_6_2 --capture-dir artifacts/captures/rag-6-2",
-  "commit": "a0a655aaf9f08c85cc60cac87c4cc09e682f07c1",
-  "corpus_hash": "dd82329f397d286b491bf30a730281ee99e764411f7444ebb3761416a1d5ca25",
+  "command": "uv run --frozen python -m rag_course.demos.rag_6_2 --provider claude-sub --capture-dir artifacts/captures/rag-6-2",
+  "commit": "842cdd79e4f1f546f4fd254c92fa3e74998f6caa",
+  "corpus_hash": "c40b45bd9344075dd0ff9b0ad95c29257030135d27f486aef5b90b4242024e53",
   "database": {
     "pgdata": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\.cache\\pgdata",
     "pgvector_extversion": "0.8.6",
     "pid": 22108,
-    "postmaster_rss_mb": 21.656,
+    "postmaster_rss_mb": 21.574,
     "process_count": 9,
-    "rss_mb": 117.363,
+    "rss_mb": 120.551,
     "server_version": "18.6"
   },
   "dirty": true,
-  "duration_seconds": 15.35499,
-  "eval_hash": "de9476828718035e0b53d8d0d53eb3406774c9c09deba22fd1efd889d14558f6",
+  "duration_seconds": 14.770616,
+  "eval_hash": "c773b5e11da2fb1de2728111eb07dd723f1ead3d1b2f4b3d935b91b120630bed",
   "generation_attempts": 1,
   "key_values": {
     "backend": "postgres",
@@ -23,7 +23,8 @@
     "conflict_status": "conflict",
     "forbidden_status": "not_authorized",
     "generator_calls": 1,
-    "outside_status": "not_in_documents"
+    "outside_status": "not_in_documents",
+    "rejected_generation_attempts": 0
   },
   "lesson_id": "rag-6-2",
   "metrics_narratable_as_api": false,
@@ -45,5 +46,5 @@
   },
   "provider": "claude-sub",
   "schema_version": 1,
-  "timestamp_utc": "2026-12-02T06:23:07.903261+00:00"
+  "timestamp_utc": "2026-12-02T07:41:50.493839+00:00"
 }

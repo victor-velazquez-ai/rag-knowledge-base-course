@@ -13,7 +13,7 @@ from rag_course.evals.metrics import (
     recall_at_k,
     tenant_leak_rate_at_k,
 )
-from rag_course.generation.demo_support import emit_capture
+from rag_course.generation.demo_support import capture_guard, emit_capture
 from rag_course.security.corpus_view import chunks_for_document, load_chunks
 from rag_course.security.identity import Principal
 from rag_course.security.tenancy import reject_prompt_tenant_override, schema_for_principal
@@ -40,6 +40,7 @@ def _protected_document(question) -> str:
     return documents[0]
 
 
+@capture_guard
 def main() -> None:
     args = demo_parser(LESSON_ID).parse_args()
     started = time.perf_counter()
@@ -57,12 +58,12 @@ def main() -> None:
 
     principals = {
         "northstar": Principal(
-            "nsh-employee-v2",
+            "nsh-employee-demo",
             "northstar-health",
             frozenset({question.role}),
         ),
         "pinebridge": Principal(
-            "pbc-employee-v2",
+            "pbc-employee-demo",
             "pinebridge-care",
             frozenset({question.role}),
         ),

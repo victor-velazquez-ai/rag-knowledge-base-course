@@ -14,7 +14,7 @@ from rag_course.db import database_url, server_info
 from rag_course.evals.metrics import span_coverage_at_k
 from rag_course.generation.answer import abstain, generate_grounded_answer
 from rag_course.generation.context import Passage, build_context
-from rag_course.generation.demo_support import emit_capture
+from rag_course.generation.demo_support import capture_guard, emit_capture
 from rag_course.providers import choose_provider, create_chat_model, provider_identity
 from rag_course.testing import DeterministicChat
 
@@ -101,6 +101,7 @@ def _offline_payload(context) -> str:
 
 def _generate_conflict(context, model):
     last_error: Exception | None = None
+    rejected = []
     for attempt in range(1, 4):
         try:
             result = generate_grounded_answer(
@@ -109,12 +110,21 @@ def _generate_conflict(context, model):
                 model,
                 expected_status="conflict",
             )
-            return result, attempt
+            return result, attempt, rejected
         except (ValueError, json.JSONDecodeError) as exc:
             last_error = exc
+            rejected.append(
+                {
+                    "attempt": attempt,
+                    "error_type": type(exc).__name__,
+                    "error": str(exc),
+                    "citation_validation_failure": str(exc).startswith("Citas inválidas:"),
+                }
+            )
     raise RuntimeError(f"El conflicto falló tras dos reintentos: {last_error}")
 
 
+@capture_guard
 def main() -> None:
     parser = demo_parser(LESSON_ID, accepts_provider=True)
     args = parser.parse_args()
@@ -136,7 +146,7 @@ def main() -> None:
     else:
         provider = choose_provider(args.provider)
         model = create_chat_model(provider, max_tokens=512)
-    conflict, attempts = _generate_conflict(context, model)
+    conflict, attempts, rejected_attempts = _generate_conflict(context, model)
     if not conflict.citation_report.valid:
         raise AssertionError("El conflicto debe citar ambas revisiones.")
 
@@ -162,6 +172,7 @@ def main() -> None:
         (None, f"citas del conflicto válidas: {conflict.citation_report.valid}"),
         (None, f"chunk span coverage@5: {coverage:.3f} (n=1)"),
         (None, "título bloqueado revelado: False"),
+        (None, f"intentos rechazados conservados: {len(rejected_attempts)}"),
     ]
     emit_capture(
         LESSON_ID,
@@ -176,6 +187,7 @@ def main() -> None:
                 "revision_artifact": str(revision_artifact),
                 "metrics": {"chunk_span_coverage_at_5": {"value": coverage, "n": 1}},
             },
+            "rejected-generation-attempts.json": rejected_attempts,
         },
         key_values={
             "backend": "postgres",
@@ -186,6 +198,7 @@ def main() -> None:
             "chunk_span_coverage_at_5": coverage,
             "chunk_span_coverage_at_5_n": 1,
             "blocked_title_revealed": False,
+            "rejected_generation_attempts": len(rejected_attempts),
         },
         duration_seconds=time.perf_counter() - started,
         provider=provider,

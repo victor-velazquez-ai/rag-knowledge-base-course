@@ -3,16 +3,16 @@
   "discarded": [],
   "included": [
     {
-      "chunk_id": "northstar-health:NSH-IT-220:2026.2:0269009aa512:0001",
+      "chunk_id": "northstar-health:NSH-IT-220:2026.2:75a845e5b7ea:0015",
       "document_id": "NSH-IT-220",
-      "page_end": 1,
-      "page_start": 1,
+      "page_end": 5,
+      "page_start": 5,
       "ref": "S1",
       "revision": "2026.2",
       "score": 0.0,
-      "span_id": "northstar-health:NSH-IT-220:2026.2:0269009aa512:0001",
-      "text": "Access removal uses ticket category IAM-OFFBOARD and requires the HR case number. This section is identified as NSH-IT-220-P01-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "token_count": 178
+      "span_id": "northstar-health:NSH-IT-220:2026.2:75a845e5b7ea:0015",
+      "text": "2026.2, Effective date = 2026-01-01. 2026.2, Summary = Set the device-return period to five business days; adopted IAM-OFFBOARD and required the HR case link.. 2025.3, Effective date = 2025-03-01. 2025.3, Summary = Prior device and access policy; superseded.",
+      "token_count": 92
     },
     {
       "chunk_id": "northstar-health:NSH-IT-220:2026.3:ea619ae88bfd:0001",
@@ -35,8 +35,8 @@
   },
   "postgres_evidence": {
     "rows": {
-      "northstar-health:NSH-IT-220:2026.2:0269009aa512:0001": {
-        "content": "Access removal uses ticket category IAM-OFFBOARD and requires the HR case number. This section is identified as NSH-IT-220-P01-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "northstar-health:NSH-IT-220:2026.2:75a845e5b7ea:0015": {
+        "content": "2026.2, Effective date = 2026-01-01. 2026.2, Summary = Set the device-return period to five business days; adopted IAM-OFFBOARD and required the HR case link.. 2025.3, Effective date = 2025-03-01. 2025.3, Summary = Prior device and access policy; superseded.",
         "metadata": {
           "allowed_roles": [
             "employee",
@@ -44,22 +44,23 @@
             "compliance",
             "it_admin"
           ],
-          "chunk_id": "northstar-health:NSH-IT-220:2026.2:0269009aa512:0001",
-          "content_sha256": "0269009aa5122bda426b7f9e4cfa71d5aad24c7618238603c1ac9255c3c741fc",
+          "chunk_id": "northstar-health:NSH-IT-220:2026.2:75a845e5b7ea:0015",
+          "content_sha256": "75a845e5b7ea671d0feab0a83c713069aca130547e7c854bd635677bdc65da44",
           "department": "information-technology",
           "document_id": "NSH-IT-220",
           "effective_date": "2026-01-01",
           "fictional": true,
-          "kind": "text",
+          "kind": "table",
           "knowledge_version": "2026.2",
-          "page_end": 1,
-          "page_start": 1,
+          "merged_section_count": 1,
+          "page_end": 5,
+          "page_start": 5,
           "revision": "2026.2",
           "section_path": [
-            "Ownership and audience"
+            "Revision history"
           ],
           "source_refs": [
-            "#/texts/7"
+            "#/tables/0"
           ],
           "status": "active",
           "tenant_id": "northstar-health",
@@ -103,5 +104,5 @@
   },
   "revision_artifact": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\artifacts\\captures\\rag-5-3\\update-transaction.json",
   "token_budget": 800,
-  "tokens_used": 249
+  "tokens_used": 163
 }

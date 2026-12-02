@@ -11,9 +11,8 @@ import psycopg
 
 from rag_course.budget import CachedChatResult, budgeted_openai_chat
 from rag_course.cli import demo_parser
-from rag_course.config import ARTIFACTS_ROOT
 from rag_course.db import database_url, server_info
-from rag_course.generation.demo_support import emit_capture
+from rag_course.generation.demo_support import capture_guard, emit_capture
 from rag_course.graphs.crag import Grade, build_closed_crag, run_closed_crag
 
 from ._group3_postgres import (
@@ -29,12 +28,6 @@ from ._group3_postgres import (
 )
 
 LESSON_ID = "rag-7-1"
-REJECTED_AMBIGUOUS_REQUEST_HASH = "d8666ab9f9b7adcda67f796cf632fd268b94345d336f031bc08a80cc7f4c4f5c"
-REJECTED_CORRECTION_HASHES = (
-    "f9a4e296788b6bf8ac5db617fd17dfe09afa819afb2e0e712983ddbf1357496f",
-    "41b5e676dd54814dd1dec3ad86876496e397bb48e7bc9d23d9567eaaa23ea66b",
-    "73d45e5fb28f1d0978de0e4d38fd63da700a486272a02b251ea80e5044fbcf94",
-)
 
 
 def _text(content: Any) -> str:
@@ -175,91 +168,19 @@ def _initial_rankings(connection, question, vector) -> list[DatabaseHit]:
     return rrf_database_hits([dense, lexical], limit=10)
 
 
-def _partial_ambiguous_evidence(hits: list[DatabaseHit]) -> DatabaseHit:
-    """Usa el pasaje relacionado de devolución, no el FAQ que ya revela el checklist."""
-    try:
-        return next(hit for hit in hits if hit.document_id == "NSH-HR-240")
-    except StopIteration as exc:
-        raise AssertionError("Falta el pasaje parcial NSH-HR-240 en el top 10 congelado.") from exc
-
-
-def _cached_call(request_hash: str) -> dict[str, Any] | None:
-    cache_path = ARTIFACTS_ROOT / "request-cache" / "chat" / f"{request_hash}.json"
-    if not cache_path.exists():
-        return None
-    return json.loads(cache_path.read_text(encoding="utf-8"))
-
-
-def _call_from_cache(cached: dict[str, Any]) -> dict[str, Any]:
-    return {
-        key: cached[key]
-        for key in (
-            "request_hash",
-            "cache_hit",
-            "model_id",
-            "input_tokens",
-            "output_tokens",
-            "cost_usd",
-        )
-    }
-
-
-def _rejected_attempts(
-    question,
-    rankings: list[dict[str, Any]],
-    connection_url: str,
-) -> list[dict[str, Any]]:
-    """Conserva las dos corridas previas y la razón observable de cada cambio."""
-    first = _cached_call(REJECTED_AMBIGUOUS_REQUEST_HASH)
-    correction_calls = [_cached_call(item) for item in REJECTED_CORRECTION_HASHES]
-    if first is None or any(item is None for item in correction_calls):
-        return []
-    grade, rewrite, corrected_grade = correction_calls
-    assert grade is not None and rewrite is not None and corrected_grade is not None
-    rewrite_text = _text(rewrite["content"]).strip()
-    with psycopg.connect(raw_psycopg_uri(connection_url)) as connection:
-        prior_corrected = fts_authorized(
-            connection,
-            question.model_dump(),
-            query=rewrite_text,
-            limit=10,
-        )
-    partial = next(item for item in rankings if item["document_id"] == "NSH-HR-240")
-    return [
-        {
-            "attempt": 1,
-            "query_id": question.query_id,
-            "question": question.question,
-            "initial_evidence": rankings[:1],
-            "observed_grade": _text(first["content"]).strip(),
-            "calls": [_call_from_cache(first)],
-            "decision": (
-                "El FAQ ya nombraba IT-OFF-5 y por tanto no era evidencia incompleta. "
-                "La siguiente corrida usa NSH-HR-240, relacionado con la devolución pero sin "
-                "identificar el checklist; no cambia la consulta ni el ranking evaluado."
-            ),
-        },
-        {
-            "attempt": 2,
-            "query_id": question.query_id,
-            "initial_evidence": [partial],
-            "observed_initial_grade": _text(grade["content"]).strip(),
-            "rewrite": rewrite_text,
-            "corrected_rankings": hits_json(prior_corrected),
-            "corrected_context_ids": [hit.chunk_id for hit in prior_corrected[:5]],
-            "observed_corrected_grade": _text(corrected_grade["content"]).strip(),
-            "calls": [
-                _call_from_cache(grade),
-                _call_from_cache(rewrite),
-                _call_from_cache(corrected_grade),
-            ],
-            "decision": (
-                "La reescritura sin las pistas del pasaje confundió employee leaves con leave "
-                "request. La corrida final entrega al rewriter la evidencia incompleta y conserva "
-                "los diez resultados autorizados para la segunda evaluación."
-            ),
-        },
+def _partial_ambiguous_evidence(question, hits: list[DatabaseHit]) -> DatabaseHit:
+    """Elige evidencia relacionada pero incompleta usando el gold congelado."""
+    gold_chunks = set(question.gold_chunk_ids)
+    gold_documents = set(question.gold_document_ids)
+    same_document = [
+        hit for hit in hits if hit.document_id in gold_documents and hit.chunk_id not in gold_chunks
     ]
+    if same_document:
+        return same_document[0]
+    non_gold = [hit for hit in hits if hit.chunk_id not in gold_chunks]
+    if non_gold:
+        return non_gold[0]
+    raise AssertionError("El top 10 no contiene un pasaje parcial para la ruta ambiguous.")
 
 
 def run_routes(
@@ -288,7 +209,7 @@ def run_routes(
             rewrite=f"{target} {ambiguous.question}",
         )
 
-    partial_hit = _partial_ambiguous_evidence(initial[ambiguous.query_id])
+    partial_hit = _partial_ambiguous_evidence(ambiguous, initial[ambiguous.query_id])
     scenarios = [
         ("relevant", relevant, initial[relevant.query_id][:3]),
         ("ambiguous", ambiguous, [partial_hit]),
@@ -350,6 +271,7 @@ def run_routes(
     return routes, sorted(nodes), final_rankings, report
 
 
+@capture_guard
 def main() -> None:
     args = demo_parser(LESSON_ID).parse_args()
     started = time.perf_counter()
@@ -372,19 +294,6 @@ def main() -> None:
     model_id = calls[-1]["model_id"] if calls else "deterministic-fake"
     aggregates = eval_report["aggregates"]
     database = server_info()
-    _relevant, ambiguous_question, _irrelevant = _scenario_questions()
-    rejected = (
-        []
-        if args.offline
-        else _rejected_attempts(
-            ambiguous_question,
-            route_by_name["ambiguous"]["initial_rankings"],
-            connection_url,
-        )
-    )
-    rejected_cost = sum(
-        float(call["cost_usd"]) for attempt in rejected for call in attempt["calls"]
-    )
     lines = [
         ("bold", "rag-7-1 · CRAG cerrado sobre PostgreSQL"),
         ("green", f"relevant  -> {route_by_name['relevant']['trace']}"),
@@ -409,14 +318,6 @@ def main() -> None:
         ),
         (None, f"llamadas OpenAI: {len(calls)} · costo ledger: USD {cost:.8f}"),
     ]
-    if rejected:
-        lines.insert(
-            4,
-            (
-                "yellow",
-                "dos intentos previos conservados: evidencia completa y reescritura sin pistas",
-            ),
-        )
     emit_capture(
         LESSON_ID,
         capture_dir=args.capture_dir,
@@ -425,7 +326,7 @@ def main() -> None:
             "crag-routes.json": routes,
             "eval.json": eval_report,
             "openai-calls.json": calls,
-            "rejected-crag-attempts.json": rejected,
+            "rejected-crag-attempts.json": [],
             "graph-snapshot.json": {"nodes": nodes, "closed": "web" not in nodes},
         },
         key_values={
@@ -442,8 +343,8 @@ def main() -> None:
             "abstention_accuracy_n": aggregates["abstention_accuracy_n"],
             "openai_calls": len(calls),
             "openai_cost_usd": cost,
-            "prior_rejected_attempt_shown": rejected is not None,
-            "prior_rejected_cost_usd": rejected_cost,
+            "prior_rejected_attempt_shown": False,
+            "prior_rejected_cost_usd": 0.0,
         },
         duration_seconds=time.perf_counter() - started,
         provider="none" if args.offline else "openai",

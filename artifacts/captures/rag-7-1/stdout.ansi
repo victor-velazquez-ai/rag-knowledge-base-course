@@ -2,10 +2,9 @@
 [32mrelevant  -> ['grade:relevant', 'answer'][0m
 [33mambiguous -> ['grade:ambiguous', 'rewrite', 'grade:ambiguous', 'abstain'][0m
 [33mla reescritura no rescató la consulta[0m
-[33mdos intentos previos conservados: evidencia completa y reescritura sin pistas[0m
-[36mirrelevant -> ['grade:irrelevant', 'abstain'][0m
+[36mirrelevant -> ['grade:ambiguous', 'rewrite', 'grade:irrelevant', 'abstain'][0m
 correcciones máximas: 1
 nodo web: ausente
 chunk recall@5: 0.500 · MRR@10: 0.500 (n=2)
 abstention_accuracy: 1.000 (n=1)
-llamadas OpenAI: 5 · costo ledger: USD 0.00014870
+llamadas OpenAI: 7 · costo ledger: USD 0.00045270

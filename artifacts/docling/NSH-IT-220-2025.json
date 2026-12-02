@@ -4,7 +4,7 @@
   "name": "NSH-IT-220-2025",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 1035816747664993458,
+    "binary_hash": 2996064115716521389,
     "filename": "NSH-IT-220-2025.pdf"
   },
   "furniture": {
@@ -150,19 +150,7 @@
         "$ref": "#/texts/43"
       },
       {
-        "$ref": "#/texts/44"
-      },
-      {
-        "$ref": "#/texts/45"
-      },
-      {
-        "$ref": "#/texts/46"
-      },
-      {
-        "$ref": "#/texts/47"
-      },
-      {
-        "$ref": "#/texts/48"
+        "$ref": "#/groups/0"
       },
       {
         "$ref": "#/texts/49"
@@ -184,13 +172,183 @@
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/90"
+      },
+      {
+        "$ref": "#/texts/91"
+      },
+      {
+        "$ref": "#/texts/92"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/93"
+      },
+      {
+        "$ref": "#/texts/94"
+      },
+      {
+        "$ref": "#/texts/95"
+      },
+      {
+        "$ref": "#/texts/96"
+      },
+      {
+        "$ref": "#/texts/97"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/44"
+        },
+        {
+          "$ref": "#/texts/45"
+        },
+        {
+          "$ref": "#/texts/46"
+        },
+        {
+          "$ref": "#/texts/47"
+        },
+        {
+          "$ref": "#/texts/48"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/86"
+        },
+        {
+          "$ref": "#/texts/87"
+        },
+        {
+          "$ref": "#/texts/88"
+        },
+        {
+          "$ref": "#/texts/89"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -253,15 +411,15 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "text",
+      "label": "section_header",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -271,7 +429,8 @@
         }
       ],
       "orig": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
-      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
+      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
+      "level": 1
     },
     {
       "self_ref": "#/texts/3",
@@ -280,26 +439,25 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "section_header",
+      "label": "text",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
-            "l": 51.84,
-            "t": 716.37,
-            "r": 382.8299999999999,
-            "b": 702.495,
+            "l": 54.72,
+            "t": 720.9194,
+            "r": 468.0599999999995,
+            "b": 713.2419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            42
+            111
           ]
         }
       ],
-      "orig": "Device and Access Policy 2025 - Superseded",
-      "text": "Device and Access Policy 2025 - Superseded",
-      "level": 1
+      "orig": "Superseded by NSH-IT-220 revision 2026.2 effective 2026-01-01. Do not use this revision for current operations.",
+      "text": "Superseded by NSH-IT-220 revision 2026.2 effective 2026-01-01. Do not use this revision for current operations."
     },
     {
       "self_ref": "#/texts/4",
@@ -314,19 +472,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 709.892,
+            "r": 360.76399999999984,
+            "b": 696.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            42
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Device and Access Policy 2025 - Superseded",
+      "text": "Device and Access Policy 2025 - Superseded",
       "level": 1
     },
     {
@@ -336,25 +494,26 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "text",
+      "label": "section_header",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
-            "l": 54.72,
-            "t": 664.6856,
-            "r": 472.47360000000003,
-            "b": 591.3756,
+            "l": 51.84,
+            "t": 689.379,
+            "r": 144.02999999999997,
+            "b": 679.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            601
+            18
           ]
         }
       ],
-      "orig": "The superseded device-return window was 10 business days after separation. This section is identified as NSH-IT-220-2025-P01-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The superseded device-return window was 10 business days after separation. This section is identified as NSH-IT-220-2025-P01-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Historical purpose",
+      "text": "Historical purpose",
+      "level": 1
     },
     {
       "self_ref": "#/texts/6",
@@ -363,26 +522,25 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "section_header",
+      "label": "text",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
-            "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
+            "l": 54.72,
+            "t": 669.7994,
+            "r": 463.4202999999997,
+            "b": 639.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            22
+            309
           ]
         }
       ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
-      "level": 1
+      "orig": "This archived policy describes the device custody and account-removal requirements that applied from March 1 through December 31, 2025. It is retained so authorized reviewers can understand actions taken during that period. Current equipment returns and separation work must follow NSH-IT-220 revision 2026.2.",
+      "text": "This archived policy describes the device custody and account-removal requirements that applied from March 1 through December 31, 2025. It is retained so authorized reviewers can understand actions taken during that period. Current equipment returns and separation work must follow NSH-IT-220 revision 2026.2."
     },
     {
       "self_ref": "#/texts/7",
@@ -391,28 +549,56 @@
       },
       "children": [],
       "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 633.939,
+            "r": 121.2765,
+            "b": 624.2265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Former scope",
+      "text": "Former scope",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
       "label": "text",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 495.94280000000003,
-            "b": 481.2156,
+            "t": 614.3593999999999,
+            "r": 477.75439999999963,
+            "b": 573.2018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            576
+            363
           ]
         }
       ],
-      "orig": "The former access ticket category was ACCESS-END. This section is identified as NSH-IT-220-2025-P01-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The former access ticket category was ACCESS-END. This section is identified as NSH-IT-220-2025-P01-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Revision 2025.3 applied to employees, contractors, managers, and Information Technology staff handling Northstar laptops, phones, tablets, security keys, and user access. It covered company-owned equipment from assignment through return and included the older access-removal request path. Personally owned devices were subject to the BYOD standard then in effect.",
+      "text": "Revision 2025.3 applied to employees, contractors, managers, and Information Technology staff handling Northstar laptops, phones, tablets, security keys, and user access. It covered company-owned equipment from assignment through return and included the older access-removal request path. Personally owned devices were subject to the BYOD standard then in effect."
     },
     {
-      "self_ref": "#/texts/8",
+      "self_ref": "#/texts/9",
       "parent": {
         "$ref": "#/body"
       },
@@ -424,23 +610,23 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
+            "t": 567.3389999999999,
+            "r": 187.80450000000002,
+            "b": 557.6265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            36
+            27
           ]
         }
       ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
+      "orig": "Terms used in this revision",
+      "text": "Terms used in this revision",
       "level": 1
     },
     {
-      "self_ref": "#/texts/9",
+      "self_ref": "#/texts/10",
       "parent": {
         "$ref": "#/body"
       },
@@ -452,22 +638,186 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 444.3656,
-            "r": 468.90399999999994,
-            "b": 358.0956,
+            "t": 547.7593999999999,
+            "r": 455.15349999999955,
+            "b": 517.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            611
+            321
           ]
         }
       ],
-      "orig": "This revision is retained for audit history and must not control current operations. This section is identified as NSH-IT-220-2025-P01-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "This revision is retained for audit history and must not control current operations. This section is identified as NSH-IT-220-2025-P01-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "An assigned device was serialized equipment placed in an individual's custody. Access included interactive sign-in, application roles, remote connection rights, and registered authenticators. A business day excluded weekends and Northstar-observed holidays. Separation meant the effective end of employment or a contract.",
+      "text": "An assigned device was serialized equipment placed in an individual's custody. Access included interactive sign-in, application roles, remote connection rights, and registered authenticators. A business day excluded weekends and Northstar-observed holidays. Separation meant the effective end of employment or a contract."
     },
     {
-      "self_ref": "#/texts/10",
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 511.899,
+            "r": 166.20599999999996,
+            "b": 502.1865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "Archived requirements",
+      "text": "Archived requirements",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 492.31940000000003,
+            "r": 461.1377999999996,
+            "b": 462.3219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            314
+          ]
+        }
+      ],
+      "orig": "Workers were required to protect equipment, maintain the approved security configuration, and return all assigned items after separation. The superseded device-return window was 10 business days after separation. Managers were expected to provide advance notice of the last working date when circumstances allowed.",
+      "text": "Workers were required to protect equipment, maintain the approved security configuration, and return all assigned items after separation. The superseded device-return window was 10 business days after separation. Managers were expected to provide advance notice of the last working date when circumstances allowed."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 454.87940000000003,
+            "r": 474.0442999999997,
+            "b": 424.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            291
+          ]
+        }
+      ],
+      "orig": "Equipment remained Northstar property throughout an assignment. Users could not transfer custody informally, lend devices to family members, or remove endpoint protection. Company files had to remain in approved storage, and suspected loss or unauthorized access had to be reported promptly.",
+      "text": "Equipment remained Northstar property throughout an assignment. Users could not transfer custody informally, lend devices to family members, or remove endpoint protection. Company files had to remain in approved storage, and suspected loss or unauthorized access had to be reported promptly."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 419.019,
+            "r": 161.53349999999998,
+            "b": 409.3065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "Status of this material",
+      "text": "Status of this material",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 399.43940000000003,
+            "r": 471.31359999999967,
+            "b": 369.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            294
+          ]
+        }
+      ],
+      "orig": "This revision is retained for audit history and must not control current operations. Its values may appear in cases, shipping correspondence, or tickets created in 2025. That evidence should be assessed against the rule in effect on the event date rather than rewritten to match today's policy.",
+      "text": "This revision is retained for audit history and must not control current operations. Its values may appear in cases, shipping correspondence, or tickets created in 2025. That evidence should be assessed against the rule in effect on the event date rather than rewritten to match today's policy."
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 361.99940000000004,
+            "r": 459.3117999999995,
+            "b": 332.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            304
+          ]
+        }
+      ],
+      "orig": "An open return that began under this revision and continued into 2026 was transitioned according to the implementation direction issued with revision 2026.2. The presence of a 2025 ticket does not by itself extend a current deadline. Historical references should retain their original dates and category.",
+      "text": "An open return that began under this revision and continued into 2026 was transitioned according to the implementation direction issued with revision 2026.2. The presence of a 2025 ticket does not by itself extend a current deadline. Historical references should retain their original dates and category."
+    },
+    {
+      "self_ref": "#/texts/17",
       "parent": {
         "$ref": "#/body"
       },
@@ -494,7 +844,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/18",
       "parent": {
         "$ref": "#/body"
       },
@@ -521,7 +871,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/19",
       "parent": {
         "$ref": "#/body"
       },
@@ -548,7 +898,7 @@
       "text": "NSH-IT-220-2025"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/20",
       "parent": {
         "$ref": "#/body"
       },
@@ -575,7 +925,7 @@
       "text": "Device and Access Policy 2025 - Superseded"
     },
     {
-      "self_ref": "#/texts/14",
+      "self_ref": "#/texts/21",
       "parent": {
         "$ref": "#/body"
       },
@@ -587,9 +937,9 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 414.50999999999993,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 390.3319999999998,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -603,7 +953,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/15",
+      "self_ref": "#/texts/22",
       "parent": {
         "$ref": "#/body"
       },
@@ -615,23 +965,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 219.31500000000003,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            23
+            31
           ]
         }
       ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
+      "orig": "Assignment records used in 2025",
+      "text": "Assignment records used in 2025",
       "level": 1
     },
     {
-      "self_ref": "#/texts/16",
+      "self_ref": "#/texts/23",
       "parent": {
         "$ref": "#/body"
       },
@@ -643,22 +993,49 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 495.94280000000003,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 458.34069999999963,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            576
+            341
           ]
         }
       ],
-      "orig": "The former access ticket category was ACCESS-END. This section is identified as NSH-IT-220-2025-P02-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The former access ticket category was ACCESS-END. This section is identified as NSH-IT-220-2025-P02-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The Service Desk recorded asset tag, serial number, model, recipient, manager, assigned site, and included accessories before delivery. The recipient acknowledged custody in the service portal or on the approved remote-delivery record. Managers could accept sealed shipments for onward delivery but were responsible for maintaining tracking.",
+      "text": "The Service Desk recorded asset tag, serial number, model, recipient, manager, assigned site, and included accessories before delivery. The recipient acknowledged custody in the service portal or on the approved remote-delivery record. Managers could accept sealed shipments for onward delivery but were responsible for maintaining tracking."
     },
     {
-      "self_ref": "#/texts/17",
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 478.23579999999964,
+            "b": 616.0418999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            343
+          ]
+        }
+      ],
+      "orig": "At handoff, the recipient was instructed to check the charger, dock, case, and security key against the packing list. Problems were reported to the Service Desk so the asset register could reflect the condition at delivery. Equipment transfers between coworkers required an IT update; a verbal agreement did not change the custodian of record.",
+      "text": "At handoff, the recipient was instructed to check the charger, dock, case, and security key against the packing list. Problems were reported to the Service Desk so the asset register could reflect the condition at delivery. Equipment transfers between coworkers required an IT update; a verbal agreement did not change the custodian of record."
+    },
+    {
+      "self_ref": "#/texts/25",
       "parent": {
         "$ref": "#/body"
       },
@@ -670,23 +1047,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
+            "t": 610.179,
+            "r": 183.70950000000002,
+            "b": 600.4665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            17
+            25
           ]
         }
       ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
+      "orig": "Former device protections",
+      "text": "Former device protections",
       "level": 1
     },
     {
-      "self_ref": "#/texts/18",
+      "self_ref": "#/texts/26",
       "parent": {
         "$ref": "#/body"
       },
@@ -698,22 +1075,49 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 468.90399999999994,
-            "b": 492.7356,
+            "t": 590.5994,
+            "r": 466.2007999999996,
+            "b": 560.6019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            611
+            323
           ]
         }
       ],
-      "orig": "This revision is retained for audit history and must not control current operations. This section is identified as NSH-IT-220-2025-P02-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "This revision is retained for audit history and must not control current operations. This section is identified as NSH-IT-220-2025-P02-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Full-disk encryption, endpoint protection, automatic locking, and supported system updates were mandatory. Workers were not permitted to disable management software or add unapproved local administrator accounts. A device left at a worksite overnight had to be secured in a locked office, cabinet, or other controlled area.",
+      "text": "Full-disk encryption, endpoint protection, automatic locking, and supported system updates were mandatory. Workers were not permitted to disable management software or add unapproved local administrator accounts. A device left at a worksite overnight had to be secured in a locked office, cabinet, or other controlled area."
     },
     {
-      "self_ref": "#/texts/19",
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 553.1594,
+            "r": 478.68399999999946,
+            "b": 523.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            294
+          ]
+        }
+      ],
+      "orig": "Operational documents were stored in company-approved repositories. Personal email, consumer storage, and unapproved removable media were not accepted substitutes. Staff traveling with equipment were expected to retain physical control and avoid leaving it visible in vehicles or public spaces.",
+      "text": "Operational documents were stored in company-approved repositories. Personal email, consumer storage, and unapproved removable media were not accepted substitutes. Staff traveling with equipment were expected to retain physical control and avoid leaving it visible in vehicles or public spaces."
+    },
+    {
+      "self_ref": "#/texts/28",
       "parent": {
         "$ref": "#/body"
       },
@@ -725,23 +1129,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 481.656,
-            "r": 228.53999999999996,
-            "b": 470.55600000000004,
+            "t": 517.299,
+            "r": 135.29399999999995,
+            "b": 507.5865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            15
           ]
         }
       ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
+      "orig": "Access requests",
+      "text": "Access requests",
       "level": 1
     },
     {
-      "self_ref": "#/texts/20",
+      "self_ref": "#/texts/29",
       "parent": {
         "$ref": "#/body"
       },
@@ -753,22 +1157,131 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 455.88559999999995,
-            "r": 472.47360000000003,
-            "b": 382.5756,
+            "t": 497.7194,
+            "r": 470.3673999999997,
+            "b": 456.5619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            601
+            339
           ]
         }
       ],
-      "orig": "The superseded device-return window was 10 business days after separation. This section is identified as NSH-IT-220-2025-P02-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The superseded device-return window was 10 business days after separation. This section is identified as NSH-IT-220-2025-P02-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Managers requested access according to the worker's duties and identified the applications, role, and required date. Application owners approved specialized privileges. IT implemented the decision and kept the approval with the ticket. Temporary elevated access included an expiration date and was reviewed when the assigned task finished.",
+      "text": "Managers requested access according to the worker's duties and identified the applications, role, and required date. Application owners approved specialized privileges. IT implemented the decision and kept the approval with the ticket. Temporary elevated access included an expiration date and was reviewed when the assigned task finished."
     },
     {
-      "self_ref": "#/texts/21",
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 449.11940000000004,
+            "r": 477.7543999999996,
+            "b": 419.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            301
+          ]
+        }
+      ],
+      "orig": "Credentials were individual and could not be shared. Unexpected authentication requests, unfamiliar login notices, or suspected password exposure were reported to the Service Desk. Nonhuman accounts used a separate recovery path; this general policy did not authorize a service-account password reset.",
+      "text": "Credentials were individual and could not be shared. Unexpected authentication requests, unfamiliar login notices, or suspected password exposure were reported to the Service Desk. Nonhuman accounts used a separate recovery path; this general policy did not authorize a service-account password reset."
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 413.259,
+            "r": 188.97000000000003,
+            "b": 403.54650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "Transfers and role changes",
+      "text": "Transfers and role changes",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 393.67940000000004,
+            "r": 491.1256999999997,
+            "b": 352.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            361
+          ]
+        }
+      ],
+      "orig": "During an internal transfer, the former manager identified devices and access tied to the old role. The receiving manager requested resources needed for the new assignment. IT removed obsolete group memberships and recovered surplus equipment. Retaining a laptop for convenience did not justify keeping application permissions that the new work did not require.",
+      "text": "During an internal transfer, the former manager identified devices and access tied to the old role. The receiving manager requested resources needed for the new assignment. IT removed obsolete group memberships and recovered surplus equipment. Retaining a laptop for convenience did not justify keeping application permissions that the new work did not require."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 345.0794,
+            "r": 416.3841999999996,
+            "b": 326.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            175
+          ]
+        }
+      ],
+      "orig": "Managers were responsible for providing the effective transfer date and recipients for shared work. Administrators preserved audit history while changing current entitlements.",
+      "text": "Managers were responsible for providing the effective transfer date and recipients for shared work. Administrators preserved audit history while changing current entitlements."
+    },
+    {
+      "self_ref": "#/texts/34",
       "parent": {
         "$ref": "#/body"
       },
@@ -795,7 +1308,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/35",
       "parent": {
         "$ref": "#/body"
       },
@@ -822,7 +1335,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/36",
       "parent": {
         "$ref": "#/body"
       },
@@ -849,7 +1362,7 @@
       "text": "NSH-IT-220-2025"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/37",
       "parent": {
         "$ref": "#/body"
       },
@@ -876,7 +1389,7 @@
       "text": "Device and Access Policy 2025 - Superseded"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/38",
       "parent": {
         "$ref": "#/body"
       },
@@ -888,9 +1401,9 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 414.50999999999993,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 390.3319999999998,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -904,7 +1417,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/26",
+      "self_ref": "#/texts/39",
       "parent": {
         "$ref": "#/body"
       },
@@ -916,9 +1429,400 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 184.87500000000006,
+            "b": 715.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Former separation request",
+      "text": "Former separation request",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 705.7994,
+            "r": 461.56109999999956,
+            "b": 675.8018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            293
+          ]
+        }
+      ],
+      "orig": "People Operations sent the separation date, worker identifier, manager, and access timing to IT. The former access ticket category was ACCESS-END. The request was used for ordinary account closures during revision 2025.3; IAM-OFFBOARD did not replace it until the 2026 policy became effective.",
+      "text": "People Operations sent the separation date, worker identifier, manager, and access timing to IT. The former access ticket category was ACCESS-END. The request was used for ordinary account closures during revision 2025.3; IAM-OFFBOARD did not replace it until the 2026 policy became effective."
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 668.3593999999999,
+            "r": 480.50999999999954,
+            "b": 649.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            211
+          ]
+        }
+      ],
+      "orig": "The IT coordinator reviewed application ownership, shared resources, and scheduled processes associated with the departing worker. Managers designated recipients for business files and workflow responsibilities.",
+      "text": "The IT coordinator reviewed application ownership, shared resources, and scheduled processes associated with the departing worker. Managers designated recipients for business files and workflow responsibilities."
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 646.0394,
+            "r": 463.4285999999996,
+            "b": 638.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            110
+          ]
+        }
+      ],
+      "orig": "Security-directed suspensions could occur before the planned closure time when a credible access risk existed.",
+      "text": "Security-directed suspensions could occur before the planned closure time when a credible access risk existed."
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 632.499,
+            "r": 211.74449999999993,
+            "b": 622.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "Historical access-removal steps",
+      "text": "Historical access-removal steps",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 612.9194,
+            "r": 334.7371,
+            "b": 605.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            77
+          ]
+        }
+      ],
+      "orig": "1. Confirm the authorized final working time in the People Operations notice.",
+      "text": "Confirm the authorized final working time in the People Operations notice.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 597.7994,
+            "r": 443.11849999999964,
+            "b": 578.9618999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            118
+          ]
+        }
+      ],
+      "orig": "2. Disable interactive sign-in and remote sessions at that time unless a security instruction required earlier action.",
+      "text": "Disable interactive sign-in and remote sessions at that time unless a security instruction required earlier action.",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 571.5193999999999,
+            "r": 432.9841999999997,
+            "b": 563.8418999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            101
+          ]
+        }
+      ],
+      "orig": "3. Remove application roles, group memberships, shared mailbox rights, and registered authenticators.",
+      "text": "Remove application roles, group memberships, shared mailbox rights, and registered authenticators.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 556.3994,
+            "r": 419.1563999999998,
+            "b": 548.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            96
+          ]
+        }
+      ],
+      "orig": "4. Reassign approved business content without unnecessarily changing original ownership records.",
+      "text": "Reassign approved business content without unnecessarily changing original ownership records.",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 541.2794,
+            "r": 389.1352999999996,
+            "b": 533.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            84
+          ]
+        }
+      ],
+      "orig": "5. Record completed tasks and unresolved system-owner work in the ACCESS-END ticket.",
+      "text": "Record completed tasks and unresolved system-owner work in the ACCESS-END ticket.",
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 526.1594,
+            "r": 455.6099999999997,
+            "b": 496.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            253
+          ]
+        }
+      ],
+      "orig": "Deletion was not part of initial disablement. Accounts and files remained subject to preservation and retention requirements. A manager could request a business transfer, but could not ask IT to disclose personal correspondence or investigation content.",
+      "text": "Deletion was not part of initial disablement. Accounts and files remained subject to preservation and retention requirements. A manager could request a business transfer, but could not ask IT to disclose personal correspondence or investigation content."
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 490.299,
+            "r": 175.53000000000003,
+            "b": 480.5865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "Former return procedure",
+      "text": "Former return procedure",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 470.7194,
+            "r": 481.91269999999975,
+            "b": 440.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            282
+          ]
+        }
+      ],
+      "orig": "People Operations or the Asset Coordinator supplied an onsite appointment or prepaid shipping method. The worker packed the main device, power equipment, security keys, and recorded accessories. The 10 business days period ran from the effective separation date under this revision.",
+      "text": "People Operations or the Asset Coordinator supplied an onsite appointment or prepaid shipping method. The worker packed the main device, power equipment, security keys, and recorded accessories. The 10 business days period ran from the effective separation date under this revision."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 433.2794,
+            "r": 459.7516999999997,
+            "b": 403.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            260
+          ]
+        }
+      ],
+      "orig": "IT intake scanned returned asset tags, checked accessories, and marked the device received. Equipment was isolated from production use before reimaging. Visible transit damage was recorded, and a preservation notice was resolved before data sanitization began.",
+      "text": "IT intake scanned returned asset tags, checked accessories, and marked the device received. Equipment was isolated from production use before reimaging. Visible transit damage was recorded, and a preservation notice was resolved before data sanitization began."
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 397.419,
+            "r": 210.54750000000004,
+            "b": 387.7065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -927,12 +1831,12 @@
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "Returns extending beyond 2025",
+      "text": "Returns extending beyond 2025",
       "level": 1
     },
     {
-      "self_ref": "#/texts/27",
+      "self_ref": "#/texts/54",
       "parent": {
         "$ref": "#/body"
       },
@@ -944,50 +1848,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 468.90399999999994,
-            "b": 602.8956,
+            "t": 377.8394,
+            "r": 479.62189999999975,
+            "b": 347.8419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            611
+            323
           ]
         }
       ],
-      "orig": "This revision is retained for audit history and must not control current operations. This section is identified as NSH-IT-220-2025-P03-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "This revision is retained for audit history and must not control current operations. This section is identified as NSH-IT-220-2025-P03-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "A return case could remain open after the end of this revision because a shipment was delayed, an address needed correction, or equipment was missing. Reviewers should preserve the original dates and communications. They should not restart a historical clock merely because the case was migrated to a newer ticket category.",
+      "text": "A return case could remain open after the end of this revision because a shipment was delayed, an address needed correction, or equipment was missing. Reviewers should preserve the original dates and communications. They should not restart a historical clock merely because the case was migrated to a newer ticket category."
     },
     {
-      "self_ref": "#/texts/28",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 3,
-          "bbox": {
-            "l": 51.84,
-            "t": 591.816,
-            "r": 146.544,
-            "b": 580.716,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            16
-          ]
-        }
-      ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/55",
       "parent": {
         "$ref": "#/body"
       },
@@ -999,77 +1875,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 566.0456,
-            "r": 472.47360000000003,
-            "b": 492.7356,
+            "t": 340.3994,
+            "r": 446.35549999999967,
+            "b": 321.5619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            601
+            189
           ]
         }
       ],
-      "orig": "The superseded device-return window was 10 business days after separation. This section is identified as NSH-IT-220-2025-P03-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The superseded device-return window was 10 business days after separation. This section is identified as NSH-IT-220-2025-P03-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Open work carried its source ticket reference into the transition record. The active system could display the current category without changing the historical action taken under ACCESS-END.",
+      "text": "Open work carried its source ticket reference into the transition record. The active system could display the current category without changing the historical action taken under ACCESS-END."
     },
     {
-      "self_ref": "#/texts/30",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 3,
-          "bbox": {
-            "l": 51.84,
-            "t": 481.656,
-            "r": 107.84399999999998,
-            "b": 470.55600000000004,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            11
-          ]
-        }
-      ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/31",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 3,
-          "bbox": {
-            "l": 54.72,
-            "t": 455.88559999999995,
-            "r": 496.44880000000006,
-            "b": 382.5756,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            576
-          ]
-        }
-      ],
-      "orig": "The former access ticket category was ACCESS-END. This section is identified as NSH-IT-220-2025-P03-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The former access ticket category was ACCESS-END. This section is identified as NSH-IT-220-2025-P03-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/56",
       "parent": {
         "$ref": "#/body"
       },
@@ -1096,7 +1917,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/57",
       "parent": {
         "$ref": "#/body"
       },
@@ -1123,7 +1944,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/58",
       "parent": {
         "$ref": "#/body"
       },
@@ -1150,7 +1971,7 @@
       "text": "NSH-IT-220-2025"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/59",
       "parent": {
         "$ref": "#/body"
       },
@@ -1177,7 +1998,7 @@
       "text": "Device and Access Policy 2025 - Superseded"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/60",
       "parent": {
         "$ref": "#/body"
       },
@@ -1189,9 +2010,9 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 414.50999999999993,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 390.3319999999998,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1205,7 +2026,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/61",
       "parent": {
         "$ref": "#/body"
       },
@@ -1217,9 +2038,173 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 225.7305000000001,
+            "b": 715.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            32
+          ]
+        }
+      ],
+      "orig": "Loss and damage handling in 2025",
+      "text": "Loss and damage handling in 2025",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 705.7994,
+            "r": 474.0442999999997,
+            "b": 664.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            337
+          ]
+        }
+      ],
+      "orig": "Workers reported lost or stolen devices to the Service Desk and their manager when the absence was discovered. Useful details included the asset type, last known place, time range, travel context, and whether the equipment might have been unlocked. Information Security decided whether to isolate, locate, lock, or wipe a company device.",
+      "text": "Workers reported lost or stolen devices to the Service Desk and their manager when the absence was discovered. Useful details included the asset type, last known place, time range, travel context, and whether the equipment might have been unlocked. Information Security decided whether to isolate, locate, lock, or wipe a company device."
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 482.3691999999996,
+            "b": 627.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            280
+          ]
+        }
+      ],
+      "orig": "Unsafe equipment was powered down and disconnected. Examples included swollen batteries, exposed conductors, liquid intrusion, or overheating chargers. Approved repair providers handled internal service; staff were not authorized to open the case or use a consumer repair counter.",
+      "text": "Unsafe equipment was powered down and disconnected. Examples included swollen batteries, exposed conductors, liquid intrusion, or overheating chargers. Approved repair providers handled internal service; staff were not authorized to open the case or use a consumer repair counter."
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 621.3389999999999,
+            "r": 194.808,
+            "b": 611.6265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            29
+          ]
+        }
+      ],
+      "orig": "Historical extension practice",
+      "text": "Historical extension practice",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 601.7593999999999,
+            "r": 485.6061999999995,
+            "b": 571.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            328
+          ]
+        }
+      ],
+      "orig": "The Asset Coordinator could approve a documented extension when Northstar sent packaging late, used an incorrect address, or when severe circumstances prevented shipment. The record identified the assets, obstacle, revised method, and expected date. An extension did not transfer ownership or excuse unrelated missing equipment.",
+      "text": "The Asset Coordinator could approve a documented extension when Northstar sent packaging late, used an incorrect address, or when severe circumstances prevented shipment. The record identified the assets, obstacle, revised method, and expected date. An extension did not transfer ownership or excuse unrelated missing equipment."
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 564.3194,
+            "r": 459.2951999999996,
+            "b": 534.3218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            235
+          ]
+        }
+      ],
+      "orig": "Payment or expense disputes were referred to People Operations and did not permit a former worker to hold a device. After reasonable contact and shipping attempts, unresolved recovery could be escalated for legal and employment review.",
+      "text": "Payment or expense disputes were referred to People Operations and did not permit a former worker to hold a device. After reasonable contact and shipping attempts, unresolved recovery could be escalated for legal and employment review."
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 528.459,
+            "r": 137.016,
+            "b": 518.7465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1228,12 +2213,12 @@
           ]
         }
       ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
+      "orig": "Remote shipping",
+      "text": "Remote shipping",
       "level": 1
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/68",
       "parent": {
         "$ref": "#/body"
       },
@@ -1245,22 +2230,49 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 472.47360000000003,
-            "b": 615.8556,
+            "t": 508.87940000000003,
+            "r": 460.2081999999996,
+            "b": 467.7219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            601
+            351
           ]
         }
       ],
-      "orig": "The superseded device-return window was 10 business days after separation. This section is identified as NSH-IT-220-2025-P04-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The superseded device-return window was 10 business days after separation. This section is identified as NSH-IT-220-2025-P04-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Domestic remote workers received packaging and a prepaid tracked label. The returner was asked to keep the carrier acceptance receipt. International movements required Procurement support for customs descriptions, battery restrictions, and local carrier requirements. Damaged lithium batteries were not mailed without specific safe-shipping direction.",
+      "text": "Domestic remote workers received packaging and a prepaid tracked label. The returner was asked to keep the carrier acceptance receipt. International movements required Procurement support for customs descriptions, battery restrictions, and local carrier requirements. Damaged lithium batteries were not mailed without specific safe-shipping direction."
     },
     {
-      "self_ref": "#/texts/39",
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 460.2794,
+            "r": 454.2321999999998,
+            "b": 430.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            299
+          ]
+        }
+      ],
+      "orig": "When tracking showed a carrier loss, the Asset Coordinator opened a trace and maintained the equipment in transit status. Intake personnel did not mark an item returned simply because a label had been created. Final disposition followed the shipping evidence and the applicable loss-review decision.",
+      "text": "When tracking showed a carrier loss, the Asset Coordinator opened a trace and maintained the equipment in transit status. Intake personnel did not mark an item returned simply because a label had been created. Final disposition followed the shipping evidence and the applicable loss-review decision."
+    },
+    {
+      "self_ref": "#/texts/70",
       "parent": {
         "$ref": "#/body"
       },
@@ -1272,23 +2284,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
+            "t": 424.419,
+            "r": 266.0085,
+            "b": 414.7065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            41
           ]
         }
       ],
-      "orig": "Related policies",
-      "text": "Related policies",
+      "orig": "Exceptions recorded under revision 2025.3",
+      "text": "Exceptions recorded under revision 2025.3",
       "level": 1
     },
     {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/71",
       "parent": {
         "$ref": "#/body"
       },
@@ -1300,50 +2312,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 495.94280000000003,
-            "b": 505.6956,
+            "t": 404.8394,
+            "r": 450.0821999999997,
+            "b": 374.8419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            576
+            297
           ]
         }
       ],
-      "orig": "The former access ticket category was ACCESS-END. This section is identified as NSH-IT-220-2025-P04-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The former access ticket category was ACCESS-END. This section is identified as NSH-IT-220-2025-P04-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Specialized peripherals, accessibility tools, and offline devices could have unique support instructions. The system owner recorded the business reason and handling plan before deployment. Exceptions did not allow credential sharing, removal of encryption, or operation on an unsupported platform.",
+      "text": "Specialized peripherals, accessibility tools, and offline devices could have unique support instructions. The system owner recorded the business reason and handling plan before deployment. Exceptions did not allow credential sharing, removal of encryption, or operation on an unsupported platform."
     },
     {
-      "self_ref": "#/texts/41",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            20
-          ]
-        }
-      ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/72",
       "parent": {
         "$ref": "#/body"
       },
@@ -1355,22 +2339,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 468.90399999999994,
-            "b": 382.5756,
+            "t": 367.3994,
+            "r": 472.2182999999997,
+            "b": 337.4019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            611
+            236
           ]
         }
       ],
-      "orig": "This revision is retained for audit history and must not control current operations. This section is identified as NSH-IT-220-2025-P04-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "This revision is retained for audit history and must not control current operations. This section is identified as NSH-IT-220-2025-P04-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Archived exception approvals remain part of the historical case. They should not be copied into a new assignment without review because the device, worker role, or underlying risk may have changed. New exceptions use the active process.",
+      "text": "Archived exception approvals remain part of the historical case. They should not be copied into a new assignment without review because the device, worker role, or underlying risk may have changed. New exceptions use the active process."
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/73",
       "parent": {
         "$ref": "#/body"
       },
@@ -1397,7 +2381,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/74",
       "parent": {
         "$ref": "#/body"
       },
@@ -1424,7 +2408,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/75",
       "parent": {
         "$ref": "#/body"
       },
@@ -1451,7 +2435,7 @@
       "text": "NSH-IT-220-2025"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/76",
       "parent": {
         "$ref": "#/body"
       },
@@ -1478,7 +2462,7 @@
       "text": "Device and Access Policy 2025 - Superseded"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/77",
       "parent": {
         "$ref": "#/body"
       },
@@ -1490,9 +2474,9 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 414.50999999999993,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 390.3319999999998,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1506,7 +2490,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/78",
       "parent": {
         "$ref": "#/body"
       },
@@ -1518,9 +2502,9 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 179.63550000000004,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1529,12 +2513,12 @@
           ]
         }
       ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
+      "orig": "Historical responsibilities",
+      "text": "Historical responsibilities",
       "level": 1
     },
     {
-      "self_ref": "#/texts/49",
+      "self_ref": "#/texts/79",
       "parent": {
         "$ref": "#/body"
       },
@@ -1546,50 +2530,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 495.94280000000003,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 461.59429999999963,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            576
+            349
           ]
         }
       ],
-      "orig": "The former access ticket category was ACCESS-END. This section is identified as NSH-IT-220-2025-P05-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The former access ticket category was ACCESS-END. This section is identified as NSH-IT-220-2025-P05-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Workers protected assigned property, used their own credentials, reported suspicious access, and followed the return method provided. Managers requested role-based access, gave timely separation notice, and named recipients for business work. People Operations supplied the authorized separation information and managed former-worker communications.",
+      "text": "Workers protected assigned property, used their own credentials, reported suspicious access, and followed the return method provided. Managers requested role-based access, gave timely separation notice, and named recipients for business work. People Operations supplied the authorized separation information and managed former-worker communications."
     },
     {
-      "self_ref": "#/texts/50",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 5,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            14
-          ]
-        }
-      ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/51",
+      "self_ref": "#/texts/80",
       "parent": {
         "$ref": "#/body"
       },
@@ -1601,22 +2557,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 468.90399999999994,
-            "b": 492.7356,
+            "t": 657.1994,
+            "r": 477.74609999999973,
+            "b": 627.2018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            611
+            325
           ]
         }
       ],
-      "orig": "This revision is retained for audit history and must not control current operations. This section is identified as NSH-IT-220-2025-P05-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "This revision is retained for audit history and must not control current operations. This section is identified as NSH-IT-220-2025-P05-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The Service Desk supported equipment and routed incident reports. Identity administrators performed account changes and preserved task evidence. The Asset Coordinator maintained custody records and reconciled incoming equipment. Information Security directed containment when device loss or unauthorized access was suspected.",
+      "text": "The Service Desk supported equipment and routed incident reports. Identity administrators performed account changes and preserved task evidence. The Asset Coordinator maintained custody records and reconciled incoming equipment. Information Security directed containment when device loss or unauthorized access was suspected."
     },
     {
-      "self_ref": "#/texts/52",
+      "self_ref": "#/texts/81",
       "parent": {
         "$ref": "#/body"
       },
@@ -1628,9 +2584,345 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 481.656,
-            "r": 183.19199999999995,
-            "b": 470.55600000000004,
+            "t": 621.3389999999999,
+            "r": 235.63200000000003,
+            "b": 611.6265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            37
+          ]
+        }
+      ],
+      "orig": "Records and historical interpretation",
+      "text": "Records and historical interpretation",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 601.7593999999999,
+            "r": 490.63599999999974,
+            "b": 560.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            355
+          ]
+        }
+      ],
+      "orig": "Asset records, ACCESS-END tickets, shipment tracking, acknowledgments, and exception approvals provide evidence of work performed under this revision. Investigation details were kept in the relevant security case. The record should show what was known and which rule applied at the time, even if a later revision uses a different code or shorter deadline.",
+      "text": "Asset records, ACCESS-END tickets, shipment tracking, acknowledgments, and exception approvals provide evidence of work performed under this revision. Investigation details were kept in the relevant security case. The record should show what was known and which rule applied at the time, even if a later revision uses a different code or shorter deadline."
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 553.1594,
+            "r": 457.9090999999994,
+            "b": 523.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            245
+          ]
+        }
+      ],
+      "orig": "This archived policy may support an audit, appeal, or reconstruction of a 2025 event. It is not an alternative process for current staff. Anyone encountering a new request that cites ACCESS-END should redirect it to the current service workflow.",
+      "text": "This archived policy may support an audit, appeal, or reconstruction of a 2025 event. It is not an alternative process for current staff. Anyone encountering a new request that cites ACCESS-END should redirect it to the current service workflow."
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 515.7194,
+            "r": 456.04989999999975,
+            "b": 496.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            194
+          ]
+        }
+      ],
+      "orig": "Historical records follow their assigned retention class and any preservation notice. Local convenience copies should not be used to recreate a missing case without the record owner's direction.",
+      "text": "Historical records follow their assigned retention class and any preservation notice. Local convenience copies should not be used to recreate a missing case without the record owner's direction."
+    },
+    {
+      "self_ref": "#/texts/85",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 491.019,
+            "r": 219.30450000000002,
+            "b": 481.3065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            32
+          ]
+        }
+      ],
+      "orig": "Related documents in the archive",
+      "text": "Related documents in the archive",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 471.43940000000003,
+            "r": 230.92070000000012,
+            "b": 463.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "- NSH-IT-230, Bring Your Own Device Standard",
+      "text": "NSH-IT-230, Bring Your Own Device Standard",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 456.31940000000003,
+            "r": 242.00120000000013,
+            "b": 448.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            46
+          ]
+        }
+      ],
+      "orig": "- NSH-HR-240, Offboarding and Equipment Return",
+      "text": "NSH-HR-240, Offboarding and Equipment Return",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 441.1994,
+            "r": 231.84200000000013,
+            "b": 433.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            42
+          ]
+        }
+      ],
+      "orig": "- NSH-COMP-320, Records Retention Schedule",
+      "text": "NSH-COMP-320, Records Retention Schedule",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 426.0794,
+            "r": 290.4234,
+            "b": 418.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            62
+          ]
+        }
+      ],
+      "orig": "- NSH-IT-220 revision 2026.2, current Device and Access Policy",
+      "text": "NSH-IT-220 revision 2026.2, current Device and Access Policy",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 412.539,
+            "r": 145.7835,
+            "b": 402.8265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Archive ownership",
+      "text": "Archive ownership",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 392.9594,
+            "r": 456.5478999999996,
+            "b": 362.9619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            244
+          ]
+        }
+      ],
+      "orig": "The Director of Information Technology is the record owner. Questions about a 2025 asset or ticket should identify the event date and case reference. Requests for a current return deadline must be answered from the active policy, not this file.",
+      "text": "The Director of Information Technology is the record owner. Questions about a 2025 asset or ticket should identify the event date and case reference. Requests for a current return deadline must be answered from the active policy, not this file."
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 357.099,
+            "r": 133.52999999999997,
+            "b": 347.3865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Revision history",
+      "text": "Revision history",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 286.139,
+            "r": 168.54749999999999,
+            "b": 276.42650000000003,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1639,12 +2931,12 @@
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "Supersession reminder",
+      "text": "Supersession reminder",
       "level": 1
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/94",
       "parent": {
         "$ref": "#/body"
       },
@@ -1656,22 +2948,49 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 455.88559999999995,
-            "r": 472.47360000000003,
-            "b": 382.5756,
+            "t": 266.5594000000001,
+            "r": 441.74899999999957,
+            "b": 247.7219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            601
+            205
           ]
         }
       ],
-      "orig": "The superseded device-return window was 10 business days after separation. This section is identified as NSH-IT-220-2025-P05-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The superseded device-return window was 10 business days after separation. This section is identified as NSH-IT-220-2025-P05-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This revision is retained only to explain historical conduct. For separations governed by the current policy, use the active return deadline, current ticket category, and current case-linking requirements.",
+      "text": "This revision is retained only to explain historical conduct. For separations governed by the current policy, use the active return deadline, current ticket category, and current case-linking requirements."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 240.2794,
+            "r": 447.3099999999996,
+            "b": 221.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            169
+          ]
+        }
+      ],
+      "orig": "Archive users should cite both the revision and event date in any finding. That practice prevents a historical value from being mistaken for current operating direction.",
+      "text": "Archive users should cite both the revision and event date in any finding. That practice prevents a historical value from being mistaken for current operating direction."
+    },
+    {
+      "self_ref": "#/texts/96",
       "parent": {
         "$ref": "#/body"
       },
@@ -1698,7 +3017,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/97",
       "parent": {
         "$ref": "#/body"
       },
@@ -1726,7 +3045,412 @@
     }
   ],
   "pictures": [],
-  "tables": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.3028564453125,
+            "t": 332.723388671875,
+            "r": 561.374267578125,
+            "b": 284.00079345703125,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 465.273,
+              "r": 79.76100000000001,
+              "b": 471.2855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 465.273,
+              "r": 263.6635,
+              "b": 471.2855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 465.273,
+              "r": 425.50500000000005,
+              "b": 471.2855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Disposition",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 478.573,
+              "r": 74.71700000000001,
+              "b": 484.58549999999997,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2025.3",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 478.573,
+              "r": 257.521,
+              "b": 484.58549999999997,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2025-03-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 478.573,
+              "r": 541.1075000000001,
+              "b": 491.8855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Established ACCESS-END and a ten-business-day return period; superseded on 2026-01-01.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 499.173,
+              "r": 74.71700000000001,
+              "b": 505.1855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2026.2",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 499.173,
+              "r": 257.521,
+              "b": 505.1855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2026-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 499.173,
+              "r": 531.7085000000001,
+              "b": 505.1855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Current requirements published as NSH-IT-220.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 3,
+        "num_cols": 3,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 465.273,
+                "r": 79.76100000000001,
+                "b": 471.2855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 465.273,
+                "r": 263.6635,
+                "b": 471.2855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 465.273,
+                "r": 425.50500000000005,
+                "b": 471.2855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Disposition",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 478.573,
+                "r": 74.71700000000001,
+                "b": 484.58549999999997,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2025.3",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 478.573,
+                "r": 257.521,
+                "b": 484.58549999999997,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2025-03-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 478.573,
+                "r": 541.1075000000001,
+                "b": 491.8855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Established ACCESS-END and a ten-business-day return period; superseded on 2026-01-01.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 499.173,
+                "r": 74.71700000000001,
+                "b": 505.1855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2026.2",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 499.173,
+                "r": 257.521,
+                "b": 505.1855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2026-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 499.173,
+                "r": 531.7085000000001,
+                "b": 505.1855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Current requirements published as NSH-IT-220.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
   "key_value_items": [],
   "form_items": [],
   "pages": {

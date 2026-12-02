@@ -19,6 +19,7 @@ from rag_course.demos._group1 import (
     validate_baseline,
     validate_frozen_hashes,
 )
+from rag_course.heavy import guarded_heavy
 
 LESSON_ID = "rag-1-2"
 BASELINE = PROJECT_ROOT / "artifacts" / "evals" / "demo-rag.json"
@@ -122,6 +123,7 @@ def render(report: dict[str, Any]) -> str:
     return "\n".join(lines) + "\n"
 
 
+@guarded_heavy(LESSON_ID)
 def main() -> None:
     parser = demo_parser(LESSON_ID)
     parser.add_argument("--baseline", type=Path, default=BASELINE)

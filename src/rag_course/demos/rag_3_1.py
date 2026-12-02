@@ -13,13 +13,14 @@ from rag_course.db import database, server_info
 from rag_course.manifests import sha256_file
 
 from ._group2_postgres import database_inventory, dense_pgvector_rank, raw_psycopg_uri
-from ._group2_runtime import capture, evaluate_rows, hit_json, print_ranking
+from ._group2_runtime import capture, evaluate_rows, guarded_capture, hit_json, print_ranking
 from ._group2_support import load_embedding_map, load_golden_rows
 
 LESSON_ID = "rag-3-1"
 SECURED_BASELINE = ARTIFACTS_ROOT / "evals" / "secured-dense.json"
 
 
+@guarded_capture(LESSON_ID)
 def main() -> None:
     args = demo_parser(LESSON_ID).parse_args()
     started = time.perf_counter()
@@ -34,7 +35,7 @@ def main() -> None:
     ]
     eval_hash = sha256_file(DATA_ROOT / "eval/golden.jsonl")
     if baseline["corpus_hash"] != corpus_hash or baseline["eval_hash"] != eval_hash:
-        raise ValueError("El baseline secured-dense no corresponde al corpus/eval v2 actual.")
+        raise ValueError("El baseline secured-dense no corresponde al corpus/eval actual.")
 
     with database() as uri, psycopg.connect(raw_psycopg_uri(uri)) as connection:
         trace = dense_pgvector_rank(

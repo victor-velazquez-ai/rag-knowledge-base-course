@@ -4,7 +4,7 @@
   "name": "NSH-COMP-900",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 17129157998468096207,
+    "binary_hash": 5475206807234953788,
     "filename": "NSH-COMP-900.pdf"
   },
   "furniture": {
@@ -184,13 +184,166 @@
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/texts/87"
+      },
+      {
+        "$ref": "#/texts/88"
+      },
+      {
+        "$ref": "#/texts/89"
+      },
+      {
+        "$ref": "#/texts/90"
+      },
+      {
+        "$ref": "#/texts/91"
+      },
+      {
+        "$ref": "#/texts/92"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/96"
+      },
+      {
+        "$ref": "#/texts/97"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/98"
+      },
+      {
+        "$ref": "#/texts/99"
+      },
+      {
+        "$ref": "#/texts/100"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/93"
+        },
+        {
+          "$ref": "#/texts/94"
+        },
+        {
+          "$ref": "#/texts/95"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -259,9 +412,9 @@
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -287,9 +440,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 716.37,
-            "r": 236.87999999999997,
-            "b": 702.495,
+            "t": 725.0120000000001,
+            "r": 224.54399999999998,
+            "b": 712.062,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -315,19 +468,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 704.499,
+            "r": 169.7025,
+            "b": 694.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            23
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Purpose and restriction",
+      "text": "Purpose and restriction",
       "level": 1
     },
     {
@@ -343,50 +496,22 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 664.6856,
-            "r": 489.31880000000007,
-            "b": 591.3756,
+            "t": 684.9194,
+            "r": 452.82119999999975,
+            "b": 643.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            584
+            335
           ]
         }
       ],
-      "orig": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P01-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P01-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This playbook directs authorized Compliance staff in receiving, organizing, reviewing, and closing an audit or oversight request. It covers internal operational evidence, response governance, production quality, and workspace security. It does not grant access to source records; each record retains its own authorization requirements.",
+      "text": "This playbook directs authorized Compliance staff in receiving, organizing, reviewing, and closing an audit or oversight request. It covers internal operational evidence, response governance, production quality, and workspace security. It does not grant access to source records; each record retains its own authorization requirements."
     },
     {
       "self_ref": "#/texts/6",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 1,
-          "bbox": {
-            "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            22
-          ]
-        }
-      ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/7",
       "parent": {
         "$ref": "#/body"
       },
@@ -398,22 +523,22 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 489.31880000000007,
-            "b": 481.2156,
+            "t": 636.3194,
+            "r": 456.0581999999996,
+            "b": 606.3218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            574
+            294
           ]
         }
       ],
-      "orig": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P01-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P01-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Only compliance staff may retrieve the evidence-map procedure. Other functions contribute records or subject-matter review through a controlled request but do not receive the full restricted map unless separately authorized. The Compliance case lead decides access based on assignment and need.",
+      "text": "Only compliance staff may retrieve the evidence-map procedure. Other functions contribute records or subject-matter review through a controlled request but do not receive the full restricted map unless separately authorized. The Compliance case lead decides access based on assignment and need."
     },
     {
-      "self_ref": "#/texts/8",
+      "self_ref": "#/texts/7",
       "parent": {
         "$ref": "#/body"
       },
@@ -425,20 +550,47 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
+            "t": 600.459,
+            "r": 134.12849999999997,
+            "b": 590.7465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            36
+            14
           ]
         }
       ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
+      "orig": "Case workspace",
+      "text": "Case workspace",
       "level": 1
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 580.8793999999999,
+            "r": 466.67389999999966,
+            "b": 539.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            350
+          ]
+        }
+      ],
+      "orig": "Audit response workspaces are opened under restricted case type AUD-RED. The case lead uses the official request, issuing organization, scope, due dates, communication channel, responsible executive, legal contact, and assigned reviewers to establish the workspace. General project folders, email chains, and team chat are not acceptable substitutes.",
+      "text": "Audit response workspaces are opened under restricted case type AUD-RED. The case lead uses the official request, issuing organization, scope, due dates, communication channel, responsible executive, legal contact, and assigned reviewers to establish the workspace. General project folders, email chains, and team chat are not acceptable substitutes."
     },
     {
       "self_ref": "#/texts/9",
@@ -453,22 +605,214 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 444.3656,
-            "r": 476.5308000000001,
-            "b": 371.05559999999997,
+            "t": 532.2794,
+            "r": 449.5924999999997,
+            "b": 502.2819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            590
+            312
           ]
         }
       ],
-      "orig": "Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P01-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P01-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The case title should identify the matter without revealing sensitive allegations to people who can see directory metadata. Membership is reviewed at creation, before each production, and at closure. Temporary contributors receive access only to the segment needed for their task and lose it when that work ends.",
+      "text": "The case title should identify the matter without revealing sensitive allegations to people who can see directory metadata. Membership is reviewed at creation, before each production, and at closure. Temporary contributors receive access only to the segment needed for their task and lose it when that work ends."
     },
     {
       "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 496.419,
+            "r": 146.93849999999998,
+            "b": 486.7065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Confidentiality rule",
+      "text": "Confidentiality rule",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 476.8394,
+            "r": 441.2841999999999,
+            "b": 446.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            287
+          ]
+        }
+      ],
+      "orig": "Public replies must never confirm the existence of a restricted audit package. An unverified caller, broad internal inquiry, or external message is referred to the designated Communications, Legal, or Compliance contact. Staff do not deny, discuss, or characterize a matter on their own.",
+      "text": "Public replies must never confirm the existence of a restricted audit package. An unverified caller, broad internal inquiry, or external message is referred to the designated Communications, Legal, or Compliance contact. Staff do not deny, discuss, or characterize a matter on their own."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 439.3994,
+            "r": 470.8155999999997,
+            "b": 409.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            243
+          ]
+        }
+      ],
+      "orig": "Within Northstar, the case lead shares deadlines and work assignments without distributing the entire request. Participants avoid forwarding source evidence, downloading unrestricted working sets, or placing package names on visible calendars.",
+      "text": "Within Northstar, the case lead shares deadlines and work assignments without distributing the entire request. Participants avoid forwarding source evidence, downloading unrestricted working sets, or placing package names on visible calendars."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 403.539,
+            "r": 106.09349999999998,
+            "b": 393.8265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Definitions",
+      "text": "Definitions",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 383.9594,
+            "r": 462.0590999999996,
+            "b": 342.8019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            415
+          ]
+        }
+      ],
+      "orig": "An audit request is an authorized demand for records, explanation, or testing. The evidence map links each request item to its source, custodian, review state, production decision, and final artifact. A production set is the approved collection released through the designated channel. A privilege or restriction review determines whether material requires Legal review, redaction, withholding, or special handling.",
+      "text": "An audit request is an authorized demand for records, explanation, or testing. The evidence map links each request item to its source, custodian, review state, production decision, and final artifact. A production set is the approved collection released through the designated channel. A privilege or restriction review determines whether material requires Legal review, redaction, withholding, or special handling."
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 336.93899999999996,
+            "r": 153.9525,
+            "b": 327.2265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Operating principles",
+      "text": "Operating principles",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 317.3594,
+            "r": 466.6821999999996,
+            "b": 287.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            284
+          ]
+        }
+      ],
+      "orig": "Responses are accurate, complete within approved scope, traceable to authoritative sources, and delivered only after required review. Staff preserve original evidence, separate drafts from produced artifacts, and record decisions without changing source systems to improve appearance.",
+      "text": "Responses are accurate, complete within approved scope, traceable to authoritative sources, and delivered only after required review. Staff preserve original evidence, separate drafts from produced artifacts, and record decisions without changing source systems to improve appearance."
+    },
+    {
+      "self_ref": "#/texts/17",
       "parent": {
         "$ref": "#/body"
       },
@@ -495,7 +839,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/18",
       "parent": {
         "$ref": "#/body"
       },
@@ -522,7 +866,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/19",
       "parent": {
         "$ref": "#/body"
       },
@@ -549,7 +893,7 @@
       "text": "NSH-COMP-900"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/20",
       "parent": {
         "$ref": "#/body"
       },
@@ -576,7 +920,7 @@
       "text": "Audit Response Playbook"
     },
     {
-      "self_ref": "#/texts/14",
+      "self_ref": "#/texts/21",
       "parent": {
         "$ref": "#/body"
       },
@@ -588,9 +932,9 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 268.55999999999995,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 254.11199999999997,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -604,7 +948,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/15",
+      "self_ref": "#/texts/22",
       "parent": {
         "$ref": "#/body"
       },
@@ -616,23 +960,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 126.52649999999997,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            23
+            14
           ]
         }
       ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
+      "orig": "Request intake",
+      "text": "Request intake",
       "level": 1
     },
     {
-      "self_ref": "#/texts/16",
+      "self_ref": "#/texts/23",
       "parent": {
         "$ref": "#/body"
       },
@@ -644,22 +988,49 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 489.31880000000007,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 465.2711999999995,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            574
+            330
           ]
         }
       ],
-      "orig": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P02-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P02-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The receiving Compliance role preserves the original request and records receipt time, sender, authority, scope, named contacts, requested format, delivery method, and every deadline. Any uncertainty about authenticity or authority is referred to Legal before records are collected or the sender receives substantive confirmation.",
+      "text": "The receiving Compliance role preserves the original request and records receipt time, sender, authority, scope, named contacts, requested format, delivery method, and every deadline. Any uncertainty about authenticity or authority is referred to Legal before records are collected or the sender receives substantive confirmation."
     },
     {
-      "self_ref": "#/texts/17",
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 668.3593999999999,
+            "r": 449.1525999999997,
+            "b": 638.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            264
+          ]
+        }
+      ],
+      "orig": "The case lead separates information requests, interview requests, sampling instructions, certifications, and logistics. A request may contain different due dates or approval paths. Clarifying questions are consolidated and sent only through the designated contact.",
+      "text": "The case lead separates information requests, interview requests, sampling instructions, certifications, and logistics. A request may contain different due dates or approval paths. Clarifying questions are consolidated and sent only through the designated contact."
+    },
+    {
+      "self_ref": "#/texts/25",
       "parent": {
         "$ref": "#/body"
       },
@@ -671,23 +1042,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
+            "t": 632.499,
+            "r": 138.2025,
+            "b": 622.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            17
+            18
           ]
         }
       ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
+      "orig": "Initial conference",
+      "text": "Initial conference",
       "level": 1
     },
     {
-      "self_ref": "#/texts/18",
+      "self_ref": "#/texts/26",
       "parent": {
         "$ref": "#/body"
       },
@@ -699,22 +1070,22 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 476.02480000000014,
-            "b": 505.6956,
+            "t": 612.9194,
+            "r": 482.81739999999974,
+            "b": 571.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            590
+            354
           ]
         }
       ],
-      "orig": "Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P02-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P02-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Compliance and Legal review scope, authority, preservation needs, communication rules, and expected volume. The case lead identifies operational owners, source systems, known access restrictions, prior related matters, and dependencies such as vendor-held records. The team agrees on a working calendar with internal review time before the external date.",
+      "text": "Compliance and Legal review scope, authority, preservation needs, communication rules, and expected volume. The case lead identifies operational owners, source systems, known access restrictions, prior related matters, and dependencies such as vendor-held records. The team agrees on a working calendar with internal review time before the external date."
     },
     {
-      "self_ref": "#/texts/19",
+      "self_ref": "#/texts/27",
       "parent": {
         "$ref": "#/body"
       },
@@ -726,23 +1097,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 228.53999999999996,
-            "b": 483.516,
+            "t": 565.899,
+            "r": 115.449,
+            "b": 556.1865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            12
           ]
         }
       ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
+      "orig": "Preservation",
+      "text": "Preservation",
       "level": 1
     },
     {
-      "self_ref": "#/texts/20",
+      "self_ref": "#/texts/28",
       "parent": {
         "$ref": "#/body"
       },
@@ -754,22 +1125,241 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 489.8248000000001,
-            "b": 395.5356,
+            "t": 546.3194,
+            "r": 467.1386999999996,
+            "b": 516.3218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            584
+            316
           ]
         }
       ],
-      "orig": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P02-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P02-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The case lead coordinates any hold with Legal and source owners. A preservation notice identifies covered systems, custodians, date range, and release authority. Routine disposition is paused where necessary. Existing records remain unchanged; corrections or new explanations are created as separate, dated material.",
+      "text": "The case lead coordinates any hold with Legal and source owners. A preservation notice identifies covered systems, custodians, date range, and release authority. Routine disposition is paused where necessary. Existing records remain unchanged; corrections or new explanations are created as separate, dated material."
     },
     {
-      "self_ref": "#/texts/21",
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 510.459,
+            "r": 102.597,
+            "b": 500.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "Work plan",
+      "text": "Work plan",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 490.87940000000003,
+            "r": 462.4989999999997,
+            "b": 460.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            281
+          ]
+        }
+      ],
+      "orig": "For each request item, assign a Compliance reviewer, source owner, target collection date, restriction review, quality reviewer, and production decision date. High-volume items are divided by logical source or period rather than by arbitrary file batches that obscure completeness.",
+      "text": "For each request item, assign a Compliance reviewer, source owner, target collection date, restriction review, quality reviewer, and production decision date. High-volume items are divided by logical source or period rather than by arbitrary file batches that obscure completeness."
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 453.43940000000003,
+            "r": 439.8897999999997,
+            "b": 434.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            211
+          ]
+        }
+      ],
+      "orig": "The plan includes time for unreadable files, missing permissions, duplicate records, clarification, and final transfer. An internal deadline is not represented as the requesting organization's official due date.",
+      "text": "The plan includes time for unreadable files, missing permissions, duplicate records, clarification, and final transfer. An internal deadline is not represented as the requesting organization's official due date."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 428.739,
+            "r": 160.956,
+            "b": 419.0265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "Roles in the response",
+      "text": "Roles in the response",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 409.1594,
+            "r": 491.1007999999997,
+            "b": 368.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            363
+          ]
+        }
+      ],
+      "orig": "The case lead controls scope, workspace membership, decisions, and communication. Evidence coordinators maintain the map and package structure. Source owners locate authoritative records and explain normal system behavior. Legal reviews authority, privilege, restrictions, and statements. Compliance quality reviewers test accuracy and completeness independently.",
+      "text": "The case lead controls scope, workspace membership, decisions, and communication. Evidence coordinators maintain the map and package structure. Source owners locate authoritative records and explain normal system behavior. Legal reviews authority, privilege, restrictions, and statements. Compliance quality reviewers test accuracy and completeness independently."
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 360.55940000000004,
+            "r": 477.72949999999963,
+            "b": 319.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            338
+          ]
+        }
+      ],
+      "orig": "Information Security supports secure transfer and access evidence. Procurement coordinates vendor-held material; Facilities, Finance, Training, or People Operations support their sources. Communications handles approved external messaging. No contributor communicates directly with the requester unless the case lead authorizes that role.",
+      "text": "Information Security supports secure transfer and access evidence. Procurement coordinates vendor-held material; Facilities, Finance, Training, or People Operations support their sources. Communications handles approved external messaging. No contributor communicates directly with the requester unless the case lead authorizes that role."
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 313.539,
+            "r": 115.43849999999999,
+            "b": 303.8265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "Daily control",
+      "text": "Daily control",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 293.9594,
+            "r": 471.2969999999997,
+            "b": 263.9619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            243
+          ]
+        }
+      ],
+      "orig": "For active requests, the case lead reviews open items, approaching dates, access problems, scope changes, and quality findings on an appropriate cadence. Decisions and new instructions are captured in AUD-RED rather than left in meeting notes.",
+      "text": "For active requests, the case lead reviews open items, approaching dates, access problems, scope changes, and quality findings on an appropriate cadence. Decisions and new instructions are captured in AUD-RED rather than left in meeting notes."
+    },
+    {
+      "self_ref": "#/texts/37",
       "parent": {
         "$ref": "#/body"
       },
@@ -796,7 +1386,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/38",
       "parent": {
         "$ref": "#/body"
       },
@@ -823,7 +1413,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/39",
       "parent": {
         "$ref": "#/body"
       },
@@ -850,7 +1440,7 @@
       "text": "NSH-COMP-900"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/40",
       "parent": {
         "$ref": "#/body"
       },
@@ -877,7 +1467,7 @@
       "text": "Audit Response Playbook"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/41",
       "parent": {
         "$ref": "#/body"
       },
@@ -889,9 +1479,9 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 268.55999999999995,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 254.11199999999997,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -905,7 +1495,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/26",
+      "self_ref": "#/texts/42",
       "parent": {
         "$ref": "#/body"
       },
@@ -917,23 +1507,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 177.29399999999998,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            22
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "Evidence-map procedure",
+      "text": "Evidence-map procedure",
       "level": 1
     },
     {
-      "self_ref": "#/texts/27",
+      "self_ref": "#/texts/43",
       "parent": {
         "$ref": "#/body"
       },
@@ -945,22 +1535,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 476.02480000000014,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 445.9155999999996,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            590
+            397
           ]
         }
       ],
-      "orig": "Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P03-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P03-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Create one row for each distinct request item and subpart. Record the exact request reference, normalized description, applicable date range, responsible reviewer, source system, record owner, collection status, restriction status, quality status, production decision, final artifact identifier, and explanatory note. Do not merge separate obligations simply because one document may address both.",
+      "text": "Create one row for each distinct request item and subpart. Record the exact request reference, normalized description, applicable date range, responsible reviewer, source system, record owner, collection status, restriction status, quality status, production decision, final artifact identifier, and explanatory note. Do not merge separate obligations simply because one document may address both."
     },
     {
-      "self_ref": "#/texts/28",
+      "self_ref": "#/texts/44",
       "parent": {
         "$ref": "#/body"
       },
@@ -972,23 +1562,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 146.544,
-            "b": 593.6759999999999,
+            "t": 658.779,
+            "r": 155.6955,
+            "b": 649.0665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            21
           ]
         }
       ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
+      "orig": "Source identification",
+      "text": "Source identification",
       "level": 1
     },
     {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/45",
       "parent": {
         "$ref": "#/body"
       },
@@ -1000,22 +1590,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 489.31880000000007,
-            "b": 505.6956,
+            "t": 639.1994,
+            "r": 461.1709999999997,
+            "b": 598.0418999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            584
+            380
           ]
         }
       ],
-      "orig": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P03-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P03-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The record owner identifies the authoritative system and explains relevant fields, status values, and known limitations. Working spreadsheets, email attachments, and local exports are treated as leads until reconciled to a source. If the requested record no longer exists under the applicable retention rule, document the search and disposition evidence rather than recreating it.",
+      "text": "The record owner identifies the authoritative system and explains relevant fields, status values, and known limitations. Working spreadsheets, email attachments, and local exports are treated as leads until reconciled to a source. If the requested record no longer exists under the applicable retention rule, document the search and disposition evidence rather than recreating it."
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/46",
       "parent": {
         "$ref": "#/body"
       },
@@ -1027,9 +1617,255 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 107.84399999999998,
-            "b": 483.516,
+            "t": 592.179,
+            "r": 102.59699999999997,
+            "b": 582.4665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "Collection",
+      "text": "Collection",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 572.5994,
+            "r": 463.9016999999996,
+            "b": 542.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            305
+          ]
+        }
+      ],
+      "orig": "The authorized custodian exports or copies the smallest complete set that answers the mapped item. Collection metadata includes source, parameters, date and time, operator, format, and any transformation. Original files remain read-only in the evidence area, while processing copies are clearly separated.",
+      "text": "The authorized custodian exports or copies the smallest complete set that answers the mapped item. Collection metadata includes source, parameters, date and time, operator, format, and any transformation. Original files remain read-only in the evidence area, while processing copies are clearly separated."
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 535.1594,
+            "r": 473.79529999999954,
+            "b": 505.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            247
+          ]
+        }
+      ],
+      "orig": "Evidence from vendors arrives through the approved secure channel and retains the vendor's transmittal record. A contributor must not send restricted material to a personal account or consumer sharing service because the workspace is inconvenient.",
+      "text": "Evidence from vendors arrives through the approved secure channel and retains the vendor's transmittal record. A contributor must not send restricted material to a personal account or consumer sharing service because the workspace is inconvenient."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 499.299,
+            "r": 172.6215,
+            "b": 489.5865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "Reconciliation and gaps",
+      "text": "Reconciliation and gaps",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 479.7194,
+            "r": 463.4534999999997,
+            "b": 449.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            258
+          ]
+        }
+      ],
+      "orig": "The evidence coordinator compares collected items with the map and request scope. Date ranges, populations, totals, and expected record counts are reconciled where possible. Duplicate copies are identified without discarding distinct versions or attachments.",
+      "text": "The evidence coordinator compares collected items with the map and request scope. Date ranges, populations, totals, and expected record counts are reconciled where possible. Duplicate copies are identified without discarding distinct versions or attachments."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 442.2794,
+            "r": 466.6572999999996,
+            "b": 412.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            245
+          ]
+        }
+      ],
+      "orig": "A gap entry states what is missing, where the team searched, who confirmed system behavior, the likely reason, and the next decision owner. \"Not found\" is not sufficient when another repository, archive, vendor, or custodian may hold the record.",
+      "text": "A gap entry states what is missing, where the team searched, who confirmed system behavior, the likely reason, and the next decision owner. \"Not found\" is not sufficient when another repository, archive, vendor, or custodian may hold the record."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 406.419,
+            "r": 165.05099999999993,
+            "b": 396.7065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Explanatory narratives",
+      "text": "Explanatory narratives",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 386.8394,
+            "r": 457.9422999999996,
+            "b": 356.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            272
+          ]
+        }
+      ],
+      "orig": "When a request needs context, the subject-matter owner drafts a factual explanation tied to the evidence. The narrative distinguishes policy, actual process, exception, and corrective action. It does not speculate, advocate beyond verified facts, or alter source material.",
+      "text": "When a request needs context, the subject-matter owner drafts a factual explanation tied to the evidence. The narrative distinguishes policy, actual process, exception, and corrective action. It does not speculate, advocate beyond verified facts, or alter source material."
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 349.3994,
+            "r": 464.8312999999996,
+            "b": 319.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            246
+          ]
+        }
+      ],
+      "orig": "Legal and Compliance review the narrative for accuracy, scope, and consistency with prior responses. Final statements have an owner and approval date. Draft comments remain in the restricted working area and are not mixed into the production set.",
+      "text": "Legal and Compliance review the narrative for accuracy, scope, and consistency with prior responses. Final statements have an owner and approval date. Draft comments remain in the restricted working area and are not mixed into the production set."
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 313.539,
+            "r": 111.34349999999996,
+            "b": 303.8265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1038,12 +1874,12 @@
           ]
         }
       ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
+      "orig": "Map control",
+      "text": "Map control",
       "level": 1
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/56",
       "parent": {
         "$ref": "#/body"
       },
@@ -1055,22 +1891,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 489.8248000000001,
-            "b": 395.5356,
+            "t": 293.9594,
+            "r": 469.86939999999964,
+            "b": 263.9619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            574
+            276
           ]
         }
       ],
-      "orig": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P03-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P03-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The evidence map itself remains within AUD-RED and receives version-controlled updates. Only the case lead or assigned evidence coordinator changes status fields. A produced package contains approved artifacts, not the internal map unless its release is explicitly authorized.",
+      "text": "The evidence map itself remains within AUD-RED and receives version-controlled updates. Only the case lead or assigned evidence coordinator changes status fields. A produced package contains approved artifacts, not the internal map unless its release is explicitly authorized."
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/57",
       "parent": {
         "$ref": "#/body"
       },
@@ -1097,7 +1933,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/58",
       "parent": {
         "$ref": "#/body"
       },
@@ -1124,7 +1960,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/59",
       "parent": {
         "$ref": "#/body"
       },
@@ -1151,7 +1987,7 @@
       "text": "NSH-COMP-900"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/60",
       "parent": {
         "$ref": "#/body"
       },
@@ -1178,7 +2014,7 @@
       "text": "Audit Response Playbook"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/61",
       "parent": {
         "$ref": "#/body"
       },
@@ -1190,9 +2026,9 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 268.55999999999995,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 254.11199999999997,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1206,7 +2042,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/62",
       "parent": {
         "$ref": "#/body"
       },
@@ -1218,9 +2054,255 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 124.20599999999999,
+            "b": 715.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "Review stages",
+      "text": "Review stages",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 705.7994,
+            "r": 463.46179999999976,
+            "b": 664.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            336
+          ]
+        }
+      ],
+      "orig": "Source review confirms that each artifact is authentic, readable, within the requested period, and understood by the owner. Restriction review determines whether Legal, security, personnel, contractual, or other controls require redaction, segregation, or withholding. Quality review tests the item against the request and evidence map.",
+      "text": "Source review confirms that each artifact is authentic, readable, within the requested period, and understood by the owner. Restriction review determines whether Legal, security, personnel, contractual, or other controls require redaction, segregation, or withholding. Quality review tests the item against the request and evidence map."
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 462.10059999999964,
+            "b": 627.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            284
+          ]
+        }
+      ],
+      "orig": "Reviewers use status values consistently: collected, source-validated, restriction-cleared, quality-cleared, approved for production, withheld, or not applicable. An artifact does not advance merely because the due date is close. The case lead resolves conflicting review conclusions.",
+      "text": "Reviewers use status values consistently: collected, source-validated, restriction-cleared, quality-cleared, approved for production, withheld, or not applicable. An artifact does not advance merely because the due date is close. The case lead resolves conflicting review conclusions."
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 621.3389999999999,
+            "r": 186.01950000000005,
+            "b": 611.6265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Redaction and withholding",
+      "text": "Redaction and withholding",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 601.7593999999999,
+            "r": 487.90529999999944,
+            "b": 571.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            248
+          ]
+        }
+      ],
+      "orig": "Redactions use an approved method that removes underlying content and preserves a review copy. The record states the reason category and approver without exposing privileged analysis. Visual black boxes placed over editable text are not acceptable.",
+      "text": "Redactions use an approved method that removes underlying content and preserves a review copy. The record states the reason category and approver without exposing privileged analysis. Visual black boxes placed over editable text are not acceptable."
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 564.3194,
+            "r": 473.14789999999965,
+            "b": 534.3218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            255
+          ]
+        }
+      ],
+      "orig": "Withheld items remain in the restricted evidence area with the decision and authority. The production index reflects the approved treatment when appropriate. Contributors do not remove an inconvenient document from the map or silently narrow a date range.",
+      "text": "Withheld items remain in the restricted evidence area with the decision and authority. The production index reflects the approved treatment when appropriate. Contributors do not remove an inconvenient document from the map or silently narrow a date range."
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 528.459,
+            "r": 158.03699999999995,
+            "b": 518.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Production assembly",
+      "text": "Production assembly",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 508.87940000000003,
+            "r": 455.6016999999997,
+            "b": 467.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            342
+          ]
+        }
+      ],
+      "orig": "The evidence coordinator copies cleared artifacts into a clean staging area, applies stable identifiers, and builds the approved index. File names are descriptive without exposing more than necessary. The package is checked for duplicates, malware, broken files, hidden comments, tracked changes, unsupported formats, and unintended metadata.",
+      "text": "The evidence coordinator copies cleared artifacts into a clean staging area, applies stable identifiers, and builds the approved index. File names are descriptive without exposing more than necessary. The package is checked for duplicates, malware, broken files, hidden comments, tracked changes, unsupported formats, and unintended metadata."
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 460.2794,
+            "r": 457.4525999999996,
+            "b": 441.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            215
+          ]
+        }
+      ],
+      "orig": "Totals in the index are reconciled to the staged files. A second reviewer opens representative items and every high-risk artifact. The case lead confirms that each request row has an approved outcome before release.",
+      "text": "Totals in the index are reconciled to the staged files. A second reviewer opens representative items and every high-risk artifact. The case lead confirms that each request row has an approved outcome before release."
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 435.579,
+            "r": 129.46649999999997,
+            "b": 425.86650000000003,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1229,12 +2311,12 @@
           ]
         }
       ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
+      "orig": "Secure delivery",
+      "text": "Secure delivery",
       "level": 1
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/72",
       "parent": {
         "$ref": "#/body"
       },
@@ -1246,22 +2328,49 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 489.31880000000007,
-            "b": 615.8556,
+            "t": 415.99940000000004,
+            "r": 469.44609999999966,
+            "b": 386.00190000000003,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            584
+            291
           ]
         }
       ],
-      "orig": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P04-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P04-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Use the transfer channel approved for the requester and information type. Confirm the destination through a known contact, apply required encryption, and send credentials separately. The delivery record includes package identifier, date and time, recipient, method, sender, and confirmation.",
+      "text": "Use the transfer channel approved for the requester and information type. Confirm the destination through a known contact, apply required encryption, and send credentials separately. The delivery record includes package identifier, date and time, recipient, method, sender, and confirmation."
     },
     {
-      "self_ref": "#/texts/39",
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 378.55940000000004,
+            "r": 444.55439999999953,
+            "b": 359.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            215
+          ]
+        }
+      ],
+      "orig": "If a transfer fails or goes to the wrong destination, stop, preserve the event, notify Information Security and the case lead, and follow incident intake. Do not attempt to conceal or overwrite the transfer history.",
+      "text": "If a transfer fails or goes to the wrong destination, stop, preserve the event, notify Information Security and the case lead, and follow incident intake. Do not attempt to conceal or overwrite the transfer history."
+    },
+    {
+      "self_ref": "#/texts/74",
       "parent": {
         "$ref": "#/body"
       },
@@ -1273,23 +2382,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
+            "t": 353.859,
+            "r": 184.27650000000003,
+            "b": 344.1465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            24
           ]
         }
       ],
-      "orig": "Related policies",
-      "text": "Related policies",
+      "orig": "Supplemental productions",
+      "text": "Supplemental productions",
       "level": 1
     },
     {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/75",
       "parent": {
         "$ref": "#/body"
       },
@@ -1301,77 +2410,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 489.31880000000007,
-            "b": 505.6956,
+            "t": 334.2794,
+            "r": 467.13869999999963,
+            "b": 304.2819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            574
+            271
           ]
         }
       ],
-      "orig": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P04-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P04-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Later material uses a new package identifier and references the request rows it supplements. The evidence map retains earlier production decisions. A supplement should explain what changed without suggesting that the original package included material it did not contain.",
+      "text": "Later material uses a new package identifier and references the request rows it supplements. The evidence map retains earlier production decisions. A supplement should explain what changed without suggesting that the original package included material it did not contain."
     },
     {
-      "self_ref": "#/texts/41",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            20
-          ]
-        }
-      ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/42",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 54.72,
-            "t": 468.8456,
-            "r": 476.5308000000001,
-            "b": 395.5356,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            590
-          ]
-        }
-      ],
-      "orig": "Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P04-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P04-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/76",
       "parent": {
         "$ref": "#/body"
       },
@@ -1398,7 +2452,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/77",
       "parent": {
         "$ref": "#/body"
       },
@@ -1425,7 +2479,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/78",
       "parent": {
         "$ref": "#/body"
       },
@@ -1452,7 +2506,7 @@
       "text": "NSH-COMP-900"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/79",
       "parent": {
         "$ref": "#/body"
       },
@@ -1479,7 +2533,7 @@
       "text": "Audit Response Playbook"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/80",
       "parent": {
         "$ref": "#/body"
       },
@@ -1491,9 +2545,9 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 268.55999999999995,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 254.11199999999997,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1507,7 +2561,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/81",
       "parent": {
         "$ref": "#/body"
       },
@@ -1519,9 +2573,91 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 177.273,
+            "b": 715.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "Completion and closeout",
+      "text": "Completion and closeout",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 705.7994,
+            "r": 460.1915999999996,
+            "b": 675.8018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            317
+          ]
+        }
+      ],
+      "orig": "The case lead confirms delivery, outstanding questions, certifications, interview follow-up, supplemental commitments, and corrective actions. The evidence map must show a disposition for every request item. Open operational improvements transfer to named owners and tracked systems before the audit workspace closes.",
+      "text": "The case lead confirms delivery, outstanding questions, certifications, interview follow-up, supplemental commitments, and corrective actions. The evidence map must show a disposition for every request item. Open operational improvements transfer to named owners and tracked systems before the audit workspace closes."
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 668.3593999999999,
+            "r": 485.5812999999996,
+            "b": 638.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            305
+          ]
+        }
+      ],
+      "orig": "The closeout summary records scope, key dates, package identifiers, approved correspondence, unresolved matters, preservation status, and final ownership. It does not repeat restricted evidence unnecessarily. Workspace membership is removed except for the roles needed to retain and administer the record.",
+      "text": "The closeout summary records scope, key dates, package identifiers, approved correspondence, unresolved matters, preservation status, and final ownership. It does not repeat restricted evidence unnecessarily. Workspace membership is removed except for the roles needed to retain and administer the record."
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 632.499,
+            "r": 196.56149999999997,
+            "b": 622.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1530,12 +2666,12 @@
           ]
         }
       ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
+      "orig": "Lessons and corrective work",
+      "text": "Lessons and corrective work",
       "level": 1
     },
     {
-      "self_ref": "#/texts/49",
+      "self_ref": "#/texts/85",
       "parent": {
         "$ref": "#/body"
       },
@@ -1547,22 +2683,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 489.31880000000007,
-            "b": 615.8556,
+            "t": 612.9194,
+            "r": 473.57949999999965,
+            "b": 582.9218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            574
+            332
           ]
         }
       ],
-      "orig": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P05-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P05-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "After the response, Compliance may conduct a controlled retrospective on collection delays, unclear ownership, record-quality issues, or repeated control gaps. Findings are phrased as process improvements and assigned with due dates. The retrospective does not alter evidence or substitute a favorable narrative for an audit result.",
+      "text": "After the response, Compliance may conduct a controlled retrospective on collection delays, unclear ownership, record-quality issues, or repeated control gaps. Findings are phrased as process improvements and assigned with due dates. The retrospective does not alter evidence or substitute a favorable narrative for an audit result."
     },
     {
-      "self_ref": "#/texts/50",
+      "self_ref": "#/texts/86",
       "parent": {
         "$ref": "#/body"
       },
@@ -1574,64 +2710,9 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            14
-          ]
-        }
-      ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/51",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 5,
-          "bbox": {
-            "l": 54.72,
-            "t": 579.0056,
-            "r": 476.02480000000014,
-            "b": 505.6956,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            590
-          ]
-        }
-      ],
-      "orig": "Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P05-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P05-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/52",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 5,
-          "bbox": {
-            "l": 51.84,
-            "t": 494.616,
-            "r": 183.19199999999995,
-            "b": 483.516,
+            "t": 577.059,
+            "r": 163.27650000000003,
+            "b": 567.3465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1640,12 +2721,12 @@
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "Records and retention",
+      "text": "Records and retention",
       "level": 1
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/87",
       "parent": {
         "$ref": "#/body"
       },
@@ -1657,22 +2738,328 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 489.8248000000001,
-            "b": 395.5356,
+            "t": 557.4793999999999,
+            "r": 473.5960999999996,
+            "b": 516.3218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            584
+            345
           ]
         }
       ],
-      "orig": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P05-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P05-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "AUD-RED contains the original request, authority review, work plan, evidence map, source collections, review decisions, correspondence, production sets, delivery confirmations, and closeout. Retention follows the applicable schedule and any hold. Source records keep their own classes and are not reclassified merely because they were collected.",
+      "text": "AUD-RED contains the original request, authority review, work plan, evidence map, source collections, review decisions, correspondence, production sets, delivery confirmations, and closeout. Retention follows the applicable schedule and any hold. Source records keep their own classes and are not reclassified merely because they were collected."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/88",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 508.87940000000003,
+            "r": 444.5128999999997,
+            "b": 490.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            199
+          ]
+        }
+      ],
+      "orig": "Restricted working copies outside the workspace are reconciled and removed after the controlled record is confirmed. Disposition requires the case owner's approval and a released preservation status.",
+      "text": "Restricted working copies outside the workspace are reconciled and removed after the controlled record is confirmed. Disposition requires the case owner's approval and a released preservation status."
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 484.179,
+            "r": 183.71999999999997,
+            "b": 474.4665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Exceptions and escalation",
+      "text": "Exceptions and escalation",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 464.5994,
+            "r": 468.0433999999996,
+            "b": 434.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            257
+          ]
+        }
+      ],
+      "orig": "The Chief Compliance Officer and Legal may approve a documented variation in review order or transfer method when circumstances require it. No exception permits unverified production, unauthorized disclosure, or removal of the evidence map's decision trail.",
+      "text": "The Chief Compliance Officer and Legal may approve a documented variation in review order or transfer method when circumstances require it. No exception permits unverified production, unauthorized disclosure, or removal of the evidence map's decision trail."
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 427.1594,
+            "r": 458.3572999999995,
+            "b": 397.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            272
+          ]
+        }
+      ],
+      "orig": "Escalate immediately for questionable request authority, missed or conflicting deadlines, evidence loss, unauthorized access, incorrect production, failed secure transfer, or pressure to omit a responsive record. The case lead coordinates response and preserves the event.",
+      "text": "Escalate immediately for questionable request authority, missed or conflicting deadlines, evidence loss, unauthorized access, incorrect production, failed secure transfer, or pressure to omit a responsive record. The case lead coordinates response and preserves the event."
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 391.299,
+            "r": 225.70950000000005,
+            "b": 381.5865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "Related documents and ownership",
+      "text": "Related documents and ownership",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 371.7194,
+            "r": 231.84200000000013,
+            "b": 364.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            42
+          ]
+        }
+      ],
+      "orig": "- NSH-COMP-320, Records Retention Schedule",
+      "text": "NSH-COMP-320, Records Retention Schedule",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 356.5994,
+            "r": 253.04850000000016,
+            "b": 348.9219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            47
+          ]
+        }
+      ],
+      "orig": "- NSH-COMP-450, Vendor Compliance Due Diligence",
+      "text": "NSH-COMP-450, Vendor Compliance Due Diligence",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 341.4794,
+            "r": 230.9373000000001,
+            "b": 333.8019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            47
+          ]
+        }
+      ],
+      "orig": "- NSH-IT-310, Security Incident Intake Standard",
+      "text": "NSH-IT-310, Security Incident Intake Standard",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 326.3594,
+            "r": 467.1137999999996,
+            "b": 307.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            162
+          ]
+        }
+      ],
+      "orig": "The Chief Compliance Officer owns this playbook. Legal owns privilege determinations, and Information Security owns the secure-transfer controls used by the case.",
+      "text": "The Chief Compliance Officer owns this playbook. Legal owns privilege determinations, and Information Security owns the secure-transfer controls used by the case."
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 301.659,
+            "r": 133.52999999999997,
+            "b": 291.9465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Revision history",
+      "text": "Revision history",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 242.4194,
+            "r": 453.7590999999996,
+            "b": 223.58190000000002,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            121
+          ]
+        }
+      ],
+      "orig": "Access questions are directed to the assigned case lead, who records any decision to add, limit, or remove a participant.",
+      "text": "Access questions are directed to the assigned case lead, who records any decision to add, limit, or remove a participant."
+    },
+    {
+      "self_ref": "#/texts/99",
       "parent": {
         "$ref": "#/body"
       },
@@ -1699,7 +3086,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/100",
       "parent": {
         "$ref": "#/body"
       },
@@ -1727,7 +3114,290 @@
     }
   ],
   "pictures": [],
-  "tables": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.08232879638672,
+            "t": 277.378173828125,
+            "r": 561.497314453125,
+            "b": 241.86151123046875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 520.713,
+              "r": 79.76100000000001,
+              "b": 526.7255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 520.713,
+              "r": 263.6635,
+              "b": 526.7255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 520.713,
+              "r": 421.52700000000004,
+              "b": 526.7255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Summary",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 534.0129999999999,
+              "r": 74.71700000000001,
+              "b": 540.0255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2026.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 534.0129999999999,
+              "r": 257.521,
+              "b": 540.0255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2026-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 534.0129999999999,
+              "r": 553.0155000000001,
+              "b": 547.3255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Established AUD-RED workspaces, restricted evidence mapping, and controlled production review.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 3,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 520.713,
+                "r": 79.76100000000001,
+                "b": 526.7255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 520.713,
+                "r": 263.6635,
+                "b": 526.7255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 520.713,
+                "r": 421.52700000000004,
+                "b": 526.7255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Summary",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 534.0129999999999,
+                "r": 74.71700000000001,
+                "b": 540.0255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2026.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 534.0129999999999,
+                "r": 257.521,
+                "b": 540.0255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2026-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 534.0129999999999,
+                "r": 553.0155000000001,
+                "b": 547.3255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Established AUD-RED workspaces, restricted evidence mapping, and controlled production review.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
   "key_value_items": [],
   "form_items": [],
   "pages": {

@@ -1,32 +1,32 @@
 {
   "command": "uv run --frozen python -m rag_course.demos.rag_4_1 --capture-dir artifacts\\captures\\rag-4-1",
-  "commit": "a0a655aaf9f08c85cc60cac87c4cc09e682f07c1",
-  "corpus_hash": "dd82329f397d286b491bf30a730281ee99e764411f7444ebb3761416a1d5ca25",
+  "commit": "842cdd79e4f1f546f4fd254c92fa3e74998f6caa",
+  "corpus_hash": "c40b45bd9344075dd0ff9b0ad95c29257030135d27f486aef5b90b4242024e53",
   "database": {
     "pgdata": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\.cache\\pgdata",
     "pgvector_extversion": "0.8.6",
     "pid": 22108,
-    "postmaster_rss_mb": 21.656,
-    "process_count": 11,
-    "row_count": 785,
-    "rss_mb": 156.41,
+    "postmaster_rss_mb": 21.574,
+    "process_count": 10,
+    "row_count": 799,
+    "rss_mb": 136.625,
     "server_version": "18.6",
     "tables": {
-      "northstar_health.knowledge_chunks": 634,
-      "pinebridge_care.knowledge_chunks": 151
+      "northstar_health.knowledge_chunks": 618,
+      "pinebridge_care.knowledge_chunks": 181
     }
   },
   "dirty": true,
-  "duration_seconds": 0.33948,
+  "duration_seconds": 0.297995,
   "embedding_cache_only": true,
-  "eval_hash": "de9476828718035e0b53d8d0d53eb3406774c9c09deba22fd1efd889d14558f6",
+  "eval_hash": "c773b5e11da2fb1de2728111eb07dd723f1ead3d1b2f4b3d935b91b120630bed",
   "key_values": {
-    "flat_mrr_at_10": 0.0,
-    "flat_recall_at_5": 0.0,
+    "flat_mrr_at_10": 0.3333333333333333,
+    "flat_recall_at_5": 1.0,
     "gold_page_count": 3,
-    "mean_span_coverage_at_5": 0.4,
-    "page_span": 23,
-    "span_coverage_at_5": 0.0,
+    "mean_span_coverage_at_5": 0.5333333333333333,
+    "page_span": 42,
+    "span_coverage_at_5": 0.3333333333333333,
     "synthesis_n": 5
   },
   "lesson_id": "rag-4-1",
@@ -49,5 +49,5 @@
   "provider": "openai",
   "retrieval_backend": "postgresql-pgvector-exact",
   "schema_version": 1,
-  "timestamp_utc": "2026-12-02T06:17:05.151365+00:00"
+  "timestamp_utc": "2026-12-02T07:40:42.030789+00:00"
 }

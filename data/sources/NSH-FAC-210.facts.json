@@ -1,0 +1,32 @@
+[
+  {
+    "fact_id": "NSH-FAC-210-F01",
+    "statement": "BMS-E17 identifies a building-management sensor communication fault.",
+    "value": "building-management sensor communication fault",
+    "section": "Building-management code BMS-E17"
+  },
+  {
+    "fact_id": "NSH-FAC-210-F02",
+    "statement": "The building-management error code is BMS-E17.",
+    "value": "BMS-E17",
+    "section": "Building-management code BMS-E17"
+  },
+  {
+    "fact_id": "NSH-FAC-210-F03",
+    "statement": "Priority-one facilities requests have a 30-minute acknowledgment SLA.",
+    "value": "30-minute acknowledgment SLA",
+    "section": "Priority-one service level"
+  },
+  {
+    "fact_id": "NSH-FAC-210-F04",
+    "statement": "After two missed acknowledgments, escalation follows matrix NSH-OPS-470.",
+    "value": "two missed acknowledgments",
+    "section": "Missed acknowledgment escalation"
+  },
+  {
+    "fact_id": "NSH-FAC-210-F05",
+    "statement": "The escalation matrix is NSH-OPS-470.",
+    "value": "NSH-OPS-470",
+    "section": "Missed acknowledgment escalation"
+  }
+]

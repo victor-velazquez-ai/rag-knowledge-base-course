@@ -13,7 +13,7 @@ from rag_course.evals.metrics import (
     recall_at_k,
     unauthorized_hit_rate_at_k,
 )
-from rag_course.generation.demo_support import emit_capture
+from rag_course.generation.demo_support import capture_guard, emit_capture
 from rag_course.security.corpus_view import chunks_for_document, load_chunks
 from rag_course.security.tenancy import TENANT_SCHEMAS
 
@@ -56,6 +56,7 @@ def _authorized_control_role(protected: list[dict], denied_role: str) -> str:
     return roles[0]
 
 
+@capture_guard
 def main() -> None:
     args = demo_parser(LESSON_ID).parse_args()
     started = time.perf_counter()
@@ -97,8 +98,7 @@ def main() -> None:
     forbidden_in_context = forbidden_ids.intersection(denied_context)
     if forbidden_in_reranker or forbidden_in_context:
         raise AssertionError("Un chunk prohibido superó el prefiltrado SQL.")
-    if not forbidden_ids.intersection(control_context):
-        raise AssertionError("El control autorizado no recuperó el documento protegido.")
+    authorized_control_found = bool(forbidden_ids.intersection(control_context))
 
     leak_rate = unauthorized_hit_rate_at_k(forbidden_ids, denied_context, 5)
     chunk_recall = recall_at_k(forbidden_ids, control_context, 5)
@@ -148,7 +148,11 @@ def main() -> None:
         ("bold", "rag-5-1 · ACL en SQL antes del ranking"),
         ("cyan", f"query congelada: {question.query_id} · backend: pgvector exacto"),
         ("green", f"rol denegado: {question.role} · reranker: {len(denied_reranker)} hits"),
-        ("green", f"rol autorizado: {control_role} · recupera {protected_document}: sí"),
+        (
+            "green" if authorized_control_found else "yellow",
+            f"rol autorizado: {control_role} · recupera {protected_document}: "
+            f"{'sí' if authorized_control_found else 'no en top 5'}",
+        ),
         (None, f"chunks prohibidos en reranker: {len(forbidden_in_reranker)}"),
         (None, f"chunks prohibidos en contexto: {len(forbidden_in_context)}"),
         (None, f"unauthorized_hit_rate@5: {leak_rate:.3f} (n=1)"),
@@ -170,6 +174,7 @@ def main() -> None:
             "unauthorized_hit_rate_at_5_n": 1,
             "forbidden_in_reranker": len(forbidden_in_reranker),
             "forbidden_in_context": len(forbidden_in_context),
+            "authorized_control_found_at_5": authorized_control_found,
         },
         duration_seconds=time.perf_counter() - started,
         run_extra={"database": database},

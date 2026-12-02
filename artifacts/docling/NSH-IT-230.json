@@ -4,7 +4,7 @@
   "name": "NSH-IT-230",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 17610904324087022045,
+    "binary_hash": 6670603587199429955,
     "filename": "NSH-IT-230.pdf"
   },
   "furniture": {
@@ -84,25 +84,7 @@
         "$ref": "#/texts/21"
       },
       {
-        "$ref": "#/texts/22"
-      },
-      {
-        "$ref": "#/texts/23"
-      },
-      {
-        "$ref": "#/texts/24"
-      },
-      {
-        "$ref": "#/texts/25"
-      },
-      {
-        "$ref": "#/texts/26"
-      },
-      {
-        "$ref": "#/texts/27"
-      },
-      {
-        "$ref": "#/texts/28"
+        "$ref": "#/groups/0"
       },
       {
         "$ref": "#/texts/29"
@@ -184,13 +166,186 @@
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/89"
+      },
+      {
+        "$ref": "#/texts/90"
+      },
+      {
+        "$ref": "#/texts/91"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/92"
+      },
+      {
+        "$ref": "#/texts/93"
+      },
+      {
+        "$ref": "#/texts/94"
+      },
+      {
+        "$ref": "#/texts/95"
+      },
+      {
+        "$ref": "#/texts/96"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/22"
+        },
+        {
+          "$ref": "#/texts/23"
+        },
+        {
+          "$ref": "#/texts/24"
+        },
+        {
+          "$ref": "#/texts/25"
+        },
+        {
+          "$ref": "#/texts/26"
+        },
+        {
+          "$ref": "#/texts/27"
+        },
+        {
+          "$ref": "#/texts/28"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/85"
+        },
+        {
+          "$ref": "#/texts/86"
+        },
+        {
+          "$ref": "#/texts/87"
+        },
+        {
+          "$ref": "#/texts/88"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -259,9 +414,9 @@
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -287,9 +442,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 716.37,
-            "r": 287.7299999999999,
-            "b": 702.495,
+            "t": 725.0120000000001,
+            "r": 272.00399999999996,
+            "b": 712.062,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -315,19 +470,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 704.499,
+            "r": 93.85049999999998,
+            "b": 694.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            7
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Purpose",
+      "text": "Purpose",
       "level": 1
     },
     {
@@ -343,19 +498,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 664.6856,
-            "r": 468.4071999999999,
-            "b": 591.3756,
+            "t": 684.9194,
+            "r": 469.92749999999967,
+            "b": 643.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            605
+            378
           ]
         }
       ],
-      "orig": "BYOD enrollment requires device encryption and screen lock before corporate access. This section is identified as NSH-IT-230-P01-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "BYOD enrollment requires device encryption and screen lock before corporate access. This section is identified as NSH-IT-230-P01-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This standard defines the conditions under which a personally owned phone or tablet may connect to Northstar Health business services. Enrollment is optional unless a written job requirement provides a company device or another approved method. The standard separates the managed Northstar workspace from personal content and establishes minimum safeguards for corporate access.",
+      "text": "This standard defines the conditions under which a personally owned phone or tablet may connect to Northstar Health business services. Enrollment is optional unless a written job requirement provides a company device or another approved method. The standard separates the managed Northstar workspace from personal content and establishes minimum safeguards for corporate access."
     },
     {
       "self_ref": "#/texts/6",
@@ -370,19 +525,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
+            "t": 637.899,
+            "r": 83.35049999999998,
+            "b": 628.1865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            22
+            5
           ]
         }
       ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
+      "orig": "Scope",
+      "text": "Scope",
       "level": 1
     },
     {
@@ -398,19 +553,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 452.5372,
-            "b": 481.2156,
+            "t": 618.3194,
+            "r": 460.2330999999997,
+            "b": 577.1619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            557
+            373
           ]
         }
       ],
-      "orig": "The enrollment form is NSH-FRM-230. This section is identified as NSH-IT-230-P01-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The enrollment form is NSH-FRM-230. This section is identified as NSH-IT-230-P01-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The standard applies to employees and contractors who choose to use a supported personal mobile device for email, calendar, collaboration, or approved operational applications. It does not authorize access from a personal desktop, shared family device, jailbroken phone, unsupported operating system, or public kiosk. Company-owned equipment remains governed by NSH-IT-220.",
+      "text": "The standard applies to employees and contractors who choose to use a supported personal mobile device for email, calendar, collaboration, or approved operational applications. It does not authorize access from a personal desktop, shared family device, jailbroken phone, unsupported operating system, or public kiosk. Company-owned equipment remains governed by NSH-IT-220."
     },
     {
       "self_ref": "#/texts/8",
@@ -425,19 +580,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
+            "t": 571.299,
+            "r": 106.09349999999998,
+            "b": 561.5865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            36
+            11
           ]
         }
       ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
+      "orig": "Definitions",
+      "text": "Definitions",
       "level": 1
     },
     {
@@ -453,22 +608,186 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 444.3656,
-            "r": 468.90399999999994,
-            "b": 358.0956,
+            "t": 551.7194,
+            "r": 490.2126999999997,
+            "b": 510.5619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            621
+            384
           ]
         }
       ],
-      "orig": "A remote wipe removes Northstar workspace data but does not authorize inspection of personal files. This section is identified as NSH-IT-230-P01-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "A remote wipe removes Northstar workspace data but does not authorize inspection of personal files. This section is identified as NSH-IT-230-P01-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "BYOD means bring your own device. A managed workspace is the encrypted application and data boundary controlled by Northstar's mobile-management service. Remote wipe means removal of that workspace and its corporate credentials. Device encryption protects stored information when the device is locked. A screen lock requires a passcode or approved biometric after a configured period.",
+      "text": "BYOD means bring your own device. A managed workspace is the encrypted application and data boundary controlled by Northstar's mobile-management service. Remote wipe means removal of that workspace and its corporate credentials. Device encryption protects stored information when the device is locked. A screen lock requires a passcode or approved biometric after a configured period."
     },
     {
       "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 504.699,
+            "r": 98.52299999999997,
+            "b": 494.98650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Eligibility",
+      "text": "Eligibility",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 485.11940000000004,
+            "r": 476.3765999999995,
+            "b": 455.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            329
+          ]
+        }
+      ],
+      "orig": "A device is eligible only if its model and operating-system version appear on the support list, security updates remain available, and the device has not been modified to bypass manufacturer controls. The owner must have the authority to enroll it; a borrowed phone or device administered by another organization is not eligible.",
+      "text": "A device is eligible only if its model and operating-system version appear on the support list, security updates remain available, and the device has not been modified to bypass manufacturer controls. The owner must have the authority to enroll it; a borrowed phone or device administered by another organization is not eligible."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 447.67940000000004,
+            "r": 486.0294999999996,
+            "b": 417.6819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            310
+          ]
+        }
+      ],
+      "orig": "BYOD enrollment requires device encryption and screen lock before corporate access. The management service also checks system integrity, minimum operating-system version, and the presence of a supported workspace application. A failed check prevents activation but does not permit IT to weaken the requirement.",
+      "text": "BYOD enrollment requires device encryption and screen lock before corporate access. The management service also checks system integrity, minimum operating-system version, and the presence of a supported workspace application. A failed check prevents activation but does not permit IT to weaken the requirement."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 411.81899999999996,
+            "r": 198.273,
+            "b": 402.1065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "Consent and enrollment form",
+      "text": "Consent and enrollment form",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 392.2394,
+            "r": 467.10549999999967,
+            "b": 351.0819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            350
+          ]
+        }
+      ],
+      "orig": "The enrollment form is NSH-FRM-230. It explains the controls applied to the business workspace, the circumstances for removal, the owner's responsibilities, and the support boundary. The user acknowledges the form before a profile is issued. Enrollment may be withdrawn later by removing corporate access and completing the workspace-removal process.",
+      "text": "The enrollment form is NSH-FRM-230. It explains the controls applied to the business workspace, the circumstances for removal, the owner's responsibilities, and the support boundary. The user acknowledges the form before a profile is issued. Enrollment may be withdrawn later by removing corporate access and completing the workspace-removal process."
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 343.6394,
+            "r": 449.5675999999997,
+            "b": 313.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            256
+          ]
+        }
+      ],
+      "orig": "Supervisors approve the business need but do not receive visibility into personal applications or files. Information Technology confirms technical eligibility and records the device model, operating-system family, workspace identifier, and enrollment date.",
+      "text": "Supervisors approve the business need but do not receive visibility into personal applications or files. Information Technology confirms technical eligibility and records the device model, operating-system family, workspace identifier, and enrollment date."
+    },
+    {
+      "self_ref": "#/texts/16",
       "parent": {
         "$ref": "#/body"
       },
@@ -495,7 +814,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/17",
       "parent": {
         "$ref": "#/body"
       },
@@ -522,7 +841,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/18",
       "parent": {
         "$ref": "#/body"
       },
@@ -549,7 +868,7 @@
       "text": "NSH-IT-230"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/19",
       "parent": {
         "$ref": "#/body"
       },
@@ -576,7 +895,7 @@
       "text": "Bring Your Own Device Standard"
     },
     {
-      "self_ref": "#/texts/14",
+      "self_ref": "#/texts/20",
       "parent": {
         "$ref": "#/body"
       },
@@ -588,9 +907,9 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 319.4099999999999,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 301.57199999999995,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -604,172 +923,484 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/15",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            23
-          ]
-        }
-      ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/16",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 452.5372,
-            "b": 615.8556,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            557
-          ]
-        }
-      ],
-      "orig": "The enrollment form is NSH-FRM-230. This section is identified as NSH-IT-230-P02-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The enrollment form is NSH-FRM-230. This section is identified as NSH-IT-230-P02-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/17",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            17
-          ]
-        }
-      ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/18",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 579.0056,
-            "r": 468.90399999999994,
-            "b": 492.7356,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            621
-          ]
-        }
-      ],
-      "orig": "A remote wipe removes Northstar workspace data but does not authorize inspection of personal files. This section is identified as NSH-IT-230-P02-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "A remote wipe removes Northstar workspace data but does not authorize inspection of personal files. This section is identified as NSH-IT-230-P02-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/19",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 481.656,
-            "r": 228.53999999999996,
-            "b": 470.55600000000004,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            29
-          ]
-        }
-      ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/20",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 455.88559999999995,
-            "r": 468.4071999999999,
-            "b": 382.5756,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            605
-          ]
-        }
-      ],
-      "orig": "BYOD enrollment requires device encryption and screen lock before corporate access. This section is identified as NSH-IT-230-P02-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "BYOD enrollment requires device encryption and screen lock before corporate access. This section is identified as NSH-IT-230-P02-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
       "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 725.379,
+            "r": 160.94549999999998,
+            "b": 715.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Enrollment procedure",
+      "text": "Enrollment procedure",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 705.7994,
+            "r": 360.5583999999998,
+            "b": 698.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            77
+          ]
+        }
+      ],
+      "orig": "1. Read NSH-FRM-230 and submit the acknowledgment through the service portal.",
+      "text": "Read NSH-FRM-230 and submit the acknowledgment through the service portal.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 690.6794,
+            "r": 432.2869999999998,
+            "b": 683.0019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            101
+          ]
+        }
+      ],
+      "orig": "2. Confirm that the device has a current backup of personal material using the owner's chosen method.",
+      "text": "Confirm that the device has a current backup of personal material using the owner's chosen method.",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 675.5594,
+            "r": 400.71379999999976,
+            "b": 667.8819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            92
+          ]
+        }
+      ],
+      "orig": "3. Enable encryption, a compliant screen lock, automatic time, and supported system updates.",
+      "text": "Enable encryption, a compliant screen lock, automatic time, and supported system updates.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 660.4394,
+            "r": 301.9853,
+            "b": 652.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            70
+          ]
+        }
+      ],
+      "orig": "4. Install the approved workspace application from the official store.",
+      "text": "Install the approved workspace application from the official store.",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 645.3194,
+            "r": 374.1454999999998,
+            "b": 637.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            89
+          ]
+        }
+      ],
+      "orig": "5. Authenticate with the user's Northstar account and complete multi-factor registration.",
+      "text": "Authenticate with the user's Northstar account and complete multi-factor registration.",
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 630.1994,
+            "r": 386.86939999999976,
+            "b": 622.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            88
+          ]
+        }
+      ],
+      "orig": "6. Allow the compliance check to create the managed workspace and corporate certificate.",
+      "text": "Allow the compliance check to create the managed workspace and corporate certificate.",
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 615.0794,
+            "r": 409.95999999999975,
+            "b": 607.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            96
+          ]
+        }
+      ],
+      "orig": "7. Test business email and one approved application without copying data to a personal location.",
+      "text": "Test business email and one approved application without copying data to a personal location.",
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 599.9594,
+            "r": 486.49429999999944,
+            "b": 569.9618999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            315
+          ]
+        }
+      ],
+      "orig": "Enrollment must be performed by the device owner. Service Desk staff may explain setup messages but must not ask for the personal device passcode, cloud-account password, private backup key, or biometric sample. If the application requests an unexpected permission, stop and compare it with the current setup guide.",
+      "text": "Enrollment must be performed by the device owner. Service Desk staff may explain setup messages but must not ask for the personal device passcode, cloud-account password, private backup key, or biometric sample. If the application requests an unexpected permission, stop and compare it with the current setup guide."
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 564.0989999999999,
+            "r": 167.35049999999998,
+            "b": 554.3865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Required configuration",
+      "text": "Required configuration",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 544.5193999999999,
+            "r": 473.6043999999997,
+            "b": 503.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            391
+          ]
+        }
+      ],
+      "orig": "The screen must lock after the centrally defined inactivity period, and the passcode must meet the displayed length and complexity rules. Automatic time remains enabled because authentication depends on accurate clocks. Devices must accept security updates while the manufacturer supports them. Rooting, jailbreaking, or sideloading a modified workspace client makes the device noncompliant.",
+      "text": "The screen must lock after the centrally defined inactivity period, and the passcode must meet the displayed length and complexity rules. Automatic time remains enabled because authentication depends on accurate clocks. Devices must accept security updates while the manufacturer supports them. Rooting, jailbreaking, or sideloading a modified workspace client makes the device noncompliant."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 495.9194,
+            "r": 491.14229999999964,
+            "b": 465.9219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            292
+          ]
+        }
+      ],
+      "orig": "The managed workspace prevents ordinary copy-and-paste, unmanaged backups, and saving attachments to personal storage when those controls are supported. Corporate applications use the workspace certificate and may require reauthentication after a risk signal or extended period of inactivity.",
+      "text": "The managed workspace prevents ordinary copy-and-paste, unmanaged backups, and saving attachments to personal storage when those controls are supported. Corporate applications use the workspace certificate and may require reauthentication after a risk signal or extended period of inactivity."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 460.05899999999997,
+            "r": 128.86799999999997,
+            "b": 450.3465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Acceptable use",
+      "text": "Acceptable use",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 440.4794,
+            "r": 477.2812999999996,
+            "b": 399.3219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            389
+          ]
+        }
+      ],
+      "orig": "The personal device may be used for approved Northstar communications and tasks appropriate to its applications. Business records should be completed in the designated system rather than retained in mobile downloads. Users must not forward corporate messages to personal accounts, capture restricted screens with another device, or allow another person to use an unlocked business session.",
+      "text": "The personal device may be used for approved Northstar communications and tasks appropriate to its applications. Business records should be completed in the designated system rather than retained in mobile downloads. Users must not forward corporate messages to personal accounts, capture restricted screens with another device, or allow another person to use an unlocked business session."
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 391.87940000000003,
+            "r": 472.4008999999995,
+            "b": 361.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            332
+          ]
+        }
+      ],
+      "orig": "Personal use outside the managed workspace remains the owner's responsibility. Northstar does not pay ordinary service, data, repair, or replacement costs unless a separate written arrangement applies. Enrollment does not convert the device into company property or guarantee that every business application will be available on it.",
+      "text": "Personal use outside the managed workspace remains the owner's responsibility. Northstar does not pay ordinary service, data, repair, or replacement costs unless a separate written arrangement applies. Enrollment does not convert the device into company property or guarantee that every business application will be available on it."
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 356.019,
+            "r": 180.23399999999998,
+            "b": 346.3065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Shared and family access",
+      "text": "Shared and family access",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 336.43940000000003,
+            "r": 463.94319999999965,
+            "b": 306.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            257
+          ]
+        }
+      ],
+      "orig": "A personal device with shared household use may enroll only when each other user has a separate profile and cannot open the Northstar workspace. If the operating system does not provide adequate separation, the owner must use another approved access method.",
+      "text": "A personal device with shared household use may enroll only when each other user has a separate profile and cannot open the Northstar workspace. If the operating system does not provide adequate separation, the owner must use another approved access method."
+    },
+    {
+      "self_ref": "#/texts/38",
       "parent": {
         "$ref": "#/body"
       },
@@ -796,7 +1427,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/39",
       "parent": {
         "$ref": "#/body"
       },
@@ -823,7 +1454,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/40",
       "parent": {
         "$ref": "#/body"
       },
@@ -850,7 +1481,7 @@
       "text": "NSH-IT-230"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/41",
       "parent": {
         "$ref": "#/body"
       },
@@ -877,7 +1508,7 @@
       "text": "Bring Your Own Device Standard"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/42",
       "parent": {
         "$ref": "#/body"
       },
@@ -889,9 +1520,9 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 319.4099999999999,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 301.57199999999995,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -905,7 +1536,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/26",
+      "self_ref": "#/texts/43",
       "parent": {
         "$ref": "#/body"
       },
@@ -917,64 +1548,9 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            29
-          ]
-        }
-      ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/27",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 3,
-          "bbox": {
-            "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 468.90399999999994,
-            "b": 602.8956,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            621
-          ]
-        }
-      ],
-      "orig": "A remote wipe removes Northstar workspace data but does not authorize inspection of personal files. This section is identified as NSH-IT-230-P03-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "A remote wipe removes Northstar workspace data but does not authorize inspection of personal files. This section is identified as NSH-IT-230-P03-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/28",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 3,
-          "bbox": {
-            "l": 51.84,
-            "t": 591.816,
-            "r": 146.544,
-            "b": 580.716,
+            "t": 725.379,
+            "r": 139.95599999999993,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -983,12 +1559,12 @@
           ]
         }
       ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
+      "orig": "Privacy boundary",
+      "text": "Privacy boundary",
       "level": 1
     },
     {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/44",
       "parent": {
         "$ref": "#/body"
       },
@@ -1000,22 +1576,49 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 566.0456,
-            "r": 468.4071999999999,
-            "b": 492.7356,
+            "t": 705.7994,
+            "r": 476.3765999999996,
+            "b": 653.4819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            605
+            458
           ]
         }
       ],
-      "orig": "BYOD enrollment requires device encryption and screen lock before corporate access. This section is identified as NSH-IT-230-P03-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "BYOD enrollment requires device encryption and screen lock before corporate access. This section is identified as NSH-IT-230-P03-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Mobile management receives technical information needed to protect the workspace, such as device model, operating-system version, encryption status, compliance state, workspace identifier, and last business check-in. It may also show corporate applications and certificates. The service is not configured to collect personal messages, personal contacts, private photographs, browsing history outside managed applications, or the contents of personal backups.",
+      "text": "Mobile management receives technical information needed to protect the workspace, such as device model, operating-system version, encryption status, compliance state, workspace identifier, and last business check-in. It may also show corporate applications and certificates. The service is not configured to collect personal messages, personal contacts, private photographs, browsing history outside managed applications, or the contents of personal backups."
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 646.0394,
+            "r": 456.9794999999996,
+            "b": 604.8819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            346
+          ]
+        }
+      ],
+      "orig": "The support team should troubleshoot from workspace and compliance information first. A request to view the physical screen requires the owner's consent and should be limited to the relevant setting or error. Users may conceal unrelated notifications before screen sharing. Staff do not ask the owner to search personal files to prove compliance.",
+      "text": "The support team should troubleshoot from workspace and compliance information first. A request to view the physical screen requires the owner's consent and should be limited to the relevant setting or error. Users may conceal unrelated notifications before screen sharing. Staff do not ask the owner to search personal files to prove compliance."
+    },
+    {
+      "self_ref": "#/texts/46",
       "parent": {
         "$ref": "#/body"
       },
@@ -1027,23 +1630,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 481.656,
-            "r": 107.84399999999998,
-            "b": 470.55600000000004,
+            "t": 599.019,
+            "r": 133.53,
+            "b": 589.3065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            11
+            14
           ]
         }
       ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
+      "orig": "Remote removal",
+      "text": "Remote removal",
       "level": 1
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/47",
       "parent": {
         "$ref": "#/body"
       },
@@ -1055,22 +1658,186 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 455.88559999999995,
-            "r": 452.5372,
-            "b": 382.5756,
+            "t": 579.4394,
+            "r": 467.5702999999997,
+            "b": 538.2819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            557
+            437
           ]
         }
       ],
-      "orig": "The enrollment form is NSH-FRM-230. This section is identified as NSH-IT-230-P03-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The enrollment form is NSH-FRM-230. This section is identified as NSH-IT-230-P03-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "A remote wipe removes Northstar workspace data but does not authorize inspection of personal files. It may be initiated when the device is reported lost, the user separates, enrollment is withdrawn, the device becomes materially noncompliant, or Information Security directs containment. The action removes corporate applications, certificates, cached business content, and managed account tokens to the extent supported by the platform.",
+      "text": "A remote wipe removes Northstar workspace data but does not authorize inspection of personal files. It may be initiated when the device is reported lost, the user separates, enrollment is withdrawn, the device becomes materially noncompliant, or Information Security directs containment. The action removes corporate applications, certificates, cached business content, and managed account tokens to the extent supported by the platform."
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 530.8394,
+            "r": 476.38489999999956,
+            "b": 489.6819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            373
+          ]
+        }
+      ],
+      "orig": "The owner should keep personal backups because Northstar cannot guarantee that an operating-system or vendor failure will preserve unrelated content. The ordinary command targets the managed workspace rather than a factory reset. If a platform limitation creates a risk of broader deletion, IT must explain the limitation before enrollment or use a different access method.",
+      "text": "The owner should keep personal backups because Northstar cannot guarantee that an operating-system or vendor failure will preserve unrelated content. The ordinary command targets the managed workspace rather than a factory reset. If a platform limitation creates a risk of broader deletion, IT must explain the limitation before enrollment or use a different access method."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 483.81899999999996,
+            "r": 203.5545,
+            "b": 474.1065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "Lost or stolen personal device",
+      "text": "Lost or stolen personal device",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 464.2394,
+            "r": 461.60259999999965,
+            "b": 434.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            282
+          ]
+        }
+      ],
+      "orig": "Report the loss promptly to the Service Desk and, when appropriate, to the mobile carrier. Provide the approximate time, last known location, whether the phone was locked, and whether business applications were recently open. Do not include personal cloud credentials in the report.",
+      "text": "Report the loss promptly to the Service Desk and, when appropriate, to the mobile carrier. Provide the approximate time, last known location, whether the phone was locked, and whether business applications were recently open. Do not include personal cloud credentials in the report."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 426.7994,
+            "r": 481.87949999999955,
+            "b": 396.8019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            288
+          ]
+        }
+      ],
+      "orig": "Information Security may revoke business sessions and direct a workspace wipe. The owner decides whether to use personal location or consumer device-recovery features. Northstar staff will not log in to the owner's personal cloud account or attempt physical recovery from an unsafe place.",
+      "text": "Information Security may revoke business sessions and direct a workspace wipe. The owner decides whether to use personal location or consumer device-recovery features. Northstar staff will not log in to the owner's personal cloud account or attempt physical recovery from an unsafe place."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 390.93899999999996,
+            "r": 170.8785,
+            "b": 381.2265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Replacement and repair",
+      "text": "Replacement and repair",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 371.3594,
+            "r": 470.39229999999964,
+            "b": 330.2019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            381
+          ]
+        }
+      ],
+      "orig": "Before a device is sold, traded, recycled, or sent to a repair provider, the user removes the Northstar workspace through the supported process. A backup restoration to a new phone does not automatically authorize business access; the replacement must pass eligibility checks and enroll separately. A loaner issued by a repair shop is treated as a new device and may be ineligible.",
+      "text": "Before a device is sold, traded, recycled, or sent to a repair provider, the user removes the Northstar workspace through the supported process. A backup restoration to a new phone does not automatically authorize business access; the replacement must pass eligibility checks and enroll separately. A loaner issued by a repair shop is treated as a new device and may be ineligible."
+    },
+    {
+      "self_ref": "#/texts/54",
       "parent": {
         "$ref": "#/body"
       },
@@ -1097,7 +1864,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/55",
       "parent": {
         "$ref": "#/body"
       },
@@ -1124,7 +1891,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/56",
       "parent": {
         "$ref": "#/body"
       },
@@ -1151,7 +1918,7 @@
       "text": "NSH-IT-230"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/57",
       "parent": {
         "$ref": "#/body"
       },
@@ -1178,7 +1945,7 @@
       "text": "Bring Your Own Device Standard"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/58",
       "parent": {
         "$ref": "#/body"
       },
@@ -1190,9 +1957,9 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 319.4099999999999,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 301.57199999999995,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1206,7 +1973,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/59",
       "parent": {
         "$ref": "#/body"
       },
@@ -1218,23 +1985,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 250.82550000000003,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            15
+            35
           ]
         }
       ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
+      "orig": "Noncompliance and access suspension",
+      "text": "Noncompliance and access suspension",
       "level": 1
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/60",
       "parent": {
         "$ref": "#/body"
       },
@@ -1246,22 +2013,49 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 468.4071999999999,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 479.10729999999955,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            605
+            383
           ]
         }
       ],
-      "orig": "BYOD enrollment requires device encryption and screen lock before corporate access. This section is identified as NSH-IT-230-P04-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "BYOD enrollment requires device encryption and screen lock before corporate access. This section is identified as NSH-IT-230-P04-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The management service may block business applications when encryption is disabled, the screen lock is removed, required updates are overdue, the device shows signs of modification, or the workspace certificate is invalid. Suspension protects corporate access and does not lock the owner's personal functions. The user receives a compliance message when the platform can provide one.",
+      "text": "The management service may block business applications when encryption is disabled, the screen lock is removed, required updates are overdue, the device shows signs of modification, or the workspace certificate is invalid. Suspension protects corporate access and does not lock the owner's personal functions. The user receives a compliance message when the platform can provide one."
     },
     {
-      "self_ref": "#/texts/39",
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 492.0054999999995,
+            "b": 627.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            296
+          ]
+        }
+      ],
+      "orig": "To restore access, correct the displayed condition and allow the device to check in again. Repeated failures, an unsupported operating system, or evidence of compromise require Service Desk review. IT may remove the workspace and require use of a company-managed device or browser method instead.",
+      "text": "To restore access, correct the displayed condition and allow the device to check in again. Repeated failures, an unsupported operating system, or evidence of compromise require Service Desk review. IT may remove the workspace and require use of a company-managed device or browser method instead."
+    },
+    {
+      "self_ref": "#/texts/62",
       "parent": {
         "$ref": "#/body"
       },
@@ -1273,23 +2067,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
+            "t": 621.3389999999999,
+            "r": 151.60049999999995,
+            "b": 611.6265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            18
           ]
         }
       ],
-      "orig": "Related policies",
-      "text": "Related policies",
+      "orig": "Support boundaries",
+      "text": "Support boundaries",
       "level": 1
     },
     {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/63",
       "parent": {
         "$ref": "#/body"
       },
@@ -1301,22 +2095,49 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 452.5372,
-            "b": 505.6956,
+            "t": 601.7593999999999,
+            "r": 475.89519999999953,
+            "b": 560.6019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            557
+            346
           ]
         }
       ],
-      "orig": "The enrollment form is NSH-FRM-230. This section is identified as NSH-IT-230-P04-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The enrollment form is NSH-FRM-230. This section is identified as NSH-IT-230-P04-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The Service Desk supports enrollment, managed applications, corporate authentication, and workspace removal. It does not repair personal hardware, configure a family mobile plan, recover personal photos, select consumer backup services, or resolve charges from a carrier. Support staff may recommend the manufacturer or carrier for those matters.",
+      "text": "The Service Desk supports enrollment, managed applications, corporate authentication, and workspace removal. It does not repair personal hardware, configure a family mobile plan, recover personal photos, select consumer backup services, or resolve charges from a carrier. Support staff may recommend the manufacturer or carrier for those matters."
     },
     {
-      "self_ref": "#/texts/41",
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 553.1594,
+            "r": 469.4543999999997,
+            "b": 523.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            239
+          ]
+        }
+      ],
+      "orig": "If a personal issue prevents access, the employee works with the manager on an alternative approved method. A worker should not bypass workspace controls merely because a device is being repaired or a personal cloud account is unavailable.",
+      "text": "If a personal issue prevents access, the employee works with the manager on an alternative approved method. A worker should not bypass workspace controls merely because a device is being repaired or a personal cloud account is unavailable."
+    },
+    {
+      "self_ref": "#/texts/65",
       "parent": {
         "$ref": "#/body"
       },
@@ -1328,23 +2149,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
+            "t": 517.299,
+            "r": 184.87500000000003,
+            "b": 507.5865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            20
+            25
           ]
         }
       ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
+      "orig": "Separation and withdrawal",
+      "text": "Separation and withdrawal",
       "level": 1
     },
     {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/66",
       "parent": {
         "$ref": "#/body"
       },
@@ -1356,22 +2177,131 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 468.90399999999994,
-            "b": 382.5756,
+            "t": 497.7194,
+            "r": 506.28149999999954,
+            "b": 456.5619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            621
+            357
           ]
         }
       ],
-      "orig": "A remote wipe removes Northstar workspace data but does not authorize inspection of personal files. This section is identified as NSH-IT-230-P04-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "A remote wipe removes Northstar workspace data but does not authorize inspection of personal files. This section is identified as NSH-IT-230-P04-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "When People Operations authorizes separation, Information Technology revokes business sessions and sends the workspace-removal command. The user may also withdraw from BYOD by opening a service request. Withdrawal removes corporate access; it does not erase attendance, approval, communication, or other business records already stored in Northstar systems.",
+      "text": "When People Operations authorizes separation, Information Technology revokes business sessions and sends the workspace-removal command. The user may also withdraw from BYOD by opening a service request. Withdrawal removes corporate access; it does not erase attendance, approval, communication, or other business records already stored in Northstar systems."
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 449.11940000000004,
+            "r": 474.06919999999957,
+            "b": 419.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            317
+          ]
+        }
+      ],
+      "orig": "If a device is offline, the wipe command remains pending according to system capability. IT separately revokes certificates and tokens so the absence of a device check-in does not leave active access. The user should remove the workspace manually when safe to do so and confirm completion through the service request.",
+      "text": "If a device is offline, the wipe command remains pending according to system capability. IT separately revokes certificates and tokens so the absence of a device check-in does not leave active access. The user should remove the workspace manually when safe to do so and confirm completion through the service request."
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 413.259,
+            "r": 107.85749999999996,
+            "b": 403.54650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "Exceptions",
+      "text": "Exceptions",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 393.67940000000004,
+            "r": 466.1924999999997,
+            "b": 363.6819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            335
+          ]
+        }
+      ],
+      "orig": "An accessibility need may require a different lock interaction or supported assistive application. The user and manager request review through the accessibility and IT channels without describing medical details in a service ticket. Information Security evaluates an equivalent control where the ordinary configuration is not feasible.",
+      "text": "An accessibility need may require a different lock interaction or supported assistive application. The user and manager request review through the accessibility and IT channels without describing medical details in a service ticket. Information Security evaluates an equivalent control where the ordinary configuration is not feasible."
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 356.2394,
+            "r": 469.43779999999947,
+            "b": 337.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            214
+          ]
+        }
+      ],
+      "orig": "No exception permits an unsupported or modified operating system to retain corporate access. Business urgency alone is not grounds to disable encryption, share credentials, or send files through a personal account.",
+      "text": "No exception permits an unsupported or modified operating system to retain corporate access. Business urgency alone is not grounds to disable encryption, share credentials, or send files through a personal account."
+    },
+    {
+      "self_ref": "#/texts/71",
       "parent": {
         "$ref": "#/body"
       },
@@ -1398,7 +2328,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/72",
       "parent": {
         "$ref": "#/body"
       },
@@ -1425,7 +2355,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/73",
       "parent": {
         "$ref": "#/body"
       },
@@ -1452,7 +2382,7 @@
       "text": "NSH-IT-230"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/74",
       "parent": {
         "$ref": "#/body"
       },
@@ -1479,7 +2409,7 @@
       "text": "Bring Your Own Device Standard"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/75",
       "parent": {
         "$ref": "#/body"
       },
@@ -1491,9 +2421,9 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 319.4099999999999,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 301.57199999999995,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1507,7 +2437,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/76",
       "parent": {
         "$ref": "#/body"
       },
@@ -1519,23 +2449,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 181.96650000000002,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            27
+            26
           ]
         }
       ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
+      "orig": "Roles and responsibilities",
+      "text": "Roles and responsibilities",
       "level": 1
     },
     {
-      "self_ref": "#/texts/49",
+      "self_ref": "#/texts/77",
       "parent": {
         "$ref": "#/body"
       },
@@ -1547,22 +2477,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 452.5372,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 478.65909999999974,
+            "b": 653.4819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            557
+            446
           ]
         }
       ],
-      "orig": "The enrollment form is NSH-FRM-230. This section is identified as NSH-IT-230-P05-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The enrollment form is NSH-FRM-230. This section is identified as NSH-IT-230-P05-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The device owner maintains eligible software, protects the unlocked device, reports loss, and removes the workspace before transfer or repair. Managers confirm business need and ensure an alternative work method when BYOD is unavailable. The Service Desk supports enrollment and removal. Information Security defines compliance controls and directs containment. Identity administrators revoke corporate sessions and certificates when access ends.",
+      "text": "The device owner maintains eligible software, protects the unlocked device, reports loss, and removes the workspace before transfer or repair. Managers confirm business need and ensure an alternative work method when BYOD is unavailable. The Service Desk supports enrollment and removal. Information Security defines compliance controls and directs containment. Identity administrators revoke corporate sessions and certificates when access ends."
     },
     {
-      "self_ref": "#/texts/50",
+      "self_ref": "#/texts/78",
       "parent": {
         "$ref": "#/body"
       },
@@ -1574,23 +2504,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
+            "t": 647.619,
+            "r": 93.85050000000001,
+            "b": 637.9065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            14
+            7
           ]
         }
       ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
+      "orig": "Records",
+      "text": "Records",
       "level": 1
     },
     {
-      "self_ref": "#/texts/51",
+      "self_ref": "#/texts/79",
       "parent": {
         "$ref": "#/body"
       },
@@ -1602,22 +2532,76 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 468.90399999999994,
-            "b": 492.7356,
+            "t": 628.0394,
+            "r": 460.6314999999997,
+            "b": 598.0418999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            621
+            322
           ]
         }
       ],
-      "orig": "A remote wipe removes Northstar workspace data but does not authorize inspection of personal files. This section is identified as NSH-IT-230-P05-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "A remote wipe removes Northstar workspace data but does not authorize inspection of personal files. This section is identified as NSH-IT-230-P05-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The enrollment record contains NSH-FRM-230, the business approver, device model, operating-system family, workspace identifier, enrollment and removal dates, and material compliance events. It should not contain personal passwords, private application lists, personal communications, or copies of unrelated device screens.",
+      "text": "The enrollment record contains NSH-FRM-230, the business approver, device model, operating-system family, workspace identifier, enrollment and removal dates, and material compliance events. It should not contain personal passwords, private application lists, personal communications, or copies of unrelated device screens."
     },
     {
-      "self_ref": "#/texts/52",
+      "self_ref": "#/texts/80",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 590.5994,
+            "r": 439.4581999999997,
+            "b": 560.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            223
+          ]
+        }
+      ],
+      "orig": "Service tickets retain the error, relevant technical state, action taken, and outcome. Security investigation details are kept in the restricted case. Records follow NSH-COMP-320 and any applicable preservation instruction.",
+      "text": "Service tickets retain the error, relevant technical state, action taken, and outcome. Security investigation details are kept in the restricted case. Records follow NSH-COMP-320 and any applicable preservation instruction."
+    },
+    {
+      "self_ref": "#/texts/81",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 553.1594,
+            "r": 477.2895999999995,
+            "b": 523.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            286
+          ]
+        }
+      ],
+      "orig": "Enrollment inventories are reviewed for devices that have stopped checking in, reached end of support, or remained assigned after access ended. IT contacts the owner or removes the workspace according to the recorded status. A stale inventory entry is investigated before it is deleted.",
+      "text": "Enrollment inventories are reviewed for devices that have stopped checking in, reached end of support, or remained assigned after access ended. IT contacts the owner or removes the workspace according to the recorded status. A stale inventory entry is investigated before it is deleted."
+    },
+    {
+      "self_ref": "#/texts/82",
       "parent": {
         "$ref": "#/body"
       },
@@ -1629,23 +2613,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 481.656,
-            "r": 183.19199999999995,
-            "b": 470.55600000000004,
+            "t": 517.299,
+            "r": 93.26249999999997,
+            "b": 507.5865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            21
+            8
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "Training",
+      "text": "Training",
       "level": 1
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/83",
       "parent": {
         "$ref": "#/body"
       },
@@ -1657,22 +2641,331 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 455.88559999999995,
-            "r": 468.4071999999999,
-            "b": 382.5756,
+            "t": 497.7194,
+            "r": 466.2505999999996,
+            "b": 456.5619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            605
+            345
           ]
         }
       ],
-      "orig": "BYOD enrollment requires device encryption and screen lock before corporate access. This section is identified as NSH-IT-230-P05-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "BYOD enrollment requires device encryption and screen lock before corporate access. This section is identified as NSH-IT-230-P05-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Users receive a short orientation during enrollment covering workspace boundaries, loss reporting, screen locking, approved storage, and removal. Annual security training reinforces phishing and authentication expectations that apply on both personal and company equipment. Completion of training does not substitute for accepting the BYOD form.",
+      "text": "Users receive a short orientation during enrollment covering workspace boundaries, loss reporting, screen locking, approved storage, and removal. Annual security training reinforces phishing and authentication expectations that apply on both personal and company equipment. Completion of training does not substitute for accepting the BYOD form."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/84",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 450.699,
+            "r": 148.69199999999998,
+            "b": 440.98650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Related documents",
+      "text": "Related documents",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/85",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 431.11940000000004,
+            "r": 224.46330000000012,
+            "b": 423.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "- NSH-IT-220, Device and Access Policy 2026",
+      "text": "NSH-IT-220, Device and Access Policy 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 415.99940000000004,
+            "r": 274.7530000000001,
+            "b": 408.3219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            58
+          ]
+        }
+      ],
+      "orig": "- NSH-IT-240, Multi-Factor Authentication Support Standard",
+      "text": "NSH-IT-240, Multi-Factor Authentication Support Standard",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 400.87940000000003,
+            "r": 230.9373000000001,
+            "b": 393.2019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            47
+          ]
+        }
+      ],
+      "orig": "- NSH-IT-310, Security Incident Intake Standard",
+      "text": "NSH-IT-310, Security Incident Intake Standard",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 385.7594,
+            "r": 231.84200000000013,
+            "b": 378.0819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            42
+          ]
+        }
+      ],
+      "orig": "- NSH-COMP-320, Records Retention Schedule",
+      "text": "NSH-COMP-320, Records Retention Schedule",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 372.219,
+            "r": 152.77649999999997,
+            "b": 362.5065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "Standard ownership",
+      "text": "Standard ownership",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 352.6394,
+            "r": 470.3507999999996,
+            "b": 322.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            293
+          ]
+        }
+      ],
+      "orig": "The Director of Information Technology owns this standard. Information Security approves the compliance profile, and the Service Desk maintains the enrollment guide. Questions about personal privacy boundaries or an unexpected permission request should be escalated before enrollment proceeds.",
+      "text": "The Director of Information Technology owns this standard. Information Security approves the compliance profile, and the Service Desk maintains the enrollment guide. Questions about personal privacy boundaries or an unexpected permission request should be escalated before enrollment proceeds."
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 316.779,
+            "r": 133.52999999999997,
+            "b": 307.0665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Revision history",
+      "text": "Revision history",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 259.119,
+            "r": 143.463,
+            "b": 249.40650000000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "Practical reminder",
+      "text": "Practical reminder",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 239.5394,
+            "r": 469.4543999999996,
+            "b": 209.54189999999994,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            257
+          ]
+        }
+      ],
+      "orig": "Participation is a choice unless another written employment arrangement applies. A user who prefers not to enroll a compatible personal device should ask the manager for an approved work method rather than attempting access through an unmanaged application.",
+      "text": "Participation is a choice unless another written employment arrangement applies. A user who prefers not to enroll a compatible personal device should ask the manager for an approved work method rather than attempting access through an unmanaged application."
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 202.09939999999995,
+            "r": 466.1924999999997,
+            "b": 183.26189999999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            211
+          ]
+        }
+      ],
+      "orig": "Managers should plan a workable alternative for travel, repair periods, and employees who withdraw enrollment. Personal ownership must not force a worker to weaken device privacy or pay unexpected support costs.",
+      "text": "Managers should plan a workable alternative for travel, repair periods, and employees who withdraw enrollment. Personal ownership must not force a worker to weaken device privacy or pay unexpected support costs."
+    },
+    {
+      "self_ref": "#/texts/95",
       "parent": {
         "$ref": "#/body"
       },
@@ -1699,7 +2992,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/96",
       "parent": {
         "$ref": "#/body"
       },
@@ -1727,7 +3020,290 @@
     }
   ],
   "pictures": [],
-  "tables": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.07123947143555,
+            "t": 292.31207275390625,
+            "r": 561.3598022460938,
+            "b": 256.57843017578125,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 505.593,
+              "r": 79.76100000000001,
+              "b": 511.6055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 505.593,
+              "r": 263.6635,
+              "b": 511.6055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 505.593,
+              "r": 421.52700000000004,
+              "b": 511.6055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Summary",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 518.893,
+              "r": 74.71700000000001,
+              "b": 524.9055000000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2026.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 518.893,
+              "r": 257.521,
+              "b": 524.9055000000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2026-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 518.893,
+              "r": 550.8575000000001,
+              "b": 532.2055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Established NSH-FRM-230, mandatory encryption and screen lock, and workspace-only remote removal.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 3,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 505.593,
+                "r": 79.76100000000001,
+                "b": 511.6055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 505.593,
+                "r": 263.6635,
+                "b": 511.6055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 505.593,
+                "r": 421.52700000000004,
+                "b": 511.6055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Summary",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 518.893,
+                "r": 74.71700000000001,
+                "b": 524.9055000000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2026.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 518.893,
+                "r": 257.521,
+                "b": 524.9055000000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2026-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 518.893,
+                "r": 550.8575000000001,
+                "b": 532.2055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Established NSH-FRM-230, mandatory encryption and screen lock, and workspace-only remote removal.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
   "key_value_items": [],
   "form_items": [],
   "pages": {

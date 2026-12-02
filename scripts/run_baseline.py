@@ -16,6 +16,7 @@ from rag_course.config import ARTIFACTS_ROOT, DATA_ROOT, PROJECT_ROOT
 from rag_course.db import database, server_info
 from rag_course.evals.dataset import GoldenQuestion, load_golden
 from rag_course.evals.runner import QueryResult, RetrievalHit, evaluate
+from rag_course.heavy import heavy_lock
 from rag_course.ingestion.index import (
     TABLE_NAME,
     TENANT_SCHEMAS,
@@ -194,4 +195,5 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    with heavy_lock("frozen-postgres-baseline-v3"):
+        main()

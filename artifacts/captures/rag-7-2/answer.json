@@ -1,5 +1,5 @@
 {
-  "answer": "MFA-042 significa que el reloj del autenticador registrado está fuera de la ventana aceptada.",
+  "answer": "MFA-042 significa que el reloj del autenticador registrado está fuera de la ventana aceptada. Las contraseñas de un solo uso basadas en tiempo dependen de que el autenticador y el servicio de identidad coincidan en la hora actual. No indica que la contraseña del usuario sea incorrecta y normalmente no requiere eliminar el método. La acción recomendada es activar fecha, hora y zona horaria automáticas en el dispositivo, confirmar que hay tiempo de red y probar un código recién generado. Si el desfase continúa tras sincronizar, el Service Desk registra el tipo de dispositivo y el error observado, y deriva el caso a revisión del autenticador.",
   "citation_report": {
     "citation_coverage": 1.0,
     "citation_validity": 1.0,
@@ -14,17 +14,62 @@
           "page": 1,
           "ref": "S1",
           "revision": "2026.1",
-          "span_id": "northstar-health:NSH-IT-240:2026.1:123814f7860e:0000"
-        },
-        {
-          "document_id": "NSH-IT-240",
-          "page": 5,
-          "ref": "S2",
-          "revision": "2026.1",
-          "span_id": "northstar-health:NSH-IT-240:2026.1:06e0205c9eeb:0014"
+          "span_id": "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002"
         }
       ],
-      "text": "MFA-042 significa que el reloj del autenticador registrado está fuera de la ventana aceptada.",
+      "text": "MFA-042 indica que el reloj del autenticador registrado está fuera de la ventana aceptada.",
+      "verifiable": true
+    },
+    {
+      "citations": [
+        {
+          "document_id": "NSH-IT-240",
+          "page": 1,
+          "ref": "S1",
+          "revision": "2026.1",
+          "span_id": "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002"
+        }
+      ],
+      "text": "Las contraseñas basadas en tiempo dependen de que el autenticador y el servicio de identidad coincidan en la hora actual.",
+      "verifiable": true
+    },
+    {
+      "citations": [
+        {
+          "document_id": "NSH-IT-240",
+          "page": 1,
+          "ref": "S1",
+          "revision": "2026.1",
+          "span_id": "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002"
+        }
+      ],
+      "text": "MFA-042 no significa que la contraseña del usuario sea incorrecta y normalmente no requiere eliminar el método.",
+      "verifiable": true
+    },
+    {
+      "citations": [
+        {
+          "document_id": "NSH-IT-240",
+          "page": 1,
+          "ref": "S1",
+          "revision": "2026.1",
+          "span_id": "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002"
+        }
+      ],
+      "text": "La resolución consiste en activar fecha, hora y zona horaria automáticas, confirmar disponibilidad de red y probar un código recién generado.",
+      "verifiable": true
+    },
+    {
+      "citations": [
+        {
+          "document_id": "NSH-IT-240",
+          "page": 1,
+          "ref": "S1",
+          "revision": "2026.1",
+          "span_id": "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002"
+        }
+      ],
+      "text": "Si el desfase continúa tras sincronizar, el Service Desk registra el tipo de dispositivo y el error observado, y deriva el caso a revisión del autenticador.",
       "verifiable": true
     }
   ],

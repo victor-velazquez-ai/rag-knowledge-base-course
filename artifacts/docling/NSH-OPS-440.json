@@ -4,7 +4,7 @@
   "name": "NSH-OPS-440",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 13312768502228947954,
+    "binary_hash": 13921102909887269038,
     "filename": "NSH-OPS-440.pdf"
   },
   "furniture": {
@@ -87,22 +87,7 @@
         "$ref": "#/texts/22"
       },
       {
-        "$ref": "#/texts/23"
-      },
-      {
-        "$ref": "#/texts/24"
-      },
-      {
-        "$ref": "#/texts/25"
-      },
-      {
-        "$ref": "#/texts/26"
-      },
-      {
-        "$ref": "#/texts/27"
-      },
-      {
-        "$ref": "#/texts/28"
+        "$ref": "#/groups/0"
       },
       {
         "$ref": "#/texts/29"
@@ -184,13 +169,185 @@
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/groups/2"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/texts/87"
+      },
+      {
+        "$ref": "#/texts/88"
+      },
+      {
+        "$ref": "#/texts/89"
+      },
+      {
+        "$ref": "#/texts/90"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/91"
+      },
+      {
+        "$ref": "#/texts/92"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/23"
+        },
+        {
+          "$ref": "#/texts/24"
+        },
+        {
+          "$ref": "#/texts/25"
+        },
+        {
+          "$ref": "#/texts/26"
+        },
+        {
+          "$ref": "#/texts/27"
+        },
+        {
+          "$ref": "#/texts/28"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/57"
+        },
+        {
+          "$ref": "#/texts/58"
+        },
+        {
+          "$ref": "#/texts/59"
+        },
+        {
+          "$ref": "#/texts/60"
+        },
+        {
+          "$ref": "#/texts/61"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/82"
+        },
+        {
+          "$ref": "#/texts/83"
+        },
+        {
+          "$ref": "#/texts/84"
+        },
+        {
+          "$ref": "#/texts/85"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -259,9 +416,9 @@
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -287,9 +444,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 716.37,
-            "r": 295.18499999999995,
-            "b": 702.495,
+            "t": 725.0120000000001,
+            "r": 278.962,
+            "b": 712.062,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -315,19 +472,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 704.499,
+            "r": 149.27999999999997,
+            "b": 694.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            18
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Purpose and Limits",
+      "text": "Purpose and Limits",
       "level": 1
     },
     {
@@ -343,50 +500,22 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 664.6856,
-            "r": 477.05519999999996,
-            "b": 591.3756,
+            "t": 684.9194,
+            "r": 468.0350999999997,
+            "b": 654.9218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            610
+            315
           ]
         }
       ],
-      "orig": "After 8 minutes of confirmed EHR unavailability, the coordinator opens downtime kit DT-12. This section is identified as NSH-OPS-440-P01-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "After 8 minutes of confirmed EHR unavailability, the coordinator opens downtime kit DT-12. This section is identified as NSH-OPS-440-P01-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This runbook coordinates rooms, schedules, staffing communications, supplies, and administrative records when the electronic health record (EHR) is unavailable. It is intended for the Clinic Operations Coordinator and Site Lead. It contains no medical decision guidance and does not prescribe how care is delivered.",
+      "text": "This runbook coordinates rooms, schedules, staffing communications, supplies, and administrative records when the electronic health record (EHR) is unavailable. It is intended for the Clinic Operations Coordinator and Site Lead. It contains no medical decision guidance and does not prescribe how care is delivered."
     },
     {
       "self_ref": "#/texts/6",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 1,
-          "bbox": {
-            "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            22
-          ]
-        }
-      ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/7",
       "parent": {
         "$ref": "#/body"
       },
@@ -398,22 +527,22 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 489.8339999999999,
-            "b": 481.2156,
+            "t": 647.4793999999999,
+            "r": 466.20079999999956,
+            "b": 617.4819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            568
+            277
           ]
         }
       ],
-      "orig": "Status is logged every 15 minutes in OPS-DT-LOG. This section is identified as NSH-OPS-440-P01-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Status is logged every 15 minutes in OPS-DT-LOG. This section is identified as NSH-OPS-440-P01-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Do not enter patient information in the operations log, duty channel, facilities ticket, or IT incident reference. Approved downtime materials may contain fields for authorized clinical use; their custody and use are governed by the responsible business process, not this card.",
+      "text": "Do not enter patient information in the operations log, duty channel, facilities ticket, or IT incident reference. Approved downtime materials may contain fields for authorized clinical use; their custody and use are governed by the responsible business process, not this card."
     },
     {
-      "self_ref": "#/texts/8",
+      "self_ref": "#/texts/7",
       "parent": {
         "$ref": "#/body"
       },
@@ -425,20 +554,47 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
+            "t": 611.619,
+            "r": 118.368,
+            "b": 601.9065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            36
+            13
           ]
         }
       ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
+      "orig": "Prerequisites",
+      "text": "Prerequisites",
       "level": 1
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 592.0394,
+            "r": 427.9294999999996,
+            "b": 562.0418999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            303
+          ]
+        }
+      ],
+      "orig": "Before each operating day, confirm that the sealed downtime kit is in its assigned secured location, its inventory seal is intact, and the current contact card is visible without opening it. The kit identifier is DT-12. Missing or damaged kits are reported to the Site Lead and custodian before opening.",
+      "text": "Before each operating day, confirm that the sealed downtime kit is in its assigned secured location, its inventory seal is intact, and the current contact card is visible without opening it. The kit identifier is DT-12. Missing or damaged kits are reported to the Site Lead and custodian before opening."
     },
     {
       "self_ref": "#/texts/9",
@@ -453,22 +609,132 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 444.3656,
-            "r": 471.42479999999995,
-            "b": 371.05559999999997,
+            "t": 554.5994,
+            "r": 451.91649999999976,
+            "b": 524.6019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            594
+            243
           ]
         }
       ],
-      "orig": "The card coordinates operations and contains no medical decision guidance. This section is identified as NSH-OPS-440-P01-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The card coordinates operations and contains no medical decision guidance. This section is identified as NSH-OPS-440-P01-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The operations workstation must have access to the duty channel and a blank outage activity record. The designated record is OPS-DT-LOG. Keep it free of patient names, record numbers, appointment details, and screenshots from clinical systems.",
+      "text": "The operations workstation must have access to the duty channel and a blank outage activity record. The designated record is OPS-DT-LOG. Keep it free of patient names, record numbers, appointment details, and screenshots from clinical systems."
     },
     {
       "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 518.739,
+            "r": 80.4315,
+            "b": 509.0265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            5
+          ]
+        }
+      ],
+      "orig": "Roles",
+      "text": "Roles",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 499.1594,
+            "r": 480.50169999999963,
+            "b": 458.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            431
+          ]
+        }
+      ],
+      "orig": "The IT Duty Manager determines system status, owns technical recovery, and supplies the restoration notice. The Site Lead approves operating arrangements and broader communications. The Clinic Operations Coordinator tracks elapsed time, opens materials when the trigger is reached, maintains the administrative timeline, and coordinates room and scheduling messages. Functional supervisors account for their own staff and supplies.",
+      "text": "The IT Duty Manager determines system status, owns technical recovery, and supplies the restoration notice. The Site Lead approves operating arrangements and broader communications. The Clinic Operations Coordinator tracks elapsed time, opens materials when the trigger is reached, maintains the administrative timeline, and coordinates room and scheduling messages. Functional supervisors account for their own staff and supplies."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 452.139,
+            "r": 141.68849999999995,
+            "b": 442.42650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "Starting the Timer",
+      "text": "Starting the Timer",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 432.55940000000004,
+            "r": 462.05909999999955,
+            "b": 391.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            428
+          ]
+        }
+      ],
+      "orig": "Start one elapsed-time clock when a standard access attempt fails and IT confirms EHR unavailability, or when the official IT status channel posts a confirmed outage. Do not restart it for reports from other workstations. Record the confirmation source, time, affected locations, and IT incident reference. A slow response or isolated device problem remains an IT service issue until the common service is confirmed unavailable.",
+      "text": "Start one elapsed-time clock when a standard access attempt fails and IT confirms EHR unavailability, or when the official IT status channel posts a confirmed outage. Do not restart it for reports from other workstations. Record the confirmation source, time, affected locations, and IT incident reference. A slow response or isolated device problem remains an IT service issue until the common service is confirmed unavailable."
+    },
+    {
+      "self_ref": "#/texts/14",
       "parent": {
         "$ref": "#/body"
       },
@@ -495,7 +761,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/15",
       "parent": {
         "$ref": "#/body"
       },
@@ -522,7 +788,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/16",
       "parent": {
         "$ref": "#/body"
       },
@@ -549,7 +815,7 @@
       "text": "NSH-OPS-440"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/17",
       "parent": {
         "$ref": "#/body"
       },
@@ -576,7 +842,7 @@
       "text": "EHR Downtime Coordination Card"
     },
     {
-      "self_ref": "#/texts/14",
+      "self_ref": "#/texts/18",
       "parent": {
         "$ref": "#/body"
       },
@@ -588,9 +854,9 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 326.86499999999995,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 308.53,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -602,116 +868,6 @@
       "orig": "EHR Downtime Coordination Card - 2",
       "text": "EHR Downtime Coordination Card - 2",
       "level": 1
-    },
-    {
-      "self_ref": "#/texts/15",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            23
-          ]
-        }
-      ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/16",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 489.8339999999999,
-            "b": 615.8556,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            568
-          ]
-        }
-      ],
-      "orig": "Status is logged every 15 minutes in OPS-DT-LOG. This section is identified as NSH-OPS-440-P02-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Status is logged every 15 minutes in OPS-DT-LOG. This section is identified as NSH-OPS-440-P02-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/17",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            17
-          ]
-        }
-      ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/18",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 579.0056,
-            "r": 470.9188,
-            "b": 505.6956,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            594
-          ]
-        }
-      ],
-      "orig": "The card coordinates operations and contains no medical decision guidance. This section is identified as NSH-OPS-440-P02-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The card coordinates operations and contains no medical decision guidance. This section is identified as NSH-OPS-440-P02-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
     },
     {
       "self_ref": "#/texts/19",
@@ -726,19 +882,19 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 228.53999999999996,
-            "b": 483.516,
+            "t": 725.379,
+            "r": 156.27300000000002,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            20
           ]
         }
       ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
+      "orig": "Activation Threshold",
+      "text": "Activation Threshold",
       "level": 1
     },
     {
@@ -754,22 +910,360 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 477.05519999999996,
-            "b": 395.5356,
+            "t": 705.7994,
+            "r": 443.11849999999953,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            610
+            300
           ]
         }
       ],
-      "orig": "After 8 minutes of confirmed EHR unavailability, the coordinator opens downtime kit DT-12. This section is identified as NSH-OPS-440-P02-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "After 8 minutes of confirmed EHR unavailability, the coordinator opens downtime kit DT-12. This section is identified as NSH-OPS-440-P02-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "After 8 minutes of confirmed EHR unavailability, the coordinator opens DT-12. Measure from the confirmed-unavailability time, not the first informal message. If service returns before the threshold, record the event in the shift log; do not break the kit seal solely to document a brief interruption.",
+      "text": "After 8 minutes of confirmed EHR unavailability, the coordinator opens DT-12. Measure from the confirmed-unavailability time, not the first informal message. If service returns before the threshold, record the event in the shift log; do not break the kit seal solely to document a brief interruption."
     },
     {
       "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 668.3593999999999,
+            "r": 467.58689999999956,
+            "b": 638.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            284
+          ]
+        }
+      ],
+      "orig": "The Site Lead may authorize earlier preparation when IT reports a widespread event with no near-term estimate. Preparation may include notifying supervisors and clearing space for approved materials. Opening the kit early requires the Site Lead's time-stamped direction in OPS-DT-LOG.",
+      "text": "The Site Lead may authorize earlier preparation when IT reports a widespread event with no near-term estimate. Preparation may include notifying supervisors and clearing space for approved materials. Opening the kit early requires the Site Lead's time-stamped direction in OPS-DT-LOG."
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 632.499,
+            "r": 134.1075,
+            "b": 622.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Activation Steps",
+      "text": "Activation Steps",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 612.9194,
+            "r": 447.3016999999997,
+            "b": 605.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            103
+          ]
+        }
+      ],
+      "orig": "1. Announce EHR downtime coordination with the confirmed start time through approved internal channels.",
+      "text": "Announce EHR downtime coordination with the confirmed start time through approved internal channels.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 597.7994,
+            "r": 441.79049999999967,
+            "b": 578.9618999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            134
+          ]
+        }
+      ],
+      "orig": "2. Open the kit, compare contents with the inventory, and note the seal number. Report shortages without delaying available materials.",
+      "text": "Open the kit, compare contents with the inventory, and note the seal number. Report shortages without delaying available materials.",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 571.5193999999999,
+            "r": 457.8924999999996,
+            "b": 552.6818999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            132
+          ]
+        }
+      ],
+      "orig": "3. Start OPS-DT-LOG with the site, date, coordinator role, IT reference, confirmation time, activation time, and locations affected.",
+      "text": "Start OPS-DT-LOG with the site, date, coordinator role, IT reference, confirmation time, activation time, and locations affected.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 545.2393999999999,
+            "r": 464.8229999999996,
+            "b": 526.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            151
+          ]
+        }
+      ],
+      "orig": "4. Place approved administrative signs and routing aids at assigned work areas. Do not improvise patient-facing instructions or alter controlled forms.",
+      "text": "Place approved administrative signs and routing aids at assigned work areas. Do not improvise patient-facing instructions or alter controlled forms.",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 518.9594,
+            "r": 420.53419999999977,
+            "b": 500.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            138
+          ]
+        }
+      ],
+      "orig": "5. Ask functional supervisors to confirm receipt, staffing constraints, and supply needs. They remain responsible for their own processes.",
+      "text": "Ask functional supervisors to confirm receipt, staffing constraints, and supply needs. They remain responsible for their own processes.",
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 492.67940000000004,
+            "r": 420.09429999999963,
+            "b": 485.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            105
+          ]
+        }
+      ],
+      "orig": "6. Set the first status checkpoint and identify who will cover the log if the coordinator changes shifts.",
+      "text": "Set the first status checkpoint and identify who will cover the log if the coordinator changes shifts.",
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 479.139,
+            "r": 139.368,
+            "b": 469.42650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Initial Verification",
+      "text": "Initial Verification",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 459.55940000000004,
+            "r": 446.4218999999996,
+            "b": 429.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            272
+          ]
+        }
+      ],
+      "orig": "Within the first cycle, confirm that the inventory is recorded, the Site Lead received the message, IT has a live incident, and every affected function has an acknowledged contact. A function that does not respond is listed as unconfirmed and called through its duty path.",
+      "text": "Within the first cycle, confirm that the inventory is recorded, the Site Lead received the message, IT has a live incident, and every affected function has an acknowledged contact. A function that does not respond is listed as unconfirmed and called through its duty path."
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 422.11940000000004,
+            "r": 462.05079999999964,
+            "b": 392.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            248
+          ]
+        }
+      ],
+      "orig": "Check whether the disruption is part of a power, network, or building event. Related problems receive their own Facilities or IT records, while the downtime log cross-references them. Avoid combining technical diagnoses in the operations narrative.",
+      "text": "Check whether the disruption is part of a power, network, or building event. Related problems receive their own Facilities or IT records, while the downtime log cross-references them. Avoid combining technical diagnoses in the operations narrative."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 384.67940000000004,
+            "r": 453.7922999999995,
+            "b": 365.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            167
+          ]
+        }
+      ],
+      "orig": "If another site appears available, do not send work there without Site Lead approval. Space, staffing, access, and system capacity must be confirmed before relocation.",
+      "text": "If another site appears available, do not send work there without Site Lead approval. Space, staffing, access, and system capacity must be confirmed before relocation."
+    },
+    {
+      "self_ref": "#/texts/33",
       "parent": {
         "$ref": "#/body"
       },
@@ -796,7 +1290,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/34",
       "parent": {
         "$ref": "#/body"
       },
@@ -823,7 +1317,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/35",
       "parent": {
         "$ref": "#/body"
       },
@@ -850,7 +1344,7 @@
       "text": "NSH-OPS-440"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/36",
       "parent": {
         "$ref": "#/body"
       },
@@ -877,7 +1371,7 @@
       "text": "EHR Downtime Coordination Card"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/37",
       "parent": {
         "$ref": "#/body"
       },
@@ -889,9 +1383,9 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 326.86499999999995,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 308.53,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -905,7 +1399,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/26",
+      "self_ref": "#/texts/38",
       "parent": {
         "$ref": "#/body"
       },
@@ -917,23 +1411,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 174.94199999999995,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            22
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "Status Logging Cadence",
+      "text": "Status Logging Cadence",
       "level": 1
     },
     {
-      "self_ref": "#/texts/27",
+      "self_ref": "#/texts/39",
       "parent": {
         "$ref": "#/body"
       },
@@ -945,22 +1439,49 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 470.9188,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 450.5137999999996,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            594
+            295
           ]
         }
       ],
-      "orig": "The card coordinates operations and contains no medical decision guidance. This section is identified as NSH-OPS-440-P03-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The card coordinates operations and contains no medical decision guidance. This section is identified as NSH-OPS-440-P03-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "During an active outage, status is entered every 15 minutes in OPS-DT-LOG. The interval runs from the last scheduled checkpoint even when nothing material changes. A no-change entry still identifies the IT source, current operating constraint, open supply or staffing issue, and next checkpoint.",
+      "text": "During an active outage, status is entered every 15 minutes in OPS-DT-LOG. The interval runs from the last scheduled checkpoint even when nothing material changes. A no-change entry still identifies the IT source, current operating constraint, open supply or staffing issue, and next checkpoint."
     },
     {
-      "self_ref": "#/texts/28",
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 668.3593999999999,
+            "r": 454.70529999999974,
+            "b": 638.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            284
+          ]
+        }
+      ],
+      "orig": "If a significant change occurs between checkpoints, add an event entry immediately and retain the scheduled cadence. Significant changes include another site becoming affected, loss of a temporary area, severity increase, a new restoration estimate, or a decision changing site hours.",
+      "text": "If a significant change occurs between checkpoints, add an event entry immediately and retain the scheduled cadence. Significant changes include another site becoming affected, loss of a temporary area, severity increase, a new restoration estimate, or a decision changing site hours."
+    },
+    {
+      "self_ref": "#/texts/41",
       "parent": {
         "$ref": "#/body"
       },
@@ -972,23 +1493,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 146.544,
-            "b": 593.6759999999999,
+            "t": 632.499,
+            "r": 130.61099999999996,
+            "b": 622.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            15
           ]
         }
       ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
+      "orig": "Required Fields",
+      "text": "Required Fields",
       "level": 1
     },
     {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/42",
       "parent": {
         "$ref": "#/body"
       },
@@ -1000,22 +1521,49 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 477.05519999999996,
-            "b": 505.6956,
+            "t": 612.9194,
+            "r": 443.6413999999996,
+            "b": 582.9218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            610
+            312
           ]
         }
       ],
-      "orig": "After 8 minutes of confirmed EHR unavailability, the coordinator opens downtime kit DT-12. This section is identified as NSH-OPS-440-P03-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "After 8 minutes of confirmed EHR unavailability, the coordinator opens downtime kit DT-12. This section is identified as NSH-OPS-440-P03-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Each update records local time and zone, authoring role, IT reference, sites or areas affected, current operating state, actions completed, pending dependencies, restoration estimate if supplied by IT, and next update. Use \"no estimate provided\" when appropriate; do not create a forecast from informal comments.",
+      "text": "Each update records local time and zone, authoring role, IT reference, sites or areas affected, current operating state, actions completed, pending dependencies, restoration estimate if supplied by IT, and next update. Use \"no estimate provided\" when appropriate; do not create a forecast from informal comments."
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 575.4793999999999,
+            "r": 467.6117999999998,
+            "b": 545.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            248
+          ]
+        }
+      ],
+      "orig": "The log may state that approved downtime processes are active, but it may not reproduce patient lists or describe individual care. Aggregate counts are included only when an approved operational report supplies them for staffing or supply planning.",
+      "text": "The log may state that approved downtime processes are active, but it may not reproduce patient lists or describe individual care. Aggregate counts are included only when an approved operational report supplies them for staffing or supply planning."
+    },
+    {
+      "self_ref": "#/texts/44",
       "parent": {
         "$ref": "#/body"
       },
@@ -1027,23 +1575,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 107.84399999999998,
-            "b": 483.516,
+            "t": 539.619,
+            "r": 137.016,
+            "b": 529.9065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            11
+            14
           ]
         }
       ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
+      "orig": "Communications",
+      "text": "Communications",
       "level": 1
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/45",
       "parent": {
         "$ref": "#/body"
       },
@@ -1055,22 +1603,104 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 490.3399999999999,
-            "b": 395.5356,
+            "t": 520.0394,
+            "r": 481.9209999999995,
+            "b": 490.0419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            568
+            298
           ]
         }
       ],
-      "orig": "Status is logged every 15 minutes in OPS-DT-LOG. This section is identified as NSH-OPS-440-P03-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Status is logged every 15 minutes in OPS-DT-LOG. This section is identified as NSH-OPS-440-P03-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The Site Lead approves messages about access, hours, rooms, and staffing coordination. IT owns statements about technical cause and recovery. Functional supervisors instruct their own teams. The coordinator consolidates these sources into a brief operational summary without changing their meaning.",
+      "text": "The Site Lead approves messages about access, hours, rooms, and staffing coordination. IT owns statements about technical cause and recovery. Functional supervisors instruct their own teams. The coordinator consolidates these sources into a brief operational summary without changing their meaning."
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 482.5994,
+            "r": 480.06179999999955,
+            "b": 452.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            257
+          ]
+        }
+      ],
+      "orig": "Use a subject line containing the site and IT reference. State the confirmed outage start, present arrangement, current dependency, and next update. Correct errors with a new message that names the corrected item rather than silently editing a prior notice.",
+      "text": "Use a subject line containing the site and IT reference. State the confirmed outage start, present arrangement, current dependency, and next update. Correct errors with a new message that names the corrected item rather than silently editing a prior notice."
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 446.739,
+            "r": 117.74849999999996,
+            "b": 437.0265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "Shift Handoff",
+      "text": "Shift Handoff",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 427.1594,
+            "r": 457.90079999999966,
+            "b": 386.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            332
+          ]
+        }
+      ],
+      "orig": "The outgoing coordinator reviews the open kit inventory, timeline, next checkpoint, missing acknowledgments, temporary signs, related tickets, and latest IT statement with the incoming coordinator. Both initial the handoff line. The incoming role publishes the next scheduled entry; the timer and cadence continue without resetting.",
+      "text": "The outgoing coordinator reviews the open kit inventory, timeline, next checkpoint, missing acknowledgments, temporary signs, related tickets, and latest IT statement with the incoming coordinator. Both initial the handoff line. The incoming role publishes the next scheduled entry; the timer and cadence continue without resetting."
+    },
+    {
+      "self_ref": "#/texts/49",
       "parent": {
         "$ref": "#/body"
       },
@@ -1097,7 +1727,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/50",
       "parent": {
         "$ref": "#/body"
       },
@@ -1124,7 +1754,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/51",
       "parent": {
         "$ref": "#/body"
       },
@@ -1151,7 +1781,7 @@
       "text": "NSH-OPS-440"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/52",
       "parent": {
         "$ref": "#/body"
       },
@@ -1178,7 +1808,7 @@
       "text": "EHR Downtime Coordination Card"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/53",
       "parent": {
         "$ref": "#/body"
       },
@@ -1190,9 +1820,9 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 326.86499999999995,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 308.53,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1206,7 +1836,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/54",
       "parent": {
         "$ref": "#/body"
       },
@@ -1218,23 +1848,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 145.18499999999997,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            15
+            18
           ]
         }
       ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
+      "orig": "Restoration Notice",
+      "text": "Restoration Notice",
       "level": 1
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/55",
       "parent": {
         "$ref": "#/body"
       },
@@ -1246,22 +1876,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 477.05519999999996,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 471.74519999999944,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            610
+            253
           ]
         }
       ],
-      "orig": "After 8 minutes of confirmed EHR unavailability, the coordinator opens downtime kit DT-12. This section is identified as NSH-OPS-440-P04-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "After 8 minutes of confirmed EHR unavailability, the coordinator opens downtime kit DT-12. This section is identified as NSH-OPS-440-P04-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Only the IT Duty Manager or designated incident owner may provide the technical restoration notice. A successful login at one workstation does not end sitewide coordination. Record the notice time and ask the Site Lead to begin operational verification.",
+      "text": "Only the IT Duty Manager or designated incident owner may provide the technical restoration notice. A successful login at one workstation does not end sitewide coordination. Record the notice time and ask the Site Lead to begin operational verification."
     },
     {
-      "self_ref": "#/texts/39",
+      "self_ref": "#/texts/56",
       "parent": {
         "$ref": "#/body"
       },
@@ -1273,23 +1903,168 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
+            "t": 669.939,
+            "r": 140.53349999999998,
+            "b": 660.2265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            18
           ]
         }
       ],
-      "orig": "Related policies",
-      "text": "Related policies",
+      "orig": "Verification Steps",
+      "text": "Verification Steps",
       "level": 1
     },
     {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 650.3593999999999,
+            "r": 362.40929999999975,
+            "b": 642.6818999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            90
+          ]
+        }
+      ],
+      "orig": "1. Confirm that IT identifies the affected service as restored or stable for verification.",
+      "text": "Confirm that IT identifies the affected service as restored or stable for verification.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 635.2393999999999,
+            "r": 461.1377999999995,
+            "b": 616.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            136
+          ]
+        }
+      ],
+      "orig": "2. Ask each functional supervisor to complete the approved non-patient workflow check. Record only pass, fail, time, and reporting role.",
+      "text": "Ask each functional supervisor to complete the approved non-patient workflow check. Record only pass, fail, time, and reporting role.",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 608.9594,
+            "r": 417.7619999999998,
+            "b": 601.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            97
+          ]
+        }
+      ],
+      "orig": "3. Keep downtime materials in place while any required area remains unable to complete its check.",
+      "text": "Keep downtime materials in place while any required area remains unable to complete its check.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 593.8394,
+            "r": 398.8628999999996,
+            "b": 586.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            100
+          ]
+        }
+      ],
+      "orig": "4. Report failed verification to IT under the existing incident unless IT directs a separate ticket.",
+      "text": "Report failed verification to IT under the existing incident unless IT directs a separate ticket.",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 578.7194,
+            "r": 364.2850999999999,
+            "b": 571.0418999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            83
+          ]
+        }
+      ],
+      "orig": "5. When required checks pass, obtain Site Lead approval to end active coordination.",
+      "text": "When required checks pass, obtain Site Lead approval to end active coordination.",
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/62",
       "parent": {
         "$ref": "#/body"
       },
@@ -1301,22 +2076,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 489.8339999999999,
-            "b": 505.6956,
+            "t": 563.5994,
+            "r": 460.1915999999995,
+            "b": 544.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            568
+            193
           ]
         }
       ],
-      "orig": "Status is logged every 15 minutes in OPS-DT-LOG. This section is identified as NSH-OPS-440-P04-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Status is logged every 15 minutes in OPS-DT-LOG. This section is identified as NSH-OPS-440-P04-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "If service becomes unavailable during verification, add the recurrence time to OPS-DT-LOG, retain kit custody, and resume status logging. Do not treat the brief return as completed restoration.",
+      "text": "If service becomes unavailable during verification, add the recurrence time to OPS-DT-LOG, retain kit custody, and resume status logging. Do not treat the brief return as completed restoration."
     },
     {
-      "self_ref": "#/texts/41",
+      "self_ref": "#/texts/63",
       "parent": {
         "$ref": "#/body"
       },
@@ -1328,23 +2103,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
+            "t": 538.899,
+            "r": 212.30099999999996,
+            "b": 529.1865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            20
+            31
           ]
         }
       ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
+      "orig": "Reconciliation and Kit Recovery",
+      "text": "Reconciliation and Kit Recovery",
       "level": 1
     },
     {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/64",
       "parent": {
         "$ref": "#/body"
       },
@@ -1356,22 +2131,104 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 471.42479999999995,
-            "b": 395.5356,
+            "t": 519.3194,
+            "r": 461.5859999999997,
+            "b": 489.3219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            594
+            321
           ]
         }
       ],
-      "orig": "The card coordinates operations and contains no medical decision guidance. This section is identified as NSH-OPS-440-P04-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The card coordinates operations and contains no medical decision guidance. This section is identified as NSH-OPS-440-P04-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Functional supervisors return unused controlled materials and report disposition of used materials through their established process. The coordinator inventories reusable signs, instruction cards, clipboards, and administrative trackers. Patient-related documents never enter the operations case or general kit inventory.",
+      "text": "Functional supervisors return unused controlled materials and report disposition of used materials through their established process. The coordinator inventories reusable signs, instruction cards, clipboards, and administrative trackers. Patient-related documents never enter the operations case or general kit inventory."
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 481.87940000000003,
+            "r": 475.9200999999996,
+            "b": 451.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            291
+          ]
+        }
+      ],
+      "orig": "Mark depleted or damaged stock on the replenishment sheet, reseal recovered contents when permitted, and send the request to the kit owner. Record the new seal number or state that the kit awaits replenishment. An incomplete kit is unavailable for deployment until released by the custodian.",
+      "text": "Mark depleted or damaged stock on the replenishment sheet, reseal recovered contents when permitted, and send the request to the kit owner. Record the new seal number or state that the kit awaits replenishment. An incomplete kit is unavailable for deployment until released by the custodian."
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 446.019,
+            "r": 95.60399999999998,
+            "b": 436.3065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "Rollback",
+      "text": "Rollback",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 426.43940000000003,
+            "r": 468.5330999999996,
+            "b": 396.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            325
+          ]
+        }
+      ],
+      "orig": "If recovery fails after materials have begun to be removed, stop removal, return remaining items to their areas, and notify the Site Lead. Resume logging from the recurrence time. List which functions had transitioned and ask supervisors to confirm their current arrangement. IT continues recovery under its incident process.",
+      "text": "If recovery fails after materials have begun to be removed, stop removal, return remaining items to their areas, and notify the Site Lead. Resume logging from the recurrence time. List which functions had transitioned and ask supervisors to confirm their current arrangement. IT continues recovery under its incident process."
+    },
+    {
+      "self_ref": "#/texts/68",
       "parent": {
         "$ref": "#/body"
       },
@@ -1398,7 +2255,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/69",
       "parent": {
         "$ref": "#/body"
       },
@@ -1425,7 +2282,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/70",
       "parent": {
         "$ref": "#/body"
       },
@@ -1452,7 +2309,7 @@
       "text": "NSH-OPS-440"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/71",
       "parent": {
         "$ref": "#/body"
       },
@@ -1479,7 +2336,7 @@
       "text": "EHR Downtime Coordination Card"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/72",
       "parent": {
         "$ref": "#/body"
       },
@@ -1491,9 +2348,9 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 326.86499999999995,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 308.53,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1507,7 +2364,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/73",
       "parent": {
         "$ref": "#/body"
       },
@@ -1519,23 +2376,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 96.75899999999999,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            27
+            8
           ]
         }
       ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
+      "orig": "Closeout",
+      "text": "Closeout",
       "level": 1
     },
     {
-      "self_ref": "#/texts/49",
+      "self_ref": "#/texts/74",
       "parent": {
         "$ref": "#/body"
       },
@@ -1547,22 +2404,49 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 489.8339999999999,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 457.0043999999996,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            568
+            352
           ]
         }
       ],
-      "orig": "Status is logged every 15 minutes in OPS-DT-LOG. This section is identified as NSH-OPS-440-P05-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Status is logged every 15 minutes in OPS-DT-LOG. This section is identified as NSH-OPS-440-P05-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The Site Lead confirms the operational end after required functions accept restoration. The coordinator enters the final IT reference, verification results by function, disposition of temporary materials, kit status, remaining supply actions, and unresolved facility or staffing issues. The final entry names the owner and due date for every open item.",
+      "text": "The Site Lead confirms the operational end after required functions accept restoration. The coordinator enters the final IT reference, verification results by function, disposition of temporary materials, kit status, remaining supply actions, and unresolved facility or staffing issues. The final entry names the owner and due date for every open item."
     },
     {
-      "self_ref": "#/texts/50",
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 458.38219999999944,
+            "b": 638.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            207
+          ]
+        }
+      ],
+      "orig": "Store the completed operations log in the approved internal repository. Do not attach IT diagnostics or records controlled by another function. A compliance matter is submitted separately under NSH-COMP-310.",
+      "text": "Store the completed operations log in the approved internal repository. Do not attach IT diagnostics or records controlled by another function. A compliance matter is submitted separately under NSH-COMP-310."
+    },
+    {
+      "self_ref": "#/texts/76",
       "parent": {
         "$ref": "#/body"
       },
@@ -1574,23 +2458,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
+            "t": 632.499,
+            "r": 184.88549999999998,
+            "b": 622.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            14
+            25
           ]
         }
       ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
+      "orig": "Exceptions and Escalation",
+      "text": "Exceptions and Escalation",
       "level": 1
     },
     {
-      "self_ref": "#/texts/51",
+      "self_ref": "#/texts/77",
       "parent": {
         "$ref": "#/body"
       },
@@ -1602,22 +2486,49 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 470.9188,
-            "b": 505.6956,
+            "t": 612.9194,
+            "r": 456.57279999999946,
+            "b": 582.9218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            594
+            305
           ]
         }
       ],
-      "orig": "The card coordinates operations and contains no medical decision guidance. This section is identified as NSH-OPS-440-P05-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The card coordinates operations and contains no medical decision guidance. This section is identified as NSH-OPS-440-P05-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "When the kit cannot be located, notify the Site Lead and contact the backup-kit custodian listed on the current site card. The Site Lead determines whether approved materials can be obtained from another Northstar site. Staff may not download unapproved forms or recreate controlled documents from memory.",
+      "text": "When the kit cannot be located, notify the Site Lead and contact the backup-kit custodian listed on the current site card. The Site Lead determines whether approved materials can be obtained from another Northstar site. Staff may not download unapproved forms or recreate controlled documents from memory."
     },
     {
-      "self_ref": "#/texts/52",
+      "self_ref": "#/texts/78",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 575.4793999999999,
+            "r": 492.4951999999995,
+            "b": 545.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            277
+          ]
+        }
+      ],
+      "orig": "When the coordinator cannot reach IT, use primary and backup functions in NSH-OPS-460. Apply NSH-OPS-470 when the operational impact requires severity or duty acknowledgment. A missed status entry is corrected when discovered and labeled late; prior timestamps are not changed.",
+      "text": "When the coordinator cannot reach IT, use primary and backup functions in NSH-OPS-460. Apply NSH-OPS-470 when the operational impact requires severity or duty acknowledgment. A missed status entry is corrected when discovered and labeled late; prior timestamps are not changed."
+    },
+    {
+      "self_ref": "#/texts/79",
       "parent": {
         "$ref": "#/body"
       },
@@ -1629,23 +2540,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 183.19199999999995,
-            "b": 483.516,
+            "t": 539.619,
+            "r": 144.62849999999997,
+            "b": 529.9065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            21
+            16
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "Readiness Checks",
+      "text": "Readiness Checks",
       "level": 1
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/80",
       "parent": {
         "$ref": "#/body"
       },
@@ -1657,22 +2568,303 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 477.05519999999996,
-            "b": 395.5356,
+            "t": 520.0394,
+            "r": 449.61739999999963,
+            "b": 490.0419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            610
+            321
           ]
         }
       ],
-      "orig": "After 8 minutes of confirmed EHR unavailability, the coordinator opens downtime kit DT-12. This section is identified as NSH-OPS-440-P05-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "After 8 minutes of confirmed EHR unavailability, the coordinator opens downtime kit DT-12. This section is identified as NSH-OPS-440-P05-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Site Leads include the kit seal, storage access, contact card, and blank log in the monthly readiness review. Quarterly exercises test timing from confirmed unavailability, kit opening, a 15-minute update, shift handoff, failed restoration verification, and replenishment. Exercise materials are clearly marked as drills.",
+      "text": "Site Leads include the kit seal, storage access, contact card, and blank log in the monthly readiness review. Quarterly exercises test timing from confirmed unavailability, kit opening, a 15-minute update, shift handoff, failed restoration verification, and replenishment. Exercise materials are clearly marked as drills."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/81",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 484.179,
+            "r": 149.8575,
+            "b": 474.4665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Related Documents",
+      "text": "Related Documents",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 464.5994,
+            "r": 281.6669000000001,
+            "b": 456.9219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            57
+          ]
+        }
+      ],
+      "orig": "- NSH-OPS-410, Clinic Operations Coordination Manual 2026",
+      "text": "NSH-OPS-410, Clinic Operations Coordination Manual 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 449.4794,
+            "r": 266.91780000000017,
+            "b": 441.8019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            54
+          ]
+        }
+      ],
+      "orig": "- NSH-OPS-430, Operational Incident Coordination Guide",
+      "text": "NSH-OPS-430, Operational Incident Coordination Guide",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 434.3594,
+            "r": 207.3902000000001,
+            "b": 426.6819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            38
+          ]
+        }
+      ],
+      "orig": "- NSH-OPS-460, Functional On-Call Rota",
+      "text": "NSH-OPS-460, Functional On-Call Rota",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/85",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 419.2394,
+            "r": 227.22720000000015,
+            "b": 411.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "- NSH-OPS-470, Operational Escalation Matrix",
+      "text": "NSH-OPS-470, Operational Escalation Matrix",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 405.699,
+            "r": 134.69549999999998,
+            "b": 395.98650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Revision History",
+      "text": "Revision History",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 387.699,
+            "r": 152.76600000000005,
+            "b": 377.98650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Card Administration",
+      "text": "Card Administration",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 368.11940000000004,
+            "r": 456.04989999999964,
+            "b": 326.9619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            388
+          ]
+        }
+      ],
+      "orig": "The kit custodian and Site Lead review this card after every activation, including a drill activation. They compare the confirmed-outage time, threshold calculation, seal record, distribution of materials, scheduled status entries, shift custody, recovery checks, and replenishment. A problem with a controlled form goes to its form owner; it is not corrected by editing a local kit copy.",
+      "text": "The kit custodian and Site Lead review this card after every activation, including a drill activation. They compare the confirmed-outage time, threshold calculation, seal record, distribution of materials, scheduled status entries, shift custody, recovery checks, and replenishment. A problem with a controlled form goes to its form owner; it is not corrected by editing a local kit copy."
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 319.5194,
+            "r": 461.62749999999954,
+            "b": 278.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            386
+          ]
+        }
+      ],
+      "orig": "If the operations repository is unavailable, maintain the blank approved paper log stored with the kit. Number pages, record the start and end time, and keep the log under coordinator custody. When the repository returns, file the original through the approved route and cross-reference the IT service record. Do not transcribe patient-related downtime material into the operations log.",
+      "text": "If the operations repository is unavailable, maintain the blank approved paper log stored with the kit. Number pages, record the start and end time, and keep the log under coordinator custody. When the repository returns, file the original through the approved route and cross-reference the IT service record. Do not transcribe patient-related downtime material into the operations log."
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 270.9194,
+            "r": 446.8451999999997,
+            "b": 240.92190000000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            276
+          ]
+        }
+      ],
+      "orig": "The Director of Clinical Operations approves changes to coordination steps. IT approves statements about confirmation and restoration authority. Site-specific storage details belong on the controlled contact card so this enterprise card can remain consistent across locations.",
+      "text": "The Director of Clinical Operations approves changes to coordination steps. IT approves statements about confirmation and restoration authority. Site-specific storage details belong on the controlled contact card so this enterprise card can remain consistent across locations."
+    },
+    {
+      "self_ref": "#/texts/91",
       "parent": {
         "$ref": "#/body"
       },
@@ -1699,7 +2891,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/92",
       "parent": {
         "$ref": "#/body"
       },
@@ -1727,7 +2919,290 @@
     }
   ],
   "pictures": [],
-  "tables": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 49.975318908691406,
+            "t": 228.70892333984375,
+            "r": 561.47509765625,
+            "b": 193.2789306640625,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 569.313,
+              "r": 79.76100000000001,
+              "b": 575.3255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 569.313,
+              "r": 263.6635,
+              "b": 575.3255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 569.313,
+              "r": 421.52700000000004,
+              "b": 575.3255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Summary",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 582.6129999999999,
+              "r": 74.71700000000001,
+              "b": 588.6255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2026.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 582.6129999999999,
+              "r": 257.521,
+              "b": 588.6255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2026-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 582.613,
+              "r": 538.9560000000001,
+              "b": 595.9255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Issued the activation threshold, kit identifier, status cadence, verification, and rollback steps.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 3,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 569.313,
+                "r": 79.76100000000001,
+                "b": 575.3255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 569.313,
+                "r": 263.6635,
+                "b": 575.3255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 569.313,
+                "r": 421.52700000000004,
+                "b": 575.3255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Summary",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 582.6129999999999,
+                "r": 74.71700000000001,
+                "b": 588.6255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2026.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 582.6129999999999,
+                "r": 257.521,
+                "b": 588.6255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2026-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 582.613,
+                "r": 538.9560000000001,
+                "b": 595.9255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Issued the activation threshold, kit identifier, status cadence, verification, and rollback steps.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
   "key_value_items": [],
   "form_items": [],
   "pages": {

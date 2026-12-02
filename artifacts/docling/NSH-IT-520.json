@@ -4,7 +4,7 @@
   "name": "NSH-IT-520",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 10216779011488447430,
+    "binary_hash": 1335053512149047856,
     "filename": "NSH-IT-520.pdf"
   },
   "furniture": {
@@ -51,25 +51,7 @@
         "$ref": "#/texts/10"
       },
       {
-        "$ref": "#/texts/11"
-      },
-      {
-        "$ref": "#/texts/12"
-      },
-      {
-        "$ref": "#/texts/13"
-      },
-      {
-        "$ref": "#/texts/14"
-      },
-      {
-        "$ref": "#/texts/15"
-      },
-      {
-        "$ref": "#/texts/16"
-      },
-      {
-        "$ref": "#/texts/17"
+        "$ref": "#/groups/0"
       },
       {
         "$ref": "#/texts/18"
@@ -159,38 +141,281 @@
         "$ref": "#/texts/46"
       },
       {
-        "$ref": "#/texts/47"
+        "$ref": "#/groups/1"
       },
       {
-        "$ref": "#/texts/48"
+        "$ref": "#/texts/56"
       },
       {
-        "$ref": "#/texts/49"
+        "$ref": "#/texts/57"
       },
       {
-        "$ref": "#/texts/50"
+        "$ref": "#/texts/58"
       },
       {
-        "$ref": "#/texts/51"
+        "$ref": "#/texts/59"
       },
       {
-        "$ref": "#/texts/52"
+        "$ref": "#/texts/60"
       },
       {
-        "$ref": "#/texts/53"
+        "$ref": "#/texts/61"
       },
       {
-        "$ref": "#/texts/54"
+        "$ref": "#/texts/62"
       },
       {
-        "$ref": "#/texts/55"
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/groups/2"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/texts/87"
+      },
+      {
+        "$ref": "#/texts/88"
+      },
+      {
+        "$ref": "#/texts/89"
+      },
+      {
+        "$ref": "#/texts/90"
+      },
+      {
+        "$ref": "#/texts/91"
+      },
+      {
+        "$ref": "#/texts/92"
+      },
+      {
+        "$ref": "#/texts/93"
+      },
+      {
+        "$ref": "#/texts/94"
+      },
+      {
+        "$ref": "#/texts/95"
+      },
+      {
+        "$ref": "#/texts/96"
+      },
+      {
+        "$ref": "#/texts/97"
+      },
+      {
+        "$ref": "#/texts/98"
+      },
+      {
+        "$ref": "#/texts/99"
+      },
+      {
+        "$ref": "#/texts/100"
+      },
+      {
+        "$ref": "#/texts/101"
+      },
+      {
+        "$ref": "#/texts/102"
+      },
+      {
+        "$ref": "#/groups/3"
+      },
+      {
+        "$ref": "#/texts/107"
+      },
+      {
+        "$ref": "#/texts/108"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/109"
+      },
+      {
+        "$ref": "#/texts/110"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/11"
+        },
+        {
+          "$ref": "#/texts/12"
+        },
+        {
+          "$ref": "#/texts/13"
+        },
+        {
+          "$ref": "#/texts/14"
+        },
+        {
+          "$ref": "#/texts/15"
+        },
+        {
+          "$ref": "#/texts/16"
+        },
+        {
+          "$ref": "#/texts/17"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/47"
+        },
+        {
+          "$ref": "#/texts/48"
+        },
+        {
+          "$ref": "#/texts/49"
+        },
+        {
+          "$ref": "#/texts/50"
+        },
+        {
+          "$ref": "#/texts/51"
+        },
+        {
+          "$ref": "#/texts/52"
+        },
+        {
+          "$ref": "#/texts/53"
+        },
+        {
+          "$ref": "#/texts/54"
+        },
+        {
+          "$ref": "#/texts/55"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/72"
+        },
+        {
+          "$ref": "#/texts/73"
+        },
+        {
+          "$ref": "#/texts/74"
+        },
+        {
+          "$ref": "#/texts/75"
+        },
+        {
+          "$ref": "#/texts/76"
+        },
+        {
+          "$ref": "#/texts/77"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/103"
+        },
+        {
+          "$ref": "#/texts/104"
+        },
+        {
+          "$ref": "#/texts/105"
+        },
+        {
+          "$ref": "#/texts/106"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -259,9 +484,9 @@
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -287,9 +512,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 716.37,
-            "r": 310.24500000000006,
-            "b": 702.495,
+            "t": 725.0120000000001,
+            "r": 293.0179999999999,
+            "b": 712.062,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -315,19 +540,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 704.499,
+            "r": 184.27650000000003,
+            "b": 694.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            25
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Purpose and authorization",
+      "text": "Purpose and authorization",
       "level": 1
     },
     {
@@ -343,19 +568,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 664.6856,
-            "r": 462.2707999999999,
-            "b": 591.3756,
+            "t": 684.9194,
+            "r": 463.4368999999997,
+            "b": 643.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            579
+            355
           ]
         }
       ],
-      "orig": "Privileged recovery begins with ticket category SEC-PRIV-7. This section is identified as NSH-IT-520-P01-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Privileged recovery begins with ticket category SEC-PRIV-7. This section is identified as NSH-IT-520-P01-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This runbook restores a Northstar service account when its credential is unavailable, locked, suspected of exposure, or no longer usable by dependent systems. It is restricted to authorized IT administrators because recovery affects nonhuman identities, automated work, vault material, and system dependencies. Ordinary user reset procedures do not apply.",
+      "text": "This runbook restores a Northstar service account when its credential is unavailable, locked, suspected of exposure, or no longer usable by dependent systems. It is restricted to authorized IT administrators because recovery affects nonhuman identities, automated work, vault material, and system dependencies. Ordinary user reset procedures do not apply."
     },
     {
       "self_ref": "#/texts/6",
@@ -364,26 +589,25 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "section_header",
+      "label": "text",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
-            "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
+            "l": 54.72,
+            "t": 636.3194,
+            "r": 457.46089999999975,
+            "b": 606.3218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            22
+            327
           ]
         }
       ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
-      "level": 1
+      "orig": "Privileged recovery begins with ticket category SEC-PRIV-7. The ticket identifies the account, system owner, business service, triggering condition, recovery lead, approvers, planned window, affected dependencies, and related security case. Never place a credential, envelope secret, private key, or active token in the ticket.",
+      "text": "Privileged recovery begins with ticket category SEC-PRIV-7. The ticket identifies the account, system owner, business service, triggering condition, recovery lead, approvers, planned window, affected dependencies, and related security case. Never place a credential, envelope secret, private key, or active token in the ticket."
     },
     {
       "self_ref": "#/texts/7",
@@ -392,28 +616,56 @@
       },
       "children": [],
       "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 600.459,
+            "r": 106.09349999999998,
+            "b": 590.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Definitions",
+      "text": "Definitions",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
       "label": "text",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 468.4071999999999,
-            "b": 481.2156,
+            "t": 580.8793999999999,
+            "r": 475.43869999999964,
+            "b": 539.7219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            604
+            387
           ]
         }
       ],
-      "orig": "Two it_admin approvers must verify the recovery envelope before credential rotation. This section is identified as NSH-IT-520-P01-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Two it_admin approvers must verify the recovery envelope before credential rotation. This section is identified as NSH-IT-520-P01-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "A service account is a nonhuman identity used by an application, scheduled task, integration, or platform component. The recovery envelope is the protected record containing approved recovery material and instructions. Rotation replaces a credential and updates authorized consumers. The isolation branch is the controlled path used when compromise or uncontrolled attempts are possible.",
+      "text": "A service account is a nonhuman identity used by an application, scheduled task, integration, or platform component. The recovery envelope is the protected record containing approved recovery material and instructions. Rotation replaces a credential and updates authorized consumers. The isolation branch is the controlled path used when compromise or uncontrolled attempts are possible."
     },
     {
-      "self_ref": "#/texts/8",
+      "self_ref": "#/texts/9",
       "parent": {
         "$ref": "#/body"
       },
@@ -425,23 +677,23 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
+            "t": 533.859,
+            "r": 118.368,
+            "b": 524.1465000000001,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            36
+            13
           ]
         }
       ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
+      "orig": "Prerequisites",
+      "text": "Prerequisites",
       "level": 1
     },
     {
-      "self_ref": "#/texts/9",
+      "self_ref": "#/texts/10",
       "parent": {
         "$ref": "#/body"
       },
@@ -453,22 +705,361 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 444.3656,
-            "r": 473.4763999999999,
-            "b": 371.05559999999997,
+            "t": 514.2794,
+            "r": 182.9716000000001,
+            "b": 506.6019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            596
+            34
           ]
         }
       ],
-      "orig": "Error SA-LOCK-19 requires the isolation branch, not a normal password reset. This section is identified as NSH-IT-520-P01-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Error SA-LOCK-19 requires the isolation branch, not a normal password reset. This section is identified as NSH-IT-520-P01-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Before changing anything, confirm:",
+      "text": "Before changing anything, confirm:"
     },
     {
-      "self_ref": "#/texts/10",
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 499.1594,
+            "r": 254.48440000000014,
+            "b": 491.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            56
+          ]
+        }
+      ],
+      "orig": "- the unique account identifier and authoritative owner;",
+      "text": "the unique account identifier and authoritative owner;",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 484.0394,
+            "r": 274.7696000000001,
+            "b": 476.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            59
+          ]
+        }
+      ],
+      "orig": "- the service and environments that consume the credential;",
+      "text": "the service and environments that consume the credential;",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 468.9194,
+            "r": 254.47610000000014,
+            "b": 461.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            54
+          ]
+        }
+      ],
+      "orig": "- a current dependency inventory and rollback contact;",
+      "text": "a current dependency inventory and rollback contact;",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 453.7994,
+            "r": 354.5574999999999,
+            "b": 446.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            80
+          ]
+        }
+      ],
+      "orig": "- a valid SEC-PRIV-7 ticket and linked security case when exposure is suspected;",
+      "text": "a valid SEC-PRIV-7 ticket and linked security case when exposure is suspected;",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 438.67940000000004,
+            "r": 404.38239999999973,
+            "b": 431.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            95
+          ]
+        }
+      ],
+      "orig": "- two eligible IT administrator approvers who are not the same person as the recovery operator;",
+      "text": "two eligible IT administrator approvers who are not the same person as the recovery operator;",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 423.55940000000004,
+            "r": 321.3658,
+            "b": 415.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            67
+          ]
+        }
+      ],
+      "orig": "- an approved maintenance window or emergency-change authority; and",
+      "text": "an approved maintenance window or emergency-change authority; and",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 408.43940000000003,
+            "r": 319.97139999999996,
+            "b": 400.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            74
+          ]
+        }
+      ],
+      "orig": "- access to the credential vault, logging view, and service-health checks.",
+      "text": "access to the credential vault, logging view, and service-health checks.",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 393.31940000000003,
+            "r": 439.9727999999996,
+            "b": 374.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            170
+          ]
+        }
+      ],
+      "orig": "If the owner is unknown, stop and escalate to the Security duty lead. A team that happens to operate one dependent server does not automatically become the account owner.",
+      "text": "If the owner is unknown, stop and escalate to the Security duty lead. A team that happens to operate one dependent server does not automatically become the account owner."
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 368.61899999999997,
+            "r": 111.36449999999996,
+            "b": 358.9065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Safety rules",
+      "text": "Safety rules",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 349.0394,
+            "r": 480.9249999999997,
+            "b": 307.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            362
+          ]
+        }
+      ],
+      "orig": "Do not test old credentials through repeated sign-in attempts, copy secrets into a command history, transmit recovery material through chat, or store temporary values in a local file. Use the approved vault injection and masked-entry workflows. Administrators work from managed devices and keep screen sharing limited to participants authorized for the recovery.",
+      "text": "Do not test old credentials through repeated sign-in attempts, copy secrets into a command history, transmit recovery material through chat, or store temporary values in a local file. Use the approved vault injection and masked-entry workflows. Administrators work from managed devices and keep screen sharing limited to participants authorized for the recovery."
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 300.43940000000003,
+            "r": 486.0460999999996,
+            "b": 281.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            221
+          ]
+        }
+      ],
+      "orig": "Recovery should change only what the approved plan covers. Renaming the account, altering permissions, or moving ownership during an urgent rotation introduces additional failure paths and requires separate authorization.",
+      "text": "Recovery should change only what the approved plan covers. Renaming the account, altering permissions, or moving ownership during an urgent rotation introduces additional failure paths and requires separate authorization."
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 274.1594,
+            "r": 444.5128999999998,
+            "b": 266.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            111
+          ]
+        }
+      ],
+      "orig": "All participants confirm that their privileged sessions are individually attributable before the window begins.",
+      "text": "All participants confirm that their privileged sessions are individually attributable before the window begins."
+    },
+    {
+      "self_ref": "#/texts/23",
       "parent": {
         "$ref": "#/body"
       },
@@ -495,7 +1086,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/24",
       "parent": {
         "$ref": "#/body"
       },
@@ -522,7 +1113,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/25",
       "parent": {
         "$ref": "#/body"
       },
@@ -549,7 +1140,7 @@
       "text": "NSH-IT-520"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/26",
       "parent": {
         "$ref": "#/body"
       },
@@ -576,7 +1167,7 @@
       "text": "Service Account Recovery Runbook"
     },
     {
-      "self_ref": "#/texts/14",
+      "self_ref": "#/texts/27",
       "parent": {
         "$ref": "#/body"
       },
@@ -588,9 +1179,9 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 341.92500000000007,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 322.5859999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -604,7 +1195,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/15",
+      "self_ref": "#/texts/28",
       "parent": {
         "$ref": "#/body"
       },
@@ -616,23 +1207,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 207.06150000000005,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            23
+            30
           ]
         }
       ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
+      "orig": "Recovery-envelope verification",
+      "text": "Recovery-envelope verification",
       "level": 1
     },
     {
-      "self_ref": "#/texts/16",
+      "self_ref": "#/texts/29",
       "parent": {
         "$ref": "#/body"
       },
@@ -644,22 +1235,49 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 468.4071999999999,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 481.4395999999996,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            604
+            365
           ]
         }
       ],
-      "orig": "Two it_admin approvers must verify the recovery envelope before credential rotation. This section is identified as NSH-IT-520-P02-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Two it_admin approvers must verify the recovery envelope before credential rotation. This section is identified as NSH-IT-520-P02-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Two itadmin approvers must verify the recovery envelope before credential rotation. Each approver confirms the envelope identifier, service-account identifier, owner, environment, last verification date, and integrity status through the vault workflow. The approvers record independent approvals in SEC-PRIV-7; one person may not approve twice under separate roles.",
+      "text": "Two itadmin approvers must verify the recovery envelope before credential rotation. Each approver confirms the envelope identifier, service-account identifier, owner, environment, last verification date, and integrity status through the vault workflow. The approvers record independent approvals in SEC-PRIV-7; one person may not approve twice under separate roles."
     },
     {
-      "self_ref": "#/texts/17",
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 469.9025999999997,
+            "b": 627.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            284
+          ]
+        }
+      ],
+      "orig": "The recovery operator does not reveal or export the envelope merely to obtain approval. Approvers verify metadata and controlled integrity indicators. If the envelope is expired, damaged, mismatched, or already marked used, stop and contact the vault custodian and Security duty lead.",
+      "text": "The recovery operator does not reveal or export the envelope merely to obtain approval. Approvers verify metadata and controlled integrity indicators. If the envelope is expired, damaged, mismatched, or already marked used, stop and contact the vault custodian and Security duty lead."
+    },
+    {
+      "self_ref": "#/texts/31",
       "parent": {
         "$ref": "#/body"
       },
@@ -671,9 +1289,9 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
+            "t": 621.3389999999999,
+            "r": 149.8785,
+            "b": 611.6265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -682,12 +1300,12 @@
           ]
         }
       ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
+      "orig": "Dependency review",
+      "text": "Dependency review",
       "level": 1
     },
     {
-      "self_ref": "#/texts/18",
+      "self_ref": "#/texts/32",
       "parent": {
         "$ref": "#/body"
       },
@@ -699,22 +1317,49 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 473.4763999999999,
-            "b": 505.6956,
+            "t": 601.7593999999999,
+            "r": 474.9987999999995,
+            "b": 560.6019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            596
+            372
           ]
         }
       ],
-      "orig": "Error SA-LOCK-19 requires the isolation branch, not a normal password reset. This section is identified as NSH-IT-520-P02-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Error SA-LOCK-19 requires the isolation branch, not a normal password reset. This section is identified as NSH-IT-520-P02-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Use the service inventory to identify applications, scheduled jobs, integration endpoints, agents, certificates, and standby systems that depend on the account. Classify each consumer as active, inactive, unknown, or outside the planned environment. Determine the update order so the old credential is not revoked before every required consumer can accept the replacement.",
+      "text": "Use the service inventory to identify applications, scheduled jobs, integration endpoints, agents, certificates, and standby systems that depend on the account. Classify each consumer as active, inactive, unknown, or outside the planned environment. Determine the update order so the old credential is not revoked before every required consumer can accept the replacement."
     },
     {
-      "self_ref": "#/texts/19",
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 553.1594,
+            "r": 465.74429999999955,
+            "b": 523.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            267
+          ]
+        }
+      ],
+      "orig": "Review rate limits, lockout thresholds, caches, and delayed schedulers. A consumer that wakes only once a day can continue presenting an old secret long after an apparently successful rotation. Identify how to disable or update each delayed process before proceeding.",
+      "text": "Review rate limits, lockout thresholds, caches, and delayed schedulers. A consumer that wakes only once a day can continue presenting an old secret long after an apparently successful rotation. Identify how to disable or update each delayed process before proceeding."
+    },
+    {
+      "self_ref": "#/texts/34",
       "parent": {
         "$ref": "#/body"
       },
@@ -726,23 +1371,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 228.53999999999996,
-            "b": 483.516,
+            "t": 517.299,
+            "r": 114.85049999999997,
+            "b": 507.5865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            11
           ]
         }
       ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
+      "orig": "Change plan",
+      "text": "Change plan",
       "level": 1
     },
     {
-      "self_ref": "#/texts/20",
+      "self_ref": "#/texts/35",
       "parent": {
         "$ref": "#/body"
       },
@@ -754,22 +1399,158 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 462.2707999999999,
-            "b": 395.5356,
+            "t": 497.7194,
+            "r": 469.4626999999997,
+            "b": 467.7219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            579
+            299
           ]
         }
       ],
-      "orig": "Privileged recovery begins with ticket category SEC-PRIV-7. This section is identified as NSH-IT-520-P02-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Privileged recovery begins with ticket category SEC-PRIV-7. This section is identified as NSH-IT-520-P02-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The recovery lead writes a short sequence containing the pre-change health state, credential-generation method, consumer update order, validation checks, old-credential revocation point, rollback boundary, and communications. For an emergency, the same elements may be concise but cannot be omitted.",
+      "text": "The recovery lead writes a short sequence containing the pre-change health state, credential-generation method, consumer update order, validation checks, old-credential revocation point, rollback boundary, and communications. For an emergency, the same elements may be concise but cannot be omitted."
     },
     {
-      "self_ref": "#/texts/21",
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 460.2794,
+            "r": 464.81469999999973,
+            "b": 430.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            237
+          ]
+        }
+      ],
+      "orig": "The plan names the operator, verifier, system owner, and incident contact. It also states whether business continuity requires a temporary pause of automation. Operational owners receive timing and impact information, not the new secret.",
+      "text": "The plan names the operator, verifier, system owner, and incident contact. It also states whether business continuity requires a temporary pause of automation. Operational owners receive timing and impact information, not the new secret."
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 424.419,
+            "r": 167.95950000000002,
+            "b": 414.7065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "Pre-change verification",
+      "text": "Pre-change verification",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 404.8394,
+            "r": 441.7406999999995,
+            "b": 374.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            303
+          ]
+        }
+      ],
+      "orig": "Confirm time synchronization, vault connectivity, audit logging, and access to the authoritative identity system. Capture current service-health indicators and the last successful run for critical jobs. Validate that monitoring can distinguish authentication failure from an unrelated application fault.",
+      "text": "Confirm time synchronization, vault connectivity, audit logging, and access to the authoritative identity system. Capture current service-health indicators and the last successful run for critical jobs. Validate that monitoring can distinguish authentication failure from an unrelated application fault."
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 367.3994,
+            "r": 463.4700999999996,
+            "b": 337.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            269
+          ]
+        }
+      ],
+      "orig": "Place the account under controlled change monitoring. If unexpected authentication attempts appear before rotation, pause and reassess whether the isolation branch is required. Do not treat an existing green dashboard as proof that every dependency has been identified.",
+      "text": "Place the account under controlled change monitoring. If unexpected authentication attempts appear before rotation, pause and reassess whether the isolation branch is required. Do not treat an existing green dashboard as proof that every dependency has been identified."
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 329.9594,
+            "r": 456.5312999999997,
+            "b": 311.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            200
+          ]
+        }
+      ],
+      "orig": "The recovery lead also confirms the communication path to operational owners and the point at which a failed change must be declared. That decision cannot be left until services are already disrupted.",
+      "text": "The recovery lead also confirms the communication path to operational owners and the point at which a failed change must be declared. That decision cannot be left until services are already disrupted."
+    },
+    {
+      "self_ref": "#/texts/41",
       "parent": {
         "$ref": "#/body"
       },
@@ -796,7 +1577,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/42",
       "parent": {
         "$ref": "#/body"
       },
@@ -823,7 +1604,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/43",
       "parent": {
         "$ref": "#/body"
       },
@@ -850,7 +1631,7 @@
       "text": "NSH-IT-520"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/44",
       "parent": {
         "$ref": "#/body"
       },
@@ -877,7 +1658,7 @@
       "text": "Service Account Recovery Runbook"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/45",
       "parent": {
         "$ref": "#/body"
       },
@@ -889,9 +1670,9 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 341.92500000000007,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 322.5859999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -905,7 +1686,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/26",
+      "self_ref": "#/texts/46",
       "parent": {
         "$ref": "#/body"
       },
@@ -917,23 +1698,312 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 169.69199999999998,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            23
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "Standard rotation steps",
+      "text": "Standard rotation steps",
       "level": 1
     },
     {
-      "self_ref": "#/texts/27",
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 705.7994,
+            "r": 400.24899999999985,
+            "b": 698.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            92
+          ]
+        }
+      ],
+      "orig": "1. Announce the authorized start in SEC-PRIV-7 and confirm that both approvals remain valid.",
+      "text": "Announce the authorized start in SEC-PRIV-7 and confirm that both approvals remain valid.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 690.6794,
+            "r": 462.74799999999976,
+            "b": 683.0019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            109
+          ]
+        }
+      ],
+      "orig": "2. Open the protected vault workflow and generate a credential meeting the account's configured requirements.",
+      "text": "Open the protected vault workflow and generate a credential meeting the account's configured requirements.",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 675.5594,
+            "r": 423.7877999999996,
+            "b": 656.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            113
+          ]
+        }
+      ],
+      "orig": "3. Store the new value directly in the approved vault entry without displaying it in the ticket or change record.",
+      "text": "Store the new value directly in the approved vault entry without displaying it in the ticket or change record.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 649.2794,
+            "r": 421.4720999999996,
+            "b": 641.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            98
+          ]
+        }
+      ],
+      "orig": "4. Update consumers in the planned order through vault references or masked credential interfaces.",
+      "text": "Update consumers in the planned order through vault references or masked credential interfaces.",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 634.1594,
+            "r": 434.3951999999996,
+            "b": 615.3218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            117
+          ]
+        }
+      ],
+      "orig": "5. Restart or reload only the components that require it; avoid a broad restart when a targeted refresh is available.",
+      "text": "Restart or reload only the components that require it; avoid a broad restart when a targeted refresh is available.",
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 607.8793999999999,
+            "r": 382.24629999999974,
+            "b": 600.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            91
+          ]
+        }
+      ],
+      "orig": "6. Test each consumer using its normal health check, job result, or controlled transaction.",
+      "text": "Test each consumer using its normal health check, job result, or controlled transaction.",
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 592.7593999999999,
+            "r": 473.1478999999997,
+            "b": 585.0818999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            111
+          ]
+        }
+      ],
+      "orig": "7. Disable the old credential after required consumers have passed and the rollback boundary has been reviewed.",
+      "text": "Disable the old credential after required consumers have passed and the rollback boundary has been reviewed.",
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 577.6393999999999,
+            "r": 392.8785999999998,
+            "b": 569.9618999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            92
+          ]
+        }
+      ],
+      "orig": "8. Observe authentication logs for remaining use of the retired value or unexpected sources.",
+      "text": "Observe authentication logs for remaining use of the retired value or unexpected sources.",
+      "enumerated": true,
+      "marker": "8."
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 562.5193999999999,
+            "r": 458.8220999999997,
+            "b": 554.8418999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            108
+          ]
+        }
+      ],
+      "orig": "9. Mark the recovery envelope disposition and begin creation of replacement recovery material when required.",
+      "text": "Mark the recovery envelope disposition and begin creation of replacement recovery material when required.",
+      "enumerated": true,
+      "marker": "9."
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 548.979,
+            "r": 109.02299999999998,
+            "b": 539.2665000000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Verification",
+      "text": "Verification",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/57",
       "parent": {
         "$ref": "#/body"
       },
@@ -945,22 +2015,49 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 473.4763999999999,
-            "b": 615.8556,
+            "t": 529.3994,
+            "r": 445.6582999999996,
+            "b": 488.2419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            596
+            345
           ]
         }
       ],
-      "orig": "Error SA-LOCK-19 requires the isolation branch, not a normal password reset. This section is identified as NSH-IT-520-P03-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Error SA-LOCK-19 requires the isolation branch, not a normal password reset. This section is identified as NSH-IT-520-P03-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The verifier checks the identity system, vault audit trail, consumer health, scheduled-job results, and authentication failures. Verification must cover the account's business function, not only a successful direct sign-in. Service accounts are not tested through interactive login unless that behavior is explicitly part of the approved design.",
+      "text": "The verifier checks the identity system, vault audit trail, consumer health, scheduled-job results, and authentication failures. Verification must cover the account's business function, not only a successful direct sign-in. Service accounts are not tested through interactive login unless that behavior is explicitly part of the approved design."
     },
     {
-      "self_ref": "#/texts/28",
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 480.7994,
+            "r": 451.01179999999965,
+            "b": 450.8019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            281
+          ]
+        }
+      ],
+      "orig": "Confirm that the old credential no longer authenticates through the designated non-disruptive control. Check delayed and standby consumers at the times identified in the plan. A successful primary application with a failing backup integration is a partial recovery, not completion.",
+      "text": "Confirm that the old credential no longer authenticates through the designated non-disruptive control. Check delayed and standby consumers at the times identified in the plan. A successful primary application with a failing backup integration is a partial recovery, not completion."
+    },
+    {
+      "self_ref": "#/texts/59",
       "parent": {
         "$ref": "#/body"
       },
@@ -972,9 +2069,64 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 146.544,
-            "b": 593.6759999999999,
+            "t": 444.93899999999996,
+            "r": 149.85750000000002,
+            "b": 435.2265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Credential handling",
+      "text": "Credential handling",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 425.3594,
+            "r": 475.4303999999995,
+            "b": 384.2019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            335
+          ]
+        }
+      ],
+      "orig": "The replacement secret remains in the vault and is delivered to systems through approved mechanisms. Administrators may not retain a personal copy, paste it into notes, or send it to the system owner. If a platform forces manual masked entry, the operator follows the protected entry procedure and clears any temporary interface state.",
+      "text": "The replacement secret remains in the vault and is delivered to systems through approved mechanisms. Administrators may not retain a personal copy, paste it into notes, or send it to the system owner. If a platform forces manual masked entry, the operator follows the protected entry procedure and clears any temporary interface state."
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 378.339,
+            "r": 140.544,
+            "b": 368.6265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -983,12 +2135,12 @@
           ]
         }
       ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
+      "orig": "Envelope renewal",
+      "text": "Envelope renewal",
       "level": 1
     },
     {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/62",
       "parent": {
         "$ref": "#/body"
       },
@@ -1000,50 +2152,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 462.2707999999999,
-            "b": 505.6956,
+            "t": 358.7594,
+            "r": 482.3691999999996,
+            "b": 317.6019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            579
+            345
           ]
         }
       ],
-      "orig": "Privileged recovery begins with ticket category SEC-PRIV-7. This section is identified as NSH-IT-520-P03-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Privileged recovery begins with ticket category SEC-PRIV-7. This section is identified as NSH-IT-520-P03-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "When recovery material has been consumed or invalidated, the vault custodian creates a new envelope according to the dual-control process. The new record is tested without exposing its contents, labeled with the account and environment, and assigned a future review date. SEC-PRIV-7 records only the envelope identifier and verification outcome.",
+      "text": "When recovery material has been consumed or invalidated, the vault custodian creates a new envelope according to the dual-control process. The new record is tested without exposing its contents, labeled with the account and environment, and assigned a future review date. SEC-PRIV-7 records only the envelope identifier and verification outcome."
     },
     {
-      "self_ref": "#/texts/30",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 3,
-          "bbox": {
-            "l": 51.84,
-            "t": 494.616,
-            "r": 107.84399999999998,
-            "b": 483.516,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            11
-          ]
-        }
-      ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/63",
       "parent": {
         "$ref": "#/body"
       },
@@ -1055,22 +2179,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 468.4071999999999,
-            "b": 395.5356,
+            "t": 310.1594,
+            "r": 468.08489999999955,
+            "b": 291.3219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            604
+            130
           ]
         }
       ],
-      "orig": "Two it_admin approvers must verify the recovery envelope before credential rotation. This section is identified as NSH-IT-520-P03-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Two it_admin approvers must verify the recovery envelope before credential rotation. This section is identified as NSH-IT-520-P03-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The custodian reconciles unused temporary vault objects after the rotation and confirms that no abandoned copy remains accessible.",
+      "text": "The custodian reconciles unused temporary vault objects after the rotation and confirms that no abandoned copy remains accessible."
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/64",
       "parent": {
         "$ref": "#/body"
       },
@@ -1097,7 +2221,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/65",
       "parent": {
         "$ref": "#/body"
       },
@@ -1124,7 +2248,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/66",
       "parent": {
         "$ref": "#/body"
       },
@@ -1151,7 +2275,7 @@
       "text": "NSH-IT-520"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/67",
       "parent": {
         "$ref": "#/body"
       },
@@ -1178,7 +2302,7 @@
       "text": "Service Account Recovery Runbook"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/68",
       "parent": {
         "$ref": "#/body"
       },
@@ -1190,9 +2314,9 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 341.92500000000007,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 322.5859999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1206,7 +2330,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/69",
       "parent": {
         "$ref": "#/body"
       },
@@ -1218,23 +2342,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 197.10749999999993,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            15
+            28
           ]
         }
       ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
+      "orig": "Isolation trigger SA-LOCK-19",
+      "text": "Isolation trigger SA-LOCK-19",
       "level": 1
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/70",
       "parent": {
         "$ref": "#/body"
       },
@@ -1246,22 +2370,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 462.2707999999999,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 454.6969999999997,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            579
+            364
           ]
         }
       ],
-      "orig": "Privileged recovery begins with ticket category SEC-PRIV-7. This section is identified as NSH-IT-520-P04-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Privileged recovery begins with ticket category SEC-PRIV-7. This section is identified as NSH-IT-520-P04-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Error SA-LOCK-19 requires the isolation branch, not a normal password reset. The error indicates that the account is locked in a context requiring controlled investigation of attempts and dependencies. Repeatedly unlocking or changing the password through an ordinary support tool can erase timing evidence and allow an uncontrolled consumer to relock the account.",
+      "text": "Error SA-LOCK-19 requires the isolation branch, not a normal password reset. The error indicates that the account is locked in a context requiring controlled investigation of attempts and dependencies. Repeatedly unlocking or changing the password through an ordinary support tool can erase timing evidence and allow an uncontrolled consumer to relock the account."
     },
     {
-      "self_ref": "#/texts/39",
+      "self_ref": "#/texts/71",
       "parent": {
         "$ref": "#/body"
       },
@@ -1273,9 +2397,9 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
+            "t": 658.779,
+            "r": 132.94199999999998,
+            "b": 649.0665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1284,12 +2408,186 @@
           ]
         }
       ],
-      "orig": "Related policies",
-      "text": "Related policies",
+      "orig": "Isolation branch",
+      "text": "Isolation branch",
       "level": 1
     },
     {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 639.1994,
+            "r": 347.1953999999997,
+            "b": 631.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            81
+          ]
+        }
+      ],
+      "orig": "1. Notify the Security duty lead and link the active incident case to SEC-PRIV-7.",
+      "text": "Notify the Security duty lead and link the active incident case to SEC-PRIV-7.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 624.0794,
+            "r": 320.4445,
+            "b": 616.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            72
+          ]
+        }
+      ],
+      "orig": "2. Block or pause known consumers at the safest available control point.",
+      "text": "Block or pause known consumers at the safest available control point.",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 608.9594,
+            "r": 444.0812999999997,
+            "b": 601.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            104
+          ]
+        }
+      ],
+      "orig": "3. Preserve authentication logs, lockout timestamps, source addresses, and recent configuration changes.",
+      "text": "Preserve authentication logs, lockout timestamps, source addresses, and recent configuration changes.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 593.8394,
+            "r": 348.1167,
+            "b": 586.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            79
+          ]
+        }
+      ],
+      "orig": "4. Identify unknown or stale consumers before issuing a replacement credential.",
+      "text": "Identify unknown or stale consumers before issuing a replacement credential.",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 578.7194,
+            "r": 386.8859999999998,
+            "b": 571.0418999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            88
+          ]
+        }
+      ],
+      "orig": "5. Rotate under the dual-approval process and enable only validated consumers in stages.",
+      "text": "Rotate under the dual-approval process and enable only validated consumers in stages.",
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 563.5994,
+            "r": 374.88419999999985,
+            "b": 555.9218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            86
+          ]
+        }
+      ],
+      "orig": "6. Monitor for attempts using the retired value and keep unrecognized sources blocked.",
+      "text": "Monitor for attempts using the retired value and keep unrecognized sources blocked.",
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/78",
       "parent": {
         "$ref": "#/body"
       },
@@ -1301,22 +2599,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 468.4071999999999,
-            "b": 505.6956,
+            "t": 548.4793999999999,
+            "r": 487.43219999999974,
+            "b": 518.4819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            604
+            292
           ]
         }
       ],
-      "orig": "Two it_admin approvers must verify the recovery envelope before credential rotation. This section is identified as NSH-IT-520-P04-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Two it_admin approvers must verify the recovery envelope before credential rotation. This section is identified as NSH-IT-520-P04-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Security decides whether broader containment is required. The system owner explains operational consequences and selects an approved continuity method while automation is paused. No one should restore a failing consumer simply because it is noisy; its ownership and purpose must be confirmed.",
+      "text": "Security decides whether broader containment is required. The system owner explains operational consequences and selects an approved continuity method while automation is paused. No one should restore a failing consumer simply because it is noisy; its ownership and purpose must be confirmed."
     },
     {
-      "self_ref": "#/texts/41",
+      "self_ref": "#/texts/79",
       "parent": {
         "$ref": "#/body"
       },
@@ -1328,23 +2626,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
+            "t": 512.619,
+            "r": 95.60399999999998,
+            "b": 502.9065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            20
+            8
           ]
         }
       ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
+      "orig": "Rollback",
+      "text": "Rollback",
       "level": 1
     },
     {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/80",
       "parent": {
         "$ref": "#/body"
       },
@@ -1356,22 +2654,159 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 473.4763999999999,
-            "b": 395.5356,
+            "t": 493.0394,
+            "r": 471.79499999999973,
+            "b": 451.88190000000003,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            596
+            384
           ]
         }
       ],
-      "orig": "Error SA-LOCK-19 requires the isolation branch, not a normal password reset. This section is identified as NSH-IT-520-P04-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Error SA-LOCK-19 requires the isolation branch, not a normal password reset. This section is identified as NSH-IT-520-P04-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Rollback is permitted only before the old credential has been revoked or when the plan includes a separately protected fallback. Do not reactivate a credential suspected of exposure. If the replacement causes failures after revocation, pause affected consumers, open the approved emergency path, and generate another controlled credential rather than recovering the compromised value.",
+      "text": "Rollback is permitted only before the old credential has been revoked or when the plan includes a separately protected fallback. Do not reactivate a credential suspected of exposure. If the replacement causes failures after revocation, pause affected consumers, open the approved emergency path, and generate another controlled credential rather than recovering the compromised value."
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/81",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 444.43940000000003,
+            "r": 456.0747999999994,
+            "b": 425.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            222
+          ]
+        }
+      ],
+      "orig": "Document each rollback decision, the last known safe state, affected services, and the next recovery attempt. The verifier must check that a partial rollback has not left different environments using untracked credentials.",
+      "text": "Document each rollback decision, the last known safe state, affected services, and the next recovery attempt. The verifier must check that a partial rollback has not left different environments using untracked credentials."
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 419.739,
+            "r": 104.36099999999998,
+            "b": 410.0265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "Escalation",
+      "text": "Escalation",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 400.1594,
+            "r": 458.36559999999974,
+            "b": 359.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            391
+          ]
+        }
+      ],
+      "orig": "Escalate immediately for unknown ownership, envelope mismatch, failed dual approval, evidence of secret disclosure, unexpected authentication sources, inability to isolate a consumer, or business impact beyond the authorized window. The Security duty lead owns incident containment. The platform owner manages technical recovery, and the operational leader manages continuity communications.",
+      "text": "Escalate immediately for unknown ownership, envelope mismatch, failed dual approval, evidence of secret disclosure, unexpected authentication sources, inability to isolate a consumer, or business impact beyond the authorized window. The Security duty lead owns incident containment. The platform owner manages technical recovery, and the operational leader manages continuity communications."
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 353.139,
+            "r": 135.83999999999997,
+            "b": 343.42650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Abort conditions",
+      "text": "Abort conditions",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/85",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 333.55940000000004,
+            "r": 451.4516999999997,
+            "b": 303.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            268
+          ]
+        }
+      ],
+      "orig": "Stop the procedure if logging is unavailable, the vault audit trail fails, the wrong environment is selected, or the dependency list is materially inaccurate. Preserve the current state and decide whether a revised plan or emergency isolation is safer than continuing.",
+      "text": "Stop the procedure if logging is unavailable, the vault audit trail fails, the wrong environment is selected, or the dependency list is materially inaccurate. Preserve the current state and decide whether a revised plan or emergency isolation is safer than continuing."
+    },
+    {
+      "self_ref": "#/texts/86",
       "parent": {
         "$ref": "#/body"
       },
@@ -1398,7 +2833,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/87",
       "parent": {
         "$ref": "#/body"
       },
@@ -1425,7 +2860,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/88",
       "parent": {
         "$ref": "#/body"
       },
@@ -1452,7 +2887,7 @@
       "text": "NSH-IT-520"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/89",
       "parent": {
         "$ref": "#/body"
       },
@@ -1479,7 +2914,7 @@
       "text": "Service Account Recovery Runbook"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/90",
       "parent": {
         "$ref": "#/body"
       },
@@ -1491,9 +2926,9 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 341.92500000000007,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 322.5859999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1507,7 +2942,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/91",
       "parent": {
         "$ref": "#/body"
       },
@@ -1519,23 +2954,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 147.52649999999997,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            27
+            19
           ]
         }
       ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
+      "orig": "Completion criteria",
+      "text": "Completion criteria",
       "level": 1
     },
     {
-      "self_ref": "#/texts/49",
+      "self_ref": "#/texts/92",
       "parent": {
         "$ref": "#/body"
       },
@@ -1547,22 +2982,49 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 468.4071999999999,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 475.9034999999996,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            604
+            341
           ]
         }
       ],
-      "orig": "Two it_admin approvers must verify the recovery envelope before credential rotation. This section is identified as NSH-IT-520-P05-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Two it_admin approvers must verify the recovery envelope before credential rotation. This section is identified as NSH-IT-520-P05-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Recovery is complete when the new credential is stored in the approved vault, required consumers pass their health checks, the old value is disabled, delayed consumers have been addressed, authentication logs show no unexplained failures, and replacement recovery material has an owner. Both the operator and verifier acknowledge the result.",
+      "text": "Recovery is complete when the new credential is stored in the approved vault, required consumers pass their health checks, the old value is disabled, delayed consumers have been addressed, authentication logs show no unexplained failures, and replacement recovery material has an owner. Both the operator and verifier acknowledge the result."
     },
     {
-      "self_ref": "#/texts/50",
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 456.49809999999957,
+            "b": 627.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            256
+          ]
+        }
+      ],
+      "orig": "The SEC-PRIV-7 closeout records start and finish times, approvals, affected environments, consumer results, retired-credential status, envelope disposition, incident reference, exceptions, and monitoring handoff. It contains no recoverable secret material.",
+      "text": "The SEC-PRIV-7 closeout records start and finish times, approvals, affected environments, consumer results, retired-credential status, envelope disposition, incident reference, exceptions, and monitoring handoff. It contains no recoverable secret material."
+    },
+    {
+      "self_ref": "#/texts/94",
       "parent": {
         "$ref": "#/body"
       },
@@ -1574,23 +3036,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
+            "t": 621.3389999999999,
+            "r": 181.96650000000002,
+            "b": 611.6265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            14
+            26
           ]
         }
       ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
+      "orig": "Roles and responsibilities",
+      "text": "Roles and responsibilities",
       "level": 1
     },
     {
-      "self_ref": "#/texts/51",
+      "self_ref": "#/texts/95",
       "parent": {
         "$ref": "#/body"
       },
@@ -1602,22 +3064,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 473.4763999999999,
-            "b": 505.6956,
+            "t": 601.7593999999999,
+            "r": 475.4220999999996,
+            "b": 560.6019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            596
+            391
           ]
         }
       ],
-      "orig": "Error SA-LOCK-19 requires the isolation branch, not a normal password reset. This section is identified as NSH-IT-520-P05-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Error SA-LOCK-19 requires the isolation branch, not a normal password reset. This section is identified as NSH-IT-520-P05-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The recovery lead coordinates the runbook and communications. Two eligible IT administrators approve envelope verification. The recovery operator performs the controlled rotation, while a separate verifier checks results. The service owner confirms dependencies and business function. The vault custodian maintains recovery material. Information Security directs isolation and investigation.",
+      "text": "The recovery lead coordinates the runbook and communications. Two eligible IT administrators approve envelope verification. The recovery operator performs the controlled rotation, while a separate verifier checks results. The service owner confirms dependencies and business function. The vault custodian maintains recovery material. Information Security directs isolation and investigation."
     },
     {
-      "self_ref": "#/texts/52",
+      "self_ref": "#/texts/96",
       "parent": {
         "$ref": "#/body"
       },
@@ -1629,23 +3091,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 183.19199999999995,
-            "b": 483.516,
+            "t": 554.739,
+            "r": 167.3715,
+            "b": 545.0265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            21
+            22
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "Evidence and retention",
+      "text": "Evidence and retention",
       "level": 1
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/97",
       "parent": {
         "$ref": "#/body"
       },
@@ -1657,22 +3119,330 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 462.2707999999999,
-            "b": 395.5356,
+            "t": 535.1594,
+            "r": 462.07569999999964,
+            "b": 505.1619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            579
+            273
           ]
         }
       ],
-      "orig": "Privileged recovery begins with ticket category SEC-PRIV-7. This section is identified as NSH-IT-520-P05-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Privileged recovery begins with ticket category SEC-PRIV-7. This section is identified as NSH-IT-520-P05-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Vault audit entries, identity events, change records, health results, approval records, and incident links form the recovery evidence. Export logs only to the approved restricted evidence location. Screenshots should avoid visible secrets and unrelated account information.",
+      "text": "Vault audit entries, identity events, change records, health results, approval records, and incident links form the recovery evidence. Export logs only to the approved restricted evidence location. Screenshots should avoid visible secrets and unrelated account information."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 497.7194,
+            "r": 472.62499999999955,
+            "b": 467.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            309
+          ]
+        }
+      ],
+      "orig": "Records follow the applicable classes in NSH-COMP-320 and any active preservation instruction. Access remains limited to authorized IT administrators, Security responders, and oversight roles with a case need. General operations tickets may reference the recovery case without revealing its steps or contents.",
+      "text": "Records follow the applicable classes in NSH-COMP-320 and any active preservation instruction. Access remains limited to authorized IT administrators, Security responders, and oversight roles with a case need. General operations tickets may reference the recovery case without revealing its steps or contents."
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 460.2794,
+            "r": 473.1312999999995,
+            "b": 430.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            275
+          ]
+        }
+      ],
+      "orig": "Quarterly control review compares vault ownership, dependency inventories, approval eligibility, and recent recovery outcomes. Orphaned accounts and overdue envelope tests are assigned for correction. Reviewers never expose live material to demonstrate that a control exists.",
+      "text": "Quarterly control review compares vault ownership, dependency inventories, approval eligibility, and recent recovery outcomes. Orphaned accounts and overdue envelope tests are assigned for correction. Reviewers never expose live material to demonstrate that a control exists."
+    },
+    {
+      "self_ref": "#/texts/100",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 424.419,
+            "r": 145.21649999999997,
+            "b": 414.7065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "Periodic readiness",
+      "text": "Periodic readiness",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/101",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 404.8394,
+            "r": 481.90439999999955,
+            "b": 374.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            322
+          ]
+        }
+      ],
+      "orig": "System owners review dependency inventories and recovery contacts on the established schedule. Vault custodians test envelope integrity through the approved non-disclosing process. Exercises verify approvals, health checks, rollback decisions, and continuity communication using fictional credentials and isolated systems.",
+      "text": "System owners review dependency inventories and recovery contacts on the established schedule. Vault custodians test envelope integrity through the approved non-disclosing process. Exercises verify approvals, health checks, rollback decisions, and continuity communication using fictional credentials and isolated systems."
+    },
+    {
+      "self_ref": "#/texts/102",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 368.979,
+            "r": 148.69199999999998,
+            "b": 359.2665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Related documents",
+      "text": "Related documents",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/103",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 349.3994,
+            "r": 274.7530000000001,
+            "b": 341.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            58
+          ]
+        }
+      ],
+      "orig": "- NSH-IT-240, Multi-Factor Authentication Support Standard",
+      "text": "NSH-IT-240, Multi-Factor Authentication Support Standard",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/104",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 334.2794,
+            "r": 230.9373000000001,
+            "b": 326.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            47
+          ]
+        }
+      ],
+      "orig": "- NSH-IT-310, Security Incident Intake Standard",
+      "text": "NSH-IT-310, Security Incident Intake Standard",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/105",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 319.1594,
+            "r": 231.84200000000013,
+            "b": 311.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            42
+          ]
+        }
+      ],
+      "orig": "- NSH-COMP-320, Records Retention Schedule",
+      "text": "NSH-COMP-320, Records Retention Schedule",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/106",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 304.0394,
+            "r": 242.46600000000015,
+            "b": 296.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            48
+          ]
+        }
+      ],
+      "orig": "- NSH-OPS-430, Operational Incident Coordination",
+      "text": "NSH-OPS-430, Operational Incident Coordination",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/107",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 290.49899999999997,
+            "r": 208.80450000000002,
+            "b": 280.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "Ownership and revision history",
+      "text": "Ownership and revision history",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/108",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 270.9194,
+            "r": 468.0350999999998,
+            "b": 252.08190000000002,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            171
+          ]
+        }
+      ],
+      "orig": "The Director of Information Security owns this runbook. The Privileged Access Management lead maintains vault procedures and the system owners maintain dependency records.",
+      "text": "The Director of Information Security owns this runbook. The Privileged Access Management lead maintains vault procedures and the system owners maintain dependency records."
+    },
+    {
+      "self_ref": "#/texts/109",
       "parent": {
         "$ref": "#/body"
       },
@@ -1699,7 +3469,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/110",
       "parent": {
         "$ref": "#/body"
       },
@@ -1727,7 +3497,290 @@
     }
   ],
   "pictures": [],
-  "tables": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.23429489135742,
+            "t": 239.75115966796875,
+            "r": 561.1759643554688,
+            "b": 204.69256591796875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 558.153,
+              "r": 79.76100000000001,
+              "b": 564.1655000000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 558.153,
+              "r": 263.6635,
+              "b": 564.1655000000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 558.153,
+              "r": 421.52700000000004,
+              "b": 564.1655000000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Summary",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 571.453,
+              "r": 74.71700000000001,
+              "b": 577.4655,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2026.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 571.453,
+              "r": 257.521,
+              "b": 577.4655,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2026-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 571.453,
+              "r": 557.0130000000001,
+              "b": 584.7655,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Established SEC-PRIV-7, dual envelope verification, and the SA-LOCK-19 isolation branch.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 3,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 558.153,
+                "r": 79.76100000000001,
+                "b": 564.1655000000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 558.153,
+                "r": 263.6635,
+                "b": 564.1655000000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 558.153,
+                "r": 421.52700000000004,
+                "b": 564.1655000000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Summary",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 571.453,
+                "r": 74.71700000000001,
+                "b": 577.4655,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2026.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 571.453,
+                "r": 257.521,
+                "b": 577.4655,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2026-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 571.453,
+                "r": 557.0130000000001,
+                "b": 584.7655,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Established SEC-PRIV-7, dual envelope verification, and the SA-LOCK-19 isolation branch.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
   "key_value_items": [],
   "form_items": [],
   "pages": {

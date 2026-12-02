@@ -120,7 +120,7 @@ def validate_baseline(
         raise ValueError(f"Se esperaban {expected_questions} preguntas; llegaron {len(rows)}.")
     if expected_questions is None and not minimum_questions <= len(rows) <= maximum_questions:
         raise ValueError(
-            f"El eval v2 debe tener entre {minimum_questions} y {maximum_questions} "
+            f"El eval congelado debe tener entre {minimum_questions} y {maximum_questions} "
             f"preguntas; llegaron {len(rows)}."
         )
     ids = [str(row.get("query_id", "")) for row in rows]
@@ -138,9 +138,9 @@ def validate_frozen_hashes(
     if not isinstance(expected_corpus, str) or len(expected_corpus) != 64:
         raise ValueError("El manifest no declara un corpus_hash SHA-256 congelado.")
     if report.get("corpus_hash") != expected_corpus:
-        raise ValueError("El baseline no corresponde al corpus v2 congelado.")
+        raise ValueError("El baseline no corresponde al corpus congelado.")
     if report.get("eval_hash") != expected_eval:
-        raise ValueError("El baseline no corresponde al eval v2 congelado.")
+        raise ValueError("El baseline no corresponde al eval congelado.")
 
 
 def validate_corpus_hash(artifact: Mapping[str, Any], *, corpus_manifest: Path) -> None:
@@ -161,7 +161,7 @@ def validate_corpus_hash(artifact: Mapping[str, Any], *, corpus_manifest: Path) 
         }
         if observed_pdfs == expected_pdfs:
             return
-    raise ValueError("El artefacto no corresponde al corpus v2 congelado.")
+    raise ValueError("El artefacto no corresponde al corpus congelado.")
 
 
 def validate_docling_benchmark(benchmark: Mapping[str, Any], *, corpus_manifest: Path) -> None:

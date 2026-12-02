@@ -4,7 +4,7 @@
   "name": "PBC-OPS-410",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 8395254943227427221,
+    "binary_hash": 6345284818671630144,
     "filename": "PBC-OPS-410.pdf"
   },
   "furniture": {
@@ -54,22 +54,7 @@
         "$ref": "#/texts/11"
       },
       {
-        "$ref": "#/texts/12"
-      },
-      {
-        "$ref": "#/texts/13"
-      },
-      {
-        "$ref": "#/texts/14"
-      },
-      {
-        "$ref": "#/texts/15"
-      },
-      {
-        "$ref": "#/texts/16"
-      },
-      {
-        "$ref": "#/texts/17"
+        "$ref": "#/groups/0"
       },
       {
         "$ref": "#/texts/18"
@@ -184,13 +169,219 @@
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/texts/87"
+      },
+      {
+        "$ref": "#/texts/88"
+      },
+      {
+        "$ref": "#/texts/89"
+      },
+      {
+        "$ref": "#/texts/90"
+      },
+      {
+        "$ref": "#/texts/91"
+      },
+      {
+        "$ref": "#/texts/92"
+      },
+      {
+        "$ref": "#/texts/93"
+      },
+      {
+        "$ref": "#/texts/94"
+      },
+      {
+        "$ref": "#/texts/95"
+      },
+      {
+        "$ref": "#/texts/96"
+      },
+      {
+        "$ref": "#/texts/97"
+      },
+      {
+        "$ref": "#/texts/98"
+      },
+      {
+        "$ref": "#/texts/99"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/104"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/105"
+      },
+      {
+        "$ref": "#/texts/106"
+      },
+      {
+        "$ref": "#/texts/107"
+      },
+      {
+        "$ref": "#/texts/108"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/12"
+        },
+        {
+          "$ref": "#/texts/13"
+        },
+        {
+          "$ref": "#/texts/14"
+        },
+        {
+          "$ref": "#/texts/15"
+        },
+        {
+          "$ref": "#/texts/16"
+        },
+        {
+          "$ref": "#/texts/17"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/100"
+        },
+        {
+          "$ref": "#/texts/101"
+        },
+        {
+          "$ref": "#/texts/102"
+        },
+        {
+          "$ref": "#/texts/103"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -253,15 +444,15 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "text",
+      "label": "section_header",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -271,7 +462,8 @@
         }
       ],
       "orig": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
-      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
+      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
+      "level": 1
     },
     {
       "self_ref": "#/texts/3",
@@ -286,9 +478,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 716.37,
-            "r": 366.91499999999996,
-            "b": 702.495,
+            "t": 725.0120000000001,
+            "r": 345.90999999999985,
+            "b": 712.062,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -314,50 +506,23 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 704.499,
+            "r": 187.20600000000007,
+            "b": 694.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            25
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Chapter 1 - Daily Opening",
+      "text": "Chapter 1 - Daily Opening",
       "level": 1
     },
     {
       "self_ref": "#/texts/5",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 1,
-          "bbox": {
-            "l": 54.72,
-            "t": 664.6856,
-            "r": 462.2707999999999,
-            "b": 591.3756,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            578
-          ]
-        }
-      ],
-      "orig": "Pinebridge opening verification uses checklist PBC-OPEN-4. This section is identified as PBC-OPS-410-P01-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge opening verification uses checklist PBC-OPEN-4. This section is identified as PBC-OPS-410-P01-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/6",
       "parent": {
         "$ref": "#/body"
       },
@@ -369,9 +534,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
+            "t": 686.499,
+            "r": 176.118,
+            "b": 676.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -380,9 +545,36 @@
           ]
         }
       ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
+      "orig": "Purpose and Boundaries",
+      "text": "Purpose and Boundaries",
       "level": 1
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 666.9194,
+            "r": 442.2054999999997,
+            "b": 625.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            343
+          ]
+        }
+      ],
+      "orig": "This manual coordinates Pinebridge Care site opening, rooms, supplies, administrative downtime, staffing handoffs, facilities communication, and closeout. It contains no clinical direction and does not authorize medical decisions. Staff must keep patient information out of the checklists, event logs, and coordination messages described here.",
+      "text": "This manual coordinates Pinebridge Care site opening, rooms, supplies, administrative downtime, staffing handoffs, facilities communication, and closeout. It contains no clinical direction and does not authorize medical decisions. Staff must keep patient information out of the checklists, event logs, and coordination messages described here."
     },
     {
       "self_ref": "#/texts/7",
@@ -397,19 +589,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 470.4035999999998,
-            "b": 481.2156,
+            "t": 618.3194,
+            "r": 449.62569999999965,
+            "b": 599.4819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            565
+            202
           ]
         }
       ],
-      "orig": "Downtime status is recorded every 20 minutes. This section is identified as PBC-OPS-410-P01-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Downtime status is recorded every 20 minutes. This section is identified as PBC-OPS-410-P01-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The manual is a five-page Pinebridge guide, not the Northstar long manual. Pinebridge roles use the codes, contacts, and intervals stated here rather than relying on a similarly titled outside document.",
+      "text": "The manual is a five-page Pinebridge guide, not the Northstar long manual. Pinebridge roles use the codes, contacts, and intervals stated here rather than relying on a similarly titled outside document."
     },
     {
       "self_ref": "#/texts/8",
@@ -424,19 +616,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
+            "t": 593.619,
+            "r": 157.43849999999995,
+            "b": 583.9065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            36
+            18
           ]
         }
       ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
+      "orig": "Opening Assignment",
+      "text": "Opening Assignment",
       "level": 1
     },
     {
@@ -452,22 +644,388 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 444.3656,
-            "r": 470.9188,
-            "b": 371.05559999999997,
+            "t": 574.0394,
+            "r": 455.61829999999975,
+            "b": 544.0418999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            594
+            273
           ]
         }
       ],
-      "orig": "The manual is a five-page Pinebridge guide, not the Northstar long manual. This section is identified as PBC-OPS-410-P01-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The manual is a five-page Pinebridge guide, not the Northstar long manual. This section is identified as PBC-OPS-410-P01-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The Operations Manager assigns a site lead for each opening. The assigned lead arrives with enough time to assess the workplace before routine administrative activity begins and knows how to reach Facilities, the IT Service Desk, Compliance, and the next operations leader.",
+      "text": "The Operations Manager assigns a site lead for each opening. The assigned lead arrives with enough time to assess the workplace before routine administrative activity begins and knows how to reach Facilities, the IT Service Desk, Compliance, and the next operations leader."
     },
     {
       "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 536.5994,
+            "r": 471.28869999999955,
+            "b": 506.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            296
+          ]
+        }
+      ],
+      "orig": "Pinebridge opening verification uses checklist PBC-OPEN-4. The site lead opens a new checklist for the date and site rather than copying the prior day's completed record. Another trained coordinator may perform individual checks, but the lead remains responsible for the final readiness decision.",
+      "text": "Pinebridge opening verification uses checklist PBC-OPEN-4. The site lead opens a new checklist for the date and site rather than copying the prior day's completed record. Another trained coordinator may perform individual checks, but the lead remains responsible for the final readiness decision."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 500.739,
+            "r": 146.94899999999996,
+            "b": 491.0265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Opening Sequence",
+      "text": "Opening Sequence",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 481.1594,
+            "r": 464.3913999999997,
+            "b": 462.3219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            177
+          ]
+        }
+      ],
+      "orig": "1. Confirm that the authorized entrance, reception path, and required internal doors are accessible and show no sign of forced entry, water, debris, or another unsafe condition.",
+      "text": "Confirm that the authorized entrance, reception path, and required internal doors are accessible and show no sign of forced entry, water, debris, or another unsafe condition.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 454.87940000000003,
+            "r": 441.2841999999996,
+            "b": 447.2019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            106
+          ]
+        }
+      ],
+      "orig": "2. Review overnight notices from property management, Facilities, IT, vendors, and the prior closing lead.",
+      "text": "Review overnight notices from property management, Facilities, IT, vendors, and the prior closing lead.",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 439.7594,
+            "r": 468.96469999999977,
+            "b": 420.9219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            130
+          ]
+        }
+      ],
+      "orig": "3. Check administrative work areas, scheduled rooms, shared printers, communication channels, and designated continuity materials.",
+      "text": "Check administrative work areas, scheduled rooms, shared printers, communication channels, and designated continuity materials.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 413.4794,
+            "r": 448.21469999999965,
+            "b": 394.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            130
+          ]
+        }
+      ],
+      "orig": "4. Confirm that essential nonclinical supplies are present and that expected time-sensitive deliveries have a safe receiving plan.",
+      "text": "Confirm that essential nonclinical supplies are present and that expected time-sensitive deliveries have a safe receiving plan.",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 387.1994,
+            "r": 438.9850999999997,
+            "b": 379.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            101
+          ]
+        }
+      ],
+      "orig": "5. Review staffing coverage, scheduled vendor visits, room constraints, and known system maintenance.",
+      "text": "Review staffing coverage, scheduled vendor visits, room constraints, and known system maintenance.",
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 372.0794,
+            "r": 360.57499999999993,
+            "b": 364.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            78
+          ]
+        }
+      ],
+      "orig": "6. Record each result on PBC-OPEN-4 and assign or escalate any unresolved gap.",
+      "text": "Record each result on PBC-OPEN-4 and assign or escalate any unresolved gap.",
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 358.539,
+            "r": 151.044,
+            "b": 348.8265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "Readiness Decision",
+      "text": "Readiness Decision",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 338.9594,
+            "r": 476.39319999999975,
+            "b": 308.9619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            314
+          ]
+        }
+      ],
+      "orig": "The site may open normally when required areas are usable, essential coordination tools are available, staffing coverage is understood, and no unresolved condition creates an unsafe or unmanageable operation. A minor issue may remain open if it has an owner, temporary control, and no material effect on readiness.",
+      "text": "The site may open normally when required areas are usable, essential coordination tools are available, staffing coverage is understood, and no unresolved condition creates an unsafe or unmanageable operation. A minor issue may remain open if it has an owner, temporary control, and no material effect on readiness."
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 301.5194,
+            "r": 457.92569999999955,
+            "b": 260.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            378
+          ]
+        }
+      ],
+      "orig": "The lead delays or limits opening when access is unsafe, required administrative systems have no workable continuity method, critical rooms are unavailable without a relocation plan, or staffing cannot support minimum operating coordination. The Regional Operations Manager receives the facts and decides whether to relocate, reduce, delay, or suspend administrative operations.",
+      "text": "The lead delays or limits opening when access is unsafe, required administrative systems have no workable continuity method, critical rooms are unavailable without a relocation plan, or staffing cannot support minimum operating coordination. The Regional Operations Manager receives the facts and decides whether to relocate, reduce, delay, or suspend administrative operations."
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 254.49900000000002,
+            "r": 133.51949999999997,
+            "b": 244.78650000000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Opening Record",
+      "text": "Opening Record",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 234.9194,
+            "r": 471.72029999999955,
+            "b": 216.08190000000002,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            203
+          ]
+        }
+      ],
+      "orig": "PBC-OPEN-4 records the checker, completion time, exceptions, interim control, owner, and expected follow-up. A blank box does not mean \"not applicable.\" The lead marks nonapplicable items and states why.",
+      "text": "PBC-OPEN-4 records the checker, completion time, exceptions, interim control, owner, and expected follow-up. A blank box does not mean \"not applicable.\" The lead marks nonapplicable items and states why."
+    },
+    {
+      "self_ref": "#/texts/23",
       "parent": {
         "$ref": "#/body"
       },
@@ -494,7 +1052,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/24",
       "parent": {
         "$ref": "#/body"
       },
@@ -521,7 +1079,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/25",
       "parent": {
         "$ref": "#/body"
       },
@@ -548,7 +1106,7 @@
       "text": "PBC-OPS-410"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/26",
       "parent": {
         "$ref": "#/body"
       },
@@ -575,7 +1133,7 @@
       "text": "Clinic Operations Coordination Manual 2026"
     },
     {
-      "self_ref": "#/texts/14",
+      "self_ref": "#/texts/27",
       "parent": {
         "$ref": "#/body"
       },
@@ -587,23 +1145,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 398.59499999999997,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 340.4499999999998,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            46
+            41
           ]
         }
       ],
-      "orig": "Clinic Operations Coordination Manual 2026 - 2",
-      "text": "Clinic Operations Coordination Manual 2026 - 2",
+      "orig": "Chapter 2 - Rooms, Supplies, and Staffing",
+      "text": "Chapter 2 - Rooms, Supplies, and Staffing",
       "level": 1
     },
     {
-      "self_ref": "#/texts/15",
+      "self_ref": "#/texts/28",
       "parent": {
         "$ref": "#/body"
       },
@@ -615,64 +1173,9 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            23
-          ]
-        }
-      ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/16",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 470.4035999999998,
-            "b": 615.8556,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            565
-          ]
-        }
-      ],
-      "orig": "Downtime status is recorded every 20 minutes. This section is identified as PBC-OPS-410-P02-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Downtime status is recorded every 20 minutes. This section is identified as PBC-OPS-410-P02-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/17",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
+            "t": 725.379,
+            "r": 149.8365,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -681,12 +1184,12 @@
           ]
         }
       ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
+      "orig": "Room Coordination",
+      "text": "Room Coordination",
       "level": 1
     },
     {
-      "self_ref": "#/texts/18",
+      "self_ref": "#/texts/29",
       "parent": {
         "$ref": "#/body"
       },
@@ -698,22 +1201,49 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 470.41279999999995,
-            "b": 505.6956,
+            "t": 705.7994,
+            "r": 444.0646999999997,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            594
+            321
           ]
         }
       ],
-      "orig": "The manual is a five-page Pinebridge guide, not the Northstar long manual. This section is identified as PBC-OPS-410-P02-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The manual is a five-page Pinebridge guide, not the Northstar long manual. This section is identified as PBC-OPS-410-P02-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Operations maintains an accurate view of which rooms are available, temporarily unavailable, reserved for vendors, or affected by facilities work. A room is not returned to use solely because a calendar shows it as open. The site lead confirms physical readiness, posted restrictions, and any required Facilities release.",
+      "text": "Operations maintains an accurate view of which rooms are available, temporarily unavailable, reserved for vendors, or affected by facilities work. A room is not returned to use solely because a calendar shows it as open. The site lead confirms physical readiness, posted restrictions, and any required Facilities release."
     },
     {
-      "self_ref": "#/texts/19",
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 668.3593999999999,
+            "r": 477.2812999999998,
+            "b": 638.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            304
+          ]
+        }
+      ],
+      "orig": "When a room becomes unavailable, coordinators identify affected schedules, alternate spaces, preparation needs, and communication owners. Messages describe the operational change without including patient names or medical details. A repair estimate is labeled as an estimate until Facilities confirms it.",
+      "text": "When a room becomes unavailable, coordinators identify affected schedules, alternate spaces, preparation needs, and communication owners. Messages describe the operational change without including patient names or medical details. A repair estimate is labeled as an estimate until Facilities confirms it."
+    },
+    {
+      "self_ref": "#/texts/31",
       "parent": {
         "$ref": "#/body"
       },
@@ -725,23 +1255,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 228.53999999999996,
-            "b": 483.516,
+            "t": 632.499,
+            "r": 142.28699999999995,
+            "b": 622.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            16
           ]
         }
       ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
+      "orig": "Supply Readiness",
+      "text": "Supply Readiness",
       "level": 1
     },
     {
-      "self_ref": "#/texts/20",
+      "self_ref": "#/texts/32",
       "parent": {
         "$ref": "#/body"
       },
@@ -753,22 +1283,323 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 462.2707999999999,
-            "b": 395.5356,
+            "t": 612.9194,
+            "r": 439.9146999999996,
+            "b": 582.9218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            578
+            287
           ]
         }
       ],
-      "orig": "Pinebridge opening verification uses checklist PBC-OPEN-4. This section is identified as PBC-OPS-410-P02-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge opening verification uses checklist PBC-OPEN-4. This section is identified as PBC-OPS-410-P02-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The opening check covers essential administrative and facility-support supplies, continuity forms, printer materials, shipping items, and other locally designated stock. Coordinators use the approved inventory or reorder method and do not create unofficial caches that hide actual usage.",
+      "text": "The opening check covers essential administrative and facility-support supplies, continuity forms, printer materials, shipping items, and other locally designated stock. Coordinators use the approved inventory or reorder method and do not create unofficial caches that hide actual usage."
     },
     {
-      "self_ref": "#/texts/21",
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 575.4793999999999,
+            "r": 474.06089999999955,
+            "b": 534.3218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            360
+          ]
+        }
+      ],
+      "orig": "For a shortage, record the item, usable quantity, expected demand, supplier status, and temporary option. The Operations Manager decides whether to redistribute stock among approved sites, substitute an authorized item, or escalate the operational effect. Staff may not approve an unreviewed substitute that changes safety or information-handling requirements.",
+      "text": "For a shortage, record the item, usable quantity, expected demand, supplier status, and temporary option. The Operations Manager decides whether to redistribute stock among approved sites, substitute an authorized item, or escalate the operational effect. Staff may not approve an unreviewed substitute that changes safety or information-handling requirements."
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 528.459,
+            "r": 132.942,
+            "b": 518.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Delivery Control",
+      "text": "Delivery Control",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 508.87940000000003,
+            "r": 466.2173999999997,
+            "b": 478.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            272
+          ]
+        }
+      ],
+      "orig": "Vendors and couriers follow the designated entrance and check-in process. Staff verify the Pinebridge business owner and expected delivery before allowing access beyond the receiving point. Unscheduled service personnel wait while the owning department confirms the visit.",
+      "text": "Vendors and couriers follow the designated entrance and check-in process. Staff verify the Pinebridge business owner and expected delivery before allowing access beyond the receiving point. Unscheduled service personnel wait while the owning department confirms the visit."
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 471.43940000000003,
+            "r": 467.6034999999996,
+            "b": 441.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            257
+          ]
+        }
+      ],
+      "orig": "Damaged, incomplete, or unexpected deliveries are separated from usable stock. Record package condition and receiving facts, then contact Procurement or the supplier owner. Do not sign a statement that goods were complete when verification has not occurred.",
+      "text": "Damaged, incomplete, or unexpected deliveries are separated from usable stock. Record package condition and receiving facts, then contact Procurement or the supplier owner. Do not sign a statement that goods were complete when verification has not occurred."
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 435.579,
+            "r": 159.171,
+            "b": 425.86650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "Staffing Coordination",
+      "text": "Staffing Coordination",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 415.99940000000004,
+            "r": 443.15169999999966,
+            "b": 386.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            296
+          ]
+        }
+      ],
+      "orig": "The site lead reviews coverage for opening, reception, room turnover, administrative support, facilities liaison, and closeout. The manual does not set clinical staffing levels. Any concern about clinical coverage goes to the responsible operational leader through the established staffing route.",
+      "text": "The site lead reviews coverage for opening, reception, room turnover, administrative support, facilities liaison, and closeout. The manual does not set clinical staffing levels. Any concern about clinical coverage goes to the responsible operational leader through the established staffing route."
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 378.55940000000004,
+            "r": 468.08489999999966,
+            "b": 348.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            296
+          ]
+        }
+      ],
+      "orig": "An absence handoff identifies the uncovered function, current priority, available trained coverage, and decision needed. Coordinators do not circulate private reasons for absence. Schedule changes are confirmed through the workforce or scheduling system so later shifts have the same information.",
+      "text": "An absence handoff identifies the uncovered function, current priority, available trained coverage, and decision needed. Coordinators do not circulate private reasons for absence. Schedule changes are confirmed through the workforce or scheduling system so later shifts have the same information."
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 342.699,
+            "r": 117.74849999999996,
+            "b": 332.98650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "Shift Handoff",
+      "text": "Shift Handoff",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 323.11940000000004,
+            "r": 464.3498999999995,
+            "b": 293.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            295
+          ]
+        }
+      ],
+      "orig": "The outgoing coordinator reviews unresolved room restrictions, supply shortages, vendor arrivals, staffing gaps, active tickets, and promised updates with the incoming coordinator. The incoming person repeats back critical owners and times. Both roles identify the handoff in the operations log.",
+      "text": "The outgoing coordinator reviews unresolved room restrictions, supply shortages, vendor arrivals, staffing gaps, active tickets, and promised updates with the incoming coordinator. The incoming person repeats back critical owners and times. Both roles identify the handoff in the operations log."
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 287.259,
+            "r": 104.36099999999998,
+            "b": 277.54650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "Escalation",
+      "text": "Escalation",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 267.6794,
+            "r": 457.01269999999954,
+            "b": 237.68190000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            285
+          ]
+        }
+      ],
+      "orig": "Escalate when multiple rooms are lost, an essential supply has no approved alternative, a vendor condition blocks opening, or coverage cannot support safe administrative operations. State the present impact and next decision time rather than offering an unsupported reopening estimate.",
+      "text": "Escalate when multiple rooms are lost, an essential supply has no approved alternative, a vendor condition blocks opening, or coverage cannot support safe administrative operations. State the present impact and next decision time rather than offering an unsupported reopening estimate."
+    },
+    {
+      "self_ref": "#/texts/44",
       "parent": {
         "$ref": "#/body"
       },
@@ -795,7 +1626,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/45",
       "parent": {
         "$ref": "#/body"
       },
@@ -822,7 +1653,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/46",
       "parent": {
         "$ref": "#/body"
       },
@@ -849,7 +1680,7 @@
       "text": "PBC-OPS-410"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/47",
       "parent": {
         "$ref": "#/body"
       },
@@ -876,7 +1707,7 @@
       "text": "Clinic Operations Coordination Manual 2026"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/48",
       "parent": {
         "$ref": "#/body"
       },
@@ -888,23 +1719,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 398.59499999999997,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 306.2199999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            46
+            35
           ]
         }
       ],
-      "orig": "Clinic Operations Coordination Manual 2026 - 3",
-      "text": "Clinic Operations Coordination Manual 2026 - 3",
+      "orig": "Chapter 3 - Administrative Downtime",
+      "text": "Chapter 3 - Administrative Downtime",
       "level": 1
     },
     {
-      "self_ref": "#/texts/26",
+      "self_ref": "#/texts/49",
       "parent": {
         "$ref": "#/body"
       },
@@ -916,23 +1747,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 102.597,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            10
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "Activation",
+      "text": "Activation",
       "level": 1
     },
     {
-      "self_ref": "#/texts/27",
+      "self_ref": "#/texts/50",
       "parent": {
         "$ref": "#/body"
       },
@@ -944,50 +1775,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 470.41279999999995,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 468.49989999999957,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            594
+            383
           ]
         }
       ],
-      "orig": "The manual is a five-page Pinebridge guide, not the Northstar long manual. This section is identified as PBC-OPS-410-P03-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The manual is a five-page Pinebridge guide, not the Northstar long manual. This section is identified as PBC-OPS-410-P03-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Downtime coordination begins when a required administrative system is unavailable or unreliable enough to interrupt scheduling, room coordination, supply tracking, staffing communication, or approved business records. The site lead confirms the symptom with the IT Service Desk and starts the designated continuity materials when instructed or when the approved local trigger is met.",
+      "text": "Downtime coordination begins when a required administrative system is unavailable or unreliable enough to interrupt scheduling, room coordination, supply tracking, staffing communication, or approved business records. The site lead confirms the symptom with the IT Service Desk and starts the designated continuity materials when instructed or when the approved local trigger is met."
     },
     {
-      "self_ref": "#/texts/28",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 3,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 146.544,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            16
-          ]
-        }
-      ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/51",
       "parent": {
         "$ref": "#/body"
       },
@@ -999,22 +1802,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 462.2707999999999,
-            "b": 505.6956,
+            "t": 657.1994,
+            "r": 456.0830999999997,
+            "b": 616.0418999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            578
+            336
           ]
         }
       ],
-      "orig": "Pinebridge opening verification uses checklist PBC-OPEN-4. This section is identified as PBC-OPS-410-P03-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge opening verification uses checklist PBC-OPEN-4. This section is identified as PBC-OPS-410-P03-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The coordinator records the service affected, discovery time, locations involved, known error, support ticket, business impact, and person directing the event. Do not copy patient information into an operations downtime log. If a clinical record system is involved, follow its separate downtime procedure for authorized record handling.",
+      "text": "The coordinator records the service affected, discovery time, locations involved, known error, support ticket, business impact, and person directing the event. Do not copy patient information into an operations downtime log. If a clinical record system is involved, follow its separate downtime procedure for authorized record handling."
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/52",
       "parent": {
         "$ref": "#/body"
       },
@@ -1026,23 +1829,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 107.84399999999998,
-            "b": 483.516,
+            "t": 610.179,
+            "r": 130.611,
+            "b": 600.4665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            11
+            14
           ]
         }
       ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
+      "orig": "Status Cadence",
+      "text": "Status Cadence",
       "level": 1
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/53",
       "parent": {
         "$ref": "#/body"
       },
@@ -1054,22 +1857,268 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 470.90959999999984,
-            "b": 395.5356,
+            "t": 590.5994,
+            "r": 472.65819999999957,
+            "b": 560.6019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            565
+            308
           ]
         }
       ],
-      "orig": "Downtime status is recorded every 20 minutes. This section is identified as PBC-OPS-410-P03-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Downtime status is recorded every 20 minutes. This section is identified as PBC-OPS-410-P03-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Downtime status is recorded every 20 minutes. The cadence begins with activation and continues until recovery is verified or coordination formally transfers to another owner. Each update contains the time, scope, current workaround, changed risks, support information, decisions needed, and next update time.",
+      "text": "Downtime status is recorded every 20 minutes. The cadence begins with activation and continues until recovery is verified or coordination formally transfers to another owner. Each update contains the time, scope, current workaround, changed risks, support information, decisions needed, and next update time."
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 553.1594,
+            "r": 468.05999999999966,
+            "b": 523.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            279
+          ]
+        }
+      ],
+      "orig": "An entry of \"no material change\" is acceptable when it also confirms that the workaround remains usable and the responsible contacts are still engaged. Silence creates uncertainty and is not a status update. The coordinator assigns another trained person before leaving the role.",
+      "text": "An entry of \"no material change\" is acceptable when it also confirms that the workaround remains usable and the responsible contacts are still engaged. Silence creates uncertainty and is not a status update. The coordinator assigns another trained person before leaving the role."
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 517.299,
+            "r": 132.92099999999996,
+            "b": 507.5865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "Continuity Work",
+      "text": "Continuity Work",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 497.7194,
+            "r": 471.25549999999964,
+            "b": 467.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            300
+          ]
+        }
+      ],
+      "orig": "Use only approved forms, shared locations, and communication methods. Number or otherwise control temporary paperwork so it can be reconciled. Limit copies and keep materials away from public view. Staff should not invent personal spreadsheets, consumer chats, or unapproved storage during an outage.",
+      "text": "Use only approved forms, shared locations, and communication methods. Number or otherwise control temporary paperwork so it can be reconciled. Limit copies and keep materials away from public view. Staff should not invent personal spreadsheets, consumer chats, or unapproved storage during an outage."
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 460.2794,
+            "r": 473.11469999999963,
+            "b": 430.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            330
+          ]
+        }
+      ],
+      "orig": "Operations coordinates schedules, rooms, supplies, staffing messages, and vendor timing. IT owns technical diagnosis and recovery. The site lead communicates business impact and validates workarounds without directing technical changes. Compliance joins when the outage creates an operational incident or record-integrity concern.",
+      "text": "Operations coordinates schedules, rooms, supplies, staffing messages, and vendor timing. IT owns technical diagnosis and recovery. The site lead communicates business impact and validates workarounds without directing technical changes. Compliance joins when the outage creates an operational incident or record-integrity concern."
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 424.419,
+            "r": 181.3365,
+            "b": 414.7065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "Handoff During Downtime",
+      "text": "Handoff During Downtime",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 404.8394,
+            "r": 473.6126999999995,
+            "b": 374.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            321
+          ]
+        }
+      ],
+      "orig": "The outgoing coordinator reviews the original activation record, current impact, open support ticket, last 20-minute update, active workaround, unprocessed materials, expected vendor or IT action, and next update time. The incoming coordinator acknowledges the transfer in the log and becomes responsible for the cadence.",
+      "text": "The outgoing coordinator reviews the original activation record, current impact, open support ticket, last 20-minute update, active workaround, unprocessed materials, expected vendor or IT action, and next update time. The incoming coordinator acknowledges the transfer in the log and becomes responsible for the cadence."
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 368.979,
+            "r": 159.21300000000005,
+            "b": 359.2665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "Recovery Verification",
+      "text": "Recovery Verification",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 349.3994,
+            "r": 446.82029999999963,
+            "b": 319.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            315
+          ]
+        }
+      ],
+      "orig": "Do not declare recovery from a login screen or verbal estimate. Confirm that the required business function works, recent entries are retained, affected locations can connect, and the IT Service Desk has given an appropriate restoration status. Keep continuity materials controlled until reconciliation is complete.",
+      "text": "Do not declare recovery from a login screen or verbal estimate. Confirm that the required business function works, recent entries are retained, affected locations can connect, and the IT Service Desk has given an appropriate restoration status. Keep continuity materials controlled until reconciliation is complete."
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 311.9594,
+            "r": 455.5850999999997,
+            "b": 293.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            197
+          ]
+        }
+      ],
+      "orig": "If service fails again during verification, resume downtime coordination using the same event record unless IT identifies a separate event. Record the failed check and return to the update cadence.",
+      "text": "If service fails again during verification, resume downtime coordination using the same event record unless IT identifies a separate event. Record the failed check and return to the update cadence."
+    },
+    {
+      "self_ref": "#/texts/63",
       "parent": {
         "$ref": "#/body"
       },
@@ -1096,7 +2145,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/64",
       "parent": {
         "$ref": "#/body"
       },
@@ -1123,7 +2172,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/65",
       "parent": {
         "$ref": "#/body"
       },
@@ -1150,7 +2199,7 @@
       "text": "PBC-OPS-410"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/66",
       "parent": {
         "$ref": "#/body"
       },
@@ -1177,7 +2226,7 @@
       "text": "Clinic Operations Coordination Manual 2026"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/67",
       "parent": {
         "$ref": "#/body"
       },
@@ -1189,23 +2238,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 398.59499999999997,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 375.4639999999997,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            46
+            48
           ]
         }
       ],
-      "orig": "Clinic Operations Coordination Manual 2026 - 4",
-      "text": "Clinic Operations Coordination Manual 2026 - 4",
+      "orig": "Chapter 4 - Facilities and Incident Coordination",
+      "text": "Chapter 4 - Facilities and Incident Coordination",
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/68",
       "parent": {
         "$ref": "#/body"
       },
@@ -1217,23 +2266,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 151.58999999999997,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            15
+            19
           ]
         }
       ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
+      "orig": "Building Conditions",
+      "text": "Building Conditions",
       "level": 1
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/69",
       "parent": {
         "$ref": "#/body"
       },
@@ -1245,50 +2294,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 462.2707999999999,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 474.04429999999957,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            578
+            292
           ]
         }
       ],
-      "orig": "Pinebridge opening verification uses checklist PBC-OPEN-4. This section is identified as PBC-OPS-410-P04-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge opening verification uses checklist PBC-OPEN-4. This section is identified as PBC-OPS-410-P04-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Any employee who observes smoke, water intrusion, power instability, damage, blocked access, or another urgent building condition moves to safety and alerts the site lead. PBC-FAC-120 controls the emergency response. PBC-FAC-AMBER means restrict entry and call the Pinebridge Facilities Lead.",
+      "text": "Any employee who observes smoke, water intrusion, power instability, damage, blocked access, or another urgent building condition moves to safety and alerts the site lead. PBC-FAC-120 controls the emergency response. PBC-FAC-AMBER means restrict entry and call the Pinebridge Facilities Lead."
     },
     {
-      "self_ref": "#/texts/39",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            16
-          ]
-        }
-      ],
-      "orig": "Related policies",
-      "text": "Related policies",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/70",
       "parent": {
         "$ref": "#/body"
       },
@@ -1300,22 +2321,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 470.4035999999998,
-            "b": 505.6956,
+            "t": 668.3593999999999,
+            "r": 462.9720999999997,
+            "b": 638.3619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            565
+            292
           ]
         }
       ],
-      "orig": "Downtime status is recorded every 20 minutes. This section is identified as PBC-OPS-410-P04-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Downtime status is recorded every 20 minutes. This section is identified as PBC-OPS-410-P04-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Operations supports staff accountability, alternate rooms, administrative relocation, vendor communication, and schedule coordination. Facilities owns technical building assessment, contractor response, and Pinebridge's reentry recommendation. Public responders retain authority at the scene.",
+      "text": "Operations supports staff accountability, alternate rooms, administrative relocation, vendor communication, and schedule coordination. Facilities owns technical building assessment, contractor response, and Pinebridge's reentry recommendation. Public responders retain authority at the scene."
     },
     {
-      "self_ref": "#/texts/41",
+      "self_ref": "#/texts/71",
       "parent": {
         "$ref": "#/body"
       },
@@ -1327,9 +2348,201 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
+            "t": 632.499,
+            "r": 170.87849999999997,
+            "b": 622.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "Missed or Delayed Alert",
+      "text": "Missed or Delayed Alert",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 612.9194,
+            "r": 483.76359999999966,
+            "b": 582.9218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            319
+          ]
+        }
+      ],
+      "orig": "If an expected facilities alert did not reach a team or site, first communicate the current safe instruction through an approved alternate channel. Record which audience was missed, when the gap was discovered, and how the message was corrected. Do not delay protective action while diagnosing the distribution problem.",
+      "text": "If an expected facilities alert did not reach a team or site, first communicate the current safe instruction through an approved alternate channel. Record which audience was missed, when the gap was discovered, and how the message was corrected. Do not delay protective action while diagnosing the distribution problem."
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 575.4793999999999,
+            "r": 457.4525999999997,
+            "b": 545.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            234
+          ]
+        }
+      ],
+      "orig": "The site lead refers the communication failure to Facilities and the owner of the alerting method. A separate report under PBC-COMP-310 is opened when the missed notice created or could reasonably have created an operational incident.",
+      "text": "The site lead refers the communication failure to Facilities and the owner of the alerting method. A separate report under PBC-COMP-310 is opened when the missed notice created or could reasonably have created an operational incident."
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 539.619,
+            "r": 186.6285,
+            "b": 529.9065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "Operational Incident Intake",
+      "text": "Operational Incident Intake",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 520.0394,
+            "r": 478.38519999999977,
+            "b": 490.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            318
+          ]
+        }
+      ],
+      "orig": "Pinebridge operational incidents are reported on PBC-FRM-310 within the Compliance policy's required period. The operations log may supply timestamps and actions, but it does not replace the form. Coordinators preserve relevant tickets, vendor messages, opening records, and downtime entries in their approved systems.",
+      "text": "Pinebridge operational incidents are reported on PBC-FRM-310 within the Compliance policy's required period. The operations log may supply timestamps and actions, but it does not replace the form. Coordinators preserve relevant tickets, vendor messages, opening records, and downtime entries in their approved systems."
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 484.179,
+            "r": 156.2625,
+            "b": 474.4665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Vendor Coordination",
+      "text": "Vendor Coordination",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 464.5994,
+            "r": 475.9283999999996,
+            "b": 434.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            301
+          ]
+        }
+      ],
+      "orig": "Before a vendor begins site work, confirm the business owner, scope, access window, safety or escort needs, and affected rooms. A vendor delay or scope change is communicated to the site lead. Vendors do not receive badges, keys, system access, or building information outside the approved engagement.",
+      "text": "Before a vendor begins site work, confirm the business owner, scope, access window, safety or escort needs, and affected rooms. A vendor delay or scope change is communicated to the site lead. Vendors do not receive badges, keys, system access, or building information outside the approved engagement."
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 428.739,
+            "r": 153.95249999999996,
+            "b": 419.0265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1338,12 +2551,12 @@
           ]
         }
       ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
+      "orig": "Escalation Structure",
+      "text": "Escalation Structure",
       "level": 1
     },
     {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/79",
       "parent": {
         "$ref": "#/body"
       },
@@ -1355,22 +2568,104 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 470.9188,
-            "b": 395.5356,
+            "t": 409.1594,
+            "r": 468.9978999999998,
+            "b": 368.00190000000003,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            594
+            380
           ]
         }
       ],
-      "orig": "The manual is a five-page Pinebridge guide, not the Northstar long manual. This section is identified as PBC-OPS-410-P04-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The manual is a five-page Pinebridge guide, not the Northstar long manual. This section is identified as PBC-OPS-410-P04-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The site lead handles local coordination and informs the Operations Manager when an issue crosses teams, threatens opening, or needs a decision beyond the site. The Regional Operations Manager coordinates multi-site effects or prolonged disruption. Facilities, IT, Compliance, Information Security, People Operations, and Procurement lead within their respective responsibilities.",
+      "text": "The site lead handles local coordination and informs the Operations Manager when an issue crosses teams, threatens opening, or needs a decision beyond the site. The Regional Operations Manager coordinates multi-site effects or prolonged disruption. Facilities, IT, Compliance, Information Security, People Operations, and Procurement lead within their respective responsibilities."
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/80",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 360.55940000000004,
+            "r": 468.98959999999954,
+            "b": 330.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            280
+          ]
+        }
+      ],
+      "orig": "Escalation messages state observable facts, current impact, actions taken, owner, and next decision point. Avoid diagnoses, blame, or a promise that another team has not confirmed. If channels disagree, the site lead obtains one authoritative operational direction and records it.",
+      "text": "Escalation messages state observable facts, current impact, actions taken, owner, and next decision point. Avoid diagnoses, blame, or a promise that another team has not confirmed. If channels disagree, the site lead obtains one authoritative operational direction and records it."
+    },
+    {
+      "self_ref": "#/texts/81",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 324.699,
+            "r": 152.77649999999997,
+            "b": 314.98650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Evidence Continuity",
+      "text": "Evidence Continuity",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 305.11940000000004,
+            "r": 467.60349999999966,
+            "b": 275.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            267
+          ]
+        }
+      ],
+      "orig": "Opening checklists, downtime logs, tickets, delivery records, and handoff notes should reference the same event or coordination identifier when they concern one disruption. Cross-references preserve the timeline without duplicating sensitive contents in every system.",
+      "text": "Opening checklists, downtime logs, tickets, delivery records, and handoff notes should reference the same event or coordination identifier when they concern one disruption. Cross-references preserve the timeline without duplicating sensitive contents in every system."
+    },
+    {
+      "self_ref": "#/texts/83",
       "parent": {
         "$ref": "#/body"
       },
@@ -1397,7 +2692,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/84",
       "parent": {
         "$ref": "#/body"
       },
@@ -1424,7 +2719,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/85",
       "parent": {
         "$ref": "#/body"
       },
@@ -1451,7 +2746,7 @@
       "text": "PBC-OPS-410"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/86",
       "parent": {
         "$ref": "#/body"
       },
@@ -1478,7 +2773,7 @@
       "text": "Clinic Operations Coordination Manual 2026"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/87",
       "parent": {
         "$ref": "#/body"
       },
@@ -1490,9 +2785,9 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 398.59499999999997,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 378.5859999999998,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1501,12 +2796,12 @@
           ]
         }
       ],
-      "orig": "Clinic Operations Coordination Manual 2026 - 5",
-      "text": "Clinic Operations Coordination Manual 2026 - 5",
+      "orig": "Chapter 5 - Closeout, Training, and Governance",
+      "text": "Chapter 5 - Closeout, Training, and Governance",
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/88",
       "parent": {
         "$ref": "#/body"
       },
@@ -1518,64 +2813,9 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            27
-          ]
-        }
-      ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/49",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 5,
-          "bbox": {
-            "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 470.4035999999998,
-            "b": 615.8556,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            565
-          ]
-        }
-      ],
-      "orig": "Downtime status is recorded every 20 minutes. This section is identified as PBC-OPS-410-P05-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Downtime status is recorded every 20 minutes. This section is identified as PBC-OPS-410-P05-A. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/50",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 5,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
+            "t": 725.379,
+            "r": 124.77299999999997,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1584,12 +2824,12 @@
           ]
         }
       ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
+      "orig": "Daily Closeout",
+      "text": "Daily Closeout",
       "level": 1
     },
     {
-      "self_ref": "#/texts/51",
+      "self_ref": "#/texts/89",
       "parent": {
         "$ref": "#/body"
       },
@@ -1601,22 +2841,49 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 470.41279999999995,
-            "b": 505.6956,
+            "t": 705.7994,
+            "r": 474.05259999999953,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            594
+            350
           ]
         }
       ],
-      "orig": "The manual is a five-page Pinebridge guide, not the Northstar long manual. This section is identified as PBC-OPS-410-P05-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The manual is a five-page Pinebridge guide, not the Northstar long manual. This section is identified as PBC-OPS-410-P05-B. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The closing lead reviews unresolved room restrictions, supply issues, vendor activity, building tickets, downtime materials, staffing changes, and tasks promised for the next opening. Work areas and continuity records are secured, shared devices are returned to their designated state, and the correct after-hours contact receives any active handoff.",
+      "text": "The closing lead reviews unresolved room restrictions, supply issues, vendor activity, building tickets, downtime materials, staffing changes, and tasks promised for the next opening. Work areas and continuity records are secured, shared devices are returned to their designated state, and the correct after-hours contact receives any active handoff."
     },
     {
-      "self_ref": "#/texts/52",
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 474.0193999999997,
+            "b": 627.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            296
+          ]
+        }
+      ],
+      "orig": "The lead marks completed items, assigns open work to a role, and records the next checkpoint. An issue is not closed merely because the site is closing. PBC-OPEN-4 items that remain unresolved are linked or copied forward through the approved method so the next lead can see the original context.",
+      "text": "The lead marks completed items, assigns open work to a role, and records the next checkpoint. An issue is not closed merely because the site is closing. PBC-OPEN-4 items that remain unresolved are linked or copied forward through the approved method so the next lead can see the original context."
+    },
+    {
+      "self_ref": "#/texts/91",
       "parent": {
         "$ref": "#/body"
       },
@@ -1628,23 +2895,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 183.19199999999995,
-            "b": 483.516,
+            "t": 621.3389999999999,
+            "r": 128.26949999999997,
+            "b": 611.6265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            21
+            14
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "Event Closeout",
+      "text": "Event Closeout",
       "level": 1
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/92",
       "parent": {
         "$ref": "#/body"
       },
@@ -1656,22 +2923,412 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 462.2707999999999,
-            "b": 395.5356,
+            "t": 601.7593999999999,
+            "r": 452.37299999999965,
+            "b": 571.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            578
+            273
           ]
         }
       ],
-      "orig": "Pinebridge opening verification uses checklist PBC-OPEN-4. This section is identified as PBC-OPS-410-P05-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge opening verification uses checklist PBC-OPEN-4. This section is identified as PBC-OPS-410-P05-C. The clinical-operations owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "For a disruption, confirm recovery, reconcile temporary records, attach or reference final support status, document outstanding repairs, and identify any compliance or security follow-up. The final note distinguishes completed restoration from longer-term improvement work.",
+      "text": "For a disruption, confirm recovery, reconcile temporary records, attach or reference final support status, document outstanding repairs, and identify any compliance or security follow-up. The final note distinguishes completed restoration from longer-term improvement work."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 564.3194,
+            "r": 463.6443999999997,
+            "b": 545.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            201
+          ]
+        }
+      ],
+      "orig": "Operations does not close a Facilities, IT, Compliance, or Procurement record on another function's behalf. The manual's coordination record may close once ownership and follow-up references are clear.",
+      "text": "Operations does not close a Facilities, IT, Compliance, or Procurement record on another function's behalf. The manual's coordination record may close once ownership and follow-up references are clear."
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 539.619,
+            "r": 141.68849999999995,
+            "b": 529.9065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Training Standard",
+      "text": "Training Standard",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 520.0394,
+            "r": 491.57389999999964,
+            "b": 490.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            254
+          ]
+        }
+      ],
+      "orig": "New site coordinators review this manual, observe an opening and closeout, complete a supervised PBC-OPEN-4, and practice an administrative downtime handoff before working alone. The Operations Manager records readiness in the approved training location.",
+      "text": "New site coordinators review this manual, observe an opening and closeout, complete a supervised PBC-OPEN-4, and practice an administrative downtime handoff before working alone. The Operations Manager records readiness in the approved training location."
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 482.5994,
+            "r": 459.27859999999976,
+            "b": 452.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            311
+          ]
+        }
+      ],
+      "orig": "Periodic exercises cover opening exceptions, room relocation, supply shortages, an unavailable administrative system, and facilities communications. Exercises must not disable real safeguards, imitate public emergency messages, or use patient information. Each drill identifies lessons and an improvement owner.",
+      "text": "Periodic exercises cover opening exceptions, room relocation, supply shortages, an unavailable administrative system, and facilities communications. Exercises must not disable real safeguards, imitate public emergency messages, or use patient information. Each drill identifies lessons and an improvement owner."
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 446.739,
+            "r": 80.4315,
+            "b": 437.0265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            5
+          ]
+        }
+      ],
+      "orig": "Roles",
+      "text": "Roles",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 427.1594,
+            "r": 450.52209999999985,
+            "b": 386.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            346
+          ]
+        }
+      ],
+      "orig": "Site leads make local readiness and coordination decisions within authority. Operations Managers schedule trained coverage and resolve site-level gaps. Regional Operations Managers manage multi-site or extended disruptions. Coordinators maintain the event log and handoffs. Subject-matter functions retain ownership of their policies and tickets.",
+      "text": "Site leads make local readiness and coordination decisions within authority. Operations Managers schedule trained coverage and resolve site-level gaps. Regional Operations Managers manage multi-site or extended disruptions. Coordinators maintain the event log and handoffs. Subject-matter functions retain ownership of their policies and tickets."
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 380.139,
+            "r": 149.8575,
+            "b": 370.42650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Related Documents",
+      "text": "Related Documents",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/100",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 360.55940000000004,
+            "r": 234.5976000000001,
+            "b": 352.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            45
+          ]
+        }
+      ],
+      "orig": "- PBC-FAC-120, Facilities Emergency Procedure",
+      "text": "PBC-FAC-120, Facilities Emergency Procedure",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/101",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 345.43940000000003,
+            "r": 273.3752000000001,
+            "b": 337.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            56
+          ]
+        }
+      ],
+      "orig": "- PBC-COMP-310, Incident Reporting and Notification 2026",
+      "text": "PBC-COMP-310, Incident Reporting and Notification 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/102",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 330.31940000000003,
+            "r": 224.0068000000001,
+            "b": 322.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "- PBC-IT-220, Device and Access Policy 2026",
+      "text": "PBC-IT-220, Device and Access Policy 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/103",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 315.1994,
+            "r": 259.51420000000013,
+            "b": 307.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            51
+          ]
+        }
+      ],
+      "orig": "- PBC-TRN-110, Security Awareness Training Standard",
+      "text": "PBC-TRN-110, Security Awareness Training Standard",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/104",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 301.659,
+            "r": 134.69549999999998,
+            "b": 291.9465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Revision History",
+      "text": "Revision History",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/105",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 242.4194,
+            "r": 455.5767999999997,
+            "b": 223.58190000000002,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            144
+          ]
+        }
+      ],
+      "orig": "The Director of Clinical Operations owns this manual and reviews it annually and after a material coordination failure or multi-site disruption.",
+      "text": "The Director of Clinical Operations owns this manual and reviews it annually and after a material coordination failure or multi-site disruption."
+    },
+    {
+      "self_ref": "#/texts/106",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 216.13940000000002,
+            "r": 460.2247999999997,
+            "b": 186.14190000000008,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            242
+          ]
+        }
+      ],
+      "orig": "Controlled updates are communicated to site leads and incorporated into coordinator training. Local notes may clarify contacts or building details but cannot change a checklist, reporting route, or downtime cadence established by this manual.",
+      "text": "Controlled updates are communicated to site leads and incorporated into coordinator training. Local notes may clarify contacts or building details but cannot change a checklist, reporting route, or downtime cadence established by this manual."
+    },
+    {
+      "self_ref": "#/texts/107",
       "parent": {
         "$ref": "#/body"
       },
@@ -1698,7 +3355,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/108",
       "parent": {
         "$ref": "#/body"
       },
@@ -1726,7 +3383,370 @@
     }
   ],
   "pictures": [],
-  "tables": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.111785888671875,
+            "t": 277.1947021484375,
+            "r": 561.4655151367188,
+            "b": 241.28924560546875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 520.713,
+              "r": 79.76100000000001,
+              "b": 526.7255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 520.713,
+              "r": 221.3035,
+              "b": 526.7255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 520.713,
+              "r": 336.807,
+              "b": 526.7255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Summary",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 520.713,
+              "r": 455.2225,
+              "b": 526.7255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Owner",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 534.0129999999999,
+              "r": 74.71700000000001,
+              "b": 540.0255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2026.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 534.0129999999999,
+              "r": 215.161,
+              "b": 540.0255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2026-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 534.0129999999999,
+              "r": 417.38750000000005,
+              "b": 547.3255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Established PBC-OPEN-4 and a 20-minute downtime update cadence.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 534.0129999999999,
+              "r": 522.4065,
+              "b": 540.0255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Director of Clinical Operations",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 4,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 520.713,
+                "r": 79.76100000000001,
+                "b": 526.7255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 520.713,
+                "r": 221.3035,
+                "b": 526.7255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 520.713,
+                "r": 336.807,
+                "b": 526.7255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Summary",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 520.713,
+                "r": 455.2225,
+                "b": 526.7255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Owner",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 534.0129999999999,
+                "r": 74.71700000000001,
+                "b": 540.0255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2026.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 534.0129999999999,
+                "r": 215.161,
+                "b": 540.0255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2026-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 534.0129999999999,
+                "r": 417.38750000000005,
+                "b": 547.3255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Established PBC-OPEN-4 and a 20-minute downtime update cadence.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 534.0129999999999,
+                "r": 522.4065,
+                "b": 540.0255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Director of Clinical Operations",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
   "key_value_items": [],
   "form_items": [],
   "pages": {

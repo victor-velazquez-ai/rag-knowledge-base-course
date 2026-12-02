@@ -29,7 +29,7 @@ from rag_course.raptor.retrieve import index_tree_postgres
 from rag_course.security.tenancy import TENANT_SCHEMAS
 
 from ._group2_postgres import raw_psycopg_uri
-from ._group2_runtime import capture
+from ._group2_runtime import capture, guarded_capture
 from ._group2_support import load_chunks, load_embedding_map
 from .rag_3_3 import _text_content
 
@@ -177,6 +177,7 @@ def _load_cached() -> tuple[list[RaptorNode], dict[str, Any]]:
     )
 
 
+@guarded_capture(LESSON_ID)
 def main() -> None:
     args = demo_parser(LESSON_ID, accepts_provider=True).parse_args()
     if args.provider not in (None, "openai"):

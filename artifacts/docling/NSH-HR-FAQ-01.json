@@ -4,7 +4,7 @@
   "name": "NSH-HR-FAQ-01",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 8917066809834949290,
+    "binary_hash": 2404826279619361064,
     "filename": "NSH-HR-FAQ-01.pdf"
   },
   "furniture": {
@@ -184,13 +184,205 @@
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/texts/87"
+      },
+      {
+        "$ref": "#/texts/88"
+      },
+      {
+        "$ref": "#/texts/89"
+      },
+      {
+        "$ref": "#/texts/90"
+      },
+      {
+        "$ref": "#/texts/91"
+      },
+      {
+        "$ref": "#/texts/92"
+      },
+      {
+        "$ref": "#/texts/93"
+      },
+      {
+        "$ref": "#/texts/94"
+      },
+      {
+        "$ref": "#/texts/95"
+      },
+      {
+        "$ref": "#/texts/96"
+      },
+      {
+        "$ref": "#/texts/97"
+      },
+      {
+        "$ref": "#/texts/98"
+      },
+      {
+        "$ref": "#/texts/99"
+      },
+      {
+        "$ref": "#/texts/100"
+      },
+      {
+        "$ref": "#/texts/101"
+      },
+      {
+        "$ref": "#/texts/102"
+      },
+      {
+        "$ref": "#/texts/103"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/109"
+      },
+      {
+        "$ref": "#/texts/110"
+      },
+      {
+        "$ref": "#/texts/111"
+      },
+      {
+        "$ref": "#/texts/112"
+      },
+      {
+        "$ref": "#/texts/113"
+      },
+      {
+        "$ref": "#/texts/114"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/104"
+        },
+        {
+          "$ref": "#/texts/105"
+        },
+        {
+          "$ref": "#/texts/106"
+        },
+        {
+          "$ref": "#/texts/107"
+        },
+        {
+          "$ref": "#/texts/108"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -253,15 +445,15 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "text",
+      "label": "section_header",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -271,7 +463,8 @@
         }
       ],
       "orig": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
-      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
+      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
+      "level": 1
     },
     {
       "self_ref": "#/texts/3",
@@ -286,9 +479,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 716.37,
-            "r": 391.93499999999995,
-            "b": 702.495,
+            "t": 725.0120000000001,
+            "r": 369.2619999999998,
+            "b": 712.062,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -314,19 +507,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 704.499,
+            "r": 131.75549999999996,
+            "b": 694.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            14
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "About This FAQ",
+      "text": "About This FAQ",
       "level": 1
     },
     {
@@ -342,19 +535,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 664.6856,
-            "r": 480.08200000000005,
-            "b": 591.3756,
+            "t": 684.9194,
+            "r": 461.1543999999995,
+            "b": 643.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            607
+            335
           ]
         }
       ],
-      "orig": "The FAQ informally calls PTO 'vacation days' and points employees to the active handbook. This section is identified as NSH-HR-FAQ-01-P01-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The FAQ informally calls PTO 'vacation days' and points employees to the active handbook. This section is identified as NSH-HR-FAQ-01-P01-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This page answers the questions People Operations hears most often. It is written in everyday language and is meant to point employees to the right process. It does not replace a handbook, eligibility notice, approved leave determination, or regional addendum. If a number or example here differs from a current policy, use the policy.",
+      "text": "This page answers the questions People Operations hears most often. It is written in everyday language and is meant to point employees to the right process. It does not replace a handbook, eligibility notice, approved leave determination, or regional addendum. If a number or example here differs from a current policy, use the policy."
     },
     {
       "self_ref": "#/texts/6",
@@ -369,50 +562,23 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
+            "t": 637.899,
+            "r": 131.19899999999998,
+            "b": 628.1865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            22
+            15
           ]
         }
       ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
+      "orig": "Time Off Basics",
+      "text": "Time Off Basics",
       "level": 1
     },
     {
       "self_ref": "#/texts/7",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 1,
-          "bbox": {
-            "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 483.17320000000024,
-            "b": 468.2556,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            619
-          ]
-        }
-      ],
-      "orig": "An outdated example says employees usually keep about three days; the policy, not this FAQ, controls. This section is identified as NSH-HR-FAQ-01-P01-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "An outdated example says employees usually keep about three days; the policy, not this FAQ, controls. This section is identified as NSH-HR-FAQ-01-P01-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/8",
       "parent": {
         "$ref": "#/body"
       },
@@ -424,9 +590,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 457.176,
-            "r": 253.21200000000002,
-            "b": 446.076,
+            "t": 619.899,
+            "r": 239.14950000000005,
+            "b": 610.1865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -435,12 +601,12 @@
           ]
         }
       ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
+      "orig": "Is \"vacation\" the same thing as PTO?",
+      "text": "Is \"vacation\" the same thing as PTO?",
       "level": 1
     },
     {
-      "self_ref": "#/texts/9",
+      "self_ref": "#/texts/8",
       "parent": {
         "$ref": "#/body"
       },
@@ -452,22 +618,242 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 431.4056,
-            "r": 468.90399999999994,
-            "b": 345.1356,
+            "t": 600.3194,
+            "r": 457.9173999999996,
+            "b": 559.1619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            613
+            344
           ]
         }
       ],
-      "orig": "For the laptop thing, the FAQ says contact HR, while IT-OFF-5 contains the technical checklist. This section is identified as NSH-HR-FAQ-01-P01-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "For the laptop thing, the FAQ says contact HR, while IT-OFF-5 contains the technical checklist. This section is identified as NSH-HR-FAQ-01-P01-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "In ordinary conversation, usually. The FAQ informally calls PTO 'vacation days' and points employees to the active handbook. The official system and policy use paid time off because the same bank may cover vacation, personal business, a short illness, or another eligible absence. A formal leave of absence is different and has its own process.",
+      "text": "In ordinary conversation, usually. The FAQ informally calls PTO 'vacation days' and points employees to the active handbook. The official system and policy use paid time off because the same bank may cover vacation, personal business, a short illness, or another eligible absence. A formal leave of absence is different and has its own process."
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 553.299,
+            "r": 198.31500000000003,
+            "b": 543.5865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "How many days do I receive?",
+      "text": "How many days do I receive?",
+      "level": 1
     },
     {
       "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 533.7194,
+            "r": 483.75529999999964,
+            "b": 503.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            307
+          ]
+        }
+      ],
+      "orig": "Your allowance depends on employment category and the current handbook. Full-time employees can find the active annual amount in NSH-HR-101. Part-time, temporary, and per-diem employees should use the eligibility notice issued by People Operations rather than borrowing the full-time figure from a coworker.",
+      "text": "Your allowance depends on employment category and the current handbook. Full-time employees can find the active annual amount in NSH-HR-101. Part-time, temporary, and per-diem employees should use the eligibility notice issued by People Operations rather than borrowing the full-time figure from a coworker."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 497.859,
+            "r": 197.7375,
+            "b": 488.1465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "Where can I see my balance?",
+      "text": "Where can I see my balance?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 478.2794,
+            "r": 461.1294999999998,
+            "b": 437.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            387
+          ]
+        }
+      ],
+      "orig": "Open the timekeeping system and check the leave-balance view. The number shown may include time already requested for future dates, so review pending items before planning a long absence. If the displayed balance conflicts with your eligibility notice, send the screen date and a description of the difference to People Operations; do not include passwords or unrelated personal details.",
+      "text": "Open the timekeeping system and check the leave-balance view. The number shown may include time already requested for future dates, so review pending items before planning a long absence. If the displayed balance conflicts with your eligibility notice, send the screen date and a description of the difference to People Operations; do not include passwords or unrelated personal details."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 431.259,
+            "r": 404.2830000000003,
+            "b": 421.54650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            66
+          ]
+        }
+      ],
+      "orig": "Can my manager add days because we were too busy to take time off?",
+      "text": "Can my manager add days because we were too busy to take time off?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 411.67940000000004,
+            "r": 471.2886999999995,
+            "b": 381.6819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            269
+          ]
+        }
+      ],
+      "orig": "Managers cannot create a local PTO bank or change the carryover rule. They can work with the team to schedule another date. If you made reasonable requests and are concerned that carryover will expire, ask the People Operations Partner to review the scheduling history.",
+      "text": "Managers cannot create a local PTO bank or change the carryover rule. They can work with the team to schedule another date. If you made reasonable requests and are concerned that carryover will expire, ask the People Operations Partner to review the scheduling history."
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 375.81899999999996,
+            "r": 336.01200000000006,
+            "b": 366.1065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            58
+          ]
+        }
+      ],
+      "orig": "I heard we \"usually keep about three days.\" Is that right?",
+      "text": "I heard we \"usually keep about three days.\" Is that right?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 356.2394,
+            "r": 459.2951999999994,
+            "b": 326.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            277
+          ]
+        }
+      ],
+      "orig": "An outdated example says employees usually keep about three days; the policy, not this FAQ, controls. That example came from an earlier handbook and should not be used for a current calculation. Check the carryover section of NSH-HR-101 for the current cap and expiration date.",
+      "text": "An outdated example says employees usually keep about three days; the policy, not this FAQ, controls. That example came from an earlier handbook and should not be used for a current calculation. Check the carryover section of NSH-HR-101 for the current cap and expiration date."
+    },
+    {
+      "self_ref": "#/texts/17",
       "parent": {
         "$ref": "#/body"
       },
@@ -494,7 +880,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/18",
       "parent": {
         "$ref": "#/body"
       },
@@ -521,7 +907,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/19",
       "parent": {
         "$ref": "#/body"
       },
@@ -548,7 +934,7 @@
       "text": "NSH-HR-FAQ-01"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/20",
       "parent": {
         "$ref": "#/body"
       },
@@ -575,200 +961,503 @@
       "text": "People Operations Frequently Asked Questions"
     },
     {
-      "self_ref": "#/texts/14",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 740.85,
-            "r": 423.61499999999995,
-            "b": 726.975,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            48
-          ]
-        }
-      ],
-      "orig": "People Operations Frequently Asked Questions - 2",
-      "text": "People Operations Frequently Asked Questions - 2",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/15",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            23
-          ]
-        }
-      ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/16",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 483.17320000000024,
-            "b": 602.8956,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            619
-          ]
-        }
-      ],
-      "orig": "An outdated example says employees usually keep about three days; the policy, not this FAQ, controls. This section is identified as NSH-HR-FAQ-01-P02-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "An outdated example says employees usually keep about three days; the policy, not this FAQ, controls. This section is identified as NSH-HR-FAQ-01-P02-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/17",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 591.816,
-            "r": 159.192,
-            "b": 580.716,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            17
-          ]
-        }
-      ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/18",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 566.0456,
-            "r": 468.90399999999994,
-            "b": 479.7756,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            613
-          ]
-        }
-      ],
-      "orig": "For the laptop thing, the FAQ says contact HR, while IT-OFF-5 contains the technical checklist. This section is identified as NSH-HR-FAQ-01-P02-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "For the laptop thing, the FAQ says contact HR, while IT-OFF-5 contains the technical checklist. This section is identified as NSH-HR-FAQ-01-P02-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/19",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 468.69599999999997,
-            "r": 228.53999999999996,
-            "b": 457.596,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            29
-          ]
-        }
-      ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/20",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 442.9256,
-            "r": 480.08200000000005,
-            "b": 369.6156,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            607
-          ]
-        }
-      ],
-      "orig": "The FAQ informally calls PTO 'vacation days' and points employees to the active handbook. This section is identified as NSH-HR-FAQ-01-P02-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The FAQ informally calls PTO 'vacation days' and points employees to the active handbook. This section is identified as NSH-HR-FAQ-01-P02-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
       "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 745.892,
+            "r": 366.15399999999977,
+            "b": 732.942,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            42
+          ]
+        }
+      ],
+      "orig": "People Operations FAQ - Requests and Leave",
+      "text": "People Operations FAQ - Requests and Leave",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 725.379,
+            "r": 161.53349999999998,
+            "b": 715.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Asking for Time Away",
+      "text": "Asking for Time Away",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 707.379,
+            "r": 268.31850000000003,
+            "b": 697.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            42
+          ]
+        }
+      ],
+      "orig": "How far ahead should I request a vacation?",
+      "text": "How far ahead should I request a vacation?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 687.7994,
+            "r": 481.8877999999996,
+            "b": 657.8018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            247
+          ]
+        }
+      ],
+      "orig": "Submit planned time as early as practical. Your manager considers coverage, work already scheduled, and requests that have been approved. A conversation helps with planning, but the request is not final until the timekeeping system shows approval.",
+      "text": "Submit planned time as early as practical. Your manager considers coverage, work already scheduled, and requests that have been approved. A conversation helps with planning, but the request is not final until the timekeeping system shows approval."
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 651.939,
+            "r": 341.8605000000002,
+            "b": 642.2265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            55
+          ]
+        }
+      ],
+      "orig": "What if I wake up sick or have an unexpected emergency?",
+      "text": "What if I wake up sick or have an unexpected emergency?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 632.3593999999999,
+            "r": 480.2609999999997,
+            "b": 602.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            271
+          ]
+        }
+      ],
+      "orig": "Contact your manager before the scheduled start when you reasonably can, using the team's normal call-in method. Enter the appropriate absence afterward. If you may need more than a short PTO absence, or the time away may recur, contact Leave Administration for guidance.",
+      "text": "Contact your manager before the scheduled start when you reasonably can, using the team's normal call-in method. Enter the appropriate absence afterward. If you may need more than a short PTO absence, or the time away may recur, contact Leave Administration for guidance."
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 596.499,
+            "r": 334.25850000000014,
+            "b": 586.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            58
+          ]
+        }
+      ],
+      "orig": "I need time away that is not a vacation. Where do I start?",
+      "text": "I need time away that is not a vacation. Where do I start?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 576.9194,
+            "r": 479.58039999999943,
+            "b": 546.9218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            241
+          ]
+        }
+      ],
+      "orig": "Use NSH-FRM-330 to begin a leave-of-absence request. The secure form goes to Leave Administration, not to your team calendar or the Payroll queue. Your manager may need the expected schedule but does not need confidential supporting details.",
+      "text": "Use NSH-FRM-330 to begin a leave-of-absence request. The secure form goes to Leave Administration, not to your team calendar or the Payroll queue. Your manager may need the expected schedule but does not need confidential supporting details."
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 541.059,
+            "r": 378.05400000000014,
+            "b": 531.3465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            66
+          ]
+        }
+      ],
+      "orig": "Can I just enter vacation while a leave request is being reviewed?",
+      "text": "Can I just enter vacation while a leave request is being reviewed?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 521.4793999999999,
+            "r": 469.91919999999976,
+            "b": 491.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            288
+          ]
+        }
+      ],
+      "orig": "Do not guess at the code. Leave Administration will explain how LOA and any available PTO should be recorded. Using paid time can affect pay without changing whether the absence is an approved leave. If an entry is already wrong, request a correction and include the leave case reference.",
+      "text": "Do not guess at the code. Leave Administration will explain how LOA and any available PTO should be recorded. Using paid time can affect pay without changing whether the absence is an approved leave. If an entry is already wrong, request a correction and include the leave case reference."
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 485.61899999999997,
+            "r": 257.241,
+            "b": 475.9065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            38
+          ]
+        }
+      ],
+      "orig": "Who decides whether leave is approved?",
+      "text": "Who decides whether leave is approved?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 466.0394,
+            "r": 467.12209999999976,
+            "b": 436.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            259
+          ]
+        }
+      ],
+      "orig": "Leave Administration issues the written determination. A manager plans coverage and supplies work information but cannot promise approval or deny a protected request. Payroll calculates payment from authorized entries; it does not determine leave eligibility.",
+      "text": "Leave Administration issues the written determination. A manager plans coverage and supplies work information but cannot promise approval or deny a protected request. Payroll calculates payment from authorized entries; it does not determine leave eligibility."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 430.179,
+            "r": 264.2130000000001,
+            "b": 420.4665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "What should I put on the shared calendar?",
+      "text": "What should I put on the shared calendar?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 410.5994,
+            "r": 471.30529999999965,
+            "b": 380.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            237
+          ]
+        }
+      ],
+      "orig": "Show that you are unavailable or follow the label supplied by your department. Do not post a diagnosis, supporting document, or detailed personal reason. The people covering your work need schedule information, not confidential material.",
+      "text": "Show that you are unavailable or follow the label supplied by your department. Do not post a diagnosis, supporting document, or detailed personal reason. The people covering your work need schedule information, not confidential material."
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 374.739,
+            "r": 214.62150000000003,
+            "b": 365.0265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "What if my return date changes?",
+      "text": "What if my return date changes?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 355.1594,
+            "r": 471.7534999999996,
+            "b": 325.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            249
+          ]
+        }
+      ],
+      "orig": "Tell Leave Administration and your manager promptly. Use your case reference so the leave team can update the record and issue revised work-status instructions. Do not resume work during a full leave simply because your email access still functions.",
+      "text": "Tell Leave Administration and your manager promptly. Use your case reference so the leave team can update the record and issue revised work-status instructions. Do not resume work during a full leave simply because your email access still functions."
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 319.299,
+            "r": 223.389,
+            "b": 309.5865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "Pay Questions During an Absence",
+      "text": "Pay Questions During an Absence",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 299.7194,
+            "r": 494.39589999999953,
+            "b": 269.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            280
+          ]
+        }
+      ],
+      "orig": "Questions about the leave category or approved dates go through HR-LEAVE. Questions about a payment or deduction that already appeared on a pay statement go to Payroll Support. Sending the same confidential attachment to both queues creates unnecessary copies and can slow review.",
+      "text": "Questions about the leave category or approved dates go through HR-LEAVE. Questions about a payment or deduction that already appeared on a pay statement go to Payroll Support. Sending the same confidential attachment to both queues creates unnecessary copies and can slow review."
+    },
+    {
+      "self_ref": "#/texts/39",
       "parent": {
         "$ref": "#/body"
       },
@@ -795,7 +1484,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/40",
       "parent": {
         "$ref": "#/body"
       },
@@ -822,7 +1511,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/41",
       "parent": {
         "$ref": "#/body"
       },
@@ -849,7 +1538,7 @@
       "text": "NSH-HR-FAQ-01"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/42",
       "parent": {
         "$ref": "#/body"
       },
@@ -876,7 +1565,7 @@
       "text": "People Operations Frequently Asked Questions"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/43",
       "parent": {
         "$ref": "#/body"
       },
@@ -888,23 +1577,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 423.61499999999995,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 397.24799999999976,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            48
+            46
           ]
         }
       ],
-      "orig": "People Operations Frequently Asked Questions - 3",
-      "text": "People Operations Frequently Asked Questions - 3",
+      "orig": "People Operations FAQ - Remote and Onsite Work",
+      "text": "People Operations FAQ - Remote and Onsite Work",
       "level": 1
     },
     {
-      "self_ref": "#/texts/26",
+      "self_ref": "#/texts/44",
       "parent": {
         "$ref": "#/body"
       },
@@ -916,23 +1605,51 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 187.79400000000004,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            24
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "Regular Remote Schedules",
+      "text": "Regular Remote Schedules",
       "level": 1
     },
     {
-      "self_ref": "#/texts/27",
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 707.379,
+            "r": 249.06150000000005,
+            "b": 697.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            35
+          ]
+        }
+      ],
+      "orig": "How many days can I work from home?",
+      "text": "How many days can I work from home?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/46",
       "parent": {
         "$ref": "#/body"
       },
@@ -944,22 +1661,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 468.90399999999994,
-            "b": 602.8956,
+            "t": 687.7994,
+            "r": 475.4386999999996,
+            "b": 657.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            613
+            256
           ]
         }
       ],
-      "orig": "For the laptop thing, the FAQ says contact HR, while IT-OFF-5 contains the technical checklist. This section is identified as NSH-HR-FAQ-01-P03-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "For the laptop thing, the FAQ says contact HR, while IT-OFF-5 contains the technical checklist. This section is identified as NSH-HR-FAQ-01-P03-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Eligible employees should consult the current remote-work section of NSH-HR-101. The stated amount is a weekly maximum, not a bank that rolls forward. Your manager chooses workable days based on the role, coverage, onsite activities, and any regional rule.",
+      "text": "Eligible employees should consult the current remote-work section of NSH-HR-101. The stated amount is a weekly maximum, not a bank that rolls forward. Your manager chooses workable days based on the role, coverage, onsite activities, and any regional rule."
     },
     {
-      "self_ref": "#/texts/28",
+      "self_ref": "#/texts/47",
       "parent": {
         "$ref": "#/body"
       },
@@ -971,23 +1688,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 591.816,
-            "r": 146.544,
-            "b": 580.716,
+            "t": 651.939,
+            "r": 287.5860000000001,
+            "b": 642.2265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            44
           ]
         }
       ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
+      "orig": "Can I save an unused home day for next week?",
+      "text": "Can I save an unused home day for next week?",
       "level": 1
     },
     {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/48",
       "parent": {
         "$ref": "#/body"
       },
@@ -999,22 +1716,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 566.0456,
-            "r": 480.08200000000005,
-            "b": 492.7356,
+            "t": 632.3593999999999,
+            "r": 487.0005999999997,
+            "b": 613.5219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            607
+            221
           ]
         }
       ],
-      "orig": "The FAQ informally calls PTO 'vacation days' and points employees to the active handbook. This section is identified as NSH-HR-FAQ-01-P03-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The FAQ informally calls PTO 'vacation days' and points employees to the active handbook. This section is identified as NSH-HR-FAQ-01-P03-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "No. A holiday, PTO day, trip, or required onsite meeting does not create an extra remote day later. Schedules are planned one workweek at a time. Managers may change them when operating needs require attendance at a site.",
+      "text": "No. A holiday, PTO day, trip, or required onsite meeting does not create an extra remote day later. Schedules are planned one workweek at a time. Managers may change them when operating needs require attendance at a site."
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/49",
       "parent": {
         "$ref": "#/body"
       },
@@ -1026,23 +1743,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 481.656,
-            "r": 107.84399999999998,
-            "b": 470.55600000000004,
+            "t": 607.659,
+            "r": 274.7235000000001,
+            "b": 597.9465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            11
+            46
           ]
         }
       ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
+      "orig": "I work at a Southwest site. What is different?",
+      "text": "I work at a Southwest site. What is different?",
       "level": 1
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/50",
       "parent": {
         "$ref": "#/body"
       },
@@ -1054,22 +1771,297 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 455.88559999999995,
-            "r": 483.67920000000026,
-            "b": 369.6156,
+            "t": 588.0794,
+            "r": 480.94989999999956,
+            "b": 558.0818999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            619
+            290
           ]
         }
       ],
-      "orig": "An outdated example says employees usually keep about three days; the policy, not this FAQ, controls. This section is identified as NSH-HR-FAQ-01-P03-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "An outdated example says employees usually keep about three days; the policy, not this FAQ, controls. This section is identified as NSH-HR-FAQ-01-P03-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "NSH-HR-101-SW makes Friday a common onsite day for employees assigned to Southwest locations. If you need a one-day Friday exception, review the addendum and submit the form it identifies. Vacation, formal leave, and a company-announced site closure are handled through their own processes.",
+      "text": "NSH-HR-101-SW makes Friday a common onsite day for employees assigned to Southwest locations. If you need a one-day Friday exception, review the addendum and submit the form it identifies. Vacation, formal leave, and a company-announced site closure are handled through their own processes."
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 552.2189999999999,
+            "r": 365.7585000000002,
+            "b": 542.5065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            59
+          ]
+        }
+      ],
+      "orig": "Can my manager let me work Friday from home just this once?",
+      "text": "Can my manager let me work Friday from home just this once?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 532.6393999999999,
+            "r": 477.96189999999973,
+            "b": 502.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            271
+          ]
+        }
+      ],
+      "orig": "For a Southwest assignment, the Regional Director is the ordinary approver and the request needs the addendum's form. A quick chat with a manager does not complete that process. Outside the Southwest region, follow the schedule and approval method for your assigned site.",
+      "text": "For a Southwest assignment, the Regional Director is the ordinary approver and the request needs the addendum's form. A quick chat with a manager does not complete that process. Outside the Southwest region, follow the schedule and approval method for your assigned site."
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 496.779,
+            "r": 309.16350000000006,
+            "b": 487.0665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            52
+          ]
+        }
+      ],
+      "orig": "May I work from another state while visiting family?",
+      "text": "May I work from another state while visiting family?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 477.1994,
+            "r": 486.54409999999973,
+            "b": 447.2019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            244
+          ]
+        }
+      ],
+      "orig": "Not without advance written review. A different state or country can change payroll, tax, insurance, and employment obligations. Tell People Operations the proposed place and dates before booking around the assumption that work will be allowed.",
+      "text": "Not without advance written review. A different state or country can change payroll, tax, insurance, and employment obligations. Tell People Operations the proposed place and dates before booking around the assumption that work will be allowed."
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 441.339,
+            "r": 191.28,
+            "b": 431.6265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "What if the building closes?",
+      "text": "What if the building closes?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 421.7594,
+            "r": 445.8823999999997,
+            "b": 391.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            265
+          ]
+        }
+      ],
+      "orig": "Follow the official site notice. It will say whether employees work remotely, report elsewhere, use approved leave, or follow another continuity plan. An individual transportation problem is not the same as a building closure, so contact your manager for direction.",
+      "text": "Follow the official site notice. It will say whether employees work remotely, report elsewhere, use approved leave, or follow another continuity plan. An individual transportation problem is not the same as a building closure, so contact your manager for direction."
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 385.899,
+            "r": 235.044,
+            "b": 376.1865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            33
+          ]
+        }
+      ],
+      "orig": "Do I use my own computer at home?",
+      "text": "Do I use my own computer at home?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 366.31940000000003,
+            "r": 479.6218999999996,
+            "b": 336.3219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            226
+          ]
+        }
+      ],
+      "orig": "Company-managed equipment is the normal setup. Follow the device and security standards, including approved authentication and storage. Do not let household members use a company device or take it to an unapproved repair shop.",
+      "text": "Company-managed equipment is the normal setup. Follow the device and security standards, including approved authentication and storage. Do not let household members use a company device or take it to an unapproved repair shop."
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 330.459,
+            "r": 286.4100000000001,
+            "b": 320.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "Does remote work change my assigned office?",
+      "text": "Does remote work change my assigned office?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 310.87940000000003,
+            "r": 442.67029999999943,
+            "b": 292.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            175
+          ]
+        }
+      ],
+      "orig": "No. A routine remote schedule does not change the primary work location in your HR record. A transfer or location change requires written processing through People Operations.",
+      "text": "No. A routine remote schedule does not change the primary work location in your HR record. A transfer or location change requires written processing through People Operations."
+    },
+    {
+      "self_ref": "#/texts/61",
       "parent": {
         "$ref": "#/body"
       },
@@ -1096,7 +2088,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/62",
       "parent": {
         "$ref": "#/body"
       },
@@ -1123,7 +2115,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/63",
       "parent": {
         "$ref": "#/body"
       },
@@ -1150,7 +2142,7 @@
       "text": "NSH-HR-FAQ-01"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/64",
       "parent": {
         "$ref": "#/body"
       },
@@ -1177,7 +2169,7 @@
       "text": "People Operations Frequently Asked Questions"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/65",
       "parent": {
         "$ref": "#/body"
       },
@@ -1189,23 +2181,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 423.61499999999995,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 396.4779999999998,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            48
+            46
           ]
         }
       ],
-      "orig": "People Operations Frequently Asked Questions - 4",
-      "text": "People Operations Frequently Asked Questions - 4",
+      "orig": "People Operations FAQ - Departures and Changes",
+      "text": "People Operations FAQ - Departures and Changes",
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/66",
       "parent": {
         "$ref": "#/body"
       },
@@ -1217,23 +2209,51 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 176.69549999999995,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            15
+            24
           ]
         }
       ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
+      "orig": "Leaving Northstar Health",
+      "text": "Leaving Northstar Health",
       "level": 1
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 707.379,
+            "r": 223.9665,
+            "b": 697.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            33
+          ]
+        }
+      ],
+      "orig": "I gave notice. What happens next?",
+      "text": "I gave notice. What happens next?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/68",
       "parent": {
         "$ref": "#/body"
       },
@@ -1245,22 +2265,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 480.08200000000005,
-            "b": 615.8556,
+            "t": 687.7994,
+            "r": 463.4783999999995,
+            "b": 657.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            607
+            306
           ]
         }
       ],
-      "orig": "The FAQ informally calls PTO 'vacation days' and points employees to the active handbook. This section is identified as NSH-HR-FAQ-01-P04-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The FAQ informally calls PTO 'vacation days' and points employees to the active handbook. This section is identified as NSH-HR-FAQ-01-P04-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "People Operations opens an offboarding case and sends instructions. Your manager plans the work handoff, IT schedules access actions, Facilities handles building items, and Payroll receives authorized separation data. Keep business files in approved company locations rather than emailing them to yourself.",
+      "text": "People Operations opens an offboarding case and sends instructions. Your manager plans the work handoff, IT schedules access actions, Facilities handles building items, and Payroll receives authorized separation data. Keep business files in approved company locations rather than emailing them to yourself."
     },
     {
-      "self_ref": "#/texts/39",
+      "self_ref": "#/texts/69",
       "parent": {
         "$ref": "#/body"
       },
@@ -1272,23 +2292,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
+            "t": 651.939,
+            "r": 253.1250000000001,
+            "b": 642.2265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            38
           ]
         }
       ],
-      "orig": "Related policies",
-      "text": "Related policies",
+      "orig": "Where do I return my laptop and badge?",
+      "text": "Where do I return my laptop and badge?",
       "level": 1
     },
     {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/70",
       "parent": {
         "$ref": "#/body"
       },
@@ -1300,22 +2320,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 483.17320000000024,
-            "b": 492.7356,
+            "t": 632.3593999999999,
+            "r": 450.5303999999995,
+            "b": 602.3619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            619
+            227
           ]
         }
       ],
-      "orig": "An outdated example says employees usually keep about three days; the policy, not this FAQ, controls. This section is identified as NSH-HR-FAQ-01-P04-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "An outdated example says employees usually keep about three days; the policy, not this FAQ, controls. This section is identified as NSH-HR-FAQ-01-P04-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Use the designated return desk or the shipment method included in your separation instructions. Ask for or retain the receipt. The receipt shows custody of the item; it does not mean that every technical or HR step is complete.",
+      "text": "Use the designated return desk or the shipment method included in your separation instructions. Ask for or retain the receipt. The receipt shows custody of the item; it does not mean that every technical or HR step is complete."
     },
     {
-      "self_ref": "#/texts/41",
+      "self_ref": "#/texts/71",
       "parent": {
         "$ref": "#/body"
       },
@@ -1327,23 +2347,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 481.656,
-            "r": 169.224,
-            "b": 470.55600000000004,
+            "t": 596.499,
+            "r": 268.2765000000001,
+            "b": 586.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            20
+            42
           ]
         }
       ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
+      "orig": "What is \"the laptop thing\" people mention?",
+      "text": "What is \"the laptop thing\" people mention?",
       "level": 1
     },
     {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/72",
       "parent": {
         "$ref": "#/body"
       },
@@ -1355,22 +2375,325 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 455.88559999999995,
-            "r": 468.90399999999994,
-            "b": 369.6156,
+            "t": 576.9194,
+            "r": 439.9063999999996,
+            "b": 546.9218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            613
+            282
           ]
         }
       ],
-      "orig": "For the laptop thing, the FAQ says contact HR, while IT-OFF-5 contains the technical checklist. This section is identified as NSH-HR-FAQ-01-P04-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "For the laptop thing, the FAQ says contact HR, while IT-OFF-5 contains the technical checklist. This section is identified as NSH-HR-FAQ-01-P04-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "For the laptop thing, the FAQ says contact HR, while IT-OFF-5 contains the technical checklist. People Operations coordinates your instructions. IT uses its checklist to disable accounts, reconcile devices, and complete technical handling that an employee or manager cannot certify.",
+      "text": "For the laptop thing, the FAQ says contact HR, while IT-OFF-5 contains the technical checklist. People Operations coordinates your instructions. IT uses its checklist to disable accounts, reconcile devices, and complete technical handling that an employee or manager cannot certify."
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 541.059,
+            "r": 310.8960000000002,
+            "b": 531.3465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            51
+          ]
+        }
+      ],
+      "orig": "Can I keep working until the equipment is returned?",
+      "text": "Can I keep working until the equipment is returned?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 521.4793999999999,
+            "r": 452.36469999999963,
+            "b": 491.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            241
+          ]
+        }
+      ],
+      "orig": "No. Work ends at the authorized time even if an item is still in shipment. Access disablement is based on the separation instruction, not on the date a package arrives. Contact the offboarding coordinator if a carrier delay affects delivery.",
+      "text": "No. Work ends at the authorized time even if an item is still in shipment. Access disablement is based on the separation instruction, not on the date a package arrives. Contact the offboarding coordinator if a carrier delay affects delivery."
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 485.61899999999997,
+            "r": 296.91000000000014,
+            "b": 475.9065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            49
+          ]
+        }
+      ],
+      "orig": "May I wipe personal files from the laptop myself?",
+      "text": "May I wipe personal files from the laptop myself?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 466.0394,
+            "r": 473.1063999999996,
+            "b": 447.2019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            214
+          ]
+        }
+      ],
+      "orig": "Do not reset, erase, or reconfigure a company device. Ask the IT Service Desk how eligible personal material may be removed without affecting company records. IT alone confirms sanitation before a device is reused.",
+      "text": "Do not reset, erase, or reconfigure a company device. Ask the IT Service Desk how eligible personal material may be removed without affecting company records. IT alone confirms sanitation before a device is reused."
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 441.339,
+            "r": 211.7235,
+            "b": 431.6265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            32
+          ]
+        }
+      ],
+      "orig": "Is the exit interview mandatory?",
+      "text": "Is the exit interview mandatory?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 421.7594,
+            "r": 456.9711999999996,
+            "b": 391.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            275
+          ]
+        }
+      ],
+      "orig": "The ordinary exit interview is voluntary. People Operations may ask about work experience, supervision, or processes. A report involving safety, security, retaliation, or misconduct may be sent to the appropriate review channel instead of remaining only in an interview note.",
+      "text": "The ordinary exit interview is voluntary. People Operations may ask about work experience, supervision, or processes. A report involving safety, security, retaliation, or misconduct may be sent to the appropriate review channel instead of remaining only in an interview note."
+    },
+    {
+      "self_ref": "#/texts/79",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 385.899,
+            "r": 214.632,
+            "b": 376.1865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            29
+          ]
+        }
+      ],
+      "orig": "Transfers and Manager Changes",
+      "text": "Transfers and Manager Changes",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/80",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 367.899,
+            "r": 359.3010000000002,
+            "b": 358.1865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            60
+          ]
+        }
+      ],
+      "orig": "Do I need offboarding when I move to another Northstar role?",
+      "text": "Do I need offboarding when I move to another Northstar role?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/81",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 348.31940000000003,
+            "r": 480.0617999999997,
+            "b": 318.3219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            256
+          ]
+        }
+      ],
+      "orig": "A transfer can require selected tasks even though employment continues. The old and new managers identify which responsibilities, access, equipment, purchasing authority, and location assignments continue. Support teams decide what must end or be reissued.",
+      "text": "A transfer can require selected tasks even though employment continues. The old and new managers identify which responsibilities, access, equipment, purchasing authority, and location assignments continue. Support teams decide what must end or be reissued."
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 312.459,
+            "r": 341.2410000000002,
+            "b": 302.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            56
+          ]
+        }
+      ],
+      "orig": "My worksite in the HR system is wrong. Does that matter?",
+      "text": "My worksite in the HR system is wrong. Does that matter?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 292.87940000000003,
+            "r": 446.3803999999996,
+            "b": 274.04189999999994,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            219
+          ]
+        }
+      ],
+      "orig": "Yes. Assigned site can affect regional scheduling instructions, payroll administration, and facilities access. Ask your manager to initiate a correction; do not rely on a recurring exception to work around a bad record.",
+      "text": "Yes. Assigned site can affect regional scheduling instructions, payroll administration, and facilities access. Ask your manager to initiate a correction; do not rely on a recurring exception to work around a bad record."
+    },
+    {
+      "self_ref": "#/texts/84",
       "parent": {
         "$ref": "#/body"
       },
@@ -1397,7 +2720,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/85",
       "parent": {
         "$ref": "#/body"
       },
@@ -1424,7 +2747,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/86",
       "parent": {
         "$ref": "#/body"
       },
@@ -1451,7 +2774,7 @@
       "text": "NSH-HR-FAQ-01"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/87",
       "parent": {
         "$ref": "#/body"
       },
@@ -1478,7 +2801,7 @@
       "text": "People Operations Frequently Asked Questions"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/88",
       "parent": {
         "$ref": "#/body"
       },
@@ -1490,9 +2813,175 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 423.61499999999995,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 378.5579999999997,
+            "b": 732.942,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            46
+          ]
+        }
+      ],
+      "orig": "People Operations FAQ - Getting the Right Help",
+      "text": "People Operations FAQ - Getting the Right Help",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 725.379,
+            "r": 142.85399999999996,
+            "b": 715.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Contacts by Topic",
+      "text": "Contacts by Topic",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 707.379,
+            "r": 270.6180000000001,
+            "b": 697.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            40
+          ]
+        }
+      ],
+      "orig": "Who handles a routine handbook question?",
+      "text": "Who handles a routine handbook question?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 687.7994,
+            "r": 471.7700999999996,
+            "b": 657.8018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            238
+          ]
+        }
+      ],
+      "orig": "Use the People Operations service channel and identify the policy or topic. Include your department and assigned site when those details affect the answer. Avoid attaching confidential material unless the channel specifically requests it.",
+      "text": "Use the People Operations service channel and identify the policy or topic. Include your department and assigned site when those details affect the answer. Avoid attaching confidential material unless the channel specifically requests it."
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 651.939,
+            "r": 219.294,
+            "b": 642.2265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "Who fixes a posted pay problem?",
+      "text": "Who fixes a posted pay problem?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 632.3593999999999,
+            "r": 469.46269999999964,
+            "b": 602.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            280
+          ]
+        }
+      ],
+      "orig": "Payroll Support reviews amounts or deductions that appear on a pay statement. A question about PTO eligibility, leave status, employment category, or a future separation date begins with People Operations. The two functions coordinate when an authorized HR correction changes pay.",
+      "text": "Payroll Support reviews amounts or deductions that appear on a pay statement. A question about PTO eligibility, leave status, employment category, or a future separation date begins with People Operations. The two functions coordinate when an authorized HR correction changes pay."
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 596.499,
+            "r": 312.0615000000002,
+            "b": 586.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1501,40 +2990,12 @@
           ]
         }
       ],
-      "orig": "People Operations Frequently Asked Questions - 5",
-      "text": "People Operations Frequently Asked Questions - 5",
+      "orig": "Where do badge and building-access questions go?",
+      "text": "Where do badge and building-access questions go?",
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 5,
-          "bbox": {
-            "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            27
-          ]
-        }
-      ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/49",
+      "self_ref": "#/texts/95",
       "parent": {
         "$ref": "#/body"
       },
@@ -1546,22 +3007,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 483.17320000000024,
-            "b": 602.8956,
+            "t": 576.9194,
+            "r": 446.8119999999998,
+            "b": 558.0818999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            619
+            201
           ]
         }
       ],
-      "orig": "An outdated example says employees usually keep about three days; the policy, not this FAQ, controls. This section is identified as NSH-HR-FAQ-01-P05-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "An outdated example says employees usually keep about three days; the policy, not this FAQ, controls. This section is identified as NSH-HR-FAQ-01-P05-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Contact the site return desk or Facilities access team. A lost badge may also require an immediate security report. Do not borrow another employee's badge or ask a coworker to hold a secured door open.",
+      "text": "Contact the site return desk or Facilities access team. A lost badge may also require an immediate security report. Do not borrow another employee's badge or ask a coworker to hold a secured door open."
     },
     {
-      "self_ref": "#/texts/50",
+      "self_ref": "#/texts/96",
       "parent": {
         "$ref": "#/body"
       },
@@ -1573,23 +3034,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 591.816,
-            "r": 144.55199999999996,
-            "b": 580.716,
+            "t": 552.2189999999999,
+            "r": 258.3855000000001,
+            "b": 542.5065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            14
+            39
           ]
         }
       ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
+      "orig": "Where do device or sign-in problems go?",
+      "text": "Where do device or sign-in problems go?",
       "level": 1
     },
     {
-      "self_ref": "#/texts/51",
+      "self_ref": "#/texts/97",
       "parent": {
         "$ref": "#/body"
       },
@@ -1601,22 +3062,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 566.0456,
-            "r": 468.90399999999994,
-            "b": 479.7756,
+            "t": 532.6393999999999,
+            "r": 449.58419999999967,
+            "b": 513.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            613
+            202
           ]
         }
       ],
-      "orig": "For the laptop thing, the FAQ says contact HR, while IT-OFF-5 contains the technical checklist. This section is identified as NSH-HR-FAQ-01-P05-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "For the laptop thing, the FAQ says contact HR, while IT-OFF-5 contains the technical checklist. This section is identified as NSH-HR-FAQ-01-P05-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Use the IT Service Desk. For a suspected loss, theft, or compromise, follow the security incident channel as well. Never place a password, recovery secret, or authentication code in a general HR ticket.",
+      "text": "Use the IT Service Desk. For a suspected loss, theft, or compromise, follow the security incident channel as well. Never place a password, recovery secret, or authentication code in a general HR ticket."
     },
     {
-      "self_ref": "#/texts/52",
+      "self_ref": "#/texts/98",
       "parent": {
         "$ref": "#/body"
       },
@@ -1628,23 +3089,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 468.69599999999997,
-            "r": 183.19199999999995,
-            "b": 457.596,
+            "t": 507.93899999999996,
+            "r": 305.07900000000024,
+            "b": 498.2265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            21
+            52
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "What if I think a policy was applied inconsistently?",
+      "text": "What if I think a policy was applied inconsistently?",
       "level": 1
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/99",
       "parent": {
         "$ref": "#/body"
       },
@@ -1656,22 +3117,387 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 442.9256,
-            "r": 480.08200000000005,
-            "b": 369.6156,
+            "t": 488.3594,
+            "r": 467.5951999999996,
+            "b": 458.3619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            607
+            290
           ]
         }
       ],
-      "orig": "The FAQ informally calls PTO 'vacation days' and points employees to the active handbook. This section is identified as NSH-HR-FAQ-01-P05-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The FAQ informally calls PTO 'vacation days' and points employees to the active handbook. This section is identified as NSH-HR-FAQ-01-P05-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Start with your manager when appropriate, or ask the People Operations Partner for review. Provide the relevant dates, request history, assigned site, and written decision. A good-faith question about consistency will not reduce your eligibility or affect consideration of a future request.",
+      "text": "Start with your manager when appropriate, or ask the People Operations Partner for review. Provide the relevant dates, request history, assigned site, and written decision. A good-faith question about consistency will not reduce your eligibility or affect consideration of a future request."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/100",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 452.49899999999997,
+            "r": 204.1215,
+            "b": 442.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "How to Use Informal Guidance",
+      "text": "How to Use Informal Guidance",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/101",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 432.9194,
+            "r": 469.4460999999997,
+            "b": 402.9219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            257
+          ]
+        }
+      ],
+      "orig": "FAQ answers, orientation slides, and team messages are helpful navigation aids. They can become stale when a policy changes. Before relying on a number, deadline, form, or approver, open the linked current document and confirm its status and effective date.",
+      "text": "FAQ answers, orientation slides, and team messages are helpful navigation aids. They can become stale when a policy changes. Before relying on a number, deadline, form, or approver, open the linked current document and confirm its status and effective date."
+    },
+    {
+      "self_ref": "#/texts/102",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 395.4794,
+            "r": 465.76919999999967,
+            "b": 365.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            238
+          ]
+        }
+      ],
+      "orig": "Do not treat a coworker's prior outcome as a guarantee. Work location, employment category, timing, and the facts of the request may differ. People Operations can explain the governing process without discussing another employee's record.",
+      "text": "Do not treat a coworker's prior outcome as a guarantee. Work location, employment category, timing, and the facts of the request may differ. People Operations can explain the governing process without discussing another employee's record."
+    },
+    {
+      "self_ref": "#/texts/103",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 359.61899999999997,
+            "r": 149.8575,
+            "b": 349.9065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Related Documents",
+      "text": "Related Documents",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/104",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 340.0394,
+            "r": 211.09200000000007,
+            "b": 332.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "- NSH-HR-101, Employee Handbook 2026",
+      "text": "NSH-HR-101, Employee Handbook 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/105",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 324.9194,
+            "r": 289.9669000000001,
+            "b": 317.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            53
+          ]
+        }
+      ],
+      "orig": "- NSH-HR-101-SW, Employee Handbook Southwest Addendum",
+      "text": "NSH-HR-101-SW, Employee Handbook Southwest Addendum",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/106",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 309.7994,
+            "r": 231.8503000000001,
+            "b": 302.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "- NSH-HR-240, Employee Offboarding Standard",
+      "text": "NSH-HR-240, Employee Offboarding Standard",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/107",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 294.67940000000004,
+            "r": 264.61040000000014,
+            "b": 287.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            51
+          ]
+        }
+      ],
+      "orig": "- NSH-HR-330, Leave of Absence and PTO Coordination",
+      "text": "NSH-HR-330, Leave of Absence and PTO Coordination",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/108",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 279.5594000000001,
+            "r": 262.26980000000015,
+            "b": 271.8819000000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            54
+          ]
+        }
+      ],
+      "orig": "- NSH-IT-225, Technical Offboarding Checklist IT-OFF-5",
+      "text": "NSH-IT-225, Technical Offboarding Checklist IT-OFF-5",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/109",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 266.019,
+            "r": 131.1885,
+            "b": 256.3065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "FAQ Ownership",
+      "text": "FAQ Ownership",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/110",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 246.43939999999998,
+            "r": 478.6590999999996,
+            "b": 216.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            278
+          ]
+        }
+      ],
+      "orig": "People Operations reviews this FAQ periodically and updates links when processes change. The Director of People Operations owns the page. Employees who find a broken link, obsolete example, or unclear answer should report it through the service channel and identify the heading.",
+      "text": "People Operations reviews this FAQ periodically and updates links when processes change. The Director of People Operations owns the page. Employees who find a broken link, obsolete example, or unclear answer should report it through the service channel and identify the heading."
+    },
+    {
+      "self_ref": "#/texts/111",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 210.57899999999995,
+            "r": 121.85399999999998,
+            "b": 200.86649999999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "Revision Note",
+      "text": "Revision Note",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/112",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 190.99939999999992,
+            "r": 444.9942999999996,
+            "b": 172.16190000000006,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            210
+          ]
+        }
+      ],
+      "orig": "Revision 2026.1 reorganized questions around time off, remote work, leave, and departures. The historical three-day carryover example remains visible only to explain why it must not be used as the current rule.",
+      "text": "Revision 2026.1 reorganized questions around time off, remote work, leave, and departures. The historical three-day carryover example remains visible only to explain why it must not be used as the current rule."
+    },
+    {
+      "self_ref": "#/texts/113",
       "parent": {
         "$ref": "#/body"
       },
@@ -1698,7 +3524,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/114",
       "parent": {
         "$ref": "#/body"
       },

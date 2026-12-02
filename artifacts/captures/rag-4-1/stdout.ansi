@@ -1,15 +1,16 @@
 [36mChunks planos frente a una pregunta de síntesis distante
+caso mostrado=primera pregunta de síntesis en el eval congelado; sin selección por resultado
 backend=PostgreSQL + pgvector exacto; filtro de tenant/ACL/documento en SQL
 db=18.6 pgvector=0.8.6
-query_id=q31 pregunta=What evidence keeps an outage handoff continuous from activation through shift change and closeout?
-gold_pages=[22, 37, 45]
-flat_recall_at_5=0.0000 flat_mrr_at_10=0.0000
-span_coverage_at_5=0.0000 n=5
+query_id=q29 pregunta=Summarize the opening, EHR downtime, and final closeout checkpoints for a site lead.
+gold_pages=[3, 22, 45]
+flat_recall_at_5=1.0000 flat_mrr_at_10=0.3333
+span_coverage_at_5=0.3333 n=5
 hojas planas
-  01 northstar-health:NSH-OPS-410:2026.1:a6f177a86aad:0059 dense=0.66569
-  02 northstar-health:NSH-OPS-410:2026.1:9ae0790dc619:0131 dense=0.65295
-  03 northstar-health:NSH-OPS-410:2026.1:d8fa30a8816d:0050 dense=0.65277
-  04 northstar-health:NSH-OPS-410:2026.1:b37129907d63:0110 dense=0.65140
-  05 northstar-health:NSH-OPS-410:2026.1:8f5d21020b0a:0053 dense=0.64345
-resultado={"flat_recall_at_5": 0.0, "span_coverage_at_5": 0.0, "mean_span_coverage_at_5": 0.4, "n": 5, "distant_pages": [22, 37, 45]}
+  01 northstar-health:NSH-OPS-410:2026.1:1947879281f7:0076 dense=0.64795
+  02 northstar-health:NSH-OPS-410:2026.1:ad93d51f0f05:0043 dense=0.63018
+  03 northstar-health:NSH-OPS-410:2026.1:6924b0e0f247:0088 dense=0.62974
+  04 northstar-health:NSH-OPS-410:2026.1:b2a69cf64e5f:0021 dense=0.62431
+  05 northstar-health:NSH-OPS-410:2026.1:9b02ce657726:0075 dense=0.62275
+resultado={"flat_recall_at_5": 1.0, "span_coverage_at_5": 0.3333333333333333, "mean_span_coverage_at_5": 0.5333333333333333, "n": 5, "distant_pages": [3, 22, 45]}
 [0m

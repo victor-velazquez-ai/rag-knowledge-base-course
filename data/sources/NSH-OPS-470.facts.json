@@ -1,0 +1,15 @@
+[
+  {"fact_id":"NSH-OPS-470-F01","statement":"OPS-S1 acknowledgment.","value":"Immediate","section":"Controlling Severity Table"},
+  {"fact_id":"NSH-OPS-470-F02","statement":"OPS-S1 executive update interval.","value":"15 minutes","section":"Controlling Severity Table"},
+  {"fact_id":"NSH-OPS-470-F03","statement":"OPS-S1 coordination code.","value":"OPS-WAR-1","section":"Controlling Severity Table"},
+  {"fact_id":"NSH-OPS-470-F04","statement":"OPS-S2 acknowledgment interval.","value":"30 minutes","section":"Controlling Severity Table"},
+  {"fact_id":"NSH-OPS-470-F05","statement":"OPS-S2 executive update interval.","value":"60 minutes","section":"Controlling Severity Table"},
+  {"fact_id":"NSH-OPS-470-F06","statement":"OPS-S2 coordination code.","value":"OPS-WAR-2","section":"Controlling Severity Table"},
+  {"fact_id":"NSH-OPS-470-F07","statement":"OPS-S3 acknowledgment interval.","value":"2 hours","section":"Controlling Severity Table"},
+  {"fact_id":"NSH-OPS-470-F08","statement":"OPS-S3 executive review timing.","value":"Next business review","section":"Controlling Severity Table"},
+  {"fact_id":"NSH-OPS-470-F09","statement":"OPS-S3 coordination code.","value":"OPS-LOG-3","section":"Controlling Severity Table"},
+  {"fact_id":"NSH-OPS-470-F10","statement":"OPS-S4 acknowledgment interval.","value":"1 business day","section":"Controlling Severity Table"},
+  {"fact_id":"NSH-OPS-470-F11","statement":"OPS-S4 executive update requirement.","value":"Not required","section":"Controlling Severity Table"},
+  {"fact_id":"NSH-OPS-470-F12","statement":"OPS-S4 coordination code.","value":"OPS-LOG-4","section":"Controlling Severity Table"},
+  {"fact_id":"NSH-OPS-470-F13","statement":"Security priorities remain distinct from operational severity.","value":"SEC-P1 through SEC-P4","section":"Severity Families"}
+]

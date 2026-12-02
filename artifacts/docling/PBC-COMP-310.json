@@ -4,7 +4,7 @@
   "name": "PBC-COMP-310",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 1069147329447853581,
+    "binary_hash": 15422773813156169972,
     "filename": "PBC-COMP-310.pdf"
   },
   "furniture": {
@@ -184,13 +184,151 @@
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/91"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/92"
+      },
+      {
+        "$ref": "#/texts/93"
+      },
+      {
+        "$ref": "#/texts/94"
+      },
+      {
+        "$ref": "#/texts/95"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/87"
+        },
+        {
+          "$ref": "#/texts/88"
+        },
+        {
+          "$ref": "#/texts/89"
+        },
+        {
+          "$ref": "#/texts/90"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -259,9 +397,9 @@
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -287,9 +425,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 716.37,
-            "r": 339.3899999999999,
-            "b": 702.495,
+            "t": 725.0120000000001,
+            "r": 320.2199999999999,
+            "b": 712.062,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -315,19 +453,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 704.499,
+            "r": 93.85049999999998,
+            "b": 694.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            7
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Purpose",
+      "text": "Purpose",
       "level": 1
     },
     {
@@ -343,19 +481,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 664.6856,
-            "r": 488.8128000000001,
-            "b": 591.3756,
+            "t": 684.9194,
+            "r": 440.8359999999997,
+            "b": 643.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            575
+            336
           ]
         }
       ],
-      "orig": "Pinebridge operational incidents are submitted within 36 hours. This section is identified as PBC-COMP-310-P01-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge operational incidents are submitted within 36 hours. This section is identified as PBC-COMP-310-P01-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This policy establishes how Pinebridge Care personnel recognize, preserve, report, and route operational incidents. Its goal is timely internal review and reliable business records. It does not replace emergency services, facilities response, information-security procedures, or any legal notification directed by the Compliance Office.",
+      "text": "This policy establishes how Pinebridge Care personnel recognize, preserve, report, and route operational incidents. Its goal is timely internal review and reliable business records. It does not replace emergency services, facilities response, information-security procedures, or any legal notification directed by the Compliance Office."
     },
     {
       "self_ref": "#/texts/6",
@@ -370,19 +508,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
+            "t": 637.899,
+            "r": 83.35049999999998,
+            "b": 628.1865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            22
+            5
           ]
         }
       ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
+      "orig": "Scope",
+      "text": "Scope",
       "level": 1
     },
     {
@@ -398,50 +536,22 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 492.35479999999995,
-            "b": 481.2156,
+            "t": 618.3194,
+            "r": 458.3821999999997,
+            "b": 577.1619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            548
+            408
           ]
         }
       ],
-      "orig": "The controlling form is PBC-FRM-310. This section is identified as PBC-COMP-310-P01-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The controlling form is PBC-FRM-310. This section is identified as PBC-COMP-310-P01-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The policy applies to staff working in clinical operations and compliance who observe or receive notice of an event affecting scheduling, staffing coordination, rooms, supplies, vendor activity, business records, or routine site operations. An employee who is unsure whether an occurrence qualifies should send the available information to the Compliance Office rather than delay while trying to classify it.",
+      "text": "The policy applies to staff working in clinical operations and compliance who observe or receive notice of an event affecting scheduling, staffing coordination, rooms, supplies, vendor activity, business records, or routine site operations. An employee who is unsure whether an occurrence qualifies should send the available information to the Compliance Office rather than delay while trying to classify it."
     },
     {
       "self_ref": "#/texts/8",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 1,
-          "bbox": {
-            "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            36
-          ]
-        }
-      ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/9",
       "parent": {
         "$ref": "#/body"
       },
@@ -453,22 +563,213 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 444.3656,
-            "r": 481.8667999999999,
-            "b": 371.05559999999997,
+            "t": 569.7194,
+            "r": 471.7451999999997,
+            "b": 539.7219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            563
+            300
           ]
         }
       ],
-      "orig": "Northstar's 24-hour rule and NSH form do not apply. This section is identified as PBC-COMP-310-P01-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Northstar's 24-hour rule and NSH form do not apply. This section is identified as PBC-COMP-310-P01-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This document covers operational facts only. Reports must not include patient names, medical details, diagnoses, treatment information, or copied clinical records. If sensitive information may be involved, stop copying or forwarding material and contact the Privacy Officer for handling instructions.",
+      "text": "This document covers operational facts only. Reports must not include patient names, medical details, diagnoses, treatment information, or copied clinical records. If sensitive information may be involved, stop copying or forwarding material and contact the Privacy Officer for handling instructions."
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 533.859,
+            "r": 149.86799999999997,
+            "b": 524.1465000000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "Policy Requirement",
+      "text": "Policy Requirement",
+      "level": 1
     },
     {
       "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 514.2794,
+            "r": 476.3682999999997,
+            "b": 473.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            382
+          ]
+        }
+      ],
+      "orig": "Pinebridge operational incidents are submitted within 36 hours. The period begins when a Pinebridge staff member first observes the event or receives credible notice of it, not when a manager later reviews the matter. Submission within the period is required even when the cause, impact, or responsible party remains uncertain. A preliminary report may be supplemented after review.",
+      "text": "Pinebridge operational incidents are submitted within 36 hours. The period begins when a Pinebridge staff member first observes the event or receives credible notice of it, not when a manager later reviews the matter. Submission within the period is required even when the cause, impact, or responsible party remains uncertain. A preliminary report may be supplemented after review."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 465.67940000000004,
+            "r": 466.2173999999996,
+            "b": 435.6819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            258
+          ]
+        }
+      ],
+      "orig": "The controlling form is PBC-FRM-310. It is the official intake record for this policy and must be used for new reports, updates, and closure notes. Email, chat, a shift log, or a vendor message can preserve immediate facts, but none substitutes for the form.",
+      "text": "The controlling form is PBC-FRM-310. It is the official intake record for this policy and must be used for new reports, updates, and closure notes. Email, chat, a shift log, or a vendor message can preserve immediate facts, but none substitutes for the form."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 429.81899999999996,
+            "r": 106.09349999999998,
+            "b": 420.1065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Definitions",
+      "text": "Definitions",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 410.2394,
+            "r": 452.82119999999964,
+            "b": 380.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            263
+          ]
+        }
+      ],
+      "orig": "Operational incident means an unplanned event or process failure that disrupts or could reasonably disrupt administrative operations, access to a work area, supply availability, staffing coordination, scheduling, record availability, or vendor-supported services.",
+      "text": "Operational incident means an unplanned event or process failure that disrupts or could reasonably disrupt administrative operations, access to a work area, supply availability, staffing coordination, scheduling, record availability, or vendor-supported services."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 372.7994,
+            "r": 457.88419999999974,
+            "b": 342.8019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            261
+          ]
+        }
+      ],
+      "orig": "Reporter means the person who first submits PBC-FRM-310. Incident coordinator means the role assigned by Compliance to organize follow-up. Immediate control means a temporary action that limits further operational impact without changing or concealing evidence.",
+      "text": "Reporter means the person who first submits PBC-FRM-310. Incident coordinator means the role assigned by Compliance to organize follow-up. Immediate control means a temporary action that limits further operational impact without changing or concealing evidence."
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 335.3594,
+            "r": 458.81379999999956,
+            "b": 305.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            237
+          ]
+        }
+      ],
+      "orig": "Questions about whether an occurrence is operational, technical, facilities-related, or compliance-related should not delay intake. Compliance may revise the classification and involve the correct owner after receiving the initial facts.",
+      "text": "Questions about whether an occurrence is operational, technical, facilities-related, or compliance-related should not delay intake. Compliance may revise the classification and involve the correct owner after receiving the initial facts."
+    },
+    {
+      "self_ref": "#/texts/16",
       "parent": {
         "$ref": "#/body"
       },
@@ -495,7 +796,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/17",
       "parent": {
         "$ref": "#/body"
       },
@@ -522,7 +823,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/18",
       "parent": {
         "$ref": "#/body"
       },
@@ -549,7 +850,7 @@
       "text": "PBC-COMP-310"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/19",
       "parent": {
         "$ref": "#/body"
       },
@@ -576,7 +877,7 @@
       "text": "Incident Reporting and Notification 2026"
     },
     {
-      "self_ref": "#/texts/14",
+      "self_ref": "#/texts/20",
       "parent": {
         "$ref": "#/body"
       },
@@ -588,23 +889,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 371.0699999999999,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 191.084,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            44
+            19
           ]
         }
       ],
-      "orig": "Incident Reporting and Notification 2026 - 2",
-      "text": "Incident Reporting and Notification 2026 - 2",
+      "orig": "Reporting Procedure",
+      "text": "Reporting Procedure",
       "level": 1
     },
     {
-      "self_ref": "#/texts/15",
+      "self_ref": "#/texts/21",
       "parent": {
         "$ref": "#/body"
       },
@@ -616,64 +917,9 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            23
-          ]
-        }
-      ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/16",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 492.35479999999995,
-            "b": 615.8556,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            548
-          ]
-        }
-      ],
-      "orig": "The controlling form is PBC-FRM-310. This section is identified as PBC-COMP-310-P02-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The controlling form is PBC-FRM-310. This section is identified as PBC-COMP-310-P02-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/17",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
+            "t": 725.379,
+            "r": 145.19549999999998,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -682,12 +928,12 @@
           ]
         }
       ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
+      "orig": "Immediate Actions",
+      "text": "Immediate Actions",
       "level": 1
     },
     {
-      "self_ref": "#/texts/18",
+      "self_ref": "#/texts/22",
       "parent": {
         "$ref": "#/body"
       },
@@ -699,22 +945,103 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 481.36079999999987,
-            "b": 505.6956,
+            "t": 705.7994,
+            "r": 470.35079999999965,
+            "b": 686.9618999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            563
+            180
           ]
         }
       ],
-      "orig": "Northstar's 24-hour rule and NSH form do not apply. This section is identified as PBC-COMP-310-P02-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Northstar's 24-hour rule and NSH form do not apply. This section is identified as PBC-COMP-310-P02-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "1. Protect people from an obvious physical hazard. Call emergency services when there is an immediate threat to life or safety, then follow the applicable site emergency procedure.",
+      "text": "1. Protect people from an obvious physical hazard. Call emergency services when there is an immediate threat to life or safety, then follow the applicable site emergency procedure."
     },
     {
-      "self_ref": "#/texts/19",
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 679.5193999999999,
+            "r": 458.84699999999964,
+            "b": 660.6818999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            118
+          ]
+        }
+      ],
+      "orig": "2. Stop the affected administrative task when continuing could increase harm, loss, confusion, or unauthorized access.",
+      "text": "2. Stop the affected administrative task when continuing could increase harm, loss, confusion, or unauthorized access."
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 653.2393999999999,
+            "r": 462.06739999999957,
+            "b": 634.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            205
+          ]
+        }
+      ],
+      "orig": "3. Preserve the scene and available business records. Do not repair a device, discard packaging, alter a log, or ask a vendor to overwrite a record unless a designated response lead authorizes that action.",
+      "text": "3. Preserve the scene and available business records. Do not repair a device, discard packaging, alter a log, or ask a vendor to overwrite a record unless a designated response lead authorizes that action."
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 626.9594,
+            "r": 429.8052999999997,
+            "b": 608.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            145
+          ]
+        }
+      ],
+      "orig": "4. Notify the on-duty site lead that an incident report is being opened. Notification does not transfer the reporter's duty to submit the intake.",
+      "text": "4. Notify the on-duty site lead that an incident report is being opened. Notification does not transfer the reporter's duty to submit the intake."
+    },
+    {
+      "self_ref": "#/texts/26",
       "parent": {
         "$ref": "#/body"
       },
@@ -726,23 +1053,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 228.53999999999996,
-            "b": 483.516,
+            "t": 602.259,
+            "r": 181.92449999999997,
+            "b": 592.5465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            22
           ]
         }
       ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
+      "orig": "Completing PBC-FRM-310",
+      "text": "Completing PBC-FRM-310",
       "level": 1
     },
     {
-      "self_ref": "#/texts/20",
+      "self_ref": "#/texts/27",
       "parent": {
         "$ref": "#/body"
       },
@@ -754,22 +1081,186 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 489.31880000000007,
-            "b": 395.5356,
+            "t": 582.6794,
+            "r": 443.14339999999964,
+            "b": 541.5219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            575
+            354
           ]
         }
       ],
-      "orig": "Pinebridge operational incidents are submitted within 36 hours. This section is identified as PBC-COMP-310-P02-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge operational incidents are submitted within 36 hours. This section is identified as PBC-COMP-310-P02-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The reporter enters the date and local time observed, site or function affected, a factual description, the current operational impact, known witnesses by role, temporary controls already taken, and the location of supporting records. Use plain descriptions of what happened. Avoid conclusions about intent, fault, legal exposure, or disciplinary action.",
+      "text": "The reporter enters the date and local time observed, site or function affected, a factual description, the current operational impact, known witnesses by role, temporary controls already taken, and the location of supporting records. Use plain descriptions of what happened. Avoid conclusions about intent, fault, legal exposure, or disciplinary action."
     },
     {
-      "self_ref": "#/texts/21",
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 534.0794,
+            "r": 454.69699999999955,
+            "b": 504.0819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            298
+          ]
+        }
+      ],
+      "orig": "When an incident continues over more than one shift, record the discovery time and state that the end time is unknown. The incoming shift adds a dated update rather than editing the original account. If a vendor first identified the problem, attach the vendor notice or record where it is retained.",
+      "text": "When an incident continues over more than one shift, record the discovery time and state that the end time is unknown. The incoming shift adds a dated update rather than editing the original account. If a vendor first identified the problem, attach the vendor notice or record where it is retained."
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 498.219,
+            "r": 148.69199999999998,
+            "b": 488.5065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Submission Timing",
+      "text": "Submission Timing",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 478.6394,
+            "r": 471.77839999999975,
+            "b": 448.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            330
+          ]
+        }
+      ],
+      "orig": "The 36-hour deadline applies on weekends, holidays, and scheduled days off. A reporter who cannot access the form should give the Compliance Office the core facts by an approved business channel before the deadline, then complete PBC-FRM-310 when access returns. The later form must cite the time and method of the initial notice.",
+      "text": "The 36-hour deadline applies on weekends, holidays, and scheduled days off. A reporter who cannot access the form should give the Compliance Office the core facts by an approved business channel before the deadline, then complete PBC-FRM-310 when access returns. The later form must cite the time and method of the initial notice."
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 441.1994,
+            "r": 450.0738999999996,
+            "b": 411.2019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            293
+          ]
+        }
+      ],
+      "orig": "Managers may help gather information, but they may not hold a report for local investigation or approval. An incomplete timely filing is preferable to a polished late filing. The reporter should mark unknown fields as \"pending\" and identify the role expected to supply the missing information.",
+      "text": "Managers may help gather information, but they may not hold a report for local investigation or approval. An incomplete timely filing is preferable to a polished late filing. The reporter should mark unknown fields as \"pending\" and identify the role expected to supply the missing information."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 405.339,
+            "r": 141.68849999999995,
+            "b": 395.6265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Duplicate Reports",
+      "text": "Duplicate Reports",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 385.7594,
+            "r": 462.54879999999963,
+            "b": 355.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            322
+          ]
+        }
+      ],
+      "orig": "Compliance links reports that concern the same event. Staff should not delete a submission merely because another employee reported the occurrence. Each firsthand account can add a distinct observation. The incident coordinator decides whether records are merged, cross-referenced, or retained as separate related matters.",
+      "text": "Compliance links reports that concern the same event. Staff should not delete a submission merely because another employee reported the occurrence. Each firsthand account can add a distinct observation. The incident coordinator decides whether records are merged, cross-referenced, or retained as separate related matters."
+    },
+    {
+      "self_ref": "#/texts/34",
       "parent": {
         "$ref": "#/body"
       },
@@ -796,7 +1287,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/35",
       "parent": {
         "$ref": "#/body"
       },
@@ -823,7 +1314,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/36",
       "parent": {
         "$ref": "#/body"
       },
@@ -850,7 +1341,7 @@
       "text": "PBC-COMP-310"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/37",
       "parent": {
         "$ref": "#/body"
       },
@@ -877,7 +1368,7 @@
       "text": "Incident Reporting and Notification 2026"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/38",
       "parent": {
         "$ref": "#/body"
       },
@@ -889,23 +1380,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 371.0699999999999,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 276.67999999999995,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            44
+            34
           ]
         }
       ],
-      "orig": "Incident Reporting and Notification 2026 - 3",
-      "text": "Incident Reporting and Notification 2026 - 3",
+      "orig": "Triage, Notification, and Evidence",
+      "text": "Triage, Notification, and Evidence",
       "level": 1
     },
     {
-      "self_ref": "#/texts/26",
+      "self_ref": "#/texts/39",
       "parent": {
         "$ref": "#/body"
       },
@@ -917,23 +1408,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 145.78349999999998,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            17
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "Compliance Triage",
+      "text": "Compliance Triage",
       "level": 1
     },
     {
-      "self_ref": "#/texts/27",
+      "self_ref": "#/texts/40",
       "parent": {
         "$ref": "#/body"
       },
@@ -945,50 +1436,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 481.36079999999987,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 481.8960999999996,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            563
+            310
           ]
         }
       ],
-      "orig": "Northstar's 24-hour rule and NSH form do not apply. This section is identified as PBC-COMP-310-P03-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Northstar's 24-hour rule and NSH form do not apply. This section is identified as PBC-COMP-310-P03-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The Compliance Intake Coordinator reviews the submission for completeness, operational urgency, and the need for another response function. Triage assigns an incident coordinator, a working classification, and a follow-up date. Classification may change as facts develop; the original report remains unchanged.",
+      "text": "The Compliance Intake Coordinator reviews the submission for completeness, operational urgency, and the need for another response function. Triage assigns an incident coordinator, a working classification, and a follow-up date. Classification may change as facts develop; the original report remains unchanged."
     },
     {
-      "self_ref": "#/texts/28",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 3,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 146.544,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            16
-          ]
-        }
-      ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/41",
       "parent": {
         "$ref": "#/body"
       },
@@ -1000,22 +1463,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 488.8128000000001,
-            "b": 505.6956,
+            "t": 668.3593999999999,
+            "r": 484.6599999999996,
+            "b": 627.2018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            575
+            376
           ]
         }
       ],
-      "orig": "Pinebridge operational incidents are submitted within 36 hours. This section is identified as PBC-COMP-310-P03-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge operational incidents are submitted within 36 hours. This section is identified as PBC-COMP-310-P03-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Events involving a building condition go to the Facilities Lead. Technology availability, account access, or suspected security activity goes to the IT Service Desk or Information Security. Vendor performance issues are shared with Procurement. Workforce conduct questions are routed to People Operations. These referrals supplement the compliance record and do not cancel it.",
+      "text": "Events involving a building condition go to the Facilities Lead. Technology availability, account access, or suspected security activity goes to the IT Service Desk or Information Security. Vendor performance issues are shared with Procurement. Workforce conduct questions are routed to People Operations. These referrals supplement the compliance record and do not cancel it."
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/42",
       "parent": {
         "$ref": "#/body"
       },
@@ -1027,23 +1490,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 107.84399999999998,
-            "b": 483.516,
+            "t": 621.3389999999999,
+            "r": 156.273,
+            "b": 611.6265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            11
+            22
           ]
         }
       ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
+      "orig": "Internal Notifications",
+      "text": "Internal Notifications",
       "level": 1
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/43",
       "parent": {
         "$ref": "#/body"
       },
@@ -1055,22 +1518,213 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 492.8608,
-            "b": 395.5356,
+            "t": 601.7593999999999,
+            "r": 466.23399999999964,
+            "b": 571.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            548
+            335
           ]
         }
       ],
-      "orig": "The controlling form is PBC-FRM-310. This section is identified as PBC-COMP-310-P03-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The controlling form is PBC-FRM-310. This section is identified as PBC-COMP-310-P03-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The incident coordinator determines who needs operational notice. Notices contain only the facts necessary for the recipient to act. Broad distribution lists and informal group chats are not appropriate for incident detail. External statements, regulator contact, and legal notices may be made only by an authorized corporate function.",
+      "text": "The incident coordinator determines who needs operational notice. Notices contain only the facts necessary for the recipient to act. Broad distribution lists and informal group chats are not appropriate for incident detail. External statements, regulator contact, and legal notices may be made only by an authorized corporate function."
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 564.3194,
+            "r": 487.8388999999998,
+            "b": 534.3218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            334
+          ]
+        }
+      ],
+      "orig": "Northstar's 24-hour rule and NSH form do not apply. Pinebridge personnel must not use another company's document number, timing rule, or submission address when creating a Pinebridge record. A template received from a former employer or outside partner should be set aside and reported to the Compliance Office if it caused confusion.",
+      "text": "Northstar's 24-hour rule and NSH form do not apply. Pinebridge personnel must not use another company's document number, timing rule, or submission address when creating a Pinebridge record. A template received from a former employer or outside partner should be set aside and reported to the Compliance Office if it caused confusion."
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 528.459,
+            "r": 145.7835,
+            "b": 518.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Evidence Handling",
+      "text": "Evidence Handling",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 508.87940000000003,
+            "r": 481.41469999999947,
+            "b": 467.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            380
+          ]
+        }
+      ],
+      "orig": "Evidence may include access logs, photographs of an operational condition, service tickets, delivery records, schedules, equipment identifiers, vendor correspondence, or contemporaneous notes. Store supporting items in the approved incident record location and reference them from PBC-FRM-310. Do not paste passwords, private keys, or sensitive personal information into the form.",
+      "text": "Evidence may include access logs, photographs of an operational condition, service tickets, delivery records, schedules, equipment identifiers, vendor correspondence, or contemporaneous notes. Store supporting items in the approved incident record location and reference them from PBC-FRM-310. Do not paste passwords, private keys, or sensitive personal information into the form."
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 460.2794,
+            "r": 470.8155999999995,
+            "b": 430.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            286
+          ]
+        }
+      ],
+      "orig": "Preserve original timestamps and file names when practical. If a screenshot is necessary, include enough context to show the source and time without exposing unrelated information. The person collecting an item records when it was obtained, where it came from, and whether it is a copy.",
+      "text": "Preserve original timestamps and file names when practical. If a screenshot is necessary, include enough context to show the source and time without exposing unrelated information. The person collecting an item records when it was obtained, where it came from, and whether it is a copy."
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 424.419,
+            "r": 146.92799999999997,
+            "b": 414.7065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Follow-Up Updates",
+      "text": "Follow-Up Updates",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 404.8394,
+            "r": 465.33759999999967,
+            "b": 374.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            273
+          ]
+        }
+      ],
+      "orig": "Updates distinguish confirmed facts from open questions. Each entry identifies the authoring role, entry time, action taken, and next expected step. Material corrections are made by an added note that explains the change; the original statement is not silently overwritten.",
+      "text": "Updates distinguish confirmed facts from open questions. Each entry identifies the authoring role, entry time, action taken, and next expected step. Material corrections are made by an added note that explains the change; the original statement is not silently overwritten."
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 367.3994,
+            "r": 467.59519999999964,
+            "b": 348.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            214
+          ]
+        }
+      ],
+      "orig": "When an attachment is replaced with a clearer copy, retain the source reference and explain why the newer item was added. Evidence should remain understandable to a reviewer who did not participate in the response.",
+      "text": "When an attachment is replaced with a clearer copy, retain the source reference and explain why the newer item was added. Evidence should remain understandable to a reviewer who did not participate in the response."
+    },
+    {
+      "self_ref": "#/texts/51",
       "parent": {
         "$ref": "#/body"
       },
@@ -1097,7 +1751,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/52",
       "parent": {
         "$ref": "#/body"
       },
@@ -1124,7 +1778,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/53",
       "parent": {
         "$ref": "#/body"
       },
@@ -1151,7 +1805,7 @@
       "text": "PBC-COMP-310"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/54",
       "parent": {
         "$ref": "#/body"
       },
@@ -1178,7 +1832,7 @@
       "text": "Incident Reporting and Notification 2026"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/55",
       "parent": {
         "$ref": "#/body"
       },
@@ -1190,23 +1844,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 371.0699999999999,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 266.57199999999995,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            44
+            31
           ]
         }
       ],
-      "orig": "Incident Reporting and Notification 2026 - 4",
-      "text": "Incident Reporting and Notification 2026 - 4",
+      "orig": "Responsibilities and Exceptions",
+      "text": "Responsibilities and Exceptions",
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/56",
       "parent": {
         "$ref": "#/body"
       },
@@ -1218,23 +1872,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 179.03700000000006,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            15
+            25
           ]
         }
       ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
+      "orig": "Reporter Responsibilities",
+      "text": "Reporter Responsibilities",
       "level": 1
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/57",
       "parent": {
         "$ref": "#/body"
       },
@@ -1246,22 +1900,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 488.8128000000001,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 451.9164999999996,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            575
+            304
           ]
         }
       ],
-      "orig": "Pinebridge operational incidents are submitted within 36 hours. This section is identified as PBC-COMP-310-P04-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge operational incidents are submitted within 36 hours. This section is identified as PBC-COMP-310-P04-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Reporters take immediate safe action, submit the intake on time, preserve available records, and respond to reasonable follow-up requests. They are not expected to determine root cause or select a final classification. Good-faith reporting is required even when an event involves the reporter's own work.",
+      "text": "Reporters take immediate safe action, submit the intake on time, preserve available records, and respond to reasonable follow-up requests. They are not expected to determine root cause or select a final classification. Good-faith reporting is required even when an event involves the reporter's own work."
     },
     {
-      "self_ref": "#/texts/39",
+      "self_ref": "#/texts/58",
       "parent": {
         "$ref": "#/body"
       },
@@ -1273,23 +1927,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
+            "t": 669.939,
+            "r": 199.45950000000008,
+            "b": 660.2265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            27
           ]
         }
       ],
-      "orig": "Related policies",
-      "text": "Related policies",
+      "orig": "Management Responsibilities",
+      "text": "Management Responsibilities",
       "level": 1
     },
     {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/59",
       "parent": {
         "$ref": "#/body"
       },
@@ -1301,22 +1955,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 492.35479999999995,
-            "b": 505.6956,
+            "t": 650.3593999999999,
+            "r": 463.4285999999996,
+            "b": 620.3619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            548
+            327
           ]
         }
       ],
-      "orig": "The controlling form is PBC-FRM-310. This section is identified as PBC-COMP-310-P04-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The controlling form is PBC-FRM-310. This section is identified as PBC-COMP-310-P04-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Site and department managers make staff available for interviews, maintain operations during review, and carry out approved corrective actions. They must protect the reporting process from retaliation or interference. A manager who learns of an unreported event either confirms that PBC-FRM-310 was submitted or files a report.",
+      "text": "Site and department managers make staff available for interviews, maintain operations during review, and carry out approved corrective actions. They must protect the reporting process from retaliation or interference. A manager who learns of an unreported event either confirms that PBC-FRM-310 was submitted or files a report."
     },
     {
-      "self_ref": "#/texts/41",
+      "self_ref": "#/texts/60",
       "parent": {
         "$ref": "#/body"
       },
@@ -1328,23 +1982,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
+            "t": 614.499,
+            "r": 194.79750000000004,
+            "b": 604.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            20
+            27
           ]
         }
       ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
+      "orig": "Compliance Responsibilities",
+      "text": "Compliance Responsibilities",
       "level": 1
     },
     {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/61",
       "parent": {
         "$ref": "#/body"
       },
@@ -1356,22 +2010,213 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 481.8667999999999,
-            "b": 395.5356,
+            "t": 594.9194,
+            "r": 468.97299999999956,
+            "b": 564.9218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            563
+            296
           ]
         }
       ],
-      "orig": "Northstar's 24-hour rule and NSH form do not apply. This section is identified as PBC-COMP-310-P04-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Northstar's 24-hour rule and NSH form do not apply. This section is identified as PBC-COMP-310-P04-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The Compliance Office maintains the intake channel, assigns coordination, protects record integrity, and determines whether specialized review is needed. The incident coordinator tracks open actions and confirms that the record contains an outcome, an owner, and an appropriate closing rationale.",
+      "text": "The Compliance Office maintains the intake channel, assigns coordination, protects record integrity, and determines whether specialized review is needed. The incident coordinator tracks open actions and confirms that the record contains an outcome, an owner, and an appropriate closing rationale."
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 559.059,
+            "r": 204.72,
+            "b": 549.3465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "Late or Inaccessible Reporting",
+      "text": "Late or Inaccessible Reporting",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 539.4793999999999,
+            "r": 470.8072999999995,
+            "b": 509.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            306
+          ]
+        }
+      ],
+      "orig": "System unavailability, urgent response activity, or absence of complete information may explain a delay, but does not erase the requirement. Submit as soon as access or circumstances permit. The form must state why the deadline was missed, when the condition ended, and what notice occurred in the interim.",
+      "text": "System unavailability, urgent response activity, or absence of complete information may explain a delay, but does not erase the requirement. Submit as soon as access or circumstances permit. The form must state why the deadline was missed, when the condition ended, and what notice occurred in the interim."
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 502.0394,
+            "r": 471.28039999999964,
+            "b": 472.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            303
+          ]
+        }
+      ],
+      "orig": "No local manager may waive the 36-hour requirement. Requests for a procedural exception go to the Compliance Director and describe the narrow operational reason, proposed safeguard, and requested duration. Approval applies only to the stated circumstance and does not change the policy for later events.",
+      "text": "No local manager may waive the 36-hour requirement. Requests for a procedural exception go to the Compliance Director and describe the narrow operational reason, proposed safeguard, and requested duration. Approval applies only to the stated circumstance and does not change the policy for later events."
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 466.179,
+            "r": 104.36099999999998,
+            "b": 456.4665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "Escalation",
+      "text": "Escalation",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 446.5994,
+            "r": 451.47659999999945,
+            "b": 405.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            398
+          ]
+        }
+      ],
+      "orig": "Call the on-duty site lead immediately for a continuing disruption, inaccessible work area, loss of essential supplies, or a condition affecting more than one function. Contact Information Security at once for suspected unauthorized access, credential exposure, or altered system records. Contact the Privacy Officer before transmitting material that may contain protected or sensitive information.",
+      "text": "Call the on-duty site lead immediately for a continuing disruption, inaccessible work area, loss of essential supplies, or a condition affecting more than one function. Contact Information Security at once for suspected unauthorized access, credential exposure, or altered system records. Contact the Privacy Officer before transmitting material that may contain protected or sensitive information."
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 397.99940000000004,
+            "r": 461.14609999999954,
+            "b": 368.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            226
+          ]
+        }
+      ],
+      "orig": "If the normal compliance channel is unavailable, use the published after-hours contact route. Preserve the time of each attempted contact. Once service returns, attach or summarize the attempts in the official incident record.",
+      "text": "If the normal compliance channel is unavailable, use the published after-hours contact route. Preserve the time of each attempted contact. Once service returns, attach or summarize the attempts in the official incident record."
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 360.55940000000004,
+            "r": 436.7191999999996,
+            "b": 330.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            255
+          ]
+        }
+      ],
+      "orig": "Operational leaders must keep response instructions consistent across shifts. If a handoff occurs while escalation is pending, the outgoing lead gives the incoming lead the report number, last contact attempt, temporary controls, and next promised update.",
+      "text": "Operational leaders must keep response instructions consistent across shifts. If a handoff occurs while escalation is pending, the outgoing lead gives the incoming lead the report number, last contact attempt, temporary controls, and next promised update."
+    },
+    {
+      "self_ref": "#/texts/69",
       "parent": {
         "$ref": "#/body"
       },
@@ -1398,7 +2243,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/70",
       "parent": {
         "$ref": "#/body"
       },
@@ -1425,7 +2270,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/71",
       "parent": {
         "$ref": "#/body"
       },
@@ -1452,7 +2297,7 @@
       "text": "PBC-COMP-310"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/72",
       "parent": {
         "$ref": "#/body"
       },
@@ -1479,7 +2324,7 @@
       "text": "Incident Reporting and Notification 2026"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/73",
       "parent": {
         "$ref": "#/body"
       },
@@ -1491,23 +2336,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 371.0699999999999,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 306.2199999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            44
+            37
           ]
         }
       ],
-      "orig": "Incident Reporting and Notification 2026 - 5",
-      "text": "Incident Reporting and Notification 2026 - 5",
+      "orig": "Records, Training, and Administration",
+      "text": "Records, Training, and Administration",
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/74",
       "parent": {
         "$ref": "#/body"
       },
@@ -1519,23 +2364,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 139.3575,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            27
+            16
           ]
         }
       ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
+      "orig": "Closure Standard",
+      "text": "Closure Standard",
       "level": 1
     },
     {
-      "self_ref": "#/texts/49",
+      "self_ref": "#/texts/75",
       "parent": {
         "$ref": "#/body"
       },
@@ -1547,22 +2392,49 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 492.35479999999995,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 479.55549999999954,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            548
+            357
           ]
         }
       ],
-      "orig": "The controlling form is PBC-FRM-310. This section is identified as PBC-COMP-310-P05-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The controlling form is PBC-FRM-310. This section is identified as PBC-COMP-310-P05-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "An incident may close after the coordinator confirms the reported condition, immediate controls, referrals, supporting records, final disposition, and any corrective-action owner. Closure does not require every long-term improvement to be complete. Open improvement items remain tracked in their assigned work system and are linked from the incident record.",
+      "text": "An incident may close after the coordinator confirms the reported condition, immediate controls, referrals, supporting records, final disposition, and any corrective-action owner. Closure does not require every long-term improvement to be complete. Open improvement items remain tracked in their assigned work system and are linked from the incident record."
     },
     {
-      "self_ref": "#/texts/50",
+      "self_ref": "#/texts/76",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 448.22299999999973,
+            "b": 627.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            277
+          ]
+        }
+      ],
+      "orig": "The closing note explains what was established, what could not be established, and why no further incident activity is planned. It must not speculate about individuals or restate unrelated information. The Compliance Director may reopen a matter when new material facts arrive.",
+      "text": "The closing note explains what was established, what could not be established, and why no further incident activity is planned. It must not speculate about individuals or restate unrelated information. The Compliance Director may reopen a matter when new material facts arrive."
+    },
+    {
+      "self_ref": "#/texts/77",
       "parent": {
         "$ref": "#/body"
       },
@@ -1574,9 +2446,146 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
+            "t": 621.3389999999999,
+            "r": 153.36450000000002,
+            "b": 611.6265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "Record Stewardship",
+      "text": "Record Stewardship",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 601.7593999999999,
+            "r": 468.02679999999964,
+            "b": 571.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            273
+          ]
+        }
+      ],
+      "orig": "The Compliance Office is the steward of PBC-FRM-310 and its attachments. Copies kept in personal email, local drives, or paper notebooks should be transferred to the approved location and removed when retention rules permit. Access is limited to roles with a business need.",
+      "text": "The Compliance Office is the steward of PBC-FRM-310 and its attachments. Copies kept in personal email, local drives, or paper notebooks should be transferred to the approved location and removed when retention rules permit. Access is limited to roles with a business need."
+    },
+    {
+      "self_ref": "#/texts/79",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 564.3194,
+            "r": 462.5321999999996,
+            "b": 534.3218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            227
+          ]
+        }
+      ],
+      "orig": "This policy does not set a separate retention period. The corporate records schedule governs the incident class and any linked evidence. A preservation hold overrides ordinary disposition until the issuing function releases it.",
+      "text": "This policy does not set a separate retention period. The corporate records schedule governs the incident class and any linked evidence. A preservation hold overrides ordinary disposition until the issuing function releases it."
+    },
+    {
+      "self_ref": "#/texts/80",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 528.459,
+            "r": 169.11449999999996,
+            "b": 518.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Training and Questions",
+      "text": "Training and Questions",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/81",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 508.87940000000003,
+            "r": 477.28129999999965,
+            "b": 467.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            348
+          ]
+        }
+      ],
+      "orig": "Clinical operations leaders explain the reporting route during role orientation and periodic readiness exercises. Compliance provides examples of reportable operational events and demonstrates how to distinguish an immediate call from the formal written intake. Questions about classification or form access go to the Compliance Intake Coordinator.",
+      "text": "Clinical operations leaders explain the reporting route during role orientation and periodic readiness exercises. Compliance provides examples of reportable operational events and demonstrates how to distinguish an immediate call from the formal written intake. Questions about classification or form access go to the Compliance Intake Coordinator."
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 461.859,
+            "r": 126.53699999999996,
+            "b": 452.1465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1585,12 +2594,12 @@
           ]
         }
       ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
+      "orig": "Quality Review",
+      "text": "Quality Review",
       "level": 1
     },
     {
-      "self_ref": "#/texts/51",
+      "self_ref": "#/texts/83",
       "parent": {
         "$ref": "#/body"
       },
@@ -1602,22 +2611,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 481.36079999999987,
-            "b": 505.6956,
+            "t": 442.2794,
+            "r": 459.71849999999966,
+            "b": 401.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            563
+            368
           ]
         }
       ],
-      "orig": "Northstar's 24-hour rule and NSH form do not apply. This section is identified as PBC-COMP-310-P05-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Northstar's 24-hour rule and NSH form do not apply. This section is identified as PBC-COMP-310-P05-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Compliance periodically samples closed records for timely intake, clear factual language, appropriate referrals, sufficient evidence references, and completion of assigned actions. Findings are used to improve forms, orientation, and coordination practices. A quality review does not reopen a matter unless it identifies material new information or an unresolved risk.",
+      "text": "Compliance periodically samples closed records for timely intake, clear factual language, appropriate referrals, sufficient evidence references, and completion of assigned actions. Findings are used to improve forms, orientation, and coordination practices. A quality review does not reopen a matter unless it identifies material new information or an unresolved risk."
     },
     {
-      "self_ref": "#/texts/52",
+      "self_ref": "#/texts/84",
       "parent": {
         "$ref": "#/body"
       },
@@ -1629,23 +2638,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 183.19199999999995,
-            "b": 483.516,
+            "t": 395.259,
+            "r": 164.4315,
+            "b": 385.54650000000004,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            21
+            22
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "Information Protection",
+      "text": "Information Protection",
       "level": 1
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/85",
       "parent": {
         "$ref": "#/body"
       },
@@ -1657,22 +2666,249 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 489.31880000000007,
-            "b": 395.5356,
+            "t": 375.67940000000004,
+            "r": 462.0673999999996,
+            "b": 345.6819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            575
+            273
           ]
         }
       ],
-      "orig": "Pinebridge operational incidents are submitted within 36 hours. This section is identified as PBC-COMP-310-P05-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge operational incidents are submitted within 36 hours. This section is identified as PBC-COMP-310-P05-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Incident access follows the need to know. Staff receiving a referral may use the information only for the assigned response. Downloads and local working copies should be avoided; when one is necessary, it must be secured and removed after transfer to the controlled record.",
+      "text": "Incident access follows the need to know. Staff receiving a referral may use the information only for the assigned response. Downloads and local working copies should be avoided; when one is necessary, it must be secured and removed after transfer to the controlled record."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/86",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 339.81899999999996,
+            "r": 149.8575,
+            "b": 330.1065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Related Documents",
+      "text": "Related Documents",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 320.2394,
+            "r": 220.31330000000008,
+            "b": 312.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            42
+          ]
+        }
+      ],
+      "orig": "- PBC-FRM-310, Operational Incident Report",
+      "text": "PBC-FRM-310, Operational Incident Report",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 305.11940000000004,
+            "r": 234.5976000000001,
+            "b": 297.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            45
+          ]
+        }
+      ],
+      "orig": "- PBC-FAC-120, Facilities Emergency Procedure",
+      "text": "PBC-FAC-120, Facilities Emergency Procedure",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 289.99940000000004,
+            "r": 224.0068000000001,
+            "b": 282.3219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "- PBC-IT-220, Device and Access Policy 2026",
+      "text": "PBC-IT-220, Device and Access Policy 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 274.87940000000003,
+            "r": 281.2104000000001,
+            "b": 267.2019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            57
+          ]
+        }
+      ],
+      "orig": "- PBC-OPS-410, Clinic Operations Coordination Manual 2026",
+      "text": "PBC-OPS-410, Clinic Operations Coordination Manual 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 261.33899999999994,
+            "r": 134.69549999999998,
+            "b": 251.62650000000008,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Revision History",
+      "text": "Revision History",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 196.37900000000002,
+            "r": 97.347,
+            "b": 186.66650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "Approval",
+      "text": "Approval",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 176.7994,
+            "r": 467.5536999999997,
+            "b": 157.9619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            211
+          ]
+        }
+      ],
+      "orig": "The Compliance Director owns this policy. The Chief Operations Officer approves material changes. Compliance reviews the document annually and after a significant breakdown in the intake or notification process.",
+      "text": "The Compliance Director owns this policy. The Chief Operations Officer approves material changes. Compliance reviews the document annually and after a significant breakdown in the intake or notification process."
+    },
+    {
+      "self_ref": "#/texts/94",
       "parent": {
         "$ref": "#/body"
       },
@@ -1699,7 +2935,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/95",
       "parent": {
         "$ref": "#/body"
       },
@@ -1727,7 +2963,370 @@
     }
   ],
   "pictures": [],
-  "tables": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 49.849159240722656,
+            "t": 236.78619384765625,
+            "r": 561.3930053710938,
+            "b": 192.71002197265625,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 561.033,
+              "r": 79.76100000000001,
+              "b": 567.0455,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 561.033,
+              "r": 221.3035,
+              "b": 567.0455,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 561.033,
+              "r": 336.807,
+              "b": 567.0455,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Summary",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 561.033,
+              "r": 455.2225,
+              "b": 567.0455,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Owner",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 574.333,
+              "r": 74.71700000000001,
+              "b": 580.3455,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2026.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 574.333,
+              "r": 215.161,
+              "b": 580.3455,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2026-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 574.333,
+              "r": 406.539,
+              "b": 594.9455,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Established a 36-hour submission requirement and designated PBC-FRM-310.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 574.333,
+              "r": 494.95050000000003,
+              "b": 580.3455,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Compliance Director",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 4,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 561.033,
+                "r": 79.76100000000001,
+                "b": 567.0455,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 561.033,
+                "r": 221.3035,
+                "b": 567.0455,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 561.033,
+                "r": 336.807,
+                "b": 567.0455,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Summary",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 561.033,
+                "r": 455.2225,
+                "b": 567.0455,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Owner",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 574.333,
+                "r": 74.71700000000001,
+                "b": 580.3455,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2026.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 574.333,
+                "r": 215.161,
+                "b": 580.3455,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2026-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 574.333,
+                "r": 406.539,
+                "b": 594.9455,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Established a 36-hour submission requirement and designated PBC-FRM-310.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 574.333,
+                "r": 494.95050000000003,
+                "b": 580.3455,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Compliance Director",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
   "key_value_items": [],
   "form_items": [],
   "pages": {

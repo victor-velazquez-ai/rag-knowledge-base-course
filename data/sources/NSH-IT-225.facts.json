@@ -1,0 +1,38 @@
+[
+  {
+    "fact_id": "NSH-IT-225-F01",
+    "statement": "The technical offboarding checklist uses template IT-OFF-5.",
+    "value": "IT-OFF-5",
+    "section": "Authorization and access"
+  },
+  {
+    "fact_id": "NSH-IT-225-F02",
+    "statement": "IT completes the checklist within 2 business days after receiving HR-OFF-24.",
+    "value": "2 business days",
+    "section": "Timing"
+  },
+  {
+    "fact_id": "NSH-IT-225-F03",
+    "statement": "The checklist is triggered by People Operations event HR-OFF-24.",
+    "value": "HR-OFF-24",
+    "section": "Timing"
+  },
+  {
+    "fact_id": "NSH-IT-225-F04",
+    "statement": "Checklist IT-OFF-5 confirms account disablement, key recovery, and device quarantine.",
+    "value": "account disablement, key recovery, and device quarantine",
+    "section": "Step 6 — Recover keys and authenticators"
+  },
+  {
+    "fact_id": "NSH-IT-225-F05",
+    "statement": "Physical return may remain open for 5 business days under NSH-IT-220.",
+    "value": "5 business days",
+    "section": "Step 8 — Reconcile the asset list"
+  },
+  {
+    "fact_id": "NSH-IT-225-F06",
+    "statement": "The governing physical-return policy is NSH-IT-220.",
+    "value": "NSH-IT-220",
+    "section": "Step 8 — Reconcile the asset list"
+  }
+]

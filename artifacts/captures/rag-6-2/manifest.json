@@ -1,24 +1,29 @@
 {
   "files": [
     {
-      "bytes": 3955,
+      "bytes": 2954,
       "path": "answer-states.json",
-      "sha256": "1fd32fa68b729921b478214b17bbff175c18a264e3ca7b8c5d5a482abf6c1b50"
+      "sha256": "098078c3211d5d66a1df2ca9a34377ee9d6244fac13ae32fb0cd8e4599bb1e05"
     },
     {
-      "bytes": 92,
+      "bytes": 114,
       "path": "command.txt",
-      "sha256": "8ec28b1e24a2e8b7d55141267784c91d0692810d48e22c34f70d229fc50626a2"
+      "sha256": "b24816e43d943e0614ca2c4515329869d54b38be59674a16b5be0318ade07e15"
     },
     {
-      "bytes": 4702,
+      "bytes": 4044,
       "path": "conflict-context.json",
-      "sha256": "b533ae4e0d09f4bef66c650aa76de2a0b5bfc75fdaf9c38eed40ac5a6285d189"
+      "sha256": "9628c2980698c42d60c34e79a3fa9e246d59254c68d18ba3d543bb223f7e1d04"
     },
     {
-      "bytes": 1610,
+      "bytes": 3,
+      "path": "rejected-generation-attempts.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "bytes": 1672,
       "path": "run.json",
-      "sha256": "43a63d0647545f12878472242cc401972f3ee68d464e2a695f7caf4fce953740"
+      "sha256": "a0dbac504cbe3410ce9b47fde0be7ff2ba3b61be3b7020720801474e5d7c6d39"
     },
     {
       "bytes": 0,
@@ -26,16 +31,16 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "bytes": 392,
+      "bytes": 427,
       "path": "stdout.ansi",
-      "sha256": "1c66c49d0657dcba99283e152c3d110789249e7947be50565f0594b1a7b8840f"
+      "sha256": "e1f452be13ea24d0d622bf95c0a66337ea40993b880818fd02320aaee378471d"
     },
     {
-      "bytes": 348,
+      "bytes": 383,
       "path": "stdout.txt",
-      "sha256": "c63eacfe87aea6ad125cb9e1a8b467ab2077cba4d6f931a38e5fbb2bedf3d14b"
+      "sha256": "e0c9183b4dbe2a4ce156d7be4d408a92e8591d90c382e01787e9f9ab21a7ab63"
     }
   ],
-  "package_sha256": "aa5f7ca25ad2b456c402dde152a076e998473fa30f102697c91ff9100f4748d9",
+  "package_sha256": "0cb42a0fb23fa491048a449e16240e8512d23cd676fb02f3c2c8ba82077c2e60",
   "schema_version": 1
 }

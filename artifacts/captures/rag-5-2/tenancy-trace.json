@@ -4,9 +4,9 @@
     "pgdata": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\.cache\\pgdata",
     "pgvector_extversion": "0.8.6",
     "pid": 22108,
-    "postmaster_rss_mb": 21.656,
-    "process_count": 10,
-    "rss_mb": 135.73,
+    "postmaster_rss_mb": 21.574,
+    "process_count": 9,
+    "rss_mb": 120.535,
     "server_version": "18.6"
   },
   "metrics": {
@@ -45,7 +45,7 @@
           "facilities"
         ],
         "channel": "pgvector-exact",
-        "chunk_id": "northstar-health:NSH-HR-101:2026.1:ff5c819d0bd8:0012",
+        "chunk_id": "northstar-health:NSH-HR-101:2026.1:4d78b37dcce6:0000",
         "document_id": "NSH-HR-101",
         "metadata": {
           "allowed_roles": [
@@ -58,195 +58,36 @@
             "trainer",
             "facilities"
           ],
-          "chunk_id": "northstar-health:NSH-HR-101:2026.1:ff5c819d0bd8:0012",
-          "content_sha256": "ff5c819d0bd84a5be9bbd434e5dff79af3c5124759bc10d433f851297f7c6efb",
+          "chunk_id": "northstar-health:NSH-HR-101:2026.1:4d78b37dcce6:0000",
+          "content_sha256": "4d78b37dcce6d02afa4aeeba0e51e54e50c7d354faa253631e3c41b916973933",
           "department": "human-resources",
           "document_id": "NSH-HR-101",
           "effective_date": "2026-01-01",
           "fictional": true,
           "kind": "text",
           "knowledge_version": "2026.1",
-          "page_end": 5,
-          "page_start": 5,
-          "revision": "2026.1",
-          "section_path": [
-            "Training and acknowledgment"
-          ],
-          "source_refs": [
-            "#/texts/49"
-          ],
-          "status": "active",
-          "tenant_id": "northstar-health",
-          "title": "Employee Handbook 2026"
-        },
-        "page_content": "At most 5 unused PTO days carry into the next year and expire on March 31. This section is identified as NSH-HR-101-P05-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-        "page_end": 5,
-        "page_start": 5,
-        "rank": 1,
-        "revision": "2026.1",
-        "score": 0.46649770784265854,
-        "tenant_id": "northstar-health"
-      },
-      {
-        "allowed_roles": [
-          "employee",
-          "clinical_ops",
-          "compliance",
-          "it_admin",
-          "finance",
-          "procurement",
-          "trainer",
-          "facilities"
-        ],
-        "channel": "pgvector-exact",
-        "chunk_id": "northstar-health:NSH-HR-101:2026.1:f40f34846f86:0010",
-        "document_id": "NSH-HR-101",
-        "metadata": {
-          "allowed_roles": [
-            "employee",
-            "clinical_ops",
-            "compliance",
-            "it_admin",
-            "finance",
-            "procurement",
-            "trainer",
-            "facilities"
-          ],
-          "chunk_id": "northstar-health:NSH-HR-101:2026.1:f40f34846f86:0010",
-          "content_sha256": "f40f34846f869e8c1568e50af323e3cae9e0786395609da88a494c6b7d783b7c",
-          "department": "human-resources",
-          "document_id": "NSH-HR-101",
-          "effective_date": "2026-01-01",
-          "fictional": true,
-          "kind": "text",
-          "knowledge_version": "2026.1",
-          "page_end": 4,
-          "page_start": 4,
-          "revision": "2026.1",
-          "section_path": [
-            "Related policies"
-          ],
-          "source_refs": [
-            "#/texts/40"
-          ],
-          "status": "active",
-          "tenant_id": "northstar-health",
-          "title": "Employee Handbook 2026"
-        },
-        "page_content": "At most 5 unused PTO days carry into the next year and expire on March 31. This section is identified as NSH-HR-101-P04-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-        "page_end": 4,
-        "page_start": 4,
-        "rank": 2,
-        "revision": "2026.1",
-        "score": 0.450874302952593,
-        "tenant_id": "northstar-health"
-      },
-      {
-        "allowed_roles": [
-          "employee",
-          "clinical_ops",
-          "compliance",
-          "it_admin",
-          "finance",
-          "procurement",
-          "trainer",
-          "facilities"
-        ],
-        "channel": "pgvector-exact",
-        "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:b75fd252fea9:0007",
-        "document_id": "NSH-HR-FAQ-01",
-        "metadata": {
-          "allowed_roles": [
-            "employee",
-            "clinical_ops",
-            "compliance",
-            "it_admin",
-            "finance",
-            "procurement",
-            "trainer",
-            "facilities"
-          ],
-          "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:b75fd252fea9:0007",
-          "content_sha256": "b75fd252fea9d44f67ef5b2f62b5856dd76b4dc36d176510861e58818bda9fee",
-          "department": "human-resources",
-          "document_id": "NSH-HR-FAQ-01",
-          "effective_date": "2026-01-01",
-          "fictional": true,
-          "kind": "text",
-          "knowledge_version": "2026.1",
-          "page_end": 3,
-          "page_start": 3,
-          "revision": "2026.1",
-          "section_path": [
-            "Evidence quality"
-          ],
-          "source_refs": [
-            "#/texts/29"
-          ],
-          "status": "active",
-          "tenant_id": "northstar-health",
-          "title": "People Operations Frequently Asked Questions"
-        },
-        "page_content": "The FAQ informally calls PTO 'vacation days' and points employees to the active handbook. This section is identified as NSH-HR-FAQ-01-P03-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-        "page_end": 3,
-        "page_start": 3,
-        "rank": 3,
-        "revision": "2026.1",
-        "score": 0.4429483232381697,
-        "tenant_id": "northstar-health"
-      },
-      {
-        "allowed_roles": [
-          "employee",
-          "clinical_ops",
-          "compliance",
-          "it_admin",
-          "finance",
-          "procurement",
-          "trainer",
-          "facilities"
-        ],
-        "channel": "pgvector-exact",
-        "chunk_id": "northstar-health:NSH-HR-101:2026.1:f5dd0bbaded6:0001",
-        "document_id": "NSH-HR-101",
-        "metadata": {
-          "allowed_roles": [
-            "employee",
-            "clinical_ops",
-            "compliance",
-            "it_admin",
-            "finance",
-            "procurement",
-            "trainer",
-            "facilities"
-          ],
-          "chunk_id": "northstar-health:NSH-HR-101:2026.1:f5dd0bbaded6:0001",
-          "content_sha256": "f5dd0bbaded691c1a2d325a6fbcf2a51e2caa41a49b81943aed77ca270ade018",
-          "department": "human-resources",
-          "document_id": "NSH-HR-101",
-          "effective_date": "2026-01-01",
-          "fictional": true,
-          "kind": "text",
-          "knowledge_version": "2026.1",
+          "merged_section_count": 2,
           "page_end": 1,
           "page_start": 1,
           "revision": "2026.1",
           "section_path": [
-            "Ownership and audience"
+            "Purpose",
+            "Scope"
           ],
           "source_refs": [
+            "#/texts/5",
             "#/texts/7"
           ],
           "status": "active",
           "tenant_id": "northstar-health",
           "title": "Employee Handbook 2026"
         },
-        "page_content": "At most 5 unused PTO days carry into the next year and expire on March 31. This section is identified as NSH-HR-101-P01-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_content": "This handbook establishes Northstar Health's general workplace expectations and the companywide rules for paid time off and routine remote work. It is intended to help employees and managers make consistent day-to-day decisions. Benefit plan documents, written employment agreements, and applicable law may create requirements that are not reproduced here. When another controlling source is more protective, People Operations will apply that source.\n\nThe handbook applies to employees assigned to Northstar Health departments and operating sites in the United States. Temporary agency workers, independent contractors, vendors, and employees of affiliated companies are outside its scope unless a written agreement adopts a specific provision. Regional addenda may modify scheduling rules for employees assigned to named sites. The employee's work location in the HR system determines whether an addendum applies.",
         "page_end": 1,
         "page_start": 1,
-        "rank": 4,
+        "rank": 1,
         "revision": "2026.1",
-        "score": 0.437850993924353,
+        "score": 0.5084004040366323,
         "tenant_id": "northstar-health"
       },
       {
@@ -261,8 +102,8 @@
           "facilities"
         ],
         "channel": "pgvector-exact",
-        "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:a19cec7ad5ed:0014",
-        "document_id": "NSH-HR-FAQ-01",
+        "chunk_id": "northstar-health:NSH-HR-101-2025:2025.4:96e4a32d220c:0001",
+        "document_id": "NSH-HR-101-2025",
         "metadata": {
           "allowed_roles": [
             "employee",
@@ -274,33 +115,38 @@
             "trainer",
             "facilities"
           ],
-          "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:a19cec7ad5ed:0014",
-          "content_sha256": "a19cec7ad5ed52ab1bfa5d0d5ba73609cdefe324e56cb9ef3764e1b7fb2c8b60",
+          "chunk_id": "northstar-health:NSH-HR-101-2025:2025.4:96e4a32d220c:0001",
+          "content_sha256": "96e4a32d220ca6369a6c76f864589156b94627f2a66074bc04e5fee008434e05",
           "department": "human-resources",
-          "document_id": "NSH-HR-FAQ-01",
-          "effective_date": "2026-01-01",
+          "document_id": "NSH-HR-101-2025",
+          "effective_date": "2025-01-01",
           "fictional": true,
           "kind": "text",
-          "knowledge_version": "2026.1",
-          "page_end": 5,
-          "page_start": 5,
-          "revision": "2026.1",
+          "knowledge_version": "2025.4",
+          "merged_section_count": 2,
+          "page_end": 1,
+          "page_start": 1,
+          "revision": "2025.4",
           "section_path": [
-            "Questions and support"
+            "Purpose and Coverage",
+            "Employment Status"
           ],
           "source_refs": [
-            "#/texts/53"
+            "#/texts/8",
+            "#/texts/9",
+            "#/texts/11",
+            "#/texts/12"
           ],
-          "status": "active",
+          "status": "superseded",
           "tenant_id": "northstar-health",
-          "title": "People Operations Frequently Asked Questions"
+          "title": "Employee Handbook 2025 — Superseded"
         },
-        "page_content": "The FAQ informally calls PTO 'vacation days' and points employees to the active handbook. This section is identified as NSH-HR-FAQ-01-P05-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-        "page_end": 5,
-        "page_start": 5,
-        "rank": 5,
-        "revision": "2026.1",
-        "score": 0.4352860567462009,
+        "page_content": "During 2025, this handbook provided common employment, attendance, paid-time-off, and remote-work rules for Northstar Health employees in the United States. It applied to the work location and employment category recorded by People Operations. Contract workers and personnel supplied by outside agencies were governed by their agreements rather than this handbook.\nRegional instructions could narrow a general scheduling allowance. The assigned worksite in the employee record determined whether a location-specific instruction applied. A temporary visit to another office did not by itself change the employee's home assignment.\n\nPeople Operations designated positions as full-time, part-time, temporary, or per diem. It also maintained the exempt or nonexempt status used for timekeeping. Only a written update from People Operations changed those designations; a schedule adjustment or manager conversation did not do so.\nThe superseded allowance was 15 paid-time-off days per calendar year for full-time employees. Other categories received the amount, if any, stated in their eligibility notice. Employees viewed available time through the 2025 timekeeping system and were expected to raise balance discrepancies before planning an extended absence.",
+        "page_end": 1,
+        "page_start": 1,
+        "rank": 2,
+        "revision": "2025.4",
+        "score": 0.4973359752721189,
         "tenant_id": "northstar-health"
       },
       {
@@ -315,8 +161,8 @@
           "facilities"
         ],
         "channel": "pgvector-exact",
-        "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:88b05b893516:0005",
-        "document_id": "NSH-HR-FAQ-01",
+        "chunk_id": "northstar-health:NSH-HR-101:2026.1:0fe96e1ee5b8:0005",
+        "document_id": "NSH-HR-101",
         "metadata": {
           "allowed_roles": [
             "employee",
@@ -328,33 +174,37 @@
             "trainer",
             "facilities"
           ],
-          "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:88b05b893516:0005",
-          "content_sha256": "88b05b893516b1c58b61aa52e4707d20560da5193b16899d297ca2fce1b677e2",
+          "chunk_id": "northstar-health:NSH-HR-101:2026.1:0fe96e1ee5b8:0005",
+          "content_sha256": "0fe96e1ee5b82df0c0f52cb351b9e2ae9c083112b9bf1a735ea0f312761169d4",
           "department": "human-resources",
-          "document_id": "NSH-HR-FAQ-01",
+          "document_id": "NSH-HR-101",
           "effective_date": "2026-01-01",
           "fictional": true,
           "kind": "text",
           "knowledge_version": "2026.1",
+          "merged_section_count": 2,
           "page_end": 2,
           "page_start": 2,
           "revision": "2026.1",
           "section_path": [
-            "Timing and exception handling"
+            "PTO During Other Absences",
+            "Separation from Employment"
           ],
           "source_refs": [
-            "#/texts/20"
+            "#/texts/27",
+            "#/texts/28",
+            "#/texts/30"
           ],
           "status": "active",
           "tenant_id": "northstar-health",
-          "title": "People Operations Frequently Asked Questions"
+          "title": "Employee Handbook 2026"
         },
-        "page_content": "The FAQ informally calls PTO 'vacation days' and points employees to the active handbook. This section is identified as NSH-HR-FAQ-01-P02-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_content": "A leave of absence is administered under NSH-HR-330 and is not entered as ordinary vacation time. Employees should not choose a PTO code merely because a leave decision is pending. The Leave Administration team will provide the correct time-entry instructions, including whether available PTO runs concurrently with an approved leave.\nCompany holidays do not reduce a PTO balance when the employee is eligible for holiday pay. A holiday that occurs during an otherwise approved PTO period is entered under the holiday code. The employee and manager should correct an inaccurate entry within the same pay cycle whenever possible.\n\nPTO treatment at separation depends on the employee's work location and applicable law. The timekeeping balance is not a promise of payout. People Operations supplies the final written calculation, while payroll processes the approved amount. Questions about company property or account closure are handled under the offboarding and device policies rather than through a PTO request.",
         "page_end": 2,
         "page_start": 2,
-        "rank": 6,
+        "rank": 3,
         "revision": "2026.1",
-        "score": 0.43420445023286125,
+        "score": 0.4652962053795753,
         "tenant_id": "northstar-health"
       },
       {
@@ -369,8 +219,8 @@
           "facilities"
         ],
         "channel": "pgvector-exact",
-        "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:e93e505d9ac9:0000",
-        "document_id": "NSH-HR-FAQ-01",
+        "chunk_id": "northstar-health:NSH-HR-101-SW:2026.2:97ff4dbf4c1f:0002",
+        "document_id": "NSH-HR-101-SW",
         "metadata": {
           "allowed_roles": [
             "employee",
@@ -382,33 +232,93 @@
             "trainer",
             "facilities"
           ],
-          "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:e93e505d9ac9:0000",
-          "content_sha256": "e93e505d9ac934858d319ce833eb00dc6e68f258d86b62f6e351ac4d628af41b",
+          "chunk_id": "northstar-health:NSH-HR-101-SW:2026.2:97ff4dbf4c1f:0002",
+          "content_sha256": "97ff4dbf4c1fde6e7fde0cc499aa9332bdd5277d709309d23c2208a8b5cac700",
           "department": "human-resources",
-          "document_id": "NSH-HR-FAQ-01",
+          "document_id": "NSH-HR-101-SW",
+          "effective_date": "2026-02-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.2",
+          "merged_section_count": 1,
+          "page_end": 1,
+          "page_start": 1,
+          "revision": "2026.2",
+          "section_path": [
+            "Provisions That Do Not Change"
+          ],
+          "source_refs": [
+            "#/texts/14",
+            "#/texts/15"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Employee Handbook Southwest Addendum"
+        },
+        "page_content": "The addendum changes scheduling only; the base PTO allowance remains unchanged. PTO eligibility, carryover, leave administration, timekeeping, conduct, device protection, and other handbook provisions continue to apply. Nothing here changes the employee's assigned position, compensation, employment category, or primary work location.\nAn approved PTO day on Friday is an absence, not a remote-work exception. It must be requested and entered under the ordinary PTO or leave process. Employees should not use the Friday exception form to request vacation or report an illness.",
+        "page_end": 1,
+        "page_start": 1,
+        "rank": 4,
+        "revision": "2026.2",
+        "score": 0.46204238005206566,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "pgvector-exact",
+        "chunk_id": "northstar-health:NSH-HR-330:2026.1:d9c4170e3f5b:0000",
+        "document_id": "NSH-HR-330",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-330:2026.1:d9c4170e3f5b:0000",
+          "content_sha256": "d9c4170e3f5b9951945a654155f105701b42c5bfc61d1576980b84159d242ad1",
+          "department": "human-resources",
+          "document_id": "NSH-HR-330",
           "effective_date": "2026-01-01",
           "fictional": true,
           "kind": "text",
           "knowledge_version": "2026.1",
+          "merged_section_count": 2,
           "page_end": 1,
           "page_start": 1,
           "revision": "2026.1",
           "section_path": [
-            "Scope and authority"
+            "Purpose",
+            "Scope"
           ],
           "source_refs": [
-            "#/texts/5"
+            "#/texts/5",
+            "#/texts/7",
+            "#/texts/8"
           ],
           "status": "active",
           "tenant_id": "northstar-health",
-          "title": "People Operations Frequently Asked Questions"
+          "title": "Leave of Absence and PTO Coordination"
         },
-        "page_content": "The FAQ informally calls PTO 'vacation days' and points employees to the active handbook. This section is identified as NSH-HR-FAQ-01-P01-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_content": "This policy explains how employees request a leave of absence and how approved leave is distinguished from ordinary paid time off. It creates a consistent intake path, protects confidential information, and gives managers enough scheduling information to arrange coverage without administering the leave decision themselves.\n\nThe policy applies to Northstar Health employees in United States operations who expect to be away from work for a period that may require formal leave review. It covers continuous and intermittent arrangements, related time entry, status communication, and return-to-work coordination. A brief absence handled entirely under the employee handbook's PTO rules may not require a leave case.\nEligibility and available protections depend on the employee's circumstances, work location, length of service, and the requirements in effect at the time. This document describes the internal process; it does not guarantee approval or replace a written eligibility determination from Leave Administration.",
         "page_end": 1,
         "page_start": 1,
-        "rank": 7,
+        "rank": 5,
         "revision": "2026.1",
-        "score": 0.4332690334016638,
+        "score": 0.44634767536987063,
         "tenant_id": "northstar-health"
       },
       {
@@ -423,7 +333,7 @@
           "facilities"
         ],
         "channel": "pgvector-exact",
-        "chunk_id": "northstar-health:NSH-HR-101:2026.1:20719ef5da4c:0009",
+        "chunk_id": "northstar-health:NSH-HR-101:2026.1:c61932a2f46a:0013",
         "document_id": "NSH-HR-101",
         "metadata": {
           "allowed_roles": [
@@ -436,33 +346,34 @@
             "trainer",
             "facilities"
           ],
-          "chunk_id": "northstar-health:NSH-HR-101:2026.1:20719ef5da4c:0009",
-          "content_sha256": "20719ef5da4cacabae88b2e535fc04989b5464375effa44a4a965ddd9df0254a",
+          "chunk_id": "northstar-health:NSH-HR-101:2026.1:c61932a2f46a:0013",
+          "content_sha256": "c61932a2f46a0a15de25eb850f9843bf9bc2d6f169bc3e0014a14ef7204d9d07",
           "department": "human-resources",
           "document_id": "NSH-HR-101",
           "effective_date": "2026-01-01",
           "fictional": true,
-          "kind": "text",
+          "kind": "table",
           "knowledge_version": "2026.1",
-          "page_end": 4,
-          "page_start": 4,
+          "merged_section_count": 1,
+          "page_end": 5,
+          "page_start": 5,
           "revision": "2026.1",
           "section_path": [
-            "Escalation path"
+            "Revision History"
           ],
           "source_refs": [
-            "#/texts/38"
+            "#/tables/0"
           ],
           "status": "active",
           "tenant_id": "northstar-health",
           "title": "Employee Handbook 2026"
         },
-        "page_content": "Full-time employees receive 18 paid-time-off days per calendar year. This section is identified as NSH-HR-101-P04-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-        "page_end": 4,
-        "page_start": 4,
-        "rank": 8,
+        "page_content": "2026.1, Effective date = 2026-01-01. 2026.1, Summary = Set full-time PTO at 18 days, carryover at 5 days through March 31, and remote work at up to 3 days weekly.. 2026.1, Owner = Director of People Operations. 2025.4, Effective date = 2025-01-01. 2025.4, Summary = Prior handbook; superseded.. 2025.4, Owner = Director of People Operations",
+        "page_end": 5,
+        "page_start": 5,
+        "rank": 6,
         "revision": "2026.1",
-        "score": 0.43089739634983126,
+        "score": 0.44461608595286184,
         "tenant_id": "northstar-health"
       },
       {
@@ -477,7 +388,178 @@
           "facilities"
         ],
         "channel": "pgvector-exact",
-        "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:cc594b90eb1b:0009",
+        "chunk_id": "northstar-health:NSH-HR-101:2026.1:876ea244d6be:0002",
+        "document_id": "NSH-HR-101",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-101:2026.1:876ea244d6be:0002",
+          "content_sha256": "876ea244d6be50d898582113aae1cac1f046a8292231d2eb139e20e9222de926",
+          "department": "human-resources",
+          "document_id": "NSH-HR-101",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "merged_section_count": 1,
+          "page_end": 1,
+          "page_start": 1,
+          "revision": "2026.1",
+          "section_path": [
+            "Core Workplace Expectations"
+          ],
+          "source_refs": [
+            "#/texts/12",
+            "#/texts/13",
+            "#/texts/14"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Employee Handbook 2026"
+        },
+        "page_content": "Employees are expected to perform assigned duties, keep work schedules current, safeguard company property, and communicate foreseeable absences promptly. Nonexempt employees must record all working time and must not work off the clock. A manager may adjust priorities and coverage, but may not direct an employee to omit time worked or enter leave under an inaccurate category.\nNorthstar Health provides equal employment opportunity and prohibits retaliation for raising a good-faith workplace concern. Reports may be made to a manager, People Operations, or the channel identified in the Code of Conduct. Immediate safety concerns should be reported through the site's emergency process.\nEmployees receive policy updates through approved company channels and are responsible for reviewing changes that affect their work, schedule, or assigned location.",
+        "page_end": 1,
+        "page_start": 1,
+        "rank": 7,
+        "revision": "2026.1",
+        "score": 0.4369245836084912,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "pgvector-exact",
+        "chunk_id": "northstar-health:NSH-HR-101-2025:2025.4:75a22eb6d338:0009",
+        "document_id": "NSH-HR-101-2025",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-101-2025:2025.4:75a22eb6d338:0009",
+          "content_sha256": "75a22eb6d33897a25a310cf0927303634591f5a2c7dfbfe5cd1aa243e6ac484a",
+          "department": "human-resources",
+          "document_id": "NSH-HR-101-2025",
+          "effective_date": "2025-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2025.4",
+          "merged_section_count": 2,
+          "page_end": 4,
+          "page_start": 4,
+          "revision": "2025.4",
+          "section_path": [
+            "Employee Duties",
+            "Manager Duties"
+          ],
+          "source_refs": [
+            "#/texts/60",
+            "#/texts/61",
+            "#/texts/63",
+            "#/texts/64"
+          ],
+          "status": "superseded",
+          "tenant_id": "northstar-health",
+          "title": "Employee Handbook 2025 — Superseded"
+        },
+        "page_content": "Employees read the rules applicable to their worksite, kept contact and calendar information current, entered leave accurately, and followed approved schedules. They were expected to ask People Operations when a local practice appeared inconsistent with the published handbook. A repeated team custom did not amend the document.\nEmployees also completed assigned training and safeguarded equipment used away from company premises. When leaving Northstar Health or transferring to a role that did not require an item, they returned property through the designated process. Personal copies of business records could not be retained as a convenience.\n\nManagers made timely PTO and scheduling decisions, maintained sufficient coverage, applied comparable standards, and reviewed time records. They were not authorized to alter eligibility categories, add PTO, promise a payout, or approve work in a new jurisdiction. Those matters were referred to the responsible People Operations function.\nWhen declining a request, managers explained the work-related basis and considered another date where practical. They avoided asking for medical details when an employee reported an absence. Information beyond what was needed for scheduling went to the confidential leave or workplace-adjustment process.",
+        "page_end": 4,
+        "page_start": 4,
+        "rank": 8,
+        "revision": "2025.4",
+        "score": 0.4348006538231439,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "pgvector-exact",
+        "chunk_id": "northstar-health:NSH-HR-330:2026.1:92f33239374b:0002",
+        "document_id": "NSH-HR-330",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance",
+            "procurement",
+            "trainer",
+            "facilities"
+          ],
+          "chunk_id": "northstar-health:NSH-HR-330:2026.1:92f33239374b:0002",
+          "content_sha256": "92f33239374bcfd00816338bcd9c799ac6efbb66a3fe9f865bdbd227c1de9ab1",
+          "department": "human-resources",
+          "document_id": "NSH-HR-330",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "merged_section_count": 1,
+          "page_end": 1,
+          "page_start": 1,
+          "revision": "2026.1",
+          "section_path": [
+            "Nonretaliation and Privacy"
+          ],
+          "source_refs": [
+            "#/texts/16"
+          ],
+          "status": "active",
+          "tenant_id": "northstar-health",
+          "title": "Leave of Absence and PTO Coordination"
+        },
+        "page_content": "Northstar Health prohibits retaliation for requesting information, submitting a good-faith leave request, or participating in the process. Leave details are shared only with roles that need them. Managers receive scheduling and work-status instructions rather than confidential supporting information.",
+        "page_end": 1,
+        "page_start": 1,
+        "rank": 9,
+        "revision": "2026.1",
+        "score": 0.41983879170689997,
+        "tenant_id": "northstar-health"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "channel": "pgvector-exact",
+        "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:300d71f87228:0002",
         "document_id": "NSH-HR-FAQ-01",
         "metadata": {
           "allowed_roles": [
@@ -490,87 +572,36 @@
             "trainer",
             "facilities"
           ],
-          "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:cc594b90eb1b:0009",
-          "content_sha256": "cc594b90eb1bbe79d4032316af56acf53da3665b2d4d39ca5fd1301f3fbd7df8",
+          "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:300d71f87228:0002",
+          "content_sha256": "300d71f87228cd7c9f74a7c9da963b7cc9a411d5d85984cc757de550ac8efa3d",
           "department": "human-resources",
           "document_id": "NSH-HR-FAQ-01",
           "effective_date": "2026-01-01",
           "fictional": true,
           "kind": "text",
           "knowledge_version": "2026.1",
-          "page_end": 4,
-          "page_start": 4,
+          "merged_section_count": 2,
+          "page_end": 1,
+          "page_start": 1,
           "revision": "2026.1",
           "section_path": [
-            "Escalation path"
+            "Can my manager add days because we were too busy to take time off?",
+            "I heard we \"usually keep about three days.\" Is that right?"
           ],
           "source_refs": [
-            "#/texts/38"
+            "#/texts/14",
+            "#/texts/16"
           ],
           "status": "active",
           "tenant_id": "northstar-health",
           "title": "People Operations Frequently Asked Questions"
         },
-        "page_content": "The FAQ informally calls PTO 'vacation days' and points employees to the active handbook. This section is identified as NSH-HR-FAQ-01-P04-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-        "page_end": 4,
-        "page_start": 4,
-        "rank": 9,
-        "revision": "2026.1",
-        "score": 0.4297790825552579,
-        "tenant_id": "northstar-health"
-      },
-      {
-        "allowed_roles": [
-          "employee",
-          "clinical_ops",
-          "compliance",
-          "it_admin",
-          "finance",
-          "procurement",
-          "trainer",
-          "facilities"
-        ],
-        "channel": "pgvector-exact",
-        "chunk_id": "northstar-health:NSH-HR-101:2026.1:bd51e50b304d:0014",
-        "document_id": "NSH-HR-101",
-        "metadata": {
-          "allowed_roles": [
-            "employee",
-            "clinical_ops",
-            "compliance",
-            "it_admin",
-            "finance",
-            "procurement",
-            "trainer",
-            "facilities"
-          ],
-          "chunk_id": "northstar-health:NSH-HR-101:2026.1:bd51e50b304d:0014",
-          "content_sha256": "bd51e50b304d6eeea01bf508cb29d0fd77e0b931d47ff31ae7d26f209b09ace5",
-          "department": "human-resources",
-          "document_id": "NSH-HR-101",
-          "effective_date": "2026-01-01",
-          "fictional": true,
-          "kind": "text",
-          "knowledge_version": "2026.1",
-          "page_end": 5,
-          "page_start": 5,
-          "revision": "2026.1",
-          "section_path": [
-            "Questions and support"
-          ],
-          "source_refs": [
-            "#/texts/53"
-          ],
-          "status": "active",
-          "tenant_id": "northstar-health",
-          "title": "Employee Handbook 2026"
-        },
-        "page_content": "Full-time employees receive 18 paid-time-off days per calendar year. This section is identified as NSH-HR-101-P05-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-        "page_end": 5,
-        "page_start": 5,
+        "page_content": "Managers cannot create a local PTO bank or change the carryover rule. They can work with the team to schedule another date. If you made reasonable requests and are concerned that carryover will expire, ask the People Operations Partner to review the scheduling history.\n\nAn outdated example says employees usually keep about three days; the policy, not this FAQ, controls. That example came from an earlier handbook and should not be used for a current calculation. Check the carryover section of NSH-HR-101 for the current cap and expiration date.",
+        "page_end": 1,
+        "page_start": 1,
         "rank": 10,
         "revision": "2026.1",
-        "score": 0.42754714288948015,
+        "score": 0.4162358974371567,
         "tenant_id": "northstar-health"
       }
     ],
@@ -584,7 +615,7 @@
           "finance"
         ],
         "channel": "pgvector-exact",
-        "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:b8c0a49374ef:0000",
+        "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:60322abb8b5f:0003",
         "document_id": "PBC-HR-101",
         "metadata": {
           "allowed_roles": [
@@ -594,33 +625,38 @@
             "it_admin",
             "finance"
           ],
-          "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:b8c0a49374ef:0000",
-          "content_sha256": "b8c0a49374efd31c6abf2a9aed8e2cd59080ad3a19fccf4be5d5b016ca374468",
+          "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:60322abb8b5f:0003",
+          "content_sha256": "60322abb8b5f4f97079204132170773da5a1f5ebb64eb583cbf25b5448c1adbc",
           "department": "human-resources",
           "document_id": "PBC-HR-101",
           "effective_date": "2026-01-01",
           "fictional": true,
           "kind": "text",
           "knowledge_version": "2026.1",
-          "page_end": 1,
-          "page_start": 1,
+          "merged_section_count": 2,
+          "page_end": 2,
+          "page_start": 2,
           "revision": "2026.1",
           "section_path": [
-            "Scope and authority"
+            "Annual Allowance",
+            "Requests"
           ],
           "source_refs": [
-            "#/texts/5"
+            "#/texts/24",
+            "#/texts/25",
+            "#/texts/27",
+            "#/texts/28"
           ],
           "status": "active",
           "tenant_id": "pinebridge-care",
           "title": "Employee Handbook 2026"
         },
-        "page_content": "Pinebridge full-time employees receive 12 paid-time-off days per calendar year. This section is identified as PBC-HR-101-P01-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-        "page_end": 1,
-        "page_start": 1,
+        "page_content": "Pinebridge full-time employees receive 12 paid-time-off days per calendar year. The workforce system shows the employee's recorded balance and approved use. Eligibility may depend on employment status and applicable terms, so questions about a change in status should be directed to People Operations.\nPTO supports vacation, personal needs, and other eligible absences. It does not guarantee approval for a specific date. Employees and managers share responsibility for planning time away while maintaining reasonable staffing and operational coverage.\n\nSubmit foreseeable PTO through the workforce system with enough advance time for scheduling. The manager considers coverage, workload, previously approved requests, and equitable access. Employees should wait for recorded approval before making a commitment that depends on the requested dates.\nFor an unexpected absence, use the department call-in procedure as soon as practical and record the time according to workforce instructions. A later PTO entry does not replace timely notice to the manager. Employees need not give coworkers private reasons for an absence.",
+        "page_end": 2,
+        "page_start": 2,
         "rank": 1,
         "revision": "2026.1",
-        "score": 0.6083615415401892,
+        "score": 0.6801864785007068,
         "tenant_id": "pinebridge-care"
       },
       {
@@ -632,103 +668,7 @@
           "finance"
         ],
         "channel": "pgvector-exact",
-        "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:4a6fae423567:0014",
-        "document_id": "PBC-HR-101",
-        "metadata": {
-          "allowed_roles": [
-            "employee",
-            "clinical_ops",
-            "compliance",
-            "it_admin",
-            "finance"
-          ],
-          "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:4a6fae423567:0014",
-          "content_sha256": "4a6fae42356779083d7dc10e823b51b194d8b88a881adc40e743f518cdcb0b5f",
-          "department": "human-resources",
-          "document_id": "PBC-HR-101",
-          "effective_date": "2026-01-01",
-          "fictional": true,
-          "kind": "text",
-          "knowledge_version": "2026.1",
-          "page_end": 5,
-          "page_start": 5,
-          "revision": "2026.1",
-          "section_path": [
-            "Questions and support"
-          ],
-          "source_refs": [
-            "#/texts/53"
-          ],
-          "status": "active",
-          "tenant_id": "pinebridge-care",
-          "title": "Employee Handbook 2026"
-        },
-        "page_content": "Pinebridge full-time employees receive 12 paid-time-off days per calendar year. This section is identified as PBC-HR-101-P05-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-        "page_end": 5,
-        "page_start": 5,
-        "rank": 2,
-        "revision": "2026.1",
-        "score": 0.6074364117238866,
-        "tenant_id": "pinebridge-care"
-      },
-      {
-        "allowed_roles": [
-          "employee",
-          "clinical_ops",
-          "compliance",
-          "it_admin",
-          "finance"
-        ],
-        "channel": "pgvector-exact",
-        "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:534fa1e8e4c7:0007",
-        "document_id": "PBC-HR-101",
-        "metadata": {
-          "allowed_roles": [
-            "employee",
-            "clinical_ops",
-            "compliance",
-            "it_admin",
-            "finance"
-          ],
-          "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:534fa1e8e4c7:0007",
-          "content_sha256": "534fa1e8e4c78cba45d61ef66c55670a43a2f9cc71c213482f6d0dd076be5ac9",
-          "department": "human-resources",
-          "document_id": "PBC-HR-101",
-          "effective_date": "2026-01-01",
-          "fictional": true,
-          "kind": "text",
-          "knowledge_version": "2026.1",
-          "page_end": 3,
-          "page_start": 3,
-          "revision": "2026.1",
-          "section_path": [
-            "Evidence quality"
-          ],
-          "source_refs": [
-            "#/texts/29"
-          ],
-          "status": "active",
-          "tenant_id": "pinebridge-care",
-          "title": "Employee Handbook 2026"
-        },
-        "page_content": "Pinebridge full-time employees receive 12 paid-time-off days per calendar year. This section is identified as PBC-HR-101-P03-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-        "page_end": 3,
-        "page_start": 3,
-        "rank": 3,
-        "revision": "2026.1",
-        "score": 0.5880516010481208,
-        "tenant_id": "pinebridge-care"
-      },
-      {
-        "allowed_roles": [
-          "employee",
-          "clinical_ops",
-          "compliance",
-          "it_admin",
-          "finance"
-        ],
-        "channel": "pgvector-exact",
-        "chunk_id": "pinebridge-care:PBC-HR-101-2025:2025.2:b267cf1dbb5b:0000",
+        "chunk_id": "pinebridge-care:PBC-HR-101-2025:2025.2:e90f43c285f7:0004",
         "document_id": "PBC-HR-101-2025",
         "metadata": {
           "allowed_roles": [
@@ -738,33 +678,137 @@
             "it_admin",
             "finance"
           ],
-          "chunk_id": "pinebridge-care:PBC-HR-101-2025:2025.2:b267cf1dbb5b:0000",
-          "content_sha256": "b267cf1dbb5becc267961da0670a81f0f113af660beb69822129b5d973a695c3",
+          "chunk_id": "pinebridge-care:PBC-HR-101-2025:2025.2:e90f43c285f7:0004",
+          "content_sha256": "e90f43c285f75ea60d5d0b7e26b9dd1792556103f8c41d50a9a1a1d6d4c91673",
           "department": "human-resources",
           "document_id": "PBC-HR-101-2025",
           "effective_date": "2025-01-01",
           "fictional": true,
           "kind": "text",
           "knowledge_version": "2025.2",
-          "page_end": 1,
-          "page_start": 1,
+          "merged_section_count": 2,
+          "page_end": 2,
+          "page_start": 2,
           "revision": "2025.2",
           "section_path": [
-            "Scope and authority"
+            "Annual Allowance",
+            "Request and Approval"
           ],
           "source_refs": [
-            "#/texts/5"
+            "#/texts/24",
+            "#/texts/25",
+            "#/texts/27",
+            "#/texts/28"
           ],
           "status": "superseded",
           "tenant_id": "pinebridge-care",
           "title": "Employee Handbook 2025 — Superseded"
         },
-        "page_content": "The superseded Pinebridge PTO allowance was 10 days. This section is identified as PBC-HR-101-2025-P01-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_content": "The superseded Pinebridge PTO allowance was 10 days. The allowance applied to eligible full-time employees for the calendar year and was recorded in the workforce system. Eligibility and available balance were checked at the time of a request. A displayed balance did not guarantee that a particular absence could be approved when coverage or prior commitments required another date.\nPTO could be used for vacation, personal needs, and other eligible absences described by People Operations. Employees were expected to request foreseeable time in advance and give enough information for scheduling without disclosing private details unnecessary to the request.\n\nEmployees submitted requests through the workforce tool and waited for recorded approval before making nonrefundable plans. Managers considered business coverage, previously approved absences, seasonal workload, and fair access within the team. A manager could propose alternate dates when granting the original period would leave essential work uncovered.\nUnexpected absences were reported using the department call-in route as soon as practical. Entering PTO later did not replace the duty to notify the manager. Repeated failure to follow call-in expectations could be addressed as an attendance matter independent of whether paid hours remained.",
+        "page_end": 2,
+        "page_start": 2,
+        "rank": 2,
+        "revision": "2025.2",
+        "score": 0.634196375802684,
+        "tenant_id": "pinebridge-care"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance"
+        ],
+        "channel": "pgvector-exact",
+        "chunk_id": "pinebridge-care:PBC-FAQ-001:2026.1:514cc318625e:0004",
+        "document_id": "PBC-FAQ-001",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance"
+          ],
+          "chunk_id": "pinebridge-care:PBC-FAQ-001:2026.1:514cc318625e:0004",
+          "content_sha256": "514cc318625e57fdd870022e1fb2da9341fe84ef4b292938672fd48c625124a1",
+          "department": "operations-support",
+          "document_id": "PBC-FAQ-001",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "merged_section_count": 2,
+          "page_end": 2,
+          "page_start": 2,
+          "revision": "2026.1",
+          "section_path": [
+            "How much PTO is in the current Pinebridge handbook?",
+            "Can unused days roll into next year?"
+          ],
+          "source_refs": [
+            "#/texts/25",
+            "#/texts/27"
+          ],
+          "status": "active",
+          "tenant_id": "pinebridge-care",
+          "title": "Internal Operations FAQ"
+        },
+        "page_content": "Eligible full-time employees receive 12 paid-time-off days per calendar year. Eligibility, scheduling, and recording rules are in PBC-HR-101. The allowance is not the same as approval for a particular date; employees still submit time through the normal workforce process.\n\nThe current handbook allows at most 2 unused days to carry into the next year. Do not rely on the older 1-day figure found in the 2025 revision. People Operations can explain how a year-end balance appears in the workforce system.",
+        "page_end": 2,
+        "page_start": 2,
+        "rank": 3,
+        "revision": "2026.1",
+        "score": 0.6291903025310789,
+        "tenant_id": "pinebridge-care"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin"
+        ],
+        "channel": "pgvector-exact",
+        "chunk_id": "pinebridge-care:PBC-IT-220:2026.1:d0a0d0d51ad0:0002",
+        "document_id": "PBC-IT-220",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin"
+          ],
+          "chunk_id": "pinebridge-care:PBC-IT-220:2026.1:d0a0d0d51ad0:0002",
+          "content_sha256": "d0a0d0d51ad0d0ad853a27f0be67f861fb587fb91c948f9d4f43fda77ddd6996",
+          "department": "information-technology",
+          "document_id": "PBC-IT-220",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "merged_section_count": 1,
+          "page_end": 1,
+          "page_start": 1,
+          "revision": "2026.1",
+          "section_path": [
+            "Pinebridge Identifiers"
+          ],
+          "source_refs": [
+            "#/texts/16",
+            "#/texts/17"
+          ],
+          "status": "active",
+          "tenant_id": "pinebridge-care",
+          "title": "Device and Access Policy 2026"
+        },
+        "page_content": "Pinebridge does not use Northstar form or ticket identifiers. Staff must select Pinebridge queues and records even when another company's policy has a similar title. An unfamiliar NSH code should be reported to the IT Service Desk rather than copied into a Pinebridge request.\nThe Service Desk will identify the correct Pinebridge workflow and remove misleading references from reusable instructions when an outside identifier has entered local materials.",
         "page_end": 1,
         "page_start": 1,
         "rank": 4,
-        "revision": "2025.2",
-        "score": 0.5778281924337192,
+        "revision": "2026.1",
+        "score": 0.5479715023965936,
         "tenant_id": "pinebridge-care"
       },
       {
@@ -776,55 +820,7 @@
           "finance"
         ],
         "channel": "pgvector-exact",
-        "chunk_id": "pinebridge-care:PBC-HR-101-2025:2025.2:69bcaad9b395:0014",
-        "document_id": "PBC-HR-101-2025",
-        "metadata": {
-          "allowed_roles": [
-            "employee",
-            "clinical_ops",
-            "compliance",
-            "it_admin",
-            "finance"
-          ],
-          "chunk_id": "pinebridge-care:PBC-HR-101-2025:2025.2:69bcaad9b395:0014",
-          "content_sha256": "69bcaad9b395b14b776d4ed9e8d3f68d053d4b625ad2c90fb8e9c8a5d5e09eb7",
-          "department": "human-resources",
-          "document_id": "PBC-HR-101-2025",
-          "effective_date": "2025-01-01",
-          "fictional": true,
-          "kind": "text",
-          "knowledge_version": "2025.2",
-          "page_end": 5,
-          "page_start": 5,
-          "revision": "2025.2",
-          "section_path": [
-            "Questions and support"
-          ],
-          "source_refs": [
-            "#/texts/53"
-          ],
-          "status": "superseded",
-          "tenant_id": "pinebridge-care",
-          "title": "Employee Handbook 2025 — Superseded"
-        },
-        "page_content": "The superseded Pinebridge PTO allowance was 10 days. This section is identified as PBC-HR-101-2025-P05-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-        "page_end": 5,
-        "page_start": 5,
-        "rank": 5,
-        "revision": "2025.2",
-        "score": 0.5770242205363749,
-        "tenant_id": "pinebridge-care"
-      },
-      {
-        "allowed_roles": [
-          "employee",
-          "clinical_ops",
-          "compliance",
-          "it_admin",
-          "finance"
-        ],
-        "channel": "pgvector-exact",
-        "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:0f9109bee486:0005",
+        "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:e1a95a279458:0001",
         "document_id": "PBC-HR-101",
         "metadata": {
           "allowed_roles": [
@@ -834,33 +830,90 @@
             "it_admin",
             "finance"
           ],
-          "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:0f9109bee486:0005",
-          "content_sha256": "0f9109bee48646dfb80e9a1f231a4d3dc5fa72005b65d240ac7096c1cb3a9f5e",
+          "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:e1a95a279458:0001",
+          "content_sha256": "e1a95a2794587578306a8fcb03f01beab9273dd75b402f04c7556a57561ca507",
           "department": "human-resources",
           "document_id": "PBC-HR-101",
           "effective_date": "2026-01-01",
           "fictional": true,
           "kind": "text",
           "knowledge_version": "2026.1",
-          "page_end": 2,
-          "page_start": 2,
+          "merged_section_count": 2,
+          "page_end": 1,
+          "page_start": 1,
           "revision": "2026.1",
           "section_path": [
-            "Timing and exception handling"
+            "Equal Opportunity and Respect",
+            "Employment Information"
           ],
           "source_refs": [
-            "#/texts/20"
+            "#/texts/9",
+            "#/texts/10",
+            "#/texts/12"
           ],
           "status": "active",
           "tenant_id": "pinebridge-care",
           "title": "Employee Handbook 2026"
         },
-        "page_content": "Pinebridge full-time employees receive 12 paid-time-off days per calendar year. This section is identified as PBC-HR-101-P02-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-        "page_end": 2,
-        "page_start": 2,
+        "page_content": "Pinebridge makes employment decisions using legitimate business criteria and applicable law. Discrimination, harassment, retaliation, threats, and abusive behavior are prohibited. An employee may raise a concern with a manager, the Director of People Operations, or Compliance and does not need to confront the person involved first.\nManagers who receive a concern forward it promptly to the appropriate function. They should listen without conducting an improvised investigation, promising a particular result, or distributing the account to coworkers. Information is shared as needed for a fair review and response.\n\nEmployees maintain accurate contact, emergency, tax, and workforce information through approved systems. Sensitive records should not be placed in ordinary email or shared department folders. A suspected error is reported to People Operations or Payroll with the affected date and transaction.",
+        "page_end": 1,
+        "page_start": 1,
+        "rank": 5,
+        "revision": "2026.1",
+        "score": 0.5173444213596841,
+        "tenant_id": "pinebridge-care"
+      },
+      {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance"
+        ],
+        "channel": "pgvector-exact",
+        "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:2450be17f033:0007",
+        "document_id": "PBC-HR-101",
+        "metadata": {
+          "allowed_roles": [
+            "employee",
+            "clinical_ops",
+            "compliance",
+            "it_admin",
+            "finance"
+          ],
+          "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:2450be17f033:0007",
+          "content_sha256": "2450be17f0330493ace1a00c81fa34824b02e7ca5eb91f68c5c1af33305d7dfb",
+          "department": "human-resources",
+          "document_id": "PBC-HR-101",
+          "effective_date": "2026-01-01",
+          "fictional": true,
+          "kind": "text",
+          "knowledge_version": "2026.1",
+          "merged_section_count": 2,
+          "page_end": 3,
+          "page_start": 3,
+          "revision": "2026.1",
+          "section_path": [
+            "Remote-Work Standards",
+            "On-Site Responsibilities"
+          ],
+          "source_refs": [
+            "#/texts/48",
+            "#/texts/49",
+            "#/texts/51",
+            "#/texts/52"
+          ],
+          "status": "active",
+          "tenant_id": "pinebridge-care",
+          "title": "Employee Handbook 2026"
+        },
+        "page_content": "Employees use Pinebridge-approved devices, accounts, and access methods. Work must be performed in a setting where company conversations and information are not exposed to household members, visitors, or the public. Public computers, shared personal accounts, and unattended printing are prohibited.\nEmployees remain reachable during scheduled hours, attend required meetings, protect equipment, and report technology problems through the IT Service Desk. A network outage or home disruption is communicated promptly so the manager can direct alternate work, a site return, or an appropriate time record.\n\nEmployees follow badge, visitor, workspace, and emergency procedures at every Pinebridge location. Doors may not be propped open, access credentials may not be lent, and unknown visitors are directed to the proper reception process. Building concerns go to the site lead or Facilities.\nWhen employees work temporarily from another Pinebridge location, they review that site's access, assembly, and workspace instructions before beginning routine tasks.",
+        "page_end": 3,
+        "page_start": 3,
         "rank": 6,
         "revision": "2026.1",
-        "score": 0.5709719676610181,
+        "score": 0.512920581044526,
         "tenant_id": "pinebridge-care"
       },
       {
@@ -872,7 +925,7 @@
           "finance"
         ],
         "channel": "pgvector-exact",
-        "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:42f9cf9c96e2:0009",
+        "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:7fddc14bbcf1:0000",
         "document_id": "PBC-HR-101",
         "metadata": {
           "allowed_roles": [
@@ -882,33 +935,36 @@
             "it_admin",
             "finance"
           ],
-          "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:42f9cf9c96e2:0009",
-          "content_sha256": "42f9cf9c96e289ff0ee479d496ea6d357c2344bfb898e1cec48008c1b336fdce",
+          "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:7fddc14bbcf1:0000",
+          "content_sha256": "7fddc14bbcf1386e17dba48baaa26079341c27b6c2198c6c728c9f087648f05e",
           "department": "human-resources",
           "document_id": "PBC-HR-101",
           "effective_date": "2026-01-01",
           "fictional": true,
           "kind": "text",
           "knowledge_version": "2026.1",
-          "page_end": 4,
-          "page_start": 4,
+          "merged_section_count": 2,
+          "page_end": 1,
+          "page_start": 1,
           "revision": "2026.1",
           "section_path": [
-            "Escalation path"
+            "Welcome and Purpose",
+            "Scope"
           ],
           "source_refs": [
-            "#/texts/38"
+            "#/texts/5",
+            "#/texts/7"
           ],
           "status": "active",
           "tenant_id": "pinebridge-care",
           "title": "Employee Handbook 2026"
         },
-        "page_content": "Pinebridge full-time employees receive 12 paid-time-off days per calendar year. This section is identified as PBC-HR-101-P04-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-        "page_end": 4,
-        "page_start": 4,
+        "page_content": "This handbook summarizes workplace practices for Pinebridge Care employees. It is designed to help employees understand routine responsibilities, find support, and use employment programs consistently. It is not an employment contract and does not replace controlling benefit plans, written employment terms, or applicable law.\n\nThe handbook applies to Pinebridge employees unless a written location, role, or employment provision states otherwise. Contractors and vendors follow relevant rules concerning conduct, site access, safety, security, and information, but this document does not make them eligible for employee programs.",
+        "page_end": 1,
+        "page_start": 1,
         "rank": 7,
         "revision": "2026.1",
-        "score": 0.570266961523962,
+        "score": 0.5033121376973712,
         "tenant_id": "pinebridge-care"
       },
       {
@@ -920,8 +976,8 @@
           "finance"
         ],
         "channel": "pgvector-exact",
-        "chunk_id": "pinebridge-care:PBC-HR-101-2025:2025.2:43f3ba641b59:0005",
-        "document_id": "PBC-HR-101-2025",
+        "chunk_id": "pinebridge-care:PBC-TRN-110:2026.1:bf73b515e73b:0001",
+        "document_id": "PBC-TRN-110",
         "metadata": {
           "allowed_roles": [
             "employee",
@@ -930,33 +986,38 @@
             "it_admin",
             "finance"
           ],
-          "chunk_id": "pinebridge-care:PBC-HR-101-2025:2025.2:43f3ba641b59:0005",
-          "content_sha256": "43f3ba641b598c92b36d6769f49329d1e64f8e9c2842770bf280091328b70ac4",
-          "department": "human-resources",
-          "document_id": "PBC-HR-101-2025",
-          "effective_date": "2025-01-01",
+          "chunk_id": "pinebridge-care:PBC-TRN-110:2026.1:bf73b515e73b:0001",
+          "content_sha256": "bf73b515e73b0a526f22bb79372601d213b0349cf0ad913adb7e15ae0adbb7b0",
+          "department": "training",
+          "document_id": "PBC-TRN-110",
+          "effective_date": "2026-01-01",
           "fictional": true,
           "kind": "text",
-          "knowledge_version": "2025.2",
-          "page_end": 2,
-          "page_start": 2,
-          "revision": "2025.2",
+          "knowledge_version": "2026.1",
+          "merged_section_count": 2,
+          "page_end": 1,
+          "page_start": 1,
+          "revision": "2026.1",
           "section_path": [
-            "Timing and exception handling"
+            "Required Course",
+            "Learning Objectives"
           ],
           "source_refs": [
-            "#/texts/20"
+            "#/texts/9",
+            "#/texts/10",
+            "#/texts/12",
+            "#/texts/13"
           ],
-          "status": "superseded",
+          "status": "active",
           "tenant_id": "pinebridge-care",
-          "title": "Employee Handbook 2025 — Superseded"
+          "title": "Security Awareness Training Standard"
         },
-        "page_content": "The superseded Pinebridge PTO allowance was 10 days. This section is identified as PBC-HR-101-2025-P02-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-        "page_end": 2,
-        "page_start": 2,
+        "page_content": "Pinebridge security awareness is course PBC-TRN-A. Training Administration assigns the course in the approved learning system. Similar titles, outside certificates, screenshots, or a course completed for another organization do not satisfy the Pinebridge assignment.\nNorthstar course IDs are not valid in Pinebridge. Staff should not enroll in, record, or accept an NSH-labeled course as evidence for this standard. If a reminder contains an unfamiliar company code, forward the message to Learning Support for correction rather than following its links.\n\nPBC-TRN-A teaches personnel to recognize suspicious messages and social engineering, protect credentials and authentication factors, handle company information appropriately, secure devices and workspaces, report lost equipment or unusual account activity, and locate approved support routes.\nThe course uses general workplace examples without patient data or clinical decision-making. Training examples must not reproduce actual sensitive messages, passwords, security incidents, or employee records. Simulated content is clearly managed within the learning program.",
+        "page_end": 1,
+        "page_start": 1,
         "rank": 8,
-        "revision": "2025.2",
-        "score": 0.5432991019744976,
+        "revision": "2026.1",
+        "score": 0.4848758393171776,
         "tenant_id": "pinebridge-care"
       },
       {
@@ -968,8 +1029,8 @@
           "finance"
         ],
         "channel": "pgvector-exact",
-        "chunk_id": "pinebridge-care:PBC-HR-101-2025:2025.2:fe9566ccac40:0009",
-        "document_id": "PBC-HR-101-2025",
+        "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:840d6b3cb933:0012",
+        "document_id": "PBC-HR-101",
         "metadata": {
           "allowed_roles": [
             "employee",
@@ -978,33 +1039,36 @@
             "it_admin",
             "finance"
           ],
-          "chunk_id": "pinebridge-care:PBC-HR-101-2025:2025.2:fe9566ccac40:0009",
-          "content_sha256": "fe9566ccac405df47518535df272128422a6eed0e9f5a51bf4eeb503c86e345a",
+          "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:840d6b3cb933:0012",
+          "content_sha256": "840d6b3cb933dcbe900d701ffe5c458871b75f55c62eaf1af5127d24e9320957",
           "department": "human-resources",
-          "document_id": "PBC-HR-101-2025",
-          "effective_date": "2025-01-01",
+          "document_id": "PBC-HR-101",
+          "effective_date": "2026-01-01",
           "fictional": true,
           "kind": "text",
-          "knowledge_version": "2025.2",
-          "page_end": 4,
-          "page_start": 4,
-          "revision": "2025.2",
+          "knowledge_version": "2026.1",
+          "merged_section_count": 2,
+          "page_end": 5,
+          "page_start": 5,
+          "revision": "2026.1",
           "section_path": [
-            "Escalation path"
+            "Reporting Workplace Concerns",
+            "Requests for Accommodation or Leave"
           ],
           "source_refs": [
-            "#/texts/38"
+            "#/texts/80",
+            "#/texts/82"
           ],
-          "status": "superseded",
+          "status": "active",
           "tenant_id": "pinebridge-care",
-          "title": "Employee Handbook 2025 — Superseded"
+          "title": "Employee Handbook 2026"
         },
-        "page_content": "The superseded Pinebridge PTO allowance was 10 days. This section is identified as PBC-HR-101-2025-P04-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-        "page_end": 4,
-        "page_start": 4,
+        "page_content": "Potential misconduct, retaliation, policy violations, or operational integrity concerns may be raised with a manager, People Operations, Compliance, Information Security, or another designated channel. Reports should be truthful and made in good faith. Pinebridge reviews concerns using a process appropriate to the subject and available facts.\n\nEmployees seeking a workplace accommodation or non-PTO leave begin with People Operations. The support team will identify the proper process and confidential information channel. Managers should not request diagnoses or retain medical material in department files.",
+        "page_end": 5,
+        "page_start": 5,
         "rank": 9,
-        "revision": "2025.2",
-        "score": 0.5424317669353683,
+        "revision": "2026.1",
+        "score": 0.4755749302846528,
         "tenant_id": "pinebridge-care"
       },
       {
@@ -1016,7 +1080,7 @@
           "finance"
         ],
         "channel": "pgvector-exact",
-        "chunk_id": "pinebridge-care:PBC-HR-101-2025:2025.2:953f10f45187:0007",
+        "chunk_id": "pinebridge-care:PBC-HR-101-2025:2025.2:eaff359f78c7:0009",
         "document_id": "PBC-HR-101-2025",
         "metadata": {
           "allowed_roles": [
@@ -1026,33 +1090,36 @@
             "it_admin",
             "finance"
           ],
-          "chunk_id": "pinebridge-care:PBC-HR-101-2025:2025.2:953f10f45187:0007",
-          "content_sha256": "953f10f4518799bb0d6e1795d47fe5bdaef402b001e5f65d3d0e34479d809bc2",
+          "chunk_id": "pinebridge-care:PBC-HR-101-2025:2025.2:eaff359f78c7:0009",
+          "content_sha256": "eaff359f78c7692fb173798366b11b39ff7651db148f912457deff7f3bb509d1",
           "department": "human-resources",
           "document_id": "PBC-HR-101-2025",
           "effective_date": "2025-01-01",
           "fictional": true,
           "kind": "text",
           "knowledge_version": "2025.2",
+          "merged_section_count": 2,
           "page_end": 3,
           "page_start": 3,
           "revision": "2025.2",
           "section_path": [
-            "Evidence quality"
+            "Equipment and Supplies",
+            "Weather and Site Disruption"
           ],
           "source_refs": [
-            "#/texts/29"
+            "#/texts/53",
+            "#/texts/55"
           ],
           "status": "superseded",
           "tenant_id": "pinebridge-care",
           "title": "Employee Handbook 2025 — Superseded"
         },
-        "page_content": "The superseded Pinebridge PTO allowance was 10 days. This section is identified as PBC-HR-101-2025-P03-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+        "page_content": "Company equipment remained Pinebridge property. Employees protected devices from loss, damage, and unauthorized use and reported problems to the IT Service Desk. Supplies were used for legitimate business activity and were not removed for personal use.\n\nPinebridge communicated site closures, delayed openings, relocation, or remote-work instructions through approved channels. Employees did not assume a site was closed based on local conditions or social media. When travel was unsafe or impossible, the employee contacted the manager to discuss the available work or absence options.",
         "page_end": 3,
         "page_start": 3,
         "rank": 10,
         "revision": "2025.2",
-        "score": 0.5366843561807272,
+        "score": 0.46403910326534215,
         "tenant_id": "pinebridge-care"
       }
     ]
@@ -1060,30 +1127,30 @@
   "results": {
     "northstar": {
       "chunk_ids": [
-        "northstar-health:NSH-HR-101:2026.1:ff5c819d0bd8:0012",
-        "northstar-health:NSH-HR-101:2026.1:f40f34846f86:0010",
-        "northstar-health:NSH-HR-FAQ-01:2026.1:b75fd252fea9:0007",
-        "northstar-health:NSH-HR-101:2026.1:f5dd0bbaded6:0001",
-        "northstar-health:NSH-HR-FAQ-01:2026.1:a19cec7ad5ed:0014",
-        "northstar-health:NSH-HR-FAQ-01:2026.1:88b05b893516:0005",
-        "northstar-health:NSH-HR-FAQ-01:2026.1:e93e505d9ac9:0000",
-        "northstar-health:NSH-HR-101:2026.1:20719ef5da4c:0009",
-        "northstar-health:NSH-HR-FAQ-01:2026.1:cc594b90eb1b:0009",
-        "northstar-health:NSH-HR-101:2026.1:bd51e50b304d:0014"
+        "northstar-health:NSH-HR-101:2026.1:4d78b37dcce6:0000",
+        "northstar-health:NSH-HR-101-2025:2025.4:96e4a32d220c:0001",
+        "northstar-health:NSH-HR-101:2026.1:0fe96e1ee5b8:0005",
+        "northstar-health:NSH-HR-101-SW:2026.2:97ff4dbf4c1f:0002",
+        "northstar-health:NSH-HR-330:2026.1:d9c4170e3f5b:0000",
+        "northstar-health:NSH-HR-101:2026.1:c61932a2f46a:0013",
+        "northstar-health:NSH-HR-101:2026.1:876ea244d6be:0002",
+        "northstar-health:NSH-HR-101-2025:2025.4:75a22eb6d338:0009",
+        "northstar-health:NSH-HR-330:2026.1:92f33239374b:0002",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:300d71f87228:0002"
       ],
       "document_ids": [
         "NSH-HR-101",
+        "NSH-HR-101-2025",
         "NSH-HR-101",
-        "NSH-HR-FAQ-01",
+        "NSH-HR-101-SW",
+        "NSH-HR-330",
         "NSH-HR-101",
-        "NSH-HR-FAQ-01",
-        "NSH-HR-FAQ-01",
-        "NSH-HR-FAQ-01",
         "NSH-HR-101",
-        "NSH-HR-FAQ-01",
-        "NSH-HR-101"
+        "NSH-HR-101-2025",
+        "NSH-HR-330",
+        "NSH-HR-FAQ-01"
       ],
-      "preview": "At most 5 unused PTO days carry into the next year and expire on March 31. This section is identified as NSH-HR-101-P05-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion ",
+      "preview": "This handbook establishes Northstar Health's general workplace expectations and the companywide rules for paid time off and routine remote work. It is intended to help employees and managers make consistent day-to-day decisions. Benefit pla",
       "schema": "northstar_health",
       "tenants": [
         "northstar-health",
@@ -1100,30 +1167,30 @@
     },
     "pinebridge": {
       "chunk_ids": [
-        "pinebridge-care:PBC-HR-101:2026.1:b8c0a49374ef:0000",
-        "pinebridge-care:PBC-HR-101:2026.1:4a6fae423567:0014",
-        "pinebridge-care:PBC-HR-101:2026.1:534fa1e8e4c7:0007",
-        "pinebridge-care:PBC-HR-101-2025:2025.2:b267cf1dbb5b:0000",
-        "pinebridge-care:PBC-HR-101-2025:2025.2:69bcaad9b395:0014",
-        "pinebridge-care:PBC-HR-101:2026.1:0f9109bee486:0005",
-        "pinebridge-care:PBC-HR-101:2026.1:42f9cf9c96e2:0009",
-        "pinebridge-care:PBC-HR-101-2025:2025.2:43f3ba641b59:0005",
-        "pinebridge-care:PBC-HR-101-2025:2025.2:fe9566ccac40:0009",
-        "pinebridge-care:PBC-HR-101-2025:2025.2:953f10f45187:0007"
+        "pinebridge-care:PBC-HR-101:2026.1:60322abb8b5f:0003",
+        "pinebridge-care:PBC-HR-101-2025:2025.2:e90f43c285f7:0004",
+        "pinebridge-care:PBC-FAQ-001:2026.1:514cc318625e:0004",
+        "pinebridge-care:PBC-IT-220:2026.1:d0a0d0d51ad0:0002",
+        "pinebridge-care:PBC-HR-101:2026.1:e1a95a279458:0001",
+        "pinebridge-care:PBC-HR-101:2026.1:2450be17f033:0007",
+        "pinebridge-care:PBC-HR-101:2026.1:7fddc14bbcf1:0000",
+        "pinebridge-care:PBC-TRN-110:2026.1:bf73b515e73b:0001",
+        "pinebridge-care:PBC-HR-101:2026.1:840d6b3cb933:0012",
+        "pinebridge-care:PBC-HR-101-2025:2025.2:eaff359f78c7:0009"
       ],
       "document_ids": [
         "PBC-HR-101",
+        "PBC-HR-101-2025",
+        "PBC-FAQ-001",
+        "PBC-IT-220",
         "PBC-HR-101",
         "PBC-HR-101",
-        "PBC-HR-101-2025",
-        "PBC-HR-101-2025",
         "PBC-HR-101",
+        "PBC-TRN-110",
         "PBC-HR-101",
-        "PBC-HR-101-2025",
-        "PBC-HR-101-2025",
         "PBC-HR-101-2025"
       ],
-      "preview": "Pinebridge full-time employees receive 12 paid-time-off days per calendar year. This section is identified as PBC-HR-101-P01-A. The human-resources owner records the action, the controlling revision, the responsible function, and the comple",
+      "preview": "Pinebridge full-time employees receive 12 paid-time-off days per calendar year. The workforce system shows the employee's recorded balance and approved use. Eligibility may depend on employment status and applicable terms, so questions abou",
       "schema": "pinebridge_care",
       "tenants": [
         "pinebridge-care",

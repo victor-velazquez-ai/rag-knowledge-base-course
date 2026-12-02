@@ -4,7 +4,7 @@
   "name": "NSH-HR-101-SW",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 9211583763015695660,
+    "binary_hash": 15851782396977158375,
     "filename": "NSH-HR-101-SW.pdf"
   },
   "furniture": {
@@ -159,19 +159,7 @@
         "$ref": "#/texts/46"
       },
       {
-        "$ref": "#/texts/47"
-      },
-      {
-        "$ref": "#/texts/48"
-      },
-      {
-        "$ref": "#/texts/49"
-      },
-      {
-        "$ref": "#/texts/50"
-      },
-      {
-        "$ref": "#/texts/51"
+        "$ref": "#/groups/0"
       },
       {
         "$ref": "#/texts/52"
@@ -184,13 +172,192 @@
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/90"
+      },
+      {
+        "$ref": "#/texts/91"
+      },
+      {
+        "$ref": "#/texts/92"
+      },
+      {
+        "$ref": "#/texts/93"
+      },
+      {
+        "$ref": "#/texts/94"
+      },
+      {
+        "$ref": "#/texts/95"
+      },
+      {
+        "$ref": "#/texts/96"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/97"
+      },
+      {
+        "$ref": "#/texts/98"
+      },
+      {
+        "$ref": "#/texts/99"
+      },
+      {
+        "$ref": "#/texts/100"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/47"
+        },
+        {
+          "$ref": "#/texts/48"
+        },
+        {
+          "$ref": "#/texts/49"
+        },
+        {
+          "$ref": "#/texts/50"
+        },
+        {
+          "$ref": "#/texts/51"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/85"
+        },
+        {
+          "$ref": "#/texts/86"
+        },
+        {
+          "$ref": "#/texts/87"
+        },
+        {
+          "$ref": "#/texts/88"
+        },
+        {
+          "$ref": "#/texts/89"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -253,15 +420,15 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "text",
+      "label": "section_header",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -271,7 +438,8 @@
         }
       ],
       "orig": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
-      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
+      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
+      "level": 1
     },
     {
       "self_ref": "#/texts/3",
@@ -280,26 +448,25 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "section_header",
+      "label": "text",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
-            "l": 51.84,
-            "t": 716.37,
-            "r": 362.715,
-            "b": 702.495,
+            "l": 54.72,
+            "t": 720.9194,
+            "r": 449.11109999999957,
+            "b": 713.2419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            36
+            99
           ]
         }
       ],
-      "orig": "Employee Handbook Southwest Addendum",
-      "text": "Employee Handbook Southwest Addendum",
-      "level": 1
+      "orig": "This addendum modifies section Remote Work of NSH-HR-101 for employees assigned to Southwest sites.",
+      "text": "This addendum modifies section Remote Work of NSH-HR-101 for employees assigned to Southwest sites."
     },
     {
       "self_ref": "#/texts/4",
@@ -314,19 +481,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 709.892,
+            "r": 341.9899999999999,
+            "b": 696.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            36
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Employee Handbook Southwest Addendum",
+      "text": "Employee Handbook Southwest Addendum",
       "level": 1
     },
     {
@@ -336,25 +503,26 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "text",
+      "label": "section_header",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
-            "l": 54.72,
-            "t": 664.6856,
-            "r": 493.44040000000007,
-            "b": 578.4156,
+            "l": 51.84,
+            "t": 689.379,
+            "r": 93.85049999999998,
+            "b": 679.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            619
+            7
           ]
         }
       ],
-      "orig": "Southwest site employees must be onsite every Friday even when the base handbook permits remote work. This section is identified as NSH-HR-101-SW-P01-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Southwest site employees must be onsite every Friday even when the base handbook permits remote work. This section is identified as NSH-HR-101-SW-P01-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Purpose",
+      "text": "Purpose",
+      "level": 1
     },
     {
       "self_ref": "#/texts/6",
@@ -363,29 +531,56 @@
       },
       "children": [],
       "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 669.7994,
+            "r": 474.0691999999996,
+            "b": 628.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            358
+          ]
+        }
+      ],
+      "orig": "This addendum establishes a consistent Friday attendance day for Southwest operations. The common onsite day supports weekly facilities coordination, supply staging, equipment exchange, administrative training, and cross-functional planning. It narrows one part of the companywide remote-work provision; it does not replace the rest of the employee handbook.",
+      "text": "This addendum establishes a consistent Friday attendance day for Southwest operations. The common onsite day supports weekly facilities coordination, supply staging, equipment exchange, administrative training, and cross-functional planning. It narrows one part of the companywide remote-work provision; it does not replace the rest of the employee handbook."
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
       "label": "section_header",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 567.336,
-            "r": 193.88399999999996,
-            "b": 556.236,
+            "t": 622.779,
+            "r": 152.20949999999996,
+            "b": 613.0665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            22
+            17
           ]
         }
       ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
+      "orig": "Employees Covered",
+      "text": "Employees Covered",
       "level": 1
     },
     {
-      "self_ref": "#/texts/7",
+      "self_ref": "#/texts/8",
       "parent": {
         "$ref": "#/body"
       },
@@ -397,47 +592,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 541.5656,
-            "r": 480.61560000000003,
-            "b": 468.2556,
+            "t": 603.1994,
+            "r": 474.4758999999994,
+            "b": 562.0418999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            594
+            396
           ]
         }
       ],
-      "orig": "A Friday exception requires form NSH-FRM-118 and regional director approval. This section is identified as NSH-HR-101-SW-P01-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "A Friday exception requires form NSH-FRM-118 and regional director approval. This section is identified as NSH-HR-101-SW-P01-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/8",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 1,
-          "bbox": {
-            "l": 51.84,
-            "t": 457.176,
-            "r": 253.21200000000002,
-            "b": 446.076,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            36
-          ]
-        }
-      ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
-      "level": 1
+      "orig": "The rule applies to employees whose primary work location in the HR system is a Northstar Health Southwest site. Coverage follows the assigned site, not the employee's home address, manager's location, or department. An employee temporarily visiting a Southwest location remains under the rule for the employee's usual assigned site unless People Operations issues a written temporary assignment.",
+      "text": "The rule applies to employees whose primary work location in the HR system is a Northstar Health Southwest site. Coverage follows the assigned site, not the employee's home address, manager's location, or department. An employee temporarily visiting a Southwest location remains under the rule for the employee's usual assigned site unless People Operations issues a written temporary assignment."
     },
     {
       "self_ref": "#/texts/9",
@@ -452,22 +619,186 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 431.4056,
-            "r": 471.98599999999993,
-            "b": 358.0956,
+            "t": 554.5994,
+            "r": 465.3043999999996,
+            "b": 524.6019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            597
+            314
           ]
         }
       ],
-      "orig": "The addendum changes scheduling only; the base PTO allowance remains unchanged. This section is identified as NSH-HR-101-SW-P01-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The addendum changes scheduling only; the base PTO allowance remains unchanged. This section is identified as NSH-HR-101-SW-P01-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Managers should review site assignment when an employee transfers, changes positions, or begins a long-term project in another region. The transfer effective date determines when this addendum starts or stops applying. A recurring schedule should not be changed until the underlying HR location record is accurate.",
+      "text": "Managers should review site assignment when an employee transfers, changes positions, or begins a long-term project in another region. The transfer effective date determines when this addendum starts or stops applying. A recurring schedule should not be changed until the underlying HR location record is accurate."
     },
     {
       "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 518.739,
+            "r": 186.04049999999998,
+            "b": 509.0265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Friday Onsite Requirement",
+      "text": "Friday Onsite Requirement",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 499.1594,
+            "r": 484.18689999999964,
+            "b": 469.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            317
+          ]
+        }
+      ],
+      "orig": "Southwest site employees must be onsite every Friday even when the base handbook permits remote work. Friday is therefore unavailable as a routine remote day. Eligible employees may place their remote days on other weekdays, subject to the weekly limit, team coverage, the needs of the position, and manager approval.",
+      "text": "Southwest site employees must be onsite every Friday even when the base handbook permits remote work. Friday is therefore unavailable as a routine remote day. Eligible employees may place their remote days on other weekdays, subject to the weekly limit, team coverage, the needs of the position, and manager approval."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 461.7194,
+            "r": 469.4543999999997,
+            "b": 431.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            320
+          ]
+        }
+      ],
+      "orig": "A company holiday or formally announced site closure may remove the onsite requirement for that particular Friday. It does not create an additional remote day, move the common attendance day automatically, or establish a continuing exception. Managers will communicate any separate schedule needed for the affected week.",
+      "text": "A company holiday or formally announced site closure may remove the onsite requirement for that particular Friday. It does not create an additional remote day, move the common attendance day automatically, or establish a continuing exception. Managers will communicate any separate schedule needed for the affected week."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 425.859,
+            "r": 209.36100000000002,
+            "b": 416.1465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            29
+          ]
+        }
+      ],
+      "orig": "Provisions That Do Not Change",
+      "text": "Provisions That Do Not Change",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 406.2794,
+            "r": 470.8238999999997,
+            "b": 365.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            335
+          ]
+        }
+      ],
+      "orig": "The addendum changes scheduling only; the base PTO allowance remains unchanged. PTO eligibility, carryover, leave administration, timekeeping, conduct, device protection, and other handbook provisions continue to apply. Nothing here changes the employee's assigned position, compensation, employment category, or primary work location.",
+      "text": "The addendum changes scheduling only; the base PTO allowance remains unchanged. PTO eligibility, carryover, leave administration, timekeeping, conduct, device protection, and other handbook provisions continue to apply. Nothing here changes the employee's assigned position, compensation, employment category, or primary work location."
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 357.67940000000004,
+            "r": 487.00059999999957,
+            "b": 327.6819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            240
+          ]
+        }
+      ],
+      "orig": "An approved PTO day on Friday is an absence, not a remote-work exception. It must be requested and entered under the ordinary PTO or leave process. Employees should not use the Friday exception form to request vacation or report an illness.",
+      "text": "An approved PTO day on Friday is an absence, not a remote-work exception. It must be requested and entered under the ordinary PTO or leave process. Employees should not use the Friday exception form to request vacation or report an illness."
+    },
+    {
+      "self_ref": "#/texts/16",
       "parent": {
         "$ref": "#/body"
       },
@@ -494,7 +825,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/17",
       "parent": {
         "$ref": "#/body"
       },
@@ -521,7 +852,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/18",
       "parent": {
         "$ref": "#/body"
       },
@@ -548,7 +879,7 @@
       "text": "NSH-HR-101-SW"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/19",
       "parent": {
         "$ref": "#/body"
       },
@@ -575,7 +906,7 @@
       "text": "Employee Handbook Southwest Addendum"
     },
     {
-      "self_ref": "#/texts/14",
+      "self_ref": "#/texts/20",
       "parent": {
         "$ref": "#/body"
       },
@@ -587,9 +918,9 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 394.395,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 355.23399999999987,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -598,177 +929,395 @@
           ]
         }
       ],
-      "orig": "Employee Handbook Southwest Addendum - 2",
-      "text": "Employee Handbook Southwest Addendum - 2",
+      "orig": "Southwest Addendum - Scheduling Practice",
+      "text": "Southwest Addendum - Scheduling Practice",
       "level": 1
-    },
-    {
-      "self_ref": "#/texts/15",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            23
-          ]
-        }
-      ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/16",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 480.61560000000003,
-            "b": 615.8556,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            594
-          ]
-        }
-      ],
-      "orig": "A Friday exception requires form NSH-FRM-118 and regional director approval. This section is identified as NSH-HR-101-SW-P02-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "A Friday exception requires form NSH-FRM-118 and regional director approval. This section is identified as NSH-HR-101-SW-P02-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/17",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            17
-          ]
-        }
-      ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/18",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 579.0056,
-            "r": 471.98599999999993,
-            "b": 505.6956,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            597
-          ]
-        }
-      ],
-      "orig": "The addendum changes scheduling only; the base PTO allowance remains unchanged. This section is identified as NSH-HR-101-SW-P02-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The addendum changes scheduling only; the base PTO allowance remains unchanged. This section is identified as NSH-HR-101-SW-P02-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/19",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 494.616,
-            "r": 228.53999999999996,
-            "b": 483.516,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            29
-          ]
-        }
-      ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/20",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 468.8456,
-            "r": 493.44040000000007,
-            "b": 382.5756,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            619
-          ]
-        }
-      ],
-      "orig": "Southwest site employees must be onsite every Friday even when the base handbook permits remote work. This section is identified as NSH-HR-101-SW-P02-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Southwest site employees must be onsite every Friday even when the base handbook permits remote work. This section is identified as NSH-HR-101-SW-P02-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
     },
     {
       "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 725.379,
+            "r": 201.21299999999997,
+            "b": 715.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "Building the Weekly Schedule",
+      "text": "Building the Weekly Schedule",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 705.7994,
+            "r": 469.4543999999996,
+            "b": 664.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            361
+          ]
+        }
+      ],
+      "orig": "Managers publish recurring schedules far enough in advance for employees to arrange onsite attendance. Friday coverage should account for reception, rooms, supplies, facilities access, vendor arrivals, equipment exchange, and other work that depends on staff being present. Departments may choose additional onsite days when their responsibilities require them.",
+      "text": "Managers publish recurring schedules far enough in advance for employees to arrange onsite attendance. Friday coverage should account for reception, rooms, supplies, facilities access, vendor arrivals, equipment exchange, and other work that depends on staff being present. Departments may choose additional onsite days when their responsibilities require them."
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 480.0534999999996,
+            "b": 627.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            281
+          ]
+        }
+      ],
+      "orig": "Employees approved for remote work select non-Friday days with their manager. The companywide cap remains a maximum, not a guaranteed number. PTO, holidays, travel, mandatory onsite activity, or an unplanned closure does not cause unused remote days to accumulate for a later week.",
+      "text": "Employees approved for remote work select non-Friday days with their manager. The companywide cap remains a maximum, not a guaranteed number. PTO, holidays, travel, mandatory onsite activity, or an unplanned closure does not cause unused remote days to accumulate for a later week."
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 621.3389999999999,
+            "r": 232.14600000000004,
+            "b": 611.6265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            35
+          ]
+        }
+      ],
+      "orig": "Arrival, Departure, and Timekeeping",
+      "text": "Arrival, Departure, and Timekeeping",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 601.7593999999999,
+            "r": 466.8647999999997,
+            "b": 571.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            281
+          ]
+        }
+      ],
+      "orig": "Employees follow the site's published operating hours and their individual work schedules on Friday. Nonexempt employees record actual start, meal, and end times. A late arrival, early departure, or split schedule requires the same notice and approval used on any other onsite day.",
+      "text": "Employees follow the site's published operating hours and their individual work schedules on Friday. Nonexempt employees record actual start, meal, and end times. A late arrival, early departure, or split schedule requires the same notice and approval used on any other onsite day."
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 564.3194,
+            "r": 464.8229999999996,
+            "b": 534.3218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            286
+          ]
+        }
+      ],
+      "orig": "Travel between home and the assigned Southwest site is the ordinary commute unless another policy expressly treats the trip as business travel. Travel from the assigned site to a different company location during the workday is recorded and reimbursed under the applicable travel rules.",
+      "text": "Travel between home and the assigned Southwest site is the ordinary commute unless another policy expressly treats the trip as business travel. Travel from the assigned site to a different company location during the workday is recorded and reimbursed under the applicable travel rules."
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 528.459,
+            "r": 181.37849999999997,
+            "b": 518.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "Required Friday Activities",
+      "text": "Required Friday Activities",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 508.87940000000003,
+            "r": 469.8942999999996,
+            "b": 467.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            436
+          ]
+        }
+      ],
+      "orig": "Departments should use the common day for work that benefits from in-person coordination without turning every Friday into a standing meeting block. Examples include handoff reviews, nonclinical downtime drills, workspace inspections, supply counts, new-hire introductions, secure equipment exchange, and vendor access planning. Managers should reserve uninterrupted work time and avoid scheduling attendance solely to observe presence.",
+      "text": "Departments should use the common day for work that benefits from in-person coordination without turning every Friday into a standing meeting block. Examples include handoff reviews, nonclinical downtime drills, workspace inspections, supply counts, new-hire introductions, secure equipment exchange, and vendor access planning. Managers should reserve uninterrupted work time and avoid scheduling attendance solely to observe presence."
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 460.2794,
+            "r": 464.37479999999965,
+            "b": 430.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            250
+          ]
+        }
+      ],
+      "orig": "Employees remain responsible for normal duties throughout the day. Participation in a meeting does not excuse completion of time-sensitive operational tasks. If two required activities conflict, the employee promptly asks the manager to set priority.",
+      "text": "Employees remain responsible for normal duties throughout the day. Participation in a meeting does not excuse completion of time-sensitive operational tasks. If two required activities conflict, the employee promptly asks the manager to set priority."
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 424.419,
+            "r": 232.13550000000004,
+            "b": 414.7065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            35
+          ]
+        }
+      ],
+      "orig": "Holidays, Closures, and Disruptions",
+      "text": "Holidays, Closures, and Disruptions",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 404.8394,
+            "r": 456.07479999999975,
+            "b": 374.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            321
+          ]
+        }
+      ],
+      "orig": "When a Friday is an observed company holiday, eligible employees use the holiday code and do not submit a remote-work exception. When Facilities or Site Operations closes the building, the closure notice will state whether employees work remotely, report elsewhere, take approved leave, or follow another continuity plan.",
+      "text": "When a Friday is an observed company holiday, eligible employees use the holiday code and do not submit a remote-work exception. When Facilities or Site Operations closes the building, the closure notice will state whether employees work remotely, report elsewhere, take approved leave, or follow another continuity plan."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 367.3994,
+            "r": 479.60529999999966,
+            "b": 337.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            251
+          ]
+        }
+      ],
+      "orig": "An individual transportation problem is not a site closure. The employee contacts the manager and may request an exception or available leave depending on the circumstances. The manager must not describe a personal exception as a buildingwide closure.",
+      "text": "An individual transportation problem is not a site closure. The employee contacts the manager and may request an exception or available leave depending on the circumstances. The manager must not describe a personal exception as a buildingwide closure."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 331.539,
+            "r": 209.38199999999995,
+            "b": 321.8265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "Travel and Offsite Assignments",
+      "text": "Travel and Offsite Assignments",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 311.9594,
+            "r": 487.43219999999957,
+            "b": 281.9619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            322
+          ]
+        }
+      ],
+      "orig": "An employee directed to perform company work at an approved offsite location on Friday is considered onsite for purposes of this addendum when the manager documents the assignment. Ordinary remote work from home is not an offsite assignment. Business travel entries should identify the destination and operational purpose.",
+      "text": "An employee directed to perform company work at an approved offsite location on Friday is considered onsite for purposes of this addendum when the manager documents the assignment. Ordinary remote work from home is not an offsite assignment. Business travel entries should identify the destination and operational purpose."
+    },
+    {
+      "self_ref": "#/texts/35",
       "parent": {
         "$ref": "#/body"
       },
@@ -795,7 +1344,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/36",
       "parent": {
         "$ref": "#/body"
       },
@@ -822,7 +1371,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/37",
       "parent": {
         "$ref": "#/body"
       },
@@ -849,7 +1398,7 @@
       "text": "NSH-HR-101-SW"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/38",
       "parent": {
         "$ref": "#/body"
       },
@@ -876,7 +1425,7 @@
       "text": "Employee Handbook Southwest Addendum"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/39",
       "parent": {
         "$ref": "#/body"
       },
@@ -888,23 +1437,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 394.395,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 342.0039999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            40
+            38
           ]
         }
       ],
-      "orig": "Employee Handbook Southwest Addendum - 3",
-      "text": "Employee Handbook Southwest Addendum - 3",
+      "orig": "Southwest Addendum - Friday Exceptions",
+      "text": "Southwest Addendum - Friday Exceptions",
       "level": 1
     },
     {
-      "self_ref": "#/texts/26",
+      "self_ref": "#/texts/40",
       "parent": {
         "$ref": "#/body"
       },
@@ -916,23 +1465,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 244.9665,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            34
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "When an Exception May Be Requested",
+      "text": "When an Exception May Be Requested",
       "level": 1
     },
     {
-      "self_ref": "#/texts/27",
+      "self_ref": "#/texts/41",
       "parent": {
         "$ref": "#/body"
       },
@@ -944,22 +1493,49 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 471.98599999999993,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 462.02589999999964,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            597
+            370
           ]
         }
       ],
-      "orig": "The addendum changes scheduling only; the base PTO allowance remains unchanged. This section is identified as NSH-HR-101-SW-P03-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The addendum changes scheduling only; the base PTO allowance remains unchanged. This section is identified as NSH-HR-101-SW-P03-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "A Friday remote-work exception may be considered for a specific operational need, temporary logistical barrier, or short-duration personal circumstance that does not belong in a leave or workplace-adjustment process. The request must identify the Friday involved and explain how required work and coverage will be maintained. Convenience alone does not require approval.",
+      "text": "A Friday remote-work exception may be considered for a specific operational need, temporary logistical barrier, or short-duration personal circumstance that does not belong in a leave or workplace-adjustment process. The request must identify the Friday involved and explain how required work and coverage will be maintained. Convenience alone does not require approval."
     },
     {
-      "self_ref": "#/texts/28",
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 462.9969999999996,
+            "b": 627.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            277
+          ]
+        }
+      ],
+      "orig": "Recurring arrangements, work from another state, or requests connected with disability, religion, pregnancy, or protected leave must be referred to People Operations. Those matters require a different review and should not be decided through a one-day regional scheduling form.",
+      "text": "Recurring arrangements, work from another state, or requests connected with disability, religion, pregnancy, or protected leave must be referred to People Operations. Those matters require a different review and should not be decided through a one-day regional scheduling form."
+    },
+    {
+      "self_ref": "#/texts/43",
       "parent": {
         "$ref": "#/body"
       },
@@ -971,9 +1547,91 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 146.544,
-            "b": 593.6759999999999,
+            "t": 621.3389999999999,
+            "r": 196.53000000000003,
+            "b": 611.6265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "Required Form and Approval",
+      "text": "Required Form and Approval",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 601.7593999999999,
+            "r": 490.16289999999975,
+            "b": 560.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            343
+          ]
+        }
+      ],
+      "orig": "A Friday exception requires form NSH-FRM-118 and regional director approval. The employee completes the form and sends it to the manager early enough for operational review. The manager adds a coverage recommendation and routes the complete request to the Regional Director. Only a recorded approval authorizes remote work for the stated date.",
+      "text": "A Friday exception requires form NSH-FRM-118 and regional director approval. The employee completes the form and sends it to the manager early enough for operational review. The manager adds a coverage recommendation and routes the complete request to the Regional Director. Only a recorded approval authorizes remote work for the stated date."
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 553.1594,
+            "r": 474.0774999999997,
+            "b": 523.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            278
+          ]
+        }
+      ],
+      "orig": "Approval applies to the date and location shown on NSH-FRM-118. It does not establish a recurring schedule or permit an employee to substitute another Friday. If circumstances change before the approved date, the employee informs the manager so the decision can be reconsidered.",
+      "text": "Approval applies to the date and location shown on NSH-FRM-118. It does not establish a recurring schedule or permit an employee to substitute another Friday. If circumstances change before the approved date, the employee informs the manager so the decision can be reconsidered."
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 517.299,
+            "r": 142.86449999999996,
+            "b": 507.5865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -982,12 +1640,157 @@
           ]
         }
       ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
+      "orig": "Submission Steps",
+      "text": "Submission Steps",
       "level": 1
     },
     {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 497.7194,
+            "r": 439.9312999999998,
+            "b": 478.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            117
+          ]
+        }
+      ],
+      "orig": "1. The employee enters the requested Friday, work location, reason category, and planned availability on NSH-FRM-118.",
+      "text": "The employee enters the requested Friday, work location, reason category, and planned availability on NSH-FRM-118.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 471.43940000000003,
+            "r": 463.9265999999995,
+            "b": 463.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            112
+          ]
+        }
+      ],
+      "orig": "2. The employee lists onsite duties, meetings, equipment exchanges, or vendor activities that could be affected.",
+      "text": "The employee lists onsite duties, meetings, equipment exchanges, or vendor activities that could be affected.",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 456.31940000000003,
+            "r": 368.43509999999986,
+            "b": 448.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            81
+          ]
+        }
+      ],
+      "orig": "3. The manager confirms coverage and states whether the request can be supported.",
+      "text": "The manager confirms coverage and states whether the request can be supported.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 441.1994,
+            "r": 371.15749999999986,
+            "b": 433.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            87
+          ]
+        }
+      ],
+      "orig": "4. The Regional Director approves, denies, or returns the form for missing information.",
+      "text": "The Regional Director approves, denies, or returns the form for missing information.",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 426.0794,
+            "r": 426.5599999999996,
+            "b": 418.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            98
+          ]
+        }
+      ],
+      "orig": "5. The employee and manager update the team calendar only after the recorded decision is received.",
+      "text": "The employee and manager update the team calendar only after the recorded decision is received.",
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/52",
       "parent": {
         "$ref": "#/body"
       },
@@ -999,22 +1802,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 493.44040000000007,
-            "b": 492.7356,
+            "t": 410.9594,
+            "r": 472.2016999999997,
+            "b": 380.9619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            619
+            283
           ]
         }
       ],
-      "orig": "Southwest site employees must be onsite every Friday even when the base handbook permits remote work. This section is identified as NSH-HR-101-SW-P03-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Southwest site employees must be onsite every Friday even when the base handbook permits remote work. This section is identified as NSH-HR-101-SW-P03-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "An incomplete form may be returned without a decision. When time does not permit ordinary routing, the manager contacts the Regional Director for direction and completes the written record as soon as practical. Silence, a chat reaction, or a tentative calendar entry is not approval.",
+      "text": "An incomplete form may be returned without a decision. When time does not permit ordinary routing, the manager contacts the Regional Director for direction and completes the written record as soon as practical. Silence, a chat reaction, or a tentative calendar entry is not approval."
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/53",
       "parent": {
         "$ref": "#/body"
       },
@@ -1026,23 +1829,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 481.656,
-            "r": 107.84399999999998,
-            "b": 470.55600000000004,
+            "t": 375.099,
+            "r": 163.8645,
+            "b": 365.3865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            11
+            20
           ]
         }
       ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
+      "orig": "Urgent Circumstances",
+      "text": "Urgent Circumstances",
       "level": 1
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/54",
       "parent": {
         "$ref": "#/body"
       },
@@ -1054,22 +1857,77 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 455.88559999999995,
-            "r": 481.12160000000006,
-            "b": 382.5756,
+            "t": 355.5194,
+            "r": 467.57859999999954,
+            "b": 314.3619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            594
+            440
           ]
         }
       ],
-      "orig": "A Friday exception requires form NSH-FRM-118 and regional director approval. This section is identified as NSH-HR-101-SW-P03-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "A Friday exception requires form NSH-FRM-118 and regional director approval. This section is identified as NSH-HR-101-SW-P03-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "An employee facing an unexpected Friday problem should contact the manager before the scheduled start. The manager determines whether work can proceed temporarily, whether PTO is appropriate, or whether the request needs rapid Regional Director review. A safety-related inability to travel should never be treated as permission to ignore notification requirements, but employees are not expected to place themselves at risk to reach a site.",
+      "text": "An employee facing an unexpected Friday problem should contact the manager before the scheduled start. The manager determines whether work can proceed temporarily, whether PTO is appropriate, or whether the request needs rapid Regional Director review. A safety-related inability to travel should never be treated as permission to ignore notification requirements, but employees are not expected to place themselves at risk to reach a site."
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 308.49899999999997,
+            "r": 137.02649999999997,
+            "b": 298.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "Denied Requests",
+      "text": "Denied Requests",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 288.9194,
+            "r": 493.8978999999996,
+            "b": 258.92190000000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            319
+          ]
+        }
+      ],
+      "orig": "The manager communicates the decision and any workable alternative, such as approved PTO, a schedule adjustment, or onsite attendance at another authorized Southwest location. An employee may ask People Operations to review process consistency; the review does not convert a denial into an approval while it is pending.",
+      "text": "The manager communicates the decision and any workable alternative, such as approved PTO, a schedule adjustment, or onsite attendance at another authorized Southwest location. An employee may ask People Operations to review process consistency; the review does not convert a denial into an approval while it is pending."
+    },
+    {
+      "self_ref": "#/texts/57",
       "parent": {
         "$ref": "#/body"
       },
@@ -1096,7 +1954,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/58",
       "parent": {
         "$ref": "#/body"
       },
@@ -1123,7 +1981,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/59",
       "parent": {
         "$ref": "#/body"
       },
@@ -1150,7 +2008,7 @@
       "text": "NSH-HR-101-SW"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/60",
       "parent": {
         "$ref": "#/body"
       },
@@ -1177,7 +2035,7 @@
       "text": "Employee Handbook Southwest Addendum"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/61",
       "parent": {
         "$ref": "#/body"
       },
@@ -1189,23 +2047,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 394.395,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 417.46399999999977,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            40
+            49
           ]
         }
       ],
-      "orig": "Employee Handbook Southwest Addendum - 4",
-      "text": "Employee Handbook Southwest Addendum - 4",
+      "orig": "Southwest Addendum - Responsibilities and Records",
+      "text": "Southwest Addendum - Responsibilities and Records",
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/62",
       "parent": {
         "$ref": "#/body"
       },
@@ -1217,23 +2075,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 184.88550000000004,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            15
+            25
           ]
         }
       ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
+      "orig": "Employee Responsibilities",
+      "text": "Employee Responsibilities",
       "level": 1
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/63",
       "parent": {
         "$ref": "#/body"
       },
@@ -1245,50 +2103,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 493.44040000000007,
-            "b": 602.8956,
+            "t": 705.7994,
+            "r": 479.81279999999947,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            619
+            423
           ]
         }
       ],
-      "orig": "Southwest site employees must be onsite every Friday even when the base handbook permits remote work. This section is identified as NSH-HR-101-SW-P04-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Southwest site employees must be onsite every Friday even when the base handbook permits remote work. This section is identified as NSH-HR-101-SW-P04-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Covered employees keep their assigned-site information current, plan Friday attendance, submit exception requests with complete details, and wait for written approval before changing location. They should bring company equipment needed for onsite work and follow the site's access and security procedures. A forgotten badge or device is handled under the relevant facilities or IT process, not by deciding to work remotely.",
+      "text": "Covered employees keep their assigned-site information current, plan Friday attendance, submit exception requests with complete details, and wait for written approval before changing location. They should bring company equipment needed for onsite work and follow the site's access and security procedures. A forgotten badge or device is handled under the relevant facilities or IT process, not by deciding to work remotely."
     },
     {
-      "self_ref": "#/texts/39",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 51.84,
-            "t": 591.816,
-            "r": 143.20799999999997,
-            "b": 580.716,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            16
-          ]
-        }
-      ],
-      "orig": "Related policies",
-      "text": "Related policies",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/64",
       "parent": {
         "$ref": "#/body"
       },
@@ -1300,22 +2130,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 566.0456,
-            "r": 480.61560000000003,
-            "b": 492.7356,
+            "t": 657.1994,
+            "r": 465.7608999999997,
+            "b": 627.2018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            594
+            255
           ]
         }
       ],
-      "orig": "A Friday exception requires form NSH-FRM-118 and regional director approval. This section is identified as NSH-HR-101-SW-P04-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "A Friday exception requires form NSH-FRM-118 and regional director approval. This section is identified as NSH-HR-101-SW-P04-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Employees accurately distinguish remote work, business travel, PTO, leave, and a site closure on time and attendance records. They must not ask a coworker to represent them as present or use a general calendar label that conceals the actual work location.",
+      "text": "Employees accurately distinguish remote work, business travel, PTO, leave, and a site closure on time and attendance records. They must not ask a coworker to represent them as present or use a general calendar label that conceals the actual work location."
     },
     {
-      "self_ref": "#/texts/41",
+      "self_ref": "#/texts/65",
       "parent": {
         "$ref": "#/body"
       },
@@ -1327,23 +2157,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 481.656,
-            "r": 169.224,
-            "b": 470.55600000000004,
+            "t": 621.3389999999999,
+            "r": 178.45950000000005,
+            "b": 611.6265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            20
+            24
           ]
         }
       ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
+      "orig": "Manager Responsibilities",
+      "text": "Manager Responsibilities",
       "level": 1
     },
     {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/66",
       "parent": {
         "$ref": "#/body"
       },
@@ -1355,22 +2185,268 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 455.88559999999995,
-            "r": 471.98599999999993,
-            "b": 382.5756,
+            "t": 601.7593999999999,
+            "r": 496.61199999999957,
+            "b": 560.6019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            597
+            356
           ]
         }
       ],
-      "orig": "The addendum changes scheduling only; the base PTO allowance remains unchanged. This section is identified as NSH-HR-101-SW-P04-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The addendum changes scheduling only; the base PTO allowance remains unchanged. This section is identified as NSH-HR-101-SW-P04-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Managers design workable schedules, communicate Friday expectations, review NSH-FRM-118 promptly, and provide a clear coverage recommendation. They should identify duties that truly require onsite presence and avoid applying the rule differently based on personal preference. The manager retains operational responsibility even after recommending approval.",
+      "text": "Managers design workable schedules, communicate Friday expectations, review NSH-FRM-118 promptly, and provide a clear coverage recommendation. They should identify duties that truly require onsite presence and avoid applying the rule differently based on personal preference. The manager retains operational responsibility even after recommending approval."
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 553.1594,
+            "r": 448.6877999999996,
+            "b": 523.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            318
+          ]
+        }
+      ],
+      "orig": "If an employee is assigned to the wrong site in the HR system, the manager initiates the location correction rather than treating the error as an indefinite exception. Managers also refer protected or recurring requests to People Operations and do not seek confidential details beyond what is necessary for scheduling.",
+      "text": "If an employee is assigned to the wrong site in the HR system, the manager initiates the location correction rather than treating the error as an indefinite exception. Managers also refer protected or recurring requests to People Operations and do not seek confidential details beyond what is necessary for scheduling."
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 517.299,
+            "r": 222.80100000000004,
+            "b": 507.5865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "Regional Director Responsibilities",
+      "text": "Regional Director Responsibilities",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 497.7194,
+            "r": 464.3498999999997,
+            "b": 456.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            379
+          ]
+        }
+      ],
+      "orig": "The Regional Director is the approving authority for Friday exceptions under this addendum. Decisions consider site operations, staffing, consistency across departments, the duration requested, and whether another established process is more appropriate. Approval authority may be formally delegated in writing during an absence; acting status must be recorded with the decision.",
+      "text": "The Regional Director is the approving authority for Friday exceptions under this addendum. Decisions consider site operations, staffing, consistency across departments, the duration requested, and whether another established process is more appropriate. Approval authority may be formally delegated in writing during an absence; acting status must be recorded with the decision."
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 449.11940000000004,
+            "r": 451.90819999999957,
+            "b": 419.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            253
+          ]
+        }
+      ],
+      "orig": "The Regional Director may issue a single operating notice for a broad disruption affecting several Southwest sites. Such a notice should identify the locations, dates, and temporary work instruction. It is not stored as an individual employee exception.",
+      "text": "The Regional Director may issue a single operating notice for a broad disruption affecting several Southwest sites. Such a notice should identify the locations, dates, and temporary work instruction. It is not stored as an individual employee exception."
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 413.259,
+            "r": 228.06150000000005,
+            "b": 403.54650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "People Operations Responsibilities",
+      "text": "People Operations Responsibilities",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 393.67940000000004,
+            "r": 485.5646999999996,
+            "b": 363.6819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            311
+          ]
+        }
+      ],
+      "orig": "People Operations maintains the addendum, advises on scope, reviews location records, and routes workplace-adjustment or protected-leave matters. It may examine exception patterns for consistency and recommend schedule changes, but it does not replace the Regional Director as the ordinary NSH-FRM-118 approver.",
+      "text": "People Operations maintains the addendum, advises on scope, reviews location records, and routes workplace-adjustment or protected-leave matters. It may examine exception patterns for consistency and recommend schedule changes, but it does not replace the Regional Director as the ordinary NSH-FRM-118 approver."
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 357.81899999999996,
+            "r": 127.69199999999998,
+            "b": 348.1065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "Recordkeeping",
+      "text": "Recordkeeping",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 338.2394,
+            "r": 482.35259999999965,
+            "b": 308.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            299
+          ]
+        }
+      ],
+      "orig": "The approved or denied form is retained with the designated scheduling record. The record includes the requested date, submitted information, manager recommendation, final decision, and decision date. Team calendars may show work location, but they should not contain the employee's detailed reason.",
+      "text": "The approved or denied form is retained with the designated scheduling record. The record includes the requested date, submitted information, manager recommendation, final decision, and decision date. Team calendars may show work location, but they should not contain the employee's detailed reason."
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 300.7994,
+            "r": 471.2969999999996,
+            "b": 270.80189999999993,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            257
+          ]
+        }
+      ],
+      "orig": "Operational notices for holidays or closures are retained by Site Operations. Timekeeping entries remain the authoritative record for hours worked and leave taken. A form and a timecard serve different purposes and should not be substituted for one another.",
+      "text": "Operational notices for holidays or closures are retained by Site Operations. Timekeeping entries remain the authoritative record for hours worked and leave taken. A form and a timecard serve different purposes and should not be substituted for one another."
+    },
+    {
+      "self_ref": "#/texts/76",
       "parent": {
         "$ref": "#/body"
       },
@@ -1397,7 +2473,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/77",
       "parent": {
         "$ref": "#/body"
       },
@@ -1424,7 +2500,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/78",
       "parent": {
         "$ref": "#/body"
       },
@@ -1451,7 +2527,7 @@
       "text": "NSH-HR-101-SW"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/79",
       "parent": {
         "$ref": "#/body"
       },
@@ -1478,7 +2554,7 @@
       "text": "Employee Handbook Southwest Addendum"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/80",
       "parent": {
         "$ref": "#/body"
       },
@@ -1490,23 +2566,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 394.395,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 302.328,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            40
+            31
           ]
         }
       ],
-      "orig": "Employee Handbook Southwest Addendum - 5",
-      "text": "Employee Handbook Southwest Addendum - 5",
+      "orig": "Southwest Addendum - Governance",
+      "text": "Southwest Addendum - Governance",
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/81",
       "parent": {
         "$ref": "#/body"
       },
@@ -1518,23 +2594,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 188.93849999999998,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            27
+            28
           ]
         }
       ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
+      "orig": "Conflicts and Interpretation",
+      "text": "Conflicts and Interpretation",
       "level": 1
     },
     {
-      "self_ref": "#/texts/49",
+      "self_ref": "#/texts/82",
       "parent": {
         "$ref": "#/body"
       },
@@ -1546,50 +2622,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 480.61560000000003,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 492.51179999999954,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            594
+            318
           ]
         }
       ],
-      "orig": "A Friday exception requires form NSH-FRM-118 and regional director approval. This section is identified as NSH-HR-101-SW-P05-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "A Friday exception requires form NSH-FRM-118 and regional director approval. This section is identified as NSH-HR-101-SW-P05-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This addendum controls when its Friday attendance rule conflicts with the general remote-work section of NSH-HR-101. The base handbook governs every subject not expressly changed here. A department guide may explain local logistics but may not authorize Friday remote work, change the approver, or create another form.",
+      "text": "This addendum controls when its Friday attendance rule conflicts with the general remote-work section of NSH-HR-101. The base handbook governs every subject not expressly changed here. A department guide may explain local logistics but may not authorize Friday remote work, change the approver, or create another form."
     },
     {
-      "self_ref": "#/texts/50",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 5,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            14
-          ]
-        }
-      ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/51",
+      "self_ref": "#/texts/83",
       "parent": {
         "$ref": "#/body"
       },
@@ -1601,22 +2649,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 471.98599999999993,
-            "b": 505.6956,
+            "t": 668.3593999999999,
+            "r": 480.99969999999956,
+            "b": 638.3619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            597
+            316
           ]
         }
       ],
-      "orig": "The addendum changes scheduling only; the base PTO allowance remains unchanged. This section is identified as NSH-HR-101-SW-P05-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The addendum changes scheduling only; the base PTO allowance remains unchanged. This section is identified as NSH-HR-101-SW-P05-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Questions about whether an employee is covered should be resolved using the assigned worksite and effective date in the HR record. People Operations provides the interpretation when records are unclear. Managers should not apply the addendum based only on where an employee happened to work during a particular week.",
+      "text": "Questions about whether an employee is covered should be resolved using the assigned worksite and effective date in the HR record. People Operations provides the interpretation when records are unclear. Managers should not apply the addendum based only on where an employee happened to work during a particular week."
     },
     {
-      "self_ref": "#/texts/52",
+      "self_ref": "#/texts/84",
       "parent": {
         "$ref": "#/body"
       },
@@ -1628,23 +2676,196 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 183.19199999999995,
-            "b": 483.516,
+            "t": 632.499,
+            "r": 149.8575,
+            "b": 622.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            21
+            17
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "Related Documents",
+      "text": "Related Documents",
       "level": 1
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/85",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 612.9194,
+            "r": 211.09200000000007,
+            "b": 605.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "- NSH-HR-101, Employee Handbook 2026",
+      "text": "NSH-HR-101, Employee Handbook 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 597.7994,
+            "r": 255.36420000000012,
+            "b": 590.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            49
+          ]
+        }
+      ],
+      "orig": "- NSH-FRM-118, Southwest Friday Exception Request",
+      "text": "NSH-FRM-118, Southwest Friday Exception Request",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 582.6794,
+            "r": 264.61040000000014,
+            "b": 575.0019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            51
+          ]
+        }
+      ],
+      "orig": "- NSH-HR-330, Leave of Absence and PTO Coordination",
+      "text": "NSH-HR-330, Leave of Absence and PTO Coordination",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 567.5594,
+            "r": 254.92430000000013,
+            "b": 559.8819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            49
+          ]
+        }
+      ],
+      "orig": "- NSH-FAC-130, Building Badge and Access Standard",
+      "text": "NSH-FAC-130, Building Badge and Access Standard",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 552.4394,
+            "r": 203.6967000000001,
+            "b": 544.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            38
+          ]
+        }
+      ],
+      "orig": "- NSH-IT-220, Device and Access Policy",
+      "text": "NSH-IT-220, Device and Access Policy",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 538.899,
+            "r": 242.61450000000005,
+            "b": 529.1865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            32
+          ]
+        }
+      ],
+      "orig": "Communication and Acknowledgment",
+      "text": "Communication and Acknowledgment",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/91",
       "parent": {
         "$ref": "#/body"
       },
@@ -1656,22 +2877,214 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 493.44040000000007,
-            "b": 382.5756,
+            "t": 519.3194,
+            "r": 467.60349999999977,
+            "b": 489.3219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            619
+            314
           ]
         }
       ],
-      "orig": "Southwest site employees must be onsite every Friday even when the base handbook permits remote work. This section is identified as NSH-HR-101-SW-P05-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Southwest site employees must be onsite every Friday even when the base handbook permits remote work. This section is identified as NSH-HR-101-SW-P05-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "New employees assigned to a Southwest site receive the addendum with the handbook. Transferring employees receive it before the new site assignment takes effect. Acknowledgment confirms that the employee received the scheduling rule and knows where to find NSH-FRM-118; it is not approval of any pending exception.",
+      "text": "New employees assigned to a Southwest site receive the addendum with the handbook. Transferring employees receive it before the new site assignment takes effect. Acknowledgment confirms that the employee received the scheduling rule and knows where to find NSH-FRM-118; it is not approval of any pending exception."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 481.87940000000003,
+            "r": 474.0359999999998,
+            "b": 451.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            245
+          ]
+        }
+      ],
+      "orig": "Managers discuss the common Friday during onboarding and when establishing a recurring schedule. Teams may publish practical arrival, parking, room, and equipment instructions, provided those directions do not restate or alter the approval rule.",
+      "text": "Managers discuss the common Friday during onboarding and when establishing a recurring schedule. Teams may publish practical arrival, parking, room, and equipment instructions, provided those directions do not restate or alter the approval rule."
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 446.019,
+            "r": 166.794,
+            "b": 436.3065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Review and Ownership",
+      "text": "Review and Ownership",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 426.43940000000003,
+            "r": 445.01089999999965,
+            "b": 396.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            303
+          ]
+        }
+      ],
+      "orig": "The Director of People Operations owns the addendum in consultation with the Regional Director and Site Operations. It is reviewed annually and after a material change in Southwest operating patterns. Exception volume, facilities capacity, staffing coverage, and employee feedback may inform the review.",
+      "text": "The Director of People Operations owns the addendum in consultation with the Regional Director and Site Operations. It is reviewed annually and after a material change in Southwest operating patterns. Exception volume, facilities capacity, staffing coverage, and employee feedback may inform the review."
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 388.99940000000004,
+            "r": 465.7442999999998,
+            "b": 370.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            210
+          ]
+        }
+      ],
+      "orig": "Revisions are communicated before their effective date. Until an approved replacement is published, employees continue to follow this version. An isolated deviation or manager error does not amend the addendum.",
+      "text": "Revisions are communicated before their effective date. Until an approved replacement is published, employees continue to follow this version. An isolated deviation or manager error does not amend the addendum."
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 364.299,
+            "r": 134.69549999999998,
+            "b": 354.5865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Revision History",
+      "text": "Revision History",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 299.339,
+            "r": 92.08649999999999,
+            "b": 289.6265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            7
+          ]
+        }
+      ],
+      "orig": "Support",
+      "text": "Support",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 279.7594,
+            "r": 473.57949999999965,
+            "b": 249.76189999999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            331
+          ]
+        }
+      ],
+      "orig": "Employees should direct scheduling questions first to their manager. Form-access and scope questions go to People Operations. Building access, severe-weather status, and closure information come from Site Operations or Facilities through the official site channel. Technical issues with company equipment go to the IT Service Desk.",
+      "text": "Employees should direct scheduling questions first to their manager. Form-access and scope questions go to People Operations. Building access, severe-weather status, and closure information come from Site Operations or Facilities through the official site channel. Technical issues with company equipment go to the IT Service Desk."
+    },
+    {
+      "self_ref": "#/texts/99",
       "parent": {
         "$ref": "#/body"
       },
@@ -1698,7 +3111,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/100",
       "parent": {
         "$ref": "#/body"
       },
@@ -1726,7 +3139,370 @@
     }
   ],
   "pictures": [],
-  "tables": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.17195510864258,
+            "t": 339.9133605957031,
+            "r": 561.4737548828125,
+            "b": 295.5332336425781,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 458.07300000000004,
+              "r": 79.76100000000001,
+              "b": 464.0855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 458.07300000000004,
+              "r": 221.3035,
+              "b": 464.0855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 458.07300000000004,
+              "r": 336.807,
+              "b": 464.0855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Summary",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 458.07300000000004,
+              "r": 455.2225,
+              "b": 464.0855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Owner",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 471.373,
+              "r": 74.71700000000001,
+              "b": 477.3855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2026.2",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 471.373,
+              "r": 215.161,
+              "b": 477.3855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2026-02-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 471.373,
+              "r": 428.22950000000003,
+              "b": 491.9855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Established Friday onsite attendance and NSH-FRM-118 approval routing for Southwest sites.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 471.373,
+              "r": 521.6980000000001,
+              "b": 477.3855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Director of People Operations",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 4,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 458.07300000000004,
+                "r": 79.76100000000001,
+                "b": 464.0855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 458.07300000000004,
+                "r": 221.3035,
+                "b": 464.0855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 458.07300000000004,
+                "r": 336.807,
+                "b": 464.0855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Summary",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 458.07300000000004,
+                "r": 455.2225,
+                "b": 464.0855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Owner",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 471.373,
+                "r": 74.71700000000001,
+                "b": 477.3855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2026.2",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 471.373,
+                "r": 215.161,
+                "b": 477.3855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2026-02-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 471.373,
+                "r": 428.22950000000003,
+                "b": 491.9855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Established Friday onsite attendance and NSH-FRM-118 approval routing for Southwest sites.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 471.373,
+                "r": 521.6980000000001,
+                "b": 477.3855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Director of People Operations",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
   "key_value_items": [],
   "form_items": [],
   "pages": {

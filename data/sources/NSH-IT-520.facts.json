@@ -1,0 +1,26 @@
+[
+  {
+    "fact_id": "NSH-IT-520-F01",
+    "statement": "Privileged recovery begins with ticket category SEC-PRIV-7.",
+    "value": "SEC-PRIV-7",
+    "section": "Purpose and authorization"
+  },
+  {
+    "fact_id": "NSH-IT-520-F02",
+    "statement": "Two it_admin approvers must verify the recovery envelope before credential rotation.",
+    "value": "Two it_admin approvers",
+    "section": "Recovery-envelope verification"
+  },
+  {
+    "fact_id": "NSH-IT-520-F03",
+    "statement": "Error SA-LOCK-19 requires the isolation branch, not a normal password reset.",
+    "value": "SA-LOCK-19",
+    "section": "Isolation trigger SA-LOCK-19"
+  },
+  {
+    "fact_id": "NSH-IT-520-F04",
+    "statement": "SA-LOCK-19 follows the isolation branch.",
+    "value": "isolation branch",
+    "section": "Isolation trigger SA-LOCK-19"
+  }
+]

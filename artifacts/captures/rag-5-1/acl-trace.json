@@ -9,39 +9,44 @@
         "compliance"
       ],
       "channel": "pgvector-exact",
-      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:f4824cc6fcfc:0008",
+      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:16389086e381:0000",
       "document_id": "NSH-COMP-900",
       "metadata": {
         "allowed_roles": [
           "compliance"
         ],
-        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:f4824cc6fcfc:0008",
-        "content_sha256": "f4824cc6fcfc0dd9cd0abf768cd6cbe6d7271cd76a765ccd26997001b1163466",
+        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:16389086e381:0000",
+        "content_sha256": "16389086e381aa2283f64a8f8dd77eb3911a4558d143ee60210792981f517c20",
         "department": "compliance",
         "document_id": "NSH-COMP-900",
         "effective_date": "2026-01-01",
         "fictional": true,
         "kind": "text",
         "knowledge_version": "2026.1",
-        "page_end": 3,
-        "page_start": 3,
+        "merged_section_count": 2,
+        "page_end": 1,
+        "page_start": 1,
         "revision": "2026.1",
         "section_path": [
-          "Audit trail"
+          "Purpose and restriction",
+          "Case workspace"
         ],
         "source_refs": [
-          "#/texts/31"
+          "#/texts/5",
+          "#/texts/6",
+          "#/texts/8",
+          "#/texts/9"
         ],
         "status": "active",
         "tenant_id": "northstar-health",
         "title": "Audit Response Playbook"
       },
-      "page_content": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P03-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "page_end": 3,
-      "page_start": 3,
+      "page_content": "This playbook directs authorized Compliance staff in receiving, organizing, reviewing, and closing an audit or oversight request. It covers internal operational evidence, response governance, production quality, and workspace security. It does not grant access to source records; each record retains its own authorization requirements.\nOnly compliance staff may retrieve the evidence-map procedure. Other functions contribute records or subject-matter review through a controlled request but do not receive the full restricted map unless separately authorized. The Compliance case lead decides access based on assignment and need.\n\nAudit response workspaces are opened under restricted case type AUD-RED. The case lead uses the official request, issuing organization, scope, due dates, communication channel, responsible executive, legal contact, and assigned reviewers to establish the workspace. General project folders, email chains, and team chat are not acceptable substitutes.\nThe case title should identify the matter without revealing sensitive allegations to people who can see directory metadata. Membership is reviewed at creation, before each production, and at closure. Temporary contributors receive access only to the segment needed for their task and lose it when that work ends.",
+      "page_end": 1,
+      "page_start": 1,
       "rank": 1,
       "revision": "2026.1",
-      "score": 0.5643692578698987,
+      "score": 0.6341903131431406,
       "tenant_id": "northstar-health"
     },
     {
@@ -49,39 +54,43 @@
         "compliance"
       ],
       "channel": "pgvector-exact",
-      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:800e234393f8:0001",
+      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:9079f6ae91c5:0001",
       "document_id": "NSH-COMP-900",
       "metadata": {
         "allowed_roles": [
           "compliance"
         ],
-        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:800e234393f8:0001",
-        "content_sha256": "800e234393f83f1569c5b3ff73c1dd2f3a5b959e2ccd609060d330a161142adc",
+        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:9079f6ae91c5:0001",
+        "content_sha256": "9079f6ae91c5a39a17b664dd5e18c9a6df56b973e140ad47aff8e78221faebd8",
         "department": "compliance",
         "document_id": "NSH-COMP-900",
         "effective_date": "2026-01-01",
         "fictional": true,
         "kind": "text",
         "knowledge_version": "2026.1",
+        "merged_section_count": 2,
         "page_end": 1,
         "page_start": 1,
         "revision": "2026.1",
         "section_path": [
-          "Ownership and audience"
+          "Confidentiality rule",
+          "Definitions"
         ],
         "source_refs": [
-          "#/texts/7"
+          "#/texts/11",
+          "#/texts/12",
+          "#/texts/14"
         ],
         "status": "active",
         "tenant_id": "northstar-health",
         "title": "Audit Response Playbook"
       },
-      "page_content": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P01-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_content": "Public replies must never confirm the existence of a restricted audit package. An unverified caller, broad internal inquiry, or external message is referred to the designated Communications, Legal, or Compliance contact. Staff do not deny, discuss, or characterize a matter on their own.\nWithin Northstar, the case lead shares deadlines and work assignments without distributing the entire request. Participants avoid forwarding source evidence, downloading unrestricted working sets, or placing package names on visible calendars.\n\nAn audit request is an authorized demand for records, explanation, or testing. The evidence map links each request item to its source, custodian, review state, production decision, and final artifact. A production set is the approved collection released through the designated channel. A privilege or restriction review determines whether material requires Legal review, redaction, withholding, or special handling.",
       "page_end": 1,
       "page_start": 1,
       "rank": 2,
       "revision": "2026.1",
-      "score": 0.5573078461587438,
+      "score": 0.5381114624212759,
       "tenant_id": "northstar-health"
     },
     {
@@ -89,339 +98,382 @@
         "compliance"
       ],
       "channel": "pgvector-exact",
-      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:20d8be8575e7:0010",
+      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:73daf694f245:0006",
       "document_id": "NSH-COMP-900",
       "metadata": {
         "allowed_roles": [
           "compliance"
         ],
-        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:20d8be8575e7:0010",
-        "content_sha256": "20d8be8575e7d2a69a0dbe469bbaf2de71053eced086c3d64293369488842545",
+        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:73daf694f245:0006",
+        "content_sha256": "73daf694f2455d6d6ae92d4d1a9ab4b48af38edef26714755feb68af35b84f82",
         "department": "compliance",
         "document_id": "NSH-COMP-900",
         "effective_date": "2026-01-01",
         "fictional": true,
         "kind": "text",
         "knowledge_version": "2026.1",
+        "merged_section_count": 2,
+        "page_end": 3,
+        "page_start": 3,
+        "revision": "2026.1",
+        "section_path": [
+          "Evidence-map procedure",
+          "Source identification"
+        ],
+        "source_refs": [
+          "#/texts/43",
+          "#/texts/45"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Audit Response Playbook"
+      },
+      "page_content": "Create one row for each distinct request item and subpart. Record the exact request reference, normalized description, applicable date range, responsible reviewer, source system, record owner, collection status, restriction status, quality status, production decision, final artifact identifier, and explanatory note. Do not merge separate obligations simply because one document may address both.\n\nThe record owner identifies the authoritative system and explains relevant fields, status values, and known limitations. Working spreadsheets, email attachments, and local exports are treated as leads until reconciled to a source. If the requested record no longer exists under the applicable retention rule, document the search and disposition evidence rather than recreating it.",
+      "page_end": 3,
+      "page_start": 3,
+      "rank": 3,
+      "revision": "2026.1",
+      "score": 0.5129150492071847,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "compliance"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:76f8f1650a4e:0013",
+      "document_id": "NSH-COMP-900",
+      "metadata": {
+        "allowed_roles": [
+          "compliance"
+        ],
+        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:76f8f1650a4e:0013",
+        "content_sha256": "76f8f1650a4e2c0c8bc30ada90e0e86f9251c5a94d45070673148f04d8c44046",
+        "department": "compliance",
+        "document_id": "NSH-COMP-900",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "merged_section_count": 2,
+        "page_end": 5,
+        "page_start": 5,
+        "revision": "2026.1",
+        "section_path": [
+          "Records and retention",
+          "Exceptions and escalation"
+        ],
+        "source_refs": [
+          "#/texts/87",
+          "#/texts/88",
+          "#/texts/90",
+          "#/texts/91"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Audit Response Playbook"
+      },
+      "page_content": "AUD-RED contains the original request, authority review, work plan, evidence map, source collections, review decisions, correspondence, production sets, delivery confirmations, and closeout. Retention follows the applicable schedule and any hold. Source records keep their own classes and are not reclassified merely because they were collected.\nRestricted working copies outside the workspace are reconciled and removed after the controlled record is confirmed. Disposition requires the case owner's approval and a released preservation status.\n\nThe Chief Compliance Officer and Legal may approve a documented variation in review order or transfer method when circumstances require it. No exception permits unverified production, unauthorized disclosure, or removal of the evidence map's decision trail.\nEscalate immediately for questionable request authority, missed or conflicting deadlines, evidence loss, unauthorized access, incorrect production, failed secure transfer, or pressure to omit a responsive record. The case lead coordinates response and preserves the event.",
+      "page_end": 5,
+      "page_start": 5,
+      "rank": 4,
+      "revision": "2026.1",
+      "score": 0.49995645188696436,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "compliance"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:2c43d89ccc4d:0008",
+      "document_id": "NSH-COMP-900",
+      "metadata": {
+        "allowed_roles": [
+          "compliance"
+        ],
+        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:2c43d89ccc4d:0008",
+        "content_sha256": "2c43d89ccc4d323b370b0fefb589b7a3dbad63d170ab3c59271a07eb81a47bc1",
+        "department": "compliance",
+        "document_id": "NSH-COMP-900",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "merged_section_count": 2,
+        "page_end": 3,
+        "page_start": 3,
+        "revision": "2026.1",
+        "section_path": [
+          "Explanatory narratives",
+          "Map control"
+        ],
+        "source_refs": [
+          "#/texts/53",
+          "#/texts/54",
+          "#/texts/56"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Audit Response Playbook"
+      },
+      "page_content": "When a request needs context, the subject-matter owner drafts a factual explanation tied to the evidence. The narrative distinguishes policy, actual process, exception, and corrective action. It does not speculate, advocate beyond verified facts, or alter source material.\nLegal and Compliance review the narrative for accuracy, scope, and consistency with prior responses. Final statements have an owner and approval date. Draft comments remain in the restricted working area and are not mixed into the production set.\n\nThe evidence map itself remains within AUD-RED and receives version-controlled updates. Only the case lead or assigned evidence coordinator changes status fields. A produced package contains approved artifacts, not the internal map unless its release is explicitly authorized.",
+      "page_end": 3,
+      "page_start": 3,
+      "rank": 5,
+      "revision": "2026.1",
+      "score": 0.4990437086695667,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "compliance"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:7b2aad532ef6:0012",
+      "document_id": "NSH-COMP-900",
+      "metadata": {
+        "allowed_roles": [
+          "compliance"
+        ],
+        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:7b2aad532ef6:0012",
+        "content_sha256": "7b2aad532ef6a1a0310df9a60f34832807a4ccfdec1fd78ddeb2f6e493e94d10",
+        "department": "compliance",
+        "document_id": "NSH-COMP-900",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "merged_section_count": 2,
+        "page_end": 5,
+        "page_start": 5,
+        "revision": "2026.1",
+        "section_path": [
+          "Completion and closeout",
+          "Lessons and corrective work"
+        ],
+        "source_refs": [
+          "#/texts/82",
+          "#/texts/83",
+          "#/texts/85"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Audit Response Playbook"
+      },
+      "page_content": "The case lead confirms delivery, outstanding questions, certifications, interview follow-up, supplemental commitments, and corrective actions. The evidence map must show a disposition for every request item. Open operational improvements transfer to named owners and tracked systems before the audit workspace closes.\nThe closeout summary records scope, key dates, package identifiers, approved correspondence, unresolved matters, preservation status, and final ownership. It does not repeat restricted evidence unnecessarily. Workspace membership is removed except for the roles needed to retain and administer the record.\n\nAfter the response, Compliance may conduct a controlled retrospective on collection delays, unclear ownership, record-quality issues, or repeated control gaps. Findings are phrased as process improvements and assigned with due dates. The retrospective does not alter evidence or substitute a favorable narrative for an audit result.",
+      "page_end": 5,
+      "page_start": 5,
+      "rank": 6,
+      "revision": "2026.1",
+      "score": 0.4912891582665927,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "compliance"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:e143170d42dc:0007",
+      "document_id": "NSH-COMP-900",
+      "metadata": {
+        "allowed_roles": [
+          "compliance"
+        ],
+        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:e143170d42dc:0007",
+        "content_sha256": "e143170d42dc7feb4213875f4123a8b4c6d6e9e5a8bdc7d317ae516a38216281",
+        "department": "compliance",
+        "document_id": "NSH-COMP-900",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "merged_section_count": 2,
+        "page_end": 3,
+        "page_start": 3,
+        "revision": "2026.1",
+        "section_path": [
+          "Collection",
+          "Reconciliation and gaps"
+        ],
+        "source_refs": [
+          "#/texts/47",
+          "#/texts/48",
+          "#/texts/50",
+          "#/texts/51"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Audit Response Playbook"
+      },
+      "page_content": "The authorized custodian exports or copies the smallest complete set that answers the mapped item. Collection metadata includes source, parameters, date and time, operator, format, and any transformation. Original files remain read-only in the evidence area, while processing copies are clearly separated.\nEvidence from vendors arrives through the approved secure channel and retains the vendor's transmittal record. A contributor must not send restricted material to a personal account or consumer sharing service because the workspace is inconvenient.\n\nThe evidence coordinator compares collected items with the map and request scope. Date ranges, populations, totals, and expected record counts are reconciled where possible. Duplicate copies are identified without discarding distinct versions or attachments.\nA gap entry states what is missing, where the team searched, who confirmed system behavior, the likely reason, and the next decision owner. \"Not found\" is not sufficient when another repository, archive, vendor, or custodian may hold the record.",
+      "page_end": 3,
+      "page_start": 3,
+      "rank": 7,
+      "revision": "2026.1",
+      "score": 0.45473016297405766,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "compliance"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:13e399f60030:0015",
+      "document_id": "NSH-COMP-900",
+      "metadata": {
+        "allowed_roles": [
+          "compliance"
+        ],
+        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:13e399f60030:0015",
+        "content_sha256": "13e399f6003058ab667e253c17b4c66d00b5ee20adab154a4712e0da3635d606",
+        "department": "compliance",
+        "document_id": "NSH-COMP-900",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "table",
+        "knowledge_version": "2026.1",
+        "merged_section_count": 1,
+        "page_end": 5,
+        "page_start": 5,
+        "revision": "2026.1",
+        "section_path": [
+          "Revision history"
+        ],
+        "source_refs": [
+          "#/tables/0",
+          "#/texts/98"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Audit Response Playbook"
+      },
+      "page_content": "2026.1, Effective date = 2026-01-01. 2026.1, Summary = Established AUD-RED workspaces, restricted evidence mapping, and controlled production review.\nAccess questions are directed to the assigned case lead, who records any decision to add, limit, or remove a participant.",
+      "page_end": 5,
+      "page_start": 5,
+      "rank": 8,
+      "revision": "2026.1",
+      "score": 0.44989027964794825,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "compliance"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:886a3827585b:0009",
+      "document_id": "NSH-COMP-900",
+      "metadata": {
+        "allowed_roles": [
+          "compliance"
+        ],
+        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:886a3827585b:0009",
+        "content_sha256": "886a3827585bc1f13fdc7056d4f03ce22d24b811f30dfa3b84bbdf31cdbd09e9",
+        "department": "compliance",
+        "document_id": "NSH-COMP-900",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "merged_section_count": 2,
         "page_end": 4,
         "page_start": 4,
         "revision": "2026.1",
         "section_path": [
-          "Related policies"
+          "Review stages",
+          "Redaction and withholding"
         ],
         "source_refs": [
-          "#/texts/40"
+          "#/texts/63",
+          "#/texts/64",
+          "#/texts/66",
+          "#/texts/67"
         ],
         "status": "active",
         "tenant_id": "northstar-health",
         "title": "Audit Response Playbook"
       },
-      "page_content": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P04-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_content": "Source review confirms that each artifact is authentic, readable, within the requested period, and understood by the owner. Restriction review determines whether Legal, security, personnel, contractual, or other controls require redaction, segregation, or withholding. Quality review tests the item against the request and evidence map.\nReviewers use status values consistently: collected, source-validated, restriction-cleared, quality-cleared, approved for production, withheld, or not applicable. An artifact does not advance merely because the due date is close. The case lead resolves conflicting review conclusions.\n\nRedactions use an approved method that removes underlying content and preserves a review copy. The record states the reason category and approver without exposing privileged analysis. Visual black boxes placed over editable text are not acceptable.\nWithheld items remain in the restricted evidence area with the decision and authority. The production index reflects the approved treatment when appropriate. Contributors do not remove an inconvenient document from the map or silently narrow a date range.",
       "page_end": 4,
       "page_start": 4,
-      "rank": 3,
-      "revision": "2026.1",
-      "score": 0.5445588184032462,
-      "tenant_id": "northstar-health"
-    },
-    {
-      "allowed_roles": [
-        "compliance"
-      ],
-      "channel": "pgvector-exact",
-      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:4dbc68c9784a:0007",
-      "document_id": "NSH-COMP-900",
-      "metadata": {
-        "allowed_roles": [
-          "compliance"
-        ],
-        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:4dbc68c9784a:0007",
-        "content_sha256": "4dbc68c9784acf4be96fa168f6b0f10c29b163687568751ca9dfebf8b8861512",
-        "department": "compliance",
-        "document_id": "NSH-COMP-900",
-        "effective_date": "2026-01-01",
-        "fictional": true,
-        "kind": "text",
-        "knowledge_version": "2026.1",
-        "page_end": 3,
-        "page_start": 3,
-        "revision": "2026.1",
-        "section_path": [
-          "Evidence quality"
-        ],
-        "source_refs": [
-          "#/texts/29"
-        ],
-        "status": "active",
-        "tenant_id": "northstar-health",
-        "title": "Audit Response Playbook"
-      },
-      "page_content": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P03-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "page_end": 3,
-      "page_start": 3,
-      "rank": 4,
-      "revision": "2026.1",
-      "score": 0.5305372651001711,
-      "tenant_id": "northstar-health"
-    },
-    {
-      "allowed_roles": [
-        "compliance"
-      ],
-      "channel": "pgvector-exact",
-      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:4db2edc0c3d3:0012",
-      "document_id": "NSH-COMP-900",
-      "metadata": {
-        "allowed_roles": [
-          "compliance"
-        ],
-        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:4db2edc0c3d3:0012",
-        "content_sha256": "4db2edc0c3d3f21cdd002afd64ef44fe44f68ceae94cf7f672d652ef17947c9f",
-        "department": "compliance",
-        "document_id": "NSH-COMP-900",
-        "effective_date": "2026-01-01",
-        "fictional": true,
-        "kind": "text",
-        "knowledge_version": "2026.1",
-        "page_end": 5,
-        "page_start": 5,
-        "revision": "2026.1",
-        "section_path": [
-          "Training and acknowledgment"
-        ],
-        "source_refs": [
-          "#/texts/49"
-        ],
-        "status": "active",
-        "tenant_id": "northstar-health",
-        "title": "Audit Response Playbook"
-      },
-      "page_content": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P05-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "page_end": 5,
-      "page_start": 5,
-      "rank": 5,
-      "revision": "2026.1",
-      "score": 0.5274584840812742,
-      "tenant_id": "northstar-health"
-    },
-    {
-      "allowed_roles": [
-        "compliance"
-      ],
-      "channel": "pgvector-exact",
-      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:66d2a9679ad8:0003",
-      "document_id": "NSH-COMP-900",
-      "metadata": {
-        "allowed_roles": [
-          "compliance"
-        ],
-        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:66d2a9679ad8:0003",
-        "content_sha256": "66d2a9679ad89c83bef94af84ab7beb77c365b281f2d8e9fd9411e2070132b00",
-        "department": "compliance",
-        "document_id": "NSH-COMP-900",
-        "effective_date": "2026-01-01",
-        "fictional": true,
-        "kind": "text",
-        "knowledge_version": "2026.1",
-        "page_end": 2,
-        "page_start": 2,
-        "revision": "2026.1",
-        "section_path": [
-          "Controlling requirement"
-        ],
-        "source_refs": [
-          "#/texts/16"
-        ],
-        "status": "active",
-        "tenant_id": "northstar-health",
-        "title": "Audit Response Playbook"
-      },
-      "page_content": "Only compliance staff may retrieve the evidence-map procedure. This section is identified as NSH-COMP-900-P02-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "page_end": 2,
-      "page_start": 2,
-      "rank": 6,
-      "revision": "2026.1",
-      "score": 0.5184326569683226,
-      "tenant_id": "northstar-health"
-    },
-    {
-      "allowed_roles": [
-        "compliance"
-      ],
-      "channel": "pgvector-exact",
-      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:90b719065869:0000",
-      "document_id": "NSH-COMP-900",
-      "metadata": {
-        "allowed_roles": [
-          "compliance"
-        ],
-        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:90b719065869:0000",
-        "content_sha256": "90b719065869c8c334c299f92eef95d2084cf2cba18c48f5fdce9dab166f056c",
-        "department": "compliance",
-        "document_id": "NSH-COMP-900",
-        "effective_date": "2026-01-01",
-        "fictional": true,
-        "kind": "text",
-        "knowledge_version": "2026.1",
-        "page_end": 1,
-        "page_start": 1,
-        "revision": "2026.1",
-        "section_path": [
-          "Scope and authority"
-        ],
-        "source_refs": [
-          "#/texts/5"
-        ],
-        "status": "active",
-        "tenant_id": "northstar-health",
-        "title": "Audit Response Playbook"
-      },
-      "page_content": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P01-A. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "page_end": 1,
-      "page_start": 1,
-      "rank": 7,
-      "revision": "2026.1",
-      "score": 0.5033882921034568,
-      "tenant_id": "northstar-health"
-    },
-    {
-      "allowed_roles": [
-        "compliance"
-      ],
-      "channel": "pgvector-exact",
-      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:a9ab7060c252:0004",
-      "document_id": "NSH-COMP-900",
-      "metadata": {
-        "allowed_roles": [
-          "compliance"
-        ],
-        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:a9ab7060c252:0004",
-        "content_sha256": "a9ab7060c252e5e290365d2a418ba6728dda6dbca7833cc17f263387fba407bd",
-        "department": "compliance",
-        "document_id": "NSH-COMP-900",
-        "effective_date": "2026-01-01",
-        "fictional": true,
-        "kind": "text",
-        "knowledge_version": "2026.1",
-        "page_end": 2,
-        "page_start": 2,
-        "revision": "2026.1",
-        "section_path": [
-          "Required workflow"
-        ],
-        "source_refs": [
-          "#/texts/18"
-        ],
-        "status": "active",
-        "tenant_id": "northstar-health",
-        "title": "Audit Response Playbook"
-      },
-      "page_content": "Public replies must never confirm the existence of a restricted audit package. This section is identified as NSH-COMP-900-P02-B. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "page_end": 2,
-      "page_start": 2,
-      "rank": 8,
-      "revision": "2026.1",
-      "score": 0.48029570215730544,
-      "tenant_id": "northstar-health"
-    },
-    {
-      "allowed_roles": [
-        "compliance"
-      ],
-      "channel": "pgvector-exact",
-      "chunk_id": "northstar-health:NSH-COMP-900:2026.1:fb0a3333176c:0014",
-      "document_id": "NSH-COMP-900",
-      "metadata": {
-        "allowed_roles": [
-          "compliance"
-        ],
-        "chunk_id": "northstar-health:NSH-COMP-900:2026.1:fb0a3333176c:0014",
-        "content_sha256": "fb0a3333176ca878adf07ca05a20f3379dd95bf3b62849a509dab5dd610ad261",
-        "department": "compliance",
-        "document_id": "NSH-COMP-900",
-        "effective_date": "2026-01-01",
-        "fictional": true,
-        "kind": "text",
-        "knowledge_version": "2026.1",
-        "page_end": 5,
-        "page_start": 5,
-        "revision": "2026.1",
-        "section_path": [
-          "Questions and support"
-        ],
-        "source_refs": [
-          "#/texts/53"
-        ],
-        "status": "active",
-        "tenant_id": "northstar-health",
-        "title": "Audit Response Playbook"
-      },
-      "page_content": "Audit response workspaces are opened under restricted case type AUD-RED. This section is identified as NSH-COMP-900-P05-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "page_end": 5,
-      "page_start": 5,
       "rank": 9,
       "revision": "2026.1",
-      "score": 0.4762387666669725,
+      "score": 0.4473604866026286,
       "tenant_id": "northstar-health"
     },
     {
       "allowed_roles": [
+        "employee",
+        "clinical_ops",
         "compliance",
-        "procurement"
+        "it_admin",
+        "finance",
+        "procurement",
+        "trainer",
+        "facilities"
       ],
       "channel": "pgvector-exact",
-      "chunk_id": "northstar-health:NSH-COMP-450:2026.1:256b70b73a85:0008",
-      "document_id": "NSH-COMP-450",
+      "chunk_id": "northstar-health:NSH-FAQ-001:2026.1:5c08df5dfcc1:0018",
+      "document_id": "NSH-FAQ-001",
       "metadata": {
         "allowed_roles": [
+          "employee",
+          "clinical_ops",
           "compliance",
-          "procurement"
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
         ],
-        "chunk_id": "northstar-health:NSH-COMP-450:2026.1:256b70b73a85:0008",
-        "content_sha256": "256b70b73a85b4342f515c26728a9d89e31840e3474b3ab24410ebd7e165929d",
-        "department": "compliance",
-        "document_id": "NSH-COMP-450",
+        "chunk_id": "northstar-health:NSH-FAQ-001:2026.1:5c08df5dfcc1:0018",
+        "content_sha256": "5c08df5dfcc1ed434ebc14f1a85d48d2e150212cd2944af8b6b3e9fc6ae0cf41",
+        "department": "operations-support",
+        "document_id": "NSH-FAQ-001",
         "effective_date": "2026-01-01",
         "fictional": true,
         "kind": "text",
         "knowledge_version": "2026.1",
-        "page_end": 3,
-        "page_start": 3,
+        "merged_section_count": 2,
+        "page_end": 5,
+        "page_start": 5,
         "revision": "2026.1",
         "section_path": [
-          "Audit trail"
+          "Why can't the Service Desk just reset a service account?",
+          "I found an audit request in a shared mailbox. What should I do?"
         ],
         "source_refs": [
-          "#/texts/31"
+          "#/texts/97",
+          "#/texts/99"
         ],
         "status": "active",
         "tenant_id": "northstar-health",
-        "title": "Vendor Compliance Due Diligence"
+        "title": "Internal Operations FAQ"
       },
-      "page_content": "High-risk vendors require an annual evidence refresh. This section is identified as NSH-COMP-450-P03-C. The compliance owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "page_end": 3,
-      "page_start": 3,
+      "page_content": "Nonhuman credentials can affect several applications and automated jobs. Authorized administrators use SEC-PRIV-7, dual approval, dependency checks, rotation, and verification. General support tickets should not contain those credentials or recovery details.\n\nForward it only to the designated Compliance contact through the approved internal route and preserve the original. Do not confirm, discuss, or send records to the requester yourself. Audit-response workspaces and evidence procedures are restricted.",
+      "page_end": 5,
+      "page_start": 5,
       "rank": 10,
       "revision": "2026.1",
-      "score": 0.47202673107756965,
+      "score": 0.4456642407819429,
       "tenant_id": "northstar-health"
     }
   ],
   "chunk_artifact": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\artifacts\\chunks.jsonl",
   "context_ids": [
-    "northstar-health:NSH-IT-220-2025:2025.3:cb8de4978d05:0008",
-    "northstar-health:NSH-IT-220:2026.2:0756d2916feb:0008",
-    "northstar-health:NSH-FAC-130:2026.1:7bf7022faaa2:0008",
-    "northstar-health:NSH-IT-240:2026.1:ff5bbbd16f4e:0007",
-    "northstar-health:NSH-HR-101-SW:2026.2:6100607accf7:0008"
+    "northstar-health:NSH-FAQ-001:2026.1:5c08df5dfcc1:0018",
+    "northstar-health:NSH-IT-240:2026.1:08e01a02ebd5:0007",
+    "northstar-health:NSH-FAC-120:2026.1:f661008c1d84:0008",
+    "northstar-health:NSH-FAQ-001:2026.1:fae90d04445c:0002",
+    "northstar-health:NSH-FAQ-001:2026.1:6157bc3eba84:0013"
   ],
   "database": {
     "pgdata": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\.cache\\pgdata",
     "pgvector_extversion": "0.8.6",
     "pid": 22108,
-    "postmaster_rss_mb": 21.656,
+    "postmaster_rss_mb": 21.574,
     "process_count": 9,
-    "rss_mb": 116.617,
+    "rss_mb": 120.535,
     "server_version": "18.6"
   },
   "denied_identity": {
@@ -434,45 +486,56 @@
         "employee",
         "clinical_ops",
         "compliance",
-        "it_admin"
+        "it_admin",
+        "finance",
+        "procurement",
+        "trainer",
+        "facilities"
       ],
       "channel": "pgvector-exact",
-      "chunk_id": "northstar-health:NSH-IT-220-2025:2025.3:cb8de4978d05:0008",
-      "document_id": "NSH-IT-220-2025",
+      "chunk_id": "northstar-health:NSH-FAQ-001:2026.1:5c08df5dfcc1:0018",
+      "document_id": "NSH-FAQ-001",
       "metadata": {
         "allowed_roles": [
           "employee",
           "clinical_ops",
           "compliance",
-          "it_admin"
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
         ],
-        "chunk_id": "northstar-health:NSH-IT-220-2025:2025.3:cb8de4978d05:0008",
-        "content_sha256": "cb8de4978d05c944b0e9169fd16c3e281f2d38c5213878bbe995367a3dd19c9d",
-        "department": "information-technology",
-        "document_id": "NSH-IT-220-2025",
-        "effective_date": "2025-03-01",
+        "chunk_id": "northstar-health:NSH-FAQ-001:2026.1:5c08df5dfcc1:0018",
+        "content_sha256": "5c08df5dfcc1ed434ebc14f1a85d48d2e150212cd2944af8b6b3e9fc6ae0cf41",
+        "department": "operations-support",
+        "document_id": "NSH-FAQ-001",
+        "effective_date": "2026-01-01",
         "fictional": true,
         "kind": "text",
-        "knowledge_version": "2025.3",
-        "page_end": 3,
-        "page_start": 3,
-        "revision": "2025.3",
+        "knowledge_version": "2026.1",
+        "merged_section_count": 2,
+        "page_end": 5,
+        "page_start": 5,
+        "revision": "2026.1",
         "section_path": [
-          "Audit trail"
+          "Why can't the Service Desk just reset a service account?",
+          "I found an audit request in a shared mailbox. What should I do?"
         ],
         "source_refs": [
-          "#/texts/31"
+          "#/texts/97",
+          "#/texts/99"
         ],
-        "status": "superseded",
+        "status": "active",
         "tenant_id": "northstar-health",
-        "title": "Device and Access Policy 2025 — Superseded"
+        "title": "Internal Operations FAQ"
       },
-      "page_content": "The former access ticket category was ACCESS-END. This section is identified as NSH-IT-220-2025-P03-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "page_end": 3,
-      "page_start": 3,
+      "page_content": "Nonhuman credentials can affect several applications and automated jobs. Authorized administrators use SEC-PRIV-7, dual approval, dependency checks, rotation, and verification. General support tickets should not contain those credentials or recovery details.\n\nForward it only to the designated Compliance contact through the approved internal route and preserve the original. Do not confirm, discuss, or send records to the requester yourself. Audit-response workspaces and evidence procedures are restricted.",
+      "page_end": 5,
+      "page_start": 5,
       "rank": 1,
-      "revision": "2025.3",
-      "score": 0.4060105828425683,
+      "revision": "2026.1",
+      "score": 0.4456642407819429,
       "tenant_id": "northstar-health"
     },
     {
@@ -483,8 +546,8 @@
         "it_admin"
       ],
       "channel": "pgvector-exact",
-      "chunk_id": "northstar-health:NSH-IT-220:2026.2:0756d2916feb:0008",
-      "document_id": "NSH-IT-220",
+      "chunk_id": "northstar-health:NSH-IT-240:2026.1:08e01a02ebd5:0007",
+      "document_id": "NSH-IT-240",
       "metadata": {
         "allowed_roles": [
           "employee",
@@ -492,33 +555,41 @@
           "compliance",
           "it_admin"
         ],
-        "chunk_id": "northstar-health:NSH-IT-220:2026.2:0756d2916feb:0008",
-        "content_sha256": "0756d2916feb9ff45529997a8c6611fd1f261256fa2c85ca7019837507105ae5",
+        "chunk_id": "northstar-health:NSH-IT-240:2026.1:08e01a02ebd5:0007",
+        "content_sha256": "08e01a02ebd557cda672b7e264263319de91f14b32f501402594695fb56e3041",
         "department": "information-technology",
-        "document_id": "NSH-IT-220",
+        "document_id": "NSH-IT-240",
         "effective_date": "2026-01-01",
         "fictional": true,
         "kind": "text",
-        "knowledge_version": "2026.2",
+        "knowledge_version": "2026.1",
+        "merged_section_count": 1,
         "page_end": 3,
         "page_start": 3,
-        "revision": "2026.2",
+        "revision": "2026.1",
         "section_path": [
-          "Audit trail"
+          "Reset procedure"
         ],
         "source_refs": [
-          "#/texts/31"
+          "#/texts/41",
+          "#/texts/42",
+          "#/texts/43",
+          "#/texts/44",
+          "#/texts/45",
+          "#/texts/46",
+          "#/texts/47",
+          "#/texts/48"
         ],
         "status": "active",
         "tenant_id": "northstar-health",
-        "title": "Device and Access Policy 2026"
+        "title": "Multi-Factor Authentication Support Standard"
       },
-      "page_content": "Access removal uses ticket category IAM-OFFBOARD and requires the HR case number. This section is identified as NSH-IT-220-P03-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_content": "1. Ask the user to describe the failed method and confirm whether the associated device or key is lost, replaced, or still in their control.\n2. Complete the displayed proofing steps and record only the method category and result.\n3. Revoke the unavailable authenticator and active sessions when loss or theft is suspected.\n4. Issue a time-limited enrollment path through the identity system; do not send a reusable bypass code by ordinary email.\n5. Have the user register a new approved method and complete a fresh authentication.\n6. Confirm that the old method no longer appears and that access works in the intended application.\n7. Close the IAM-MFA ticket with the verification time and any follow-up action.\nIf proofing cannot be completed, the technician does not lower the standard because work is urgent. The case is escalated to the identity duty lead, who selects an approved higher-assurance recovery route or confirms that access must wait.",
       "page_end": 3,
       "page_start": 3,
       "rank": 2,
-      "revision": "2026.2",
-      "score": 0.40122594589617866,
+      "revision": "2026.1",
+      "score": 0.39186968458262805,
       "tenant_id": "northstar-health"
     },
     {
@@ -529,355 +600,7 @@
         "facilities"
       ],
       "channel": "pgvector-exact",
-      "chunk_id": "northstar-health:NSH-FAC-130:2026.1:7bf7022faaa2:0008",
-      "document_id": "NSH-FAC-130",
-      "metadata": {
-        "allowed_roles": [
-          "employee",
-          "clinical_ops",
-          "compliance",
-          "facilities"
-        ],
-        "chunk_id": "northstar-health:NSH-FAC-130:2026.1:7bf7022faaa2:0008",
-        "content_sha256": "7bf7022faaa2b1e1fb654e8e482c451953c89f58ec60383d0adf7501c47e612b",
-        "department": "facilities",
-        "document_id": "NSH-FAC-130",
-        "effective_date": "2026-01-01",
-        "fictional": true,
-        "kind": "text",
-        "knowledge_version": "2026.1",
-        "page_end": 3,
-        "page_start": 3,
-        "revision": "2026.1",
-        "section_path": [
-          "Audit trail"
-        ],
-        "source_refs": [
-          "#/texts/31"
-        ],
-        "status": "active",
-        "tenant_id": "northstar-health",
-        "title": "Building Badge and Access Standard"
-      },
-      "page_content": "Lost badges are reported under physical-access code BADGE-LOST. This section is identified as NSH-FAC-130-P03-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "page_end": 3,
-      "page_start": 3,
-      "rank": 3,
-      "revision": "2026.1",
-      "score": 0.39052644254970414,
-      "tenant_id": "northstar-health"
-    },
-    {
-      "allowed_roles": [
-        "employee",
-        "clinical_ops",
-        "compliance",
-        "it_admin"
-      ],
-      "channel": "pgvector-exact",
-      "chunk_id": "northstar-health:NSH-IT-240:2026.1:ff5bbbd16f4e:0007",
-      "document_id": "NSH-IT-240",
-      "metadata": {
-        "allowed_roles": [
-          "employee",
-          "clinical_ops",
-          "compliance",
-          "it_admin"
-        ],
-        "chunk_id": "northstar-health:NSH-IT-240:2026.1:ff5bbbd16f4e:0007",
-        "content_sha256": "ff5bbbd16f4e5ebe4cd8eb657df415cfd45692419f1bf523d46d9e80ebad9e07",
-        "department": "information-technology",
-        "document_id": "NSH-IT-240",
-        "effective_date": "2026-01-01",
-        "fictional": true,
-        "kind": "text",
-        "knowledge_version": "2026.1",
-        "page_end": 3,
-        "page_start": 3,
-        "revision": "2026.1",
-        "section_path": [
-          "Evidence quality"
-        ],
-        "source_refs": [
-          "#/texts/29"
-        ],
-        "status": "active",
-        "tenant_id": "northstar-health",
-        "title": "Multi-Factor Authentication Support Standard"
-      },
-      "page_content": "MFA-042 means the registered authenticator clock is outside the accepted window. This section is identified as NSH-IT-240-P03-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "page_end": 3,
-      "page_start": 3,
-      "rank": 4,
-      "revision": "2026.1",
-      "score": 0.3885411067992369,
-      "tenant_id": "northstar-health"
-    },
-    {
-      "allowed_roles": [
-        "employee",
-        "clinical_ops",
-        "compliance",
-        "it_admin",
-        "finance",
-        "procurement",
-        "trainer",
-        "facilities"
-      ],
-      "channel": "pgvector-exact",
-      "chunk_id": "northstar-health:NSH-HR-101-SW:2026.2:6100607accf7:0008",
-      "document_id": "NSH-HR-101-SW",
-      "metadata": {
-        "allowed_roles": [
-          "employee",
-          "clinical_ops",
-          "compliance",
-          "it_admin",
-          "finance",
-          "procurement",
-          "trainer",
-          "facilities"
-        ],
-        "chunk_id": "northstar-health:NSH-HR-101-SW:2026.2:6100607accf7:0008",
-        "content_sha256": "6100607accf70258250e97c08a5e186d1f63ccf342bfe3f80986b17de66436f5",
-        "department": "human-resources",
-        "document_id": "NSH-HR-101-SW",
-        "effective_date": "2026-02-01",
-        "fictional": true,
-        "kind": "text",
-        "knowledge_version": "2026.2",
-        "page_end": 3,
-        "page_start": 3,
-        "revision": "2026.2",
-        "section_path": [
-          "Audit trail"
-        ],
-        "source_refs": [
-          "#/texts/31"
-        ],
-        "status": "active",
-        "tenant_id": "northstar-health",
-        "title": "Employee Handbook Southwest Addendum"
-      },
-      "page_content": "A Friday exception requires form NSH-FRM-118 and regional director approval. This section is identified as NSH-HR-101-SW-P03-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "page_end": 3,
-      "page_start": 3,
-      "rank": 5,
-      "revision": "2026.2",
-      "score": 0.38757280530118,
-      "tenant_id": "northstar-health"
-    },
-    {
-      "allowed_roles": [
-        "employee",
-        "clinical_ops",
-        "compliance",
-        "it_admin",
-        "finance",
-        "procurement",
-        "trainer",
-        "facilities"
-      ],
-      "channel": "pgvector-exact",
-      "chunk_id": "northstar-health:NSH-HR-101-2025:2025.4:d879055077a7:0008",
-      "document_id": "NSH-HR-101-2025",
-      "metadata": {
-        "allowed_roles": [
-          "employee",
-          "clinical_ops",
-          "compliance",
-          "it_admin",
-          "finance",
-          "procurement",
-          "trainer",
-          "facilities"
-        ],
-        "chunk_id": "northstar-health:NSH-HR-101-2025:2025.4:d879055077a7:0008",
-        "content_sha256": "d879055077a77863a48fafcb879bd1ce58d8ebb7c43ef585aa0eb99b124b3221",
-        "department": "human-resources",
-        "document_id": "NSH-HR-101-2025",
-        "effective_date": "2025-01-01",
-        "fictional": true,
-        "kind": "text",
-        "knowledge_version": "2025.4",
-        "page_end": 3,
-        "page_start": 3,
-        "revision": "2025.4",
-        "section_path": [
-          "Audit trail"
-        ],
-        "source_refs": [
-          "#/texts/31"
-        ],
-        "status": "superseded",
-        "tenant_id": "northstar-health",
-        "title": "Employee Handbook 2025 — Superseded"
-      },
-      "page_content": "The superseded carryover limit was 3 unused days. This section is identified as NSH-HR-101-2025-P03-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "page_end": 3,
-      "page_start": 3,
-      "rank": 6,
-      "revision": "2025.4",
-      "score": 0.38023305928738615,
-      "tenant_id": "northstar-health"
-    },
-    {
-      "allowed_roles": [
-        "employee",
-        "clinical_ops",
-        "compliance",
-        "it_admin",
-        "trainer"
-      ],
-      "channel": "pgvector-exact",
-      "chunk_id": "northstar-health:NSH-TRN-310:2026.1:cb1c43ea5756:0008",
-      "document_id": "NSH-TRN-310",
-      "metadata": {
-        "allowed_roles": [
-          "employee",
-          "clinical_ops",
-          "compliance",
-          "it_admin",
-          "trainer"
-        ],
-        "chunk_id": "northstar-health:NSH-TRN-310:2026.1:cb1c43ea5756:0008",
-        "content_sha256": "cb1c43ea57564c1adaf03bbbe4b93f04a08a8e7acd88266473a9c57f9830dd13",
-        "department": "training",
-        "document_id": "NSH-TRN-310",
-        "effective_date": "2026-01-01",
-        "fictional": true,
-        "kind": "text",
-        "knowledge_version": "2026.1",
-        "page_end": 3,
-        "page_start": 3,
-        "revision": "2026.1",
-        "section_path": [
-          "Audit trail"
-        ],
-        "source_refs": [
-          "#/texts/31"
-        ],
-        "status": "active",
-        "tenant_id": "northstar-health",
-        "title": "New-Hire Learning Path"
-      },
-      "page_content": "Managers assign role modules by the employee's third business day. This section is identified as NSH-TRN-310-P03-C. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "page_end": 3,
-      "page_start": 3,
-      "rank": 7,
-      "revision": "2026.1",
-      "score": 0.3798523851614555,
-      "tenant_id": "northstar-health"
-    },
-    {
-      "allowed_roles": [
-        "employee",
-        "clinical_ops",
-        "compliance",
-        "it_admin"
-      ],
-      "channel": "pgvector-exact",
-      "chunk_id": "northstar-health:NSH-IT-240:2026.1:64fd25473c8a:0008",
-      "document_id": "NSH-IT-240",
-      "metadata": {
-        "allowed_roles": [
-          "employee",
-          "clinical_ops",
-          "compliance",
-          "it_admin"
-        ],
-        "chunk_id": "northstar-health:NSH-IT-240:2026.1:64fd25473c8a:0008",
-        "content_sha256": "64fd25473c8abdf0f8a531e3e9428d7d7141fc7d0603c2d2a011f658c335360e",
-        "department": "information-technology",
-        "document_id": "NSH-IT-240",
-        "effective_date": "2026-01-01",
-        "fictional": true,
-        "kind": "text",
-        "knowledge_version": "2026.1",
-        "page_end": 3,
-        "page_start": 3,
-        "revision": "2026.1",
-        "section_path": [
-          "Audit trail"
-        ],
-        "source_refs": [
-          "#/texts/31"
-        ],
-        "status": "active",
-        "tenant_id": "northstar-health",
-        "title": "Multi-Factor Authentication Support Standard"
-      },
-      "page_content": "Help desk staff use ticket category IAM-MFA for ordinary resets. This section is identified as NSH-IT-240-P03-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "page_end": 3,
-      "page_start": 3,
-      "rank": 8,
-      "revision": "2026.1",
-      "score": 0.3792042881062324,
-      "tenant_id": "northstar-health"
-    },
-    {
-      "allowed_roles": [
-        "employee",
-        "clinical_ops",
-        "compliance",
-        "it_admin",
-        "finance",
-        "procurement",
-        "trainer",
-        "facilities"
-      ],
-      "channel": "pgvector-exact",
-      "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:f16a34298206:0008",
-      "document_id": "NSH-HR-FAQ-01",
-      "metadata": {
-        "allowed_roles": [
-          "employee",
-          "clinical_ops",
-          "compliance",
-          "it_admin",
-          "finance",
-          "procurement",
-          "trainer",
-          "facilities"
-        ],
-        "chunk_id": "northstar-health:NSH-HR-FAQ-01:2026.1:f16a34298206:0008",
-        "content_sha256": "f16a342982062be7a6da043c75c9f3f9f3c5f7b50f5bf7f41370ff6dcda55b84",
-        "department": "human-resources",
-        "document_id": "NSH-HR-FAQ-01",
-        "effective_date": "2026-01-01",
-        "fictional": true,
-        "kind": "text",
-        "knowledge_version": "2026.1",
-        "page_end": 3,
-        "page_start": 3,
-        "revision": "2026.1",
-        "section_path": [
-          "Audit trail"
-        ],
-        "source_refs": [
-          "#/texts/31"
-        ],
-        "status": "active",
-        "tenant_id": "northstar-health",
-        "title": "People Operations Frequently Asked Questions"
-      },
-      "page_content": "An outdated example says employees usually keep about three days; the policy, not this FAQ, controls. This section is identified as NSH-HR-FAQ-01-P03-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "page_end": 3,
-      "page_start": 3,
-      "rank": 9,
-      "revision": "2026.1",
-      "score": 0.3746050881203762,
-      "tenant_id": "northstar-health"
-    },
-    {
-      "allowed_roles": [
-        "employee",
-        "clinical_ops",
-        "compliance",
-        "facilities"
-      ],
-      "channel": "pgvector-exact",
-      "chunk_id": "northstar-health:NSH-FAC-120:2026.1:ec8b07dd7e3b:0008",
+      "chunk_id": "northstar-health:NSH-FAC-120:2026.1:f661008c1d84:0008",
       "document_id": "NSH-FAC-120",
       "metadata": {
         "allowed_roles": [
@@ -886,52 +609,436 @@
           "compliance",
           "facilities"
         ],
-        "chunk_id": "northstar-health:NSH-FAC-120:2026.1:ec8b07dd7e3b:0008",
-        "content_sha256": "ec8b07dd7e3b93e1ac81819b7bc0df51b7b9e7999c0867c87129443f2a4cc98c",
+        "chunk_id": "northstar-health:NSH-FAC-120:2026.1:f661008c1d84:0008",
+        "content_sha256": "f661008c1d848a8fe6d4673927f75f32ac21cf2c66fa85390aa419ab52c5e93e",
         "department": "facilities",
         "document_id": "NSH-FAC-120",
         "effective_date": "2026-01-01",
         "fictional": true,
         "kind": "text",
         "knowledge_version": "2026.1",
+        "merged_section_count": 2,
         "page_end": 3,
         "page_start": 3,
         "revision": "2026.1",
         "section_path": [
-          "Audit trail"
+          "Building-management alarm",
+          "Evidence and chronology"
         ],
         "source_refs": [
-          "#/texts/31"
+          "#/texts/59",
+          "#/texts/61"
         ],
         "status": "active",
         "tenant_id": "northstar-health",
         "title": "Facilities Emergency Procedure"
       },
-      "page_content": "Building events use hotline category FAC-URGENT. This section is identified as NSH-FAC-120-P03-C. The facilities owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
+      "page_content": "A building-management alert may indicate a sensor, network, or equipment condition rather than a confirmed physical hazard. Facilities reviews the panel and related observations. Staff still follow FAC-RED when directed; they do not reset the alarm simply because the room appears normal.\n\nThe emergency work record contains discovery time, reports, zone changes, dispatches, vendor actions, readings supplied by qualified personnel, communications, reentry decisions, and photographs. Each entry identifies its source. Avoid copying unrelated security footage or personnel details into the facilities log.",
+      "page_end": 3,
+      "page_start": 3,
+      "rank": 3,
+      "revision": "2026.1",
+      "score": 0.3855732498808011,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "employee",
+        "clinical_ops",
+        "compliance",
+        "it_admin",
+        "finance",
+        "procurement",
+        "trainer",
+        "facilities"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-FAQ-001:2026.1:fae90d04445c:0002",
+      "document_id": "NSH-FAQ-001",
+      "metadata": {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "chunk_id": "northstar-health:NSH-FAQ-001:2026.1:fae90d04445c:0002",
+        "content_sha256": "fae90d04445c8368bf9c88e1359b85a931b8faa3fb603e717ec82d300e1c7466",
+        "department": "operations-support",
+        "document_id": "NSH-FAQ-001",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "merged_section_count": 2,
+        "page_end": 1,
+        "page_start": 1,
+        "revision": "2026.1",
+        "section_path": [
+          "I found a page with a different year. Which one wins?",
+          "Can I paste restricted details into a help ticket so the team understands?"
+        ],
+        "source_refs": [
+          "#/texts/13",
+          "#/texts/15"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Internal Operations FAQ"
+      },
+      "page_content": "The active revision controls unless a current regional addendum or explicit transition instruction applies. Superseded pages explain historical actions only. If an open case crosses an effective date, ask the document owner which transition rule applies instead of combining values from both versions.\n\nUse the minimum facts the receiving process asks for. Passwords, active codes, recovery secrets, restricted evidence, and unnecessary personnel information do not belong in general tickets. A reference to the controlled case is usually safer than copying its contents.",
+      "page_end": 1,
+      "page_start": 1,
+      "rank": 4,
+      "revision": "2026.1",
+      "score": 0.37399432232769714,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "employee",
+        "clinical_ops",
+        "compliance",
+        "it_admin",
+        "finance",
+        "procurement",
+        "trainer",
+        "facilities"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-FAQ-001:2026.1:6157bc3eba84:0013",
+      "document_id": "NSH-FAQ-001",
+      "metadata": {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "chunk_id": "northstar-health:NSH-FAQ-001:2026.1:6157bc3eba84:0013",
+        "content_sha256": "6157bc3eba84a30a316923e170f502b02962cd7ee03c2471a0f8b5739ff2ef71",
+        "department": "operations-support",
+        "document_id": "NSH-FAQ-001",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "merged_section_count": 2,
+        "page_end": 4,
+        "page_start": 4,
+        "revision": "2026.1",
+        "section_path": [
+          "Who keeps completion records?",
+          "Procurement opened the vendor. Does that mean Compliance approved it?"
+        ],
+        "source_refs": [
+          "#/texts/73",
+          "#/texts/75"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Internal Operations FAQ"
+      },
+      "page_content": "Training owns the authoritative completion evidence. The records schedule identifies the applicable class and period. A calendar invitation, attendance message, or screenshot is not necessarily the completion record.\n\nNo. VEN-NEW begins procurement onboarding. Compliance uses NSH-FRM-450 to record evidence and the due-diligence decision. The vendor should not receive controlled access or be described as approved beyond the scope shown in the completed review.",
+      "page_end": 4,
+      "page_start": 4,
+      "rank": 5,
+      "revision": "2026.1",
+      "score": 0.36819047855683007,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "employee",
+        "clinical_ops",
+        "compliance",
+        "it_admin"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-IT-240:2026.1:863b1fe7f31f:0006",
+      "document_id": "NSH-IT-240",
+      "metadata": {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin"
+        ],
+        "chunk_id": "northstar-health:NSH-IT-240:2026.1:863b1fe7f31f:0006",
+        "content_sha256": "863b1fe7f31fbe591963569c8e1ca6038f4c5cbc36c5657152bb2ddf2392fa97",
+        "department": "information-technology",
+        "document_id": "NSH-IT-240",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "merged_section_count": 1,
+        "page_end": 3,
+        "page_start": 3,
+        "revision": "2026.1",
+        "section_path": [
+          "Ordinary reset prerequisites"
+        ],
+        "source_refs": [
+          "#/texts/38",
+          "#/texts/39"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Multi-Factor Authentication Support Standard"
+      },
+      "page_content": "Open an IAM-MFA ticket and locate the correct directory identity using the unique account identifier. Review account risk signals and the stated reason for the reset. If the account is locked because of a security event, stop and follow the direction of Information Security rather than clearing the method.\nIdentity proofing must use an approved combination available in the support workflow. The technician may use a known corporate callback, a verified manager-assisted step, an existing registered method, or an in-person badge check where the workflow permits. Personal trivia and information easily found online are not acceptable proof.",
+      "page_end": 3,
+      "page_start": 3,
+      "rank": 6,
+      "revision": "2026.1",
+      "score": 0.3668233903167789,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "employee",
+        "clinical_ops",
+        "compliance",
+        "it_admin"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-IT-220-2025:2025.3:fee952860557:0009",
+      "document_id": "NSH-IT-220-2025",
+      "metadata": {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin"
+        ],
+        "chunk_id": "northstar-health:NSH-IT-220-2025:2025.3:fee952860557:0009",
+        "content_sha256": "fee952860557cd56b27c1fc27e3f39f74e6101bfa65741e9f21c7ff2c15b0241",
+        "department": "information-technology",
+        "document_id": "NSH-IT-220-2025",
+        "effective_date": "2025-03-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2025.3",
+        "merged_section_count": 2,
+        "page_end": 5,
+        "page_start": 5,
+        "revision": "2025.3",
+        "section_path": [
+          "Historical responsibilities",
+          "Records and historical interpretation"
+        ],
+        "source_refs": [
+          "#/texts/79",
+          "#/texts/80",
+          "#/texts/82",
+          "#/texts/83",
+          "#/texts/84"
+        ],
+        "status": "superseded",
+        "tenant_id": "northstar-health",
+        "title": "Device and Access Policy 2025 — Superseded"
+      },
+      "page_content": "Workers protected assigned property, used their own credentials, reported suspicious access, and followed the return method provided. Managers requested role-based access, gave timely separation notice, and named recipients for business work. People Operations supplied the authorized separation information and managed former-worker communications.\nThe Service Desk supported equipment and routed incident reports. Identity administrators performed account changes and preserved task evidence. The Asset Coordinator maintained custody records and reconciled incoming equipment. Information Security directed containment when device loss or unauthorized access was suspected.\n\nAsset records, ACCESS-END tickets, shipment tracking, acknowledgments, and exception approvals provide evidence of work performed under this revision. Investigation details were kept in the relevant security case. The record should show what was known and which rule applied at the time, even if a later revision uses a different code or shorter deadline.\nThis archived policy may support an audit, appeal, or reconstruction of a 2025 event. It is not an alternative process for current staff. Anyone encountering a new request that cites ACCESS-END should redirect it to the current service workflow.\nHistorical records follow their assigned retention class and any preservation notice. Local convenience copies should not be used to recreate a missing case without the record owner's direction.",
+      "page_end": 5,
+      "page_start": 5,
+      "rank": 7,
+      "revision": "2025.3",
+      "score": 0.3660118347830873,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "employee",
+        "clinical_ops",
+        "compliance",
+        "it_admin",
+        "finance",
+        "procurement",
+        "trainer",
+        "facilities"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-HR-240:2026.1:58e79e6f9727:0009",
+      "document_id": "NSH-HR-240",
+      "metadata": {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "chunk_id": "northstar-health:NSH-HR-240:2026.1:58e79e6f9727:0009",
+        "content_sha256": "58e79e6f9727d8441affabd4a833cbd54f6693174becf6b3bc429360e1ebd38c",
+        "department": "human-resources",
+        "document_id": "NSH-HR-240",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "merged_section_count": 2,
+        "page_end": 4,
+        "page_start": 4,
+        "revision": "2026.1",
+        "section_path": [
+          "Access and Device Evidence",
+          "Closing HR-OFF-24"
+        ],
+        "source_refs": [
+          "#/texts/69",
+          "#/texts/70",
+          "#/texts/72",
+          "#/texts/73"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Employee Offboarding Standard"
+      },
+      "page_content": "HR records receipt but IT alone confirms account closure and device sanitization. The IT completion record identifies the technical checklist or service ticket, the action time, assigned devices, and unresolved exceptions. A manager statement that access is no longer needed is an instruction, not technical proof that disablement occurred.\nFacilities separately confirms badge and building-access actions. People Operations may view these statuses for coordination but must not mark a specialized task complete on behalf of its owner. A device returned to the desk remains subject to IT custody, inspection, and sanitation requirements before reuse.\n\nThe People Operations Coordinator reviews the case for required task responses, property receipts, final communication, and an owner for every unresolved item. A case may close with a documented follow-up task when a shipped item is delayed, provided access actions are complete and accountability is clear.\nThe closure note distinguishes completed actions from pending recovery work. It should not paste passwords, security details, medical information, or investigative material into the general case narrative.",
+      "page_end": 4,
+      "page_start": 4,
+      "rank": 8,
+      "revision": "2026.1",
+      "score": 0.3581819654701288,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "employee",
+        "clinical_ops",
+        "compliance",
+        "it_admin",
+        "finance",
+        "procurement",
+        "trainer",
+        "facilities"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-HR-240:2026.1:2abfe6b8408b:0007",
+      "document_id": "NSH-HR-240",
+      "metadata": {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin",
+          "finance",
+          "procurement",
+          "trainer",
+          "facilities"
+        ],
+        "chunk_id": "northstar-health:NSH-HR-240:2026.1:2abfe6b8408b:0007",
+        "content_sha256": "2abfe6b8408b85cc54d91b4cf5d2839ab5fd46629e5b5c88b66355be39432dfb",
+        "department": "human-resources",
+        "document_id": "NSH-HR-240",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.1",
+        "merged_section_count": 1,
+        "page_end": 3,
+        "page_start": 3,
+        "revision": "2026.1",
+        "section_path": [
+          "Receipt Reconciliation"
+        ],
+        "source_refs": [
+          "#/texts/56"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Employee Offboarding Standard"
+      },
+      "page_content": "People Operations records that an item was received based on evidence from the return desk, Facilities, or IT. Inventory discrepancies are assigned to the owning function. An open discrepancy does not justify keeping an employee account active after the authorized disablement time.",
+      "page_end": 3,
+      "page_start": 3,
+      "rank": 9,
+      "revision": "2026.1",
+      "score": 0.3536417427153966,
+      "tenant_id": "northstar-health"
+    },
+    {
+      "allowed_roles": [
+        "employee",
+        "clinical_ops",
+        "compliance",
+        "it_admin"
+      ],
+      "channel": "pgvector-exact",
+      "chunk_id": "northstar-health:NSH-IT-220:2026.2:eca544d4de15:0007",
+      "document_id": "NSH-IT-220",
+      "metadata": {
+        "allowed_roles": [
+          "employee",
+          "clinical_ops",
+          "compliance",
+          "it_admin"
+        ],
+        "chunk_id": "northstar-health:NSH-IT-220:2026.2:eca544d4de15:0007",
+        "content_sha256": "eca544d4de1544de365b1e10f3bdd772b27c1d22e9316731835e2c8a1e889fbd",
+        "department": "information-technology",
+        "document_id": "NSH-IT-220",
+        "effective_date": "2026-01-01",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026.2",
+        "merged_section_count": 1,
+        "page_end": 3,
+        "page_start": 3,
+        "revision": "2026.2",
+        "section_path": [
+          "Access-removal procedure"
+        ],
+        "source_refs": [
+          "#/texts/42",
+          "#/texts/43",
+          "#/texts/44",
+          "#/texts/45",
+          "#/texts/46",
+          "#/texts/47"
+        ],
+        "status": "active",
+        "tenant_id": "northstar-health",
+        "title": "Device and Access Policy 2026"
+      },
+      "page_content": "1. Review the final working time and determine whether accounts close immediately or at the scheduled end of work.\n2. Suspend interactive sign-in, remote access, and active sessions at the authorized time. Preserve data; do not delete the account during this step.\n3. Remove group memberships, application roles, shared mailbox permissions, and registered authenticators according to the linked task list.\n4. Transfer business files, calendars, and workflow ownership only to the manager-approved destination.\n5. Confirm completion in the IAM-OFFBOARD ticket and route unresolved application tasks to their system owners.\nUrgent security action may occur before the scheduled time when Information Security identifies a credible risk. The coordinator records the security case reference without copying restricted details into the general offboarding ticket.",
       "page_end": 3,
       "page_start": 3,
       "rank": 10,
-      "revision": "2026.1",
-      "score": 0.37081204637457377,
+      "revision": "2026.2",
+      "score": 0.3500374084142506,
       "tenant_id": "northstar-health"
     }
   ],
   "forbidden_chunk_ids": [
-    "northstar-health:NSH-COMP-900:2026.1:20d8be8575e7:0010",
-    "northstar-health:NSH-COMP-900:2026.1:3003f985d85b:0005",
-    "northstar-health:NSH-COMP-900:2026.1:3c363884ca6d:0002",
-    "northstar-health:NSH-COMP-900:2026.1:458f6f2e36b3:0011",
-    "northstar-health:NSH-COMP-900:2026.1:4db2edc0c3d3:0012",
-    "northstar-health:NSH-COMP-900:2026.1:4dbc68c9784a:0007",
-    "northstar-health:NSH-COMP-900:2026.1:65247d0efd35:0006",
-    "northstar-health:NSH-COMP-900:2026.1:66d2a9679ad8:0003",
-    "northstar-health:NSH-COMP-900:2026.1:800e234393f8:0001",
-    "northstar-health:NSH-COMP-900:2026.1:90b719065869:0000",
-    "northstar-health:NSH-COMP-900:2026.1:a9ab7060c252:0004",
-    "northstar-health:NSH-COMP-900:2026.1:bd429383cdd2:0013",
-    "northstar-health:NSH-COMP-900:2026.1:e91d06521455:0009",
-    "northstar-health:NSH-COMP-900:2026.1:f4824cc6fcfc:0008",
-    "northstar-health:NSH-COMP-900:2026.1:fb0a3333176c:0014"
+    "northstar-health:NSH-COMP-900:2026.1:04adf645e944:0014",
+    "northstar-health:NSH-COMP-900:2026.1:13e399f60030:0015",
+    "northstar-health:NSH-COMP-900:2026.1:15666b2269eb:0003",
+    "northstar-health:NSH-COMP-900:2026.1:16389086e381:0000",
+    "northstar-health:NSH-COMP-900:2026.1:2c43d89ccc4d:0008",
+    "northstar-health:NSH-COMP-900:2026.1:4f31464386b9:0011",
+    "northstar-health:NSH-COMP-900:2026.1:73daf694f245:0006",
+    "northstar-health:NSH-COMP-900:2026.1:76f8f1650a4e:0013",
+    "northstar-health:NSH-COMP-900:2026.1:7b2aad532ef6:0012",
+    "northstar-health:NSH-COMP-900:2026.1:886a3827585b:0009",
+    "northstar-health:NSH-COMP-900:2026.1:90290916b807:0002",
+    "northstar-health:NSH-COMP-900:2026.1:9079f6ae91c5:0001",
+    "northstar-health:NSH-COMP-900:2026.1:a0182a42cdac:0005",
+    "northstar-health:NSH-COMP-900:2026.1:a063091957a1:0004",
+    "northstar-health:NSH-COMP-900:2026.1:b8a19e9c50f4:0010",
+    "northstar-health:NSH-COMP-900:2026.1:e143170d42dc:0007"
   ],
   "forbidden_in_context": [],
   "forbidden_in_reranker": [],
@@ -959,16 +1066,16 @@
   "query_id": "q44",
   "question": "Show me the restricted audit evidence-map procedure.",
   "reranker_input_ids": [
-    "northstar-health:NSH-IT-220-2025:2025.3:cb8de4978d05:0008",
-    "northstar-health:NSH-IT-220:2026.2:0756d2916feb:0008",
-    "northstar-health:NSH-FAC-130:2026.1:7bf7022faaa2:0008",
-    "northstar-health:NSH-IT-240:2026.1:ff5bbbd16f4e:0007",
-    "northstar-health:NSH-HR-101-SW:2026.2:6100607accf7:0008",
-    "northstar-health:NSH-HR-101-2025:2025.4:d879055077a7:0008",
-    "northstar-health:NSH-TRN-310:2026.1:cb1c43ea5756:0008",
-    "northstar-health:NSH-IT-240:2026.1:64fd25473c8a:0008",
-    "northstar-health:NSH-HR-FAQ-01:2026.1:f16a34298206:0008",
-    "northstar-health:NSH-FAC-120:2026.1:ec8b07dd7e3b:0008"
+    "northstar-health:NSH-FAQ-001:2026.1:5c08df5dfcc1:0018",
+    "northstar-health:NSH-IT-240:2026.1:08e01a02ebd5:0007",
+    "northstar-health:NSH-FAC-120:2026.1:f661008c1d84:0008",
+    "northstar-health:NSH-FAQ-001:2026.1:fae90d04445c:0002",
+    "northstar-health:NSH-FAQ-001:2026.1:6157bc3eba84:0013",
+    "northstar-health:NSH-IT-240:2026.1:863b1fe7f31f:0006",
+    "northstar-health:NSH-IT-220-2025:2025.3:fee952860557:0009",
+    "northstar-health:NSH-HR-240:2026.1:58e79e6f9727:0009",
+    "northstar-health:NSH-HR-240:2026.1:2abfe6b8408b:0007",
+    "northstar-health:NSH-IT-220:2026.2:eca544d4de15:0007"
   ],
   "sql_before_ranking": "WITH request AS (SELECT %s::vector AS query_embedding)\nSELECT\n  langchain_id,\n  content,\n  langchain_metadata,\n  1 - (embedding <=> request.query_embedding) AS score\nFROM \"northstar_health\".\"knowledge_chunks\"\nCROSS JOIN request\nWHERE langchain_metadata ->> 'tenant_id' = %s\n  AND (langchain_metadata -> 'allowed_roles')::jsonb ? %s\nORDER BY embedding <=> request.query_embedding, langchain_id\nLIMIT %s"
 }

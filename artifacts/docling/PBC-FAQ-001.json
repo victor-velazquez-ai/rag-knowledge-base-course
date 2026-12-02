@@ -4,7 +4,7 @@
   "name": "PBC-FAQ-001",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 2349435904009457215,
+    "binary_hash": 12700912536243855225,
     "filename": "PBC-FAQ-001.pdf"
   },
   "furniture": {
@@ -184,6 +184,165 @@
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/texts/87"
+      },
+      {
+        "$ref": "#/texts/88"
+      },
+      {
+        "$ref": "#/texts/89"
+      },
+      {
+        "$ref": "#/texts/90"
+      },
+      {
+        "$ref": "#/texts/91"
+      },
+      {
+        "$ref": "#/texts/92"
+      },
+      {
+        "$ref": "#/texts/93"
+      },
+      {
+        "$ref": "#/texts/94"
+      },
+      {
+        "$ref": "#/texts/95"
+      },
+      {
+        "$ref": "#/texts/96"
+      },
+      {
+        "$ref": "#/texts/97"
+      },
+      {
+        "$ref": "#/texts/98"
+      },
+      {
+        "$ref": "#/texts/99"
+      },
+      {
+        "$ref": "#/texts/100"
+      },
+      {
+        "$ref": "#/texts/101"
+      },
+      {
+        "$ref": "#/texts/102"
+      },
+      {
+        "$ref": "#/texts/103"
+      },
+      {
+        "$ref": "#/texts/104"
+      },
+      {
+        "$ref": "#/texts/105"
+      },
+      {
+        "$ref": "#/texts/106"
+      },
+      {
+        "$ref": "#/texts/107"
+      },
+      {
+        "$ref": "#/texts/108"
       }
     ],
     "content_layer": "body",
@@ -259,9 +418,9 @@
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -287,9 +446,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 716.37,
-            "r": 225.21,
-            "b": 702.495,
+            "t": 725.0120000000001,
+            "r": 213.652,
+            "b": 712.062,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -315,19 +474,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 704.499,
+            "r": 131.75549999999996,
+            "b": 694.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            14
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "About This FAQ",
+      "text": "About This FAQ",
       "level": 1
     },
     {
@@ -337,25 +496,26 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "text",
+      "label": "section_header",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
-            "l": 54.72,
-            "t": 664.6856,
-            "r": 480.56039999999985,
-            "b": 591.3756,
+            "l": 51.84,
+            "t": 686.499,
+            "r": 246.15300000000005,
+            "b": 676.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            566
+            41
           ]
         }
       ],
-      "orig": "The FAQ calls PBC-FRM-310 'the incident sheet'. This section is identified as PBC-FAQ-001-P01-A. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The FAQ calls PBC-FRM-310 'the incident sheet'. This section is identified as PBC-FAQ-001-P01-A. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Is this the policy, or the quick version?",
+      "text": "Is this the policy, or the quick version?",
+      "level": 1
     },
     {
       "self_ref": "#/texts/6",
@@ -364,26 +524,25 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "section_header",
+      "label": "text",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
-            "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
+            "l": 54.72,
+            "t": 666.9194,
+            "r": 453.30259999999964,
+            "b": 636.9218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            22
+            317
           ]
         }
       ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
-      "level": 1
+      "orig": "This is the quick version. It helps Pinebridge Care staff find the right document, form, queue, or support team for common internal tasks. If an answer here is shorter or less precise than the referenced policy, the policy controls. This page does not create an approval, extend a deadline, or authorize an exception.",
+      "text": "This is the quick version. It helps Pinebridge Care staff find the right document, form, queue, or support team for common internal tasks. If an answer here is shorter or less precise than the referenced policy, the policy controls. This page does not create an approval, extend a deadline, or authorize an exception."
     },
     {
       "self_ref": "#/texts/7",
@@ -392,28 +551,56 @@
       },
       "children": [],
       "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 631.059,
+            "r": 236.19900000000004,
+            "b": 621.3465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            35
+          ]
+        }
+      ],
+      "orig": "What kind of questions belong here?",
+      "text": "What kind of questions belong here?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
       "label": "text",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 469.4008000000002,
-            "b": 481.2156,
+            "t": 611.4793999999999,
+            "r": 425.6054999999997,
+            "b": 581.4819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            609
+            300
           ]
         }
       ],
-      "orig": "It says laptop returns take roughly a week; the device policy controls at 7 business days. This section is identified as PBC-FAQ-001-P01-B. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "It says laptop returns take roughly a week; the device policy controls at 7 business days. This section is identified as PBC-FAQ-001-P01-B. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Use it for routine workplace operations: time-off navigation, device returns, internal incident reporting, purchase routing, facilities alerts, opening checks, and required training. It does not cover patient information, clinical decisions, benefits pricing, travel reimbursement, or medical advice.",
+      "text": "Use it for routine workplace operations: time-off navigation, device returns, internal incident reporting, purchase routing, facilities alerts, opening checks, and required training. It does not cover patient information, clinical decisions, benefits pricing, travel reimbursement, or medical advice."
     },
     {
-      "self_ref": "#/texts/8",
+      "self_ref": "#/texts/9",
       "parent": {
         "$ref": "#/body"
       },
@@ -425,23 +612,23 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
+            "t": 575.619,
+            "r": 390.25500000000005,
+            "b": 565.9065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            36
+            70
           ]
         }
       ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
+      "orig": "I found an older handout that says \"10 PTO days.\" Is that still right?",
+      "text": "I found an older handout that says \"10 PTO days.\" Is that still right?",
       "level": 1
     },
     {
-      "self_ref": "#/texts/9",
+      "self_ref": "#/texts/10",
       "parent": {
         "$ref": "#/body"
       },
@@ -453,22 +640,242 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 444.3656,
-            "r": 464.6903999999999,
-            "b": 371.05559999999997,
+            "t": 556.0394,
+            "r": 481.00799999999975,
+            "b": 526.0418999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            566
+            285
           ]
         }
       ],
-      "orig": "It refers to PBC-TRN-A as 'the security class'. This section is identified as PBC-FAQ-001-P01-C. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "It refers to PBC-TRN-A as 'the security class'. This section is identified as PBC-FAQ-001-P01-C. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "No. 10 PTO days was the allowance in the superseded 2025 handbook. The active Employee Handbook 2026 gives eligible full-time employees 12 paid-time-off days per calendar year. Old copies may remain available for historical reference, but they should not be used for a current request.",
+      "text": "No. 10 PTO days was the allowance in the superseded 2025 handbook. The active Employee Handbook 2026 gives eligible full-time employees 12 paid-time-off days per calendar year. Old copies may remain available for historical reference, but they should not be used for a current request."
     },
     {
-      "self_ref": "#/texts/10",
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 520.179,
+            "r": 268.8960000000001,
+            "b": 510.4665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "How do I know I have the active handbook?",
+      "text": "How do I know I have the active handbook?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 500.5994,
+            "r": 477.29789999999963,
+            "b": 470.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            257
+          ]
+        }
+      ],
+      "orig": "Look for document PBC-HR-101, revision 2026.1, effective January 1, 2026. The title is Employee Handbook 2026. The file marked PBC-HR-101-2025 is superseded. If a saved or printed copy does not show its revision, open the controlled library version instead.",
+      "text": "Look for document PBC-HR-101, revision 2026.1, effective January 1, 2026. The title is Employee Handbook 2026. The file marked PBC-HR-101-2025 is superseded. If a saved or printed copy does not show its revision, open the controlled library version instead."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 464.739,
+            "r": 190.1355,
+            "b": 455.0265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "Who can clarify an answer?",
+      "text": "Who can clarify an answer?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 445.1594,
+            "r": 469.02279999999985,
+            "b": 415.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            307
+          ]
+        }
+      ],
+      "orig": "Ask the function that owns the underlying rule. People Operations handles handbook questions, Finance handles purchase approval, Facilities handles building conditions, the IT Service Desk handles devices and access, Compliance handles incident intake, and Training Administration handles assigned learning.",
+      "text": "Ask the function that owns the underlying rule. People Operations handles handbook questions, Finance handles purchase approval, Facilities handles building conditions, the IT Service Desk handles devices and access, Compliance handles incident intake, and Training Administration handles assigned learning."
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 409.299,
+            "r": 284.07900000000006,
+            "b": 399.5865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "Can my manager give me a different deadline?",
+      "text": "Can my manager give me a different deadline?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 389.7194,
+            "r": 474.0691999999996,
+            "b": 359.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            239
+          ]
+        }
+      ],
+      "orig": "Managers can organize work and help with a request, but they cannot casually replace a published requirement. A genuine exception must follow the exception route in the controlling document. Put the request in writing before relying on it.",
+      "text": "Managers can organize work and help with a request, but they cannot casually replace a published requirement. A genuine exception must follow the exception route in the controlling document. Put the request in writing before relying on it."
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 353.859,
+            "r": 282.2940000000002,
+            "b": 344.1465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            46
+          ]
+        }
+      ],
+      "orig": "What should I avoid putting in a help request?",
+      "text": "What should I avoid putting in a help request?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 334.2794,
+            "r": 454.2487999999997,
+            "b": 304.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            226
+          ]
+        }
+      ],
+      "orig": "Do not include patient information, passwords, authentication codes, private keys, or unrelated personal details. State the operational issue, site or department, relevant date, and the document or ticket number you are using.",
+      "text": "Do not include patient information, passwords, authentication codes, private keys, or unrelated personal details. State the operational issue, site or department, relevant date, and the document or ticket number you are using."
+    },
+    {
+      "self_ref": "#/texts/19",
       "parent": {
         "$ref": "#/body"
       },
@@ -495,7 +902,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/20",
       "parent": {
         "$ref": "#/body"
       },
@@ -522,7 +929,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/21",
       "parent": {
         "$ref": "#/body"
       },
@@ -549,7 +956,7 @@
       "text": "PBC-FAQ-001"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/22",
       "parent": {
         "$ref": "#/body"
       },
@@ -576,7 +983,7 @@
       "text": "Internal Operations FAQ"
     },
     {
-      "self_ref": "#/texts/14",
+      "self_ref": "#/texts/23",
       "parent": {
         "$ref": "#/body"
       },
@@ -588,23 +995,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 256.89,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 232.32799999999997,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            27
+            26
           ]
         }
       ],
-      "orig": "Internal Operations FAQ - 2",
-      "text": "Internal Operations FAQ - 2",
+      "orig": "Time Off and Flexible Work",
+      "text": "Time Off and Flexible Work",
       "level": 1
     },
     {
-      "self_ref": "#/texts/15",
+      "self_ref": "#/texts/24",
       "parent": {
         "$ref": "#/body"
       },
@@ -616,23 +1023,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 327.8115000000002,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            23
+            51
           ]
         }
       ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
+      "orig": "How much PTO is in the current Pinebridge handbook?",
+      "text": "How much PTO is in the current Pinebridge handbook?",
       "level": 1
     },
     {
-      "self_ref": "#/texts/16",
+      "self_ref": "#/texts/25",
       "parent": {
         "$ref": "#/body"
       },
@@ -644,22 +1051,22 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 469.4008000000002,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 463.8850999999996,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            609
+            272
           ]
         }
       ],
-      "orig": "It says laptop returns take roughly a week; the device policy controls at 7 business days. This section is identified as PBC-FAQ-001-P02-A. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "It says laptop returns take roughly a week; the device policy controls at 7 business days. This section is identified as PBC-FAQ-001-P02-A. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Eligible full-time employees receive 12 paid-time-off days per calendar year. Eligibility, scheduling, and recording rules are in PBC-HR-101. The allowance is not the same as approval for a particular date; employees still submit time through the normal workforce process.",
+      "text": "Eligible full-time employees receive 12 paid-time-off days per calendar year. Eligibility, scheduling, and recording rules are in PBC-HR-101. The allowance is not the same as approval for a particular date; employees still submit time through the normal workforce process."
     },
     {
-      "self_ref": "#/texts/17",
+      "self_ref": "#/texts/26",
       "parent": {
         "$ref": "#/body"
       },
@@ -671,23 +1078,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
+            "t": 669.939,
+            "r": 235.64250000000004,
+            "b": 660.2265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            17
+            36
           ]
         }
       ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
+      "orig": "Can unused days roll into next year?",
+      "text": "Can unused days roll into next year?",
       "level": 1
     },
     {
-      "self_ref": "#/texts/18",
+      "self_ref": "#/texts/27",
       "parent": {
         "$ref": "#/body"
       },
@@ -699,22 +1106,22 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 464.18439999999987,
-            "b": 505.6956,
+            "t": 650.3593999999999,
+            "r": 474.5422999999996,
+            "b": 620.3619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            566
+            230
           ]
         }
       ],
-      "orig": "It refers to PBC-TRN-A as 'the security class'. This section is identified as PBC-FAQ-001-P02-B. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "It refers to PBC-TRN-A as 'the security class'. This section is identified as PBC-FAQ-001-P02-B. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The current handbook allows at most 2 unused days to carry into the next year. Do not rely on the older 1-day figure found in the 2025 revision. People Operations can explain how a year-end balance appears in the workforce system.",
+      "text": "The current handbook allows at most 2 unused days to carry into the next year. Do not rely on the older 1-day figure found in the 2025 revision. People Operations can explain how a year-end balance appears in the workforce system."
     },
     {
-      "self_ref": "#/texts/19",
+      "self_ref": "#/texts/28",
       "parent": {
         "$ref": "#/body"
       },
@@ -726,23 +1133,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 228.53999999999996,
-            "b": 483.516,
+            "t": 614.499,
+            "r": 351.2265000000002,
+            "b": 604.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            60
           ]
         }
       ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
+      "orig": "Is remote work available every day if my tasks are portable?",
+      "text": "Is remote work available every day if my tasks are portable?",
       "level": 1
     },
     {
-      "self_ref": "#/texts/20",
+      "self_ref": "#/texts/29",
       "parent": {
         "$ref": "#/body"
       },
@@ -754,22 +1161,269 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 481.0663999999999,
-            "b": 395.5356,
+            "t": 594.9194,
+            "r": 475.8951999999997,
+            "b": 564.9218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            566
+            247
           ]
         }
       ],
-      "orig": "The FAQ calls PBC-FRM-310 'the incident sheet'. This section is identified as PBC-FAQ-001-P02-C. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The FAQ calls PBC-FRM-310 'the incident sheet'. This section is identified as PBC-FAQ-001-P02-C. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "No. Eligible employees may work remotely 1 day each week under the active handbook. Eligibility also depends on job duties, coverage, performance, information handling, and manager scheduling. A remote day is a work arrangement, not paid time off.",
+      "text": "No. Eligible employees may work remotely 1 day each week under the active handbook. Eligibility also depends on job duties, coverage, performance, information handling, and manager scheduling. A remote day is a work arrangement, not paid time off."
     },
     {
-      "self_ref": "#/texts/21",
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 559.059,
+            "r": 275.3325000000001,
+            "b": 549.3465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "Can I move my remote day whenever I want?",
+      "text": "Can I move my remote day whenever I want?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 539.4793999999999,
+            "r": 470.3756999999997,
+            "b": 509.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            254
+          ]
+        }
+      ],
+      "orig": "Coordinate changes with your manager before changing the published schedule. Site coverage, in-person tasks, meetings, or a temporary operational condition may require attendance. An occasional schedule adjustment does not create a permanent arrangement.",
+      "text": "Coordinate changes with your manager before changing the published schedule. Site coverage, in-person tasks, meetings, or a temporary operational condition may require attendance. An occasional schedule adjustment does not create a permanent arrangement."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 503.61899999999997,
+            "r": 351.1530000000002,
+            "b": 493.9065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            60
+          ]
+        }
+      ],
+      "orig": "What if I need time away for something that is not vacation?",
+      "text": "What if I need time away for something that is not vacation?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 484.0394,
+            "r": 486.54409999999956,
+            "b": 454.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            272
+          ]
+        }
+      ],
+      "orig": "Contact People Operations. A leave, accommodation, or other protected absence may follow a separate process and should not be guessed from a PTO balance. You may describe the type of workplace support needed without sending medical details to a general operations mailbox.",
+      "text": "Contact People Operations. A leave, accommodation, or other protected absence may follow a separate process and should not be guessed from a PTO balance. You may describe the type of workplace support needed without sending medical details to a general operations mailbox."
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 448.179,
+            "r": 289.31850000000014,
+            "b": 438.4665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            46
+          ]
+        }
+      ],
+      "orig": "Where do I fix a PTO balance that looks wrong?",
+      "text": "Where do I fix a PTO balance that looks wrong?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 428.5994,
+            "r": 465.30439999999965,
+            "b": 398.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            268
+          ]
+        }
+      ],
+      "orig": "First compare the workforce entry with approved time and the current handbook. Then send the date, number of days, and visible transaction description to People Operations. Do not edit a prior-year entry merely to force the displayed balance to match your expectation.",
+      "text": "First compare the workforce entry with approved time and the current handbook. Then send the date, number of days, and visible transaction description to People Operations. Do not edit a prior-year entry merely to force the displayed balance to match your expectation."
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 391.1594,
+            "r": 463.48669999999964,
+            "b": 372.3219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            188
+          ]
+        }
+      ],
+      "orig": "If the question involves more than one calendar year, identify each affected date. That helps People Operations apply the handbook revision that was effective for the original transaction.",
+      "text": "If the question involves more than one calendar year, identify each affected date. That helps People Operations apply the handbook revision that was effective for the original transaction."
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 366.459,
+            "r": 233.301,
+            "b": 356.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            33
+          ]
+        }
+      ],
+      "orig": "Does this FAQ approve my request?",
+      "text": "Does this FAQ approve my request?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 346.87940000000003,
+            "r": 430.6601999999997,
+            "b": 328.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            198
+          ]
+        }
+      ],
+      "orig": "No. It summarizes where the rules live. Approval remains with the role and system specified by People Operations. Keep the confirmation produced by that process rather than a screenshot of this FAQ.",
+      "text": "No. It summarizes where the rules live. Approval remains with the role and system specified by People Operations. Keep the confirmation produced by that process rather than a screenshot of this FAQ."
+    },
+    {
+      "self_ref": "#/texts/39",
       "parent": {
         "$ref": "#/body"
       },
@@ -796,7 +1450,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/40",
       "parent": {
         "$ref": "#/body"
       },
@@ -823,7 +1477,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/41",
       "parent": {
         "$ref": "#/body"
       },
@@ -850,7 +1504,7 @@
       "text": "PBC-FAQ-001"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/42",
       "parent": {
         "$ref": "#/body"
       },
@@ -877,7 +1531,7 @@
       "text": "Internal Operations FAQ"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/43",
       "parent": {
         "$ref": "#/body"
       },
@@ -889,37 +1543,9 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 256.89,
-            "b": 726.975,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            27
-          ]
-        }
-      ],
-      "orig": "Internal Operations FAQ - 3",
-      "text": "Internal Operations FAQ - 3",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/26",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 3,
-          "bbox": {
-            "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 745.892,
+            "r": 253.36999999999998,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -928,39 +1554,12 @@
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "Devices, Access, and Training",
+      "text": "Devices, Access, and Training",
       "level": 1
     },
     {
-      "self_ref": "#/texts/27",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 3,
-          "bbox": {
-            "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 464.18439999999987,
-            "b": 615.8556,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            566
-          ]
-        }
-      ],
-      "orig": "It refers to PBC-TRN-A as 'the security class'. This section is identified as PBC-FAQ-001-P03-A. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "It refers to PBC-TRN-A as 'the security class'. This section is identified as PBC-FAQ-001-P03-A. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/28",
+      "self_ref": "#/texts/44",
       "parent": {
         "$ref": "#/body"
       },
@@ -972,23 +1571,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 146.544,
-            "b": 593.6759999999999,
+            "t": 725.379,
+            "r": 306.81150000000014,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            51
           ]
         }
       ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
+      "orig": "When do I return a laptop after leaving Pinebridge?",
+      "text": "When do I return a laptop after leaving Pinebridge?",
       "level": 1
     },
     {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/45",
       "parent": {
         "$ref": "#/body"
       },
@@ -1000,22 +1599,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 480.56039999999985,
-            "b": 505.6956,
+            "t": 705.7994,
+            "r": 456.9545999999994,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            566
+            266
           ]
         }
       ],
-      "orig": "The FAQ calls PBC-FRM-310 'the incident sheet'. This section is identified as PBC-FAQ-001-P03-B. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The FAQ calls PBC-FRM-310 'the incident sheet'. This section is identified as PBC-FAQ-001-P03-B. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "People often say \"roughly a week.\" The precise device-policy requirement is within 7 business days after separation. Follow return instructions from People Operations or the IT Service Desk, retain the carrier receipt when shipping, and include assigned accessories.",
+      "text": "People often say \"roughly a week.\" The precise device-policy requirement is within 7 business days after separation. Follow return instructions from People Operations or the IT Service Desk, retain the carrier receipt when shipping, and include assigned accessories."
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/46",
       "parent": {
         "$ref": "#/body"
       },
@@ -1027,23 +1626,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 107.84399999999998,
-            "b": 483.516,
+            "t": 669.939,
+            "r": 255.48750000000004,
+            "b": 660.2265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            11
+            41
           ]
         }
       ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
+      "orig": "Is \"roughly a week\" a different deadline?",
+      "text": "Is \"roughly a week\" a different deadline?",
       "level": 1
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/47",
       "parent": {
         "$ref": "#/body"
       },
@@ -1055,22 +1654,407 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 469.90680000000015,
-            "b": 395.5356,
+            "t": 650.3593999999999,
+            "r": 452.3729999999997,
+            "b": 631.5219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            609
+            196
           ]
         }
       ],
-      "orig": "It says laptop returns take roughly a week; the device policy controls at 7 business days. This section is identified as PBC-FAQ-001-P03-C. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "It says laptop returns take roughly a week; the device policy controls at 7 business days. This section is identified as PBC-FAQ-001-P03-C. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "No. It is informal wording, not a separate measure. Weekends and company holidays are not business days. PBC-IT-220 controls if a conversation, reminder, or old checklist uses less exact language.",
+      "text": "No. It is informal wording, not a separate measure. Weekends and company holidays are not business days. PBC-IT-220 controls if a conversation, reminder, or old checklist uses less exact language."
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 625.659,
+            "r": 337.7655000000002,
+            "b": 615.9465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            51
+          ]
+        }
+      ],
+      "orig": "What happens to account access when someone leaves?",
+      "text": "What happens to account access when someone leaves?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 606.0794,
+            "r": 486.0294999999997,
+            "b": 587.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            212
+          ]
+        }
+      ],
+      "orig": "The IT access-removal queue is PBC-IAM-END. Managers and People Operations provide separation details through the established workflow; employees should not try to disable accounts or transfer files on their own.",
+      "text": "The IT access-removal queue is PBC-IAM-END. Managers and People Operations provide separation details through the established workflow; employees should not try to disable accounts or transfer files on their own."
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 581.379,
+            "r": 336.62100000000015,
+            "b": 571.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            56
+          ]
+        }
+      ],
+      "orig": "May I keep a company device until a manager collects it?",
+      "text": "May I keep a company device until a manager collects it?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 561.7994,
+            "r": 450.9785999999995,
+            "b": 542.9618999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            210
+          ]
+        }
+      ],
+      "orig": "No informal arrangement overrides the return obligation. If shipping, travel, weather, or an accessibility need affects return, contact the IT Service Desk before the deadline and keep its written instructions.",
+      "text": "No informal arrangement overrides the return obligation. If shipping, travel, weather, or an accessibility need affects return, contact the IT Service Desk before the deadline and keep its written instructions."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 537.0989999999999,
+            "r": 263.079,
+            "b": 527.3865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            42
+          ]
+        }
+      ],
+      "orig": "What is \"the security class\" in reminders?",
+      "text": "What is \"the security class\" in reminders?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 517.5194,
+            "r": 494.9685999999996,
+            "b": 487.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            268
+          ]
+        }
+      ],
+      "orig": "It means PBC-TRN-A, Pinebridge's security-awareness course. New employees complete the course within 21 calendar days. Use the exact course code when searching the learning portal because similarly named courses from other organizations do not satisfy the requirement.",
+      "text": "It means PBC-TRN-A, Pinebridge's security-awareness course. New employees complete the course within 21 calendar days. Use the exact course code when searching the learning portal because similarly named courses from other organizations do not satisfy the requirement."
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 481.659,
+            "r": 399.0120000000003,
+            "b": 471.9465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            70
+          ]
+        }
+      ],
+      "orig": "I already took security training at another employer. Does that count?",
+      "text": "I already took security training at another employer. Does that count?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 462.0794,
+            "r": 480.95819999999964,
+            "b": 443.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            196
+          ]
+        }
+      ],
+      "orig": "No. Pinebridge assigns its own content, reporting routes, and acknowledgement. Finish PBC-TRN-A in the company learning system unless Training Administration has issued a documented accommodation.",
+      "text": "No. Pinebridge assigns its own content, reporting routes, and acknowledgement. Finish PBC-TRN-A in the company learning system unless Training Administration has issued a documented accommodation."
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 437.37899999999996,
+            "r": 229.19550000000012,
+            "b": 427.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            37
+          ]
+        }
+      ],
+      "orig": "What if the training will not launch?",
+      "text": "What if the training will not launch?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 417.7994,
+            "r": 467.15529999999956,
+            "b": 387.8019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            255
+          ]
+        }
+      ],
+      "orig": "Capture the course title, error message, browser, and time of the attempt, then contact Learning Support. Do not send a screenshot that exposes other learning records. Continue working with the support team until completion appears in the learning record.",
+      "text": "Capture the course title, error message, browser, and time of the attempt, then contact Learning Support. Do not send a screenshot that exposes other learning records. Continue working with the support team until completion appears in the learning record."
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 381.93899999999996,
+            "r": 332.5050000000001,
+            "b": 372.2265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            55
+          ]
+        }
+      ],
+      "orig": "Where do privileged-account recovery instructions live?",
+      "text": "Where do privileged-account recovery instructions live?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 362.3594,
+            "r": 468.48329999999953,
+            "b": 332.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            233
+          ]
+        }
+      ],
+      "orig": "Authorized IT administrators use PBC-IT-520. That runbook is restricted because it describes privileged recovery controls. General staff should contact the IT Service Desk and should never request or share recovery-envelope contents.",
+      "text": "Authorized IT administrators use PBC-IT-520. That runbook is restricted because it describes privileged recovery controls. General staff should contact the IT Service Desk and should never request or share recovery-envelope contents."
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 326.49899999999997,
+            "r": 311.5155000000002,
+            "b": 316.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            51
+          ]
+        }
+      ],
+      "orig": "Can a coworker lend me a login while mine is fixed?",
+      "text": "Can a coworker lend me a login while mine is fixed?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 306.9194,
+            "r": 467.1386999999994,
+            "b": 288.0819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            187
+          ]
+        }
+      ],
+      "orig": "No. Accounts and authentication factors are individual. Use the IT Service Desk so access can be restored or an approved alternative can be arranged without hiding who performed the work.",
+      "text": "No. Accounts and authentication factors are individual. Use the IT Service Desk so access can be restored or an approved alternative can be arranged without hiding who performed the work."
+    },
+    {
+      "self_ref": "#/texts/62",
       "parent": {
         "$ref": "#/body"
       },
@@ -1097,7 +2081,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/63",
       "parent": {
         "$ref": "#/body"
       },
@@ -1124,7 +2108,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/64",
       "parent": {
         "$ref": "#/body"
       },
@@ -1151,7 +2135,7 @@
       "text": "PBC-FAQ-001"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/65",
       "parent": {
         "$ref": "#/body"
       },
@@ -1178,7 +2162,7 @@
       "text": "Internal Operations FAQ"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/66",
       "parent": {
         "$ref": "#/body"
       },
@@ -1190,23 +2174,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 256.89,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 328.8299999999998,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            27
+            43
           ]
         }
       ],
-      "orig": "Internal Operations FAQ - 4",
-      "text": "Internal Operations FAQ - 4",
+      "orig": "Incidents, Facilities, and Daily Operations",
+      "text": "Incidents, Facilities, and Daily Operations",
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/67",
       "parent": {
         "$ref": "#/body"
       },
@@ -1218,23 +2202,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 198.2835,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            15
+            29
           ]
         }
       ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
+      "orig": "What is \"the incident sheet\"?",
+      "text": "What is \"the incident sheet\"?",
       "level": 1
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/68",
       "parent": {
         "$ref": "#/body"
       },
@@ -1246,22 +2230,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 480.56039999999985,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 480.9747999999996,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            566
+            251
           ]
         }
       ],
-      "orig": "The FAQ calls PBC-FRM-310 'the incident sheet'. This section is identified as PBC-FAQ-001-P04-A. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The FAQ calls PBC-FRM-310 'the incident sheet'. This section is identified as PBC-FAQ-001-P04-A. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The FAQ calls PBC-FRM-310 'the incident sheet'. Its formal name is the Operational Incident Report, and it is the controlling form under PBC-COMP-310. The nickname is useful in conversation but should not appear instead of the form number in a record.",
+      "text": "The FAQ calls PBC-FRM-310 'the incident sheet'. Its formal name is the Operational Incident Report, and it is the controlling form under PBC-COMP-310. The nickname is useful in conversation but should not appear instead of the form number in a record."
     },
     {
-      "self_ref": "#/texts/39",
+      "self_ref": "#/texts/69",
       "parent": {
         "$ref": "#/body"
       },
@@ -1273,23 +2257,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
+            "t": 669.939,
+            "r": 348.2340000000002,
+            "b": 660.2265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            58
           ]
         }
       ],
-      "orig": "Related policies",
-      "text": "Related policies",
+      "orig": "How fast does an operational incident need to be reported?",
+      "text": "How fast does an operational incident need to be reported?",
       "level": 1
     },
     {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/70",
       "parent": {
         "$ref": "#/body"
       },
@@ -1301,22 +2285,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 469.4008000000002,
-            "b": 505.6956,
+            "t": 650.3593999999999,
+            "r": 426.5184999999997,
+            "b": 631.5219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            609
+            189
           ]
         }
       ],
-      "orig": "It says laptop returns take roughly a week; the device policy controls at 7 business days. This section is identified as PBC-FAQ-001-P04-B. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "It says laptop returns take roughly a week; the device policy controls at 7 business days. This section is identified as PBC-FAQ-001-P04-B. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Pinebridge requires submission within 36 hours. File what is known rather than waiting for a complete investigation. The Compliance Office can link later evidence and updates to the intake.",
+      "text": "Pinebridge requires submission within 36 hours. File what is known rather than waiting for a complete investigation. The Compliance Office can link later evidence and updates to the intake."
     },
     {
-      "self_ref": "#/texts/41",
+      "self_ref": "#/texts/71",
       "parent": {
         "$ref": "#/body"
       },
@@ -1328,23 +2312,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
+            "t": 625.659,
+            "r": 256.64250000000004,
+            "b": 615.9465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            20
+            40
           ]
         }
       ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
+      "orig": "Does telling my manager count as filing?",
+      "text": "Does telling my manager count as filing?",
       "level": 1
     },
     {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/72",
       "parent": {
         "$ref": "#/body"
       },
@@ -1356,22 +2340,352 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 464.6903999999999,
-            "b": 395.5356,
+            "t": 606.0794,
+            "r": 456.96289999999954,
+            "b": 587.2419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            566
+            195
           ]
         }
       ],
-      "orig": "It refers to PBC-TRN-A as 'the security class'. This section is identified as PBC-FAQ-001-P04-C. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "It refers to PBC-TRN-A as 'the security class'. This section is identified as PBC-FAQ-001-P04-C. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Not by itself. Immediate manager notification may be important, but PBC-FRM-310 still has to be submitted. A manager may help complete it and may not hold it for local review beyond the deadline.",
+      "text": "Not by itself. Immediate manager notification may be important, but PBC-FRM-310 still has to be submitted. A manager may help complete it and may not hold it for local review beyond the deadline."
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 581.379,
+            "r": 285.2340000000001,
+            "b": 571.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "What does an amber building alert mean here?",
+      "text": "What does an amber building alert mean here?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 561.7994,
+            "r": 456.47319999999974,
+            "b": 531.8018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            237
+          ]
+        }
+      ],
+      "orig": "For Pinebridge, PBC-FAC-AMBER directs staff to restrict entry and call the Facilities Lead. Follow alarms and public responder instructions first. Do not go into the affected area to investigate, retrieve belongings, or take photographs.",
+      "text": "For Pinebridge, PBC-FAC-AMBER directs staff to restrict entry and call the Facilities Lead. Follow alarms and public responder instructions first. Do not go into the affected area to investigate, retrieve belongings, or take photographs."
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 525.939,
+            "r": 288.72000000000014,
+            "b": 516.2265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            45
+          ]
+        }
+      ],
+      "orig": "Where is an urgent building problem recorded?",
+      "text": "Where is an urgent building problem recorded?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 506.3594,
+            "r": 470.8321999999997,
+            "b": 476.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            268
+          ]
+        }
+      ],
+      "orig": "Facilities uses ticket PBC-FAC-1 after immediate safety calls and access controls are underway. Give the site, affected area, observable condition, discovery time, and safe callback information. Routine maintenance requests are not suitable for a continuing emergency.",
+      "text": "Facilities uses ticket PBC-FAC-1 after immediate safety calls and access controls are underway. Give the site, affected area, observable condition, discovery time, and safe callback information. Routine maintenance requests are not suitable for a continuing emergency."
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 470.49899999999997,
+            "r": 258.40650000000005,
+            "b": 460.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            40
+          ]
+        }
+      ],
+      "orig": "Which checklist opens a Pinebridge site?",
+      "text": "Which checklist opens a Pinebridge site?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 450.9194,
+            "r": 451.4267999999998,
+            "b": 420.9219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            231
+          ]
+        }
+      ],
+      "orig": "The site lead uses PBC-OPEN-4. It covers access, rooms, essential supplies, communication channels, and readiness for administrative operations. A gap is assigned before opening or escalated when safe operation cannot be confirmed.",
+      "text": "The site lead uses PBC-OPEN-4. It covers access, rooms, essential supplies, communication channels, and readiness for administrative operations. A gap is assigned before opening or escalated when safe operation cannot be confirmed."
+    },
+    {
+      "self_ref": "#/texts/79",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 415.05899999999997,
+            "r": 257.2095,
+            "b": 405.3465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            39
+          ]
+        }
+      ],
+      "orig": "How often is downtime status refreshed?",
+      "text": "How often is downtime status refreshed?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/80",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 395.4794,
+            "r": 459.7433999999995,
+            "b": 365.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            232
+          ]
+        }
+      ],
+      "orig": "During an active downtime event, Pinebridge records status every 20 minutes. Updates cover the time, current effect, workarounds, owner, and next expected action. \"No change\" is still a useful status when it is recorded on schedule.",
+      "text": "During an active downtime event, Pinebridge records status every 20 minutes. Updates cover the time, current effect, workarounds, owner, and next expected action. \"No change\" is still a useful status when it is recorded on schedule."
+    },
+    {
+      "self_ref": "#/texts/81",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 359.61899999999997,
+            "r": 351.16350000000017,
+            "b": 349.9065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            56
+          ]
+        }
+      ],
+      "orig": "Can this FAQ be used instead of the emergency procedure?",
+      "text": "Can this FAQ be used instead of the emergency procedure?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 340.0394,
+            "r": 453.2776999999996,
+            "b": 321.2019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            192
+          ]
+        }
+      ],
+      "orig": "No. PBC-FAC-120 contains the full response steps. At the scene, follow alarms, emergency services, posted instructions, and the site coordinator rather than searching for a longer explanation.",
+      "text": "No. PBC-FAC-120 contains the full response steps. At the scene, follow alarms, emergency services, posted instructions, and the site coordinator rather than searching for a longer explanation."
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 315.339,
+            "r": 260.70600000000013,
+            "b": 305.6265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            42
+          ]
+        }
+      ],
+      "orig": "What should I write in a coordination log?",
+      "text": "What should I write in a coordination log?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 295.7594,
+            "r": 460.69789999999966,
+            "b": 276.92190000000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            160
+          ]
+        }
+      ],
+      "orig": "Record observable facts, local time, current effect, action owner, and next checkpoint. Keep patient details and speculation out of ordinary operations records.",
+      "text": "Record observable facts, local time, current effect, action owner, and next checkpoint. Keep patient details and speculation out of ordinary operations records."
+    },
+    {
+      "self_ref": "#/texts/85",
       "parent": {
         "$ref": "#/body"
       },
@@ -1398,7 +2712,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/86",
       "parent": {
         "$ref": "#/body"
       },
@@ -1425,7 +2739,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/87",
       "parent": {
         "$ref": "#/body"
       },
@@ -1452,7 +2766,7 @@
       "text": "PBC-FAQ-001"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/88",
       "parent": {
         "$ref": "#/body"
       },
@@ -1479,7 +2793,7 @@
       "text": "Internal Operations FAQ"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/89",
       "parent": {
         "$ref": "#/body"
       },
@@ -1491,9 +2805,367 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 256.89,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 240.11200000000002,
+            "b": 732.942,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "Purchases and Finding Help",
+      "text": "Purchases and Finding Help",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 725.379,
+            "r": 291.6495,
+            "b": 715.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            42
+          ]
+        }
+      ],
+      "orig": "How much can a department manager approve?",
+      "text": "How much can a department manager approve?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 705.7994,
+            "r": 498.96919999999955,
+            "b": 675.8018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            229
+          ]
+        }
+      ],
+      "orig": "A Pinebridge department manager may approve purchases up to USD 2,500. Finance uses the complete approval matrix in PBC-FIN-210. Split orders, after-the-fact approvals, and personal reimbursement are not ways to avoid the matrix.",
+      "text": "A Pinebridge department manager may approve purchases up to USD 2,500. Finance uses the complete approval matrix in PBC-FIN-210. Split orders, after-the-fact approvals, and personal reimbursement are not ways to avoid the matrix."
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 669.939,
+            "r": 242.61450000000005,
+            "b": 660.2265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "Who approves the next amount band?",
+      "text": "Who approves the next amount band?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 650.3593999999999,
+            "r": 480.0534999999997,
+            "b": 620.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            261
+          ]
+        }
+      ],
+      "orig": "Purchases from USD 2,501 through USD 15,000 require a Finance Manager. Purchases above USD 15,000 require Finance Director approval and Procurement review. Use PBC-FRM-210 to capture the business need, total commitment, funding, approver, and supporting quotes.",
+      "text": "Purchases from USD 2,501 through USD 15,000 require a Finance Manager. Purchases above USD 15,000 require Finance Director approval and Procurement review. Use PBC-FRM-210 to capture the business need, total commitment, funding, approver, and supporting quotes."
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 614.499,
+            "r": 236.22000000000006,
+            "b": 604.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            35
+          ]
+        }
+      ],
+      "orig": "Is the amount based on one invoice?",
+      "text": "Is the amount based on one invoice?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 594.9194,
+            "r": 474.54229999999967,
+            "b": 564.9218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            274
+          ]
+        }
+      ],
+      "orig": "Use the total expected commitment for the related need, including connected phases or renewals known at the time. Finance can help determine the amount when a proposal has optional components. Do not break a purchase into smaller requests to stay under an approval boundary.",
+      "text": "Use the total expected commitment for the related need, including connected phases or renewals known at the time. Finance can help determine the amount when a proposal has optional components. Do not break a purchase into smaller requests to stay under an approval boundary."
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 559.059,
+            "r": 280.55100000000016,
+            "b": 549.3465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            45
+          ]
+        }
+      ],
+      "orig": "What if a supplier wants work to begin today?",
+      "text": "What if a supplier wants work to begin today?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 539.4793999999999,
+            "r": 458.3904999999999,
+            "b": 509.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            251
+          ]
+        }
+      ],
+      "orig": "Urgency does not create purchasing authority. Contact Finance and Procurement before accepting terms, authorizing delivery, or directing a vendor to start. Explain the operational impact and any genuine deadline so the right review can be prioritized.",
+      "text": "Urgency does not create purchasing authority. Contact Finance and Procurement before accepting terms, authorizing delivery, or directing a vendor to start. Explain the operational impact and any genuine deadline so the right review can be prioritized."
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 503.61899999999997,
+            "r": 312.07200000000023,
+            "b": 493.9065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            48
+          ]
+        }
+      ],
+      "orig": "Which numbers should I use in a support message?",
+      "text": "Which numbers should I use in a support message?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 484.0394,
+            "r": 471.6953999999995,
+            "b": 454.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            312
+          ]
+        }
+      ],
+      "orig": "Use the exact Pinebridge identifier from the controlling document: PBC-FRM-210 for purchase approval, PBC-FRM-310 for incident intake, PBC-FAC-1 for an urgent building record, PBC-IAM-END for separation access removal, or PBC-TRN-A for security training. Similar Northstar identifiers are not Pinebridge records.",
+      "text": "Use the exact Pinebridge identifier from the controlling document: PBC-FRM-210 for purchase approval, PBC-FRM-310 for incident intake, PBC-FAC-1 for an urgent building record, PBC-IAM-END for separation access removal, or PBC-TRN-A for security training. Similar Northstar identifiers are not Pinebridge records."
+    },
+    {
+      "self_ref": "#/texts/100",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 448.179,
+            "r": 251.9700000000001,
+            "b": 438.4665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            40
+          ]
+        }
+      ],
+      "orig": "Where can I report an error in this FAQ?",
+      "text": "Where can I report an error in this FAQ?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/101",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 428.5994,
+            "r": 468.5662999999997,
+            "b": 398.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            263
+          ]
+        }
+      ],
+      "orig": "Send Operations Support the question heading, the questionable wording, and the controlling source you believe has changed. Operations Support will confirm the source owner before revising an answer. A correction to this FAQ does not revise the underlying policy.",
+      "text": "Send Operations Support the question heading, the questionable wording, and the controlling source you believe has changed. Operations Support will confirm the source owner before revising an answer. A correction to this FAQ does not revise the underlying policy."
+    },
+    {
+      "self_ref": "#/texts/102",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 392.739,
+            "r": 195.3855,
+            "b": 383.0265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1502,40 +3174,12 @@
           ]
         }
       ],
-      "orig": "Internal Operations FAQ - 5",
-      "text": "Internal Operations FAQ - 5",
+      "orig": "When is this page reviewed?",
+      "text": "When is this page reviewed?",
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 5,
-          "bbox": {
-            "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            27
-          ]
-        }
-      ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/49",
+      "self_ref": "#/texts/103",
       "parent": {
         "$ref": "#/body"
       },
@@ -1547,22 +3191,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 469.4008000000002,
-            "b": 615.8556,
+            "t": 373.1594,
+            "r": 462.55709999999976,
+            "b": 343.1619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            609
+            233
           ]
         }
       ],
-      "orig": "It says laptop returns take roughly a week; the device policy controls at 7 business days. This section is identified as PBC-FAQ-001-P05-A. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "It says laptop returns take roughly a week; the device policy controls at 7 business days. This section is identified as PBC-FAQ-001-P05-A. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Operations Support reviews it when an owner changes one of the referenced documents and during the annual content review. Informal labels remain only when they help staff find the official item and are clearly tied to the exact code.",
+      "text": "Operations Support reviews it when an owner changes one of the referenced documents and during the annual content review. Informal labels remain only when they help staff find the official item and are clearly tied to the exact code."
     },
     {
-      "self_ref": "#/texts/50",
+      "self_ref": "#/texts/104",
       "parent": {
         "$ref": "#/body"
       },
@@ -1574,23 +3218,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
+            "t": 337.299,
+            "r": 121.85399999999998,
+            "b": 327.5865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            14
+            13
           ]
         }
       ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
+      "orig": "Revision Note",
+      "text": "Revision Note",
       "level": 1
     },
     {
-      "self_ref": "#/texts/51",
+      "self_ref": "#/texts/105",
       "parent": {
         "$ref": "#/body"
       },
@@ -1602,50 +3246,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 464.18439999999987,
-            "b": 505.6956,
+            "t": 317.7194,
+            "r": 478.2108999999997,
+            "b": 298.88190000000003,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            566
+            148
           ]
         }
       ],
-      "orig": "It refers to PBC-TRN-A as 'the security class'. This section is identified as PBC-FAQ-001-P05-B. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "It refers to PBC-TRN-A as 'the security class'. This section is identified as PBC-FAQ-001-P05-B. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Revision 2026.1 replaced the obsolete 2025 PTO answer, retained common workplace nicknames, and linked each summary to a Pinebridge source document.",
+      "text": "Revision 2026.1 replaced the obsolete 2025 PTO answer, retained common workplace nicknames, and linked each summary to a Pinebridge source document."
     },
     {
-      "self_ref": "#/texts/52",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 5,
-          "bbox": {
-            "l": 51.84,
-            "t": 494.616,
-            "r": 183.19199999999995,
-            "b": 483.516,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            21
-          ]
-        }
-      ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/106",
       "parent": {
         "$ref": "#/body"
       },
@@ -1657,22 +3273,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 481.0663999999999,
-            "b": 395.5356,
+            "t": 291.43940000000003,
+            "r": 463.9016999999996,
+            "b": 272.6019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            566
+            143
           ]
         }
       ],
-      "orig": "The FAQ calls PBC-FRM-310 'the incident sheet'. This section is identified as PBC-FAQ-001-P05-C. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The FAQ calls PBC-FRM-310 'the incident sheet'. This section is identified as PBC-FAQ-001-P05-C. The operations-support owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This FAQ is maintained for navigation and plain-language reminders; it never replaces the approval or evidence created by an official workflow.",
+      "text": "This FAQ is maintained for navigation and plain-language reminders; it never replaces the approval or evidence created by an official workflow."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/107",
       "parent": {
         "$ref": "#/body"
       },
@@ -1699,7 +3315,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/108",
       "parent": {
         "$ref": "#/body"
       },

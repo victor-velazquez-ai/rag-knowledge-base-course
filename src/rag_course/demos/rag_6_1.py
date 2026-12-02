@@ -13,7 +13,7 @@ from rag_course.db import database_url, server_info
 from rag_course.generation.answer import generate_grounded_answer
 from rag_course.generation.citations import Citation, Claim, validate_citations
 from rag_course.generation.context import Passage, build_context, estimate_tokens
-from rag_course.generation.demo_support import emit_capture
+from rag_course.generation.demo_support import capture_guard, emit_capture
 from rag_course.providers import choose_provider, create_chat_model, provider_identity
 from rag_course.testing import DeterministicChat
 
@@ -29,6 +29,24 @@ from ._group3_postgres import (
 )
 
 LESSON_ID = "rag-6-1"
+PRIOR_V3_PROMPT_FAILURE = {
+    "run": "v3-initial-live-run",
+    "attempts": 3,
+    "provider": "claude-sub",
+    "failure_stage": "AnswerPayload schema validation",
+    "observed_error": (
+        "Dotted revision 2026.1 was emitted as a JSON number instead of a JSON string."
+    ),
+    "raw_provider_payload_persisted": False,
+    "capture_gap": (
+        "The initial validation path raised before emit_capture; no raw provider payload was "
+        "written. This summary does not reconstruct or fabricate that payload."
+    ),
+    "principled_change": (
+        "The JSON contract now models revision as a string and explicitly requires dotted "
+        "revisions to be quoted. Retrieval, question, context, and metrics are unchanged."
+    ),
+}
 
 
 def _lesson_question():
@@ -42,7 +60,7 @@ def _lesson_question():
         )
     ]
     if not candidates:
-        raise LookupError("El eval v2 no contiene una pregunta exacta para rag-6-1.")
+        raise LookupError("El eval congelado no contiene una pregunta exacta para rag-6-1.")
     return candidates[0]
 
 
@@ -71,16 +89,26 @@ def _offline_payload(context) -> str:
     )
 
 
-def _generate(question: str, context, model) -> tuple[Any, int]:
+def _generate(question: str, context, model) -> tuple[Any, int, list[dict[str, Any]]]:
     last_error: Exception | None = None
+    rejected = []
     for attempt in range(1, 4):
         try:
-            return generate_grounded_answer(question, context, model), attempt
+            return generate_grounded_answer(question, context, model), attempt, rejected
         except (ValueError, json.JSONDecodeError) as exc:
             last_error = exc
+            rejected.append(
+                {
+                    "attempt": attempt,
+                    "error_type": type(exc).__name__,
+                    "error": str(exc),
+                    "citation_validation_failure": str(exc).startswith("Citas inválidas:"),
+                }
+            )
     raise RuntimeError(f"La generación grounded falló tras dos reintentos: {last_error}")
 
 
+@capture_guard
 def main() -> None:
     parser = demo_parser(LESSON_ID, accepts_provider=True)
     args = parser.parse_args()
@@ -137,7 +165,7 @@ def main() -> None:
     else:
         provider = choose_provider(args.provider)
         model = create_chat_model(provider, max_tokens=512)
-    answer, attempts = _generate(question.question, context, model)
+    answer, attempts, rejected_attempts = _generate(question.question, context, model)
 
     discarded_id = context.discarded[-1].chunk_id
     invalid_claim = Claim(
@@ -176,6 +204,11 @@ def main() -> None:
         ("yellow", f"cita a span descartado rechazada: {rejected}"),
         (None, f"chunk recall@5: {chunk_recall:.3f} · MRR@10: {chunk_mrr:.3f} (n=1)"),
         (None, f"intentos de generación: {attempts}"),
+        (
+            "yellow",
+            "corrida LIVE previa rechazada: revision con punto sin comillas (3 intentos)",
+        ),
+        (None, f"rechazos de la corrida final: {len(rejected_attempts)}"),
     ]
     emit_capture(
         LESSON_ID,
@@ -199,6 +232,8 @@ def main() -> None:
                 "discarded_citation_rejected": rejected,
                 "discarded_chunk_id": discarded_id,
             },
+            "rejected-generation-attempts.json": rejected_attempts,
+            "prompt-correction.json": PRIOR_V3_PROMPT_FAILURE,
         },
         key_values={
             "backend": "postgres-pgvector-fts-rrf",
@@ -212,6 +247,10 @@ def main() -> None:
             "included_spans": len(context.entries),
             "citation_validity": answer.citation_report.citation_validity,
             "discarded_citation_rejected": rejected,
+            "rejected_generation_attempts": (
+                PRIOR_V3_PROMPT_FAILURE["attempts"] + len(rejected_attempts)
+            ),
+            "live_generation_calls": PRIOR_V3_PROMPT_FAILURE["attempts"] + attempts,
         },
         duration_seconds=time.perf_counter() - started,
         provider=provider,

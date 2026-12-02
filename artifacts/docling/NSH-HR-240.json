@@ -4,7 +4,7 @@
   "name": "NSH-HR-240",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 481038810436058397,
+    "binary_hash": 9765586073503232503,
     "filename": "NSH-HR-240.pdf"
   },
   "furniture": {
@@ -111,22 +111,7 @@
         "$ref": "#/texts/30"
       },
       {
-        "$ref": "#/texts/31"
-      },
-      {
-        "$ref": "#/texts/32"
-      },
-      {
-        "$ref": "#/texts/33"
-      },
-      {
-        "$ref": "#/texts/34"
-      },
-      {
-        "$ref": "#/texts/35"
-      },
-      {
-        "$ref": "#/texts/36"
+        "$ref": "#/groups/0"
       },
       {
         "$ref": "#/texts/37"
@@ -184,13 +169,204 @@
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/texts/87"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/94"
+      },
+      {
+        "$ref": "#/texts/95"
+      },
+      {
+        "$ref": "#/texts/96"
+      },
+      {
+        "$ref": "#/texts/97"
+      },
+      {
+        "$ref": "#/texts/98"
+      },
+      {
+        "$ref": "#/texts/99"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/100"
+      },
+      {
+        "$ref": "#/texts/101"
+      },
+      {
+        "$ref": "#/texts/102"
+      },
+      {
+        "$ref": "#/texts/103"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/31"
+        },
+        {
+          "$ref": "#/texts/32"
+        },
+        {
+          "$ref": "#/texts/33"
+        },
+        {
+          "$ref": "#/texts/34"
+        },
+        {
+          "$ref": "#/texts/35"
+        },
+        {
+          "$ref": "#/texts/36"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/88"
+        },
+        {
+          "$ref": "#/texts/89"
+        },
+        {
+          "$ref": "#/texts/90"
+        },
+        {
+          "$ref": "#/texts/91"
+        },
+        {
+          "$ref": "#/texts/92"
+        },
+        {
+          "$ref": "#/texts/93"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -253,15 +429,15 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "text",
+      "label": "section_header",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -271,7 +447,8 @@
         }
       ],
       "orig": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
-      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
+      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
+      "level": 1
     },
     {
       "self_ref": "#/texts/3",
@@ -286,9 +463,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 716.37,
-            "r": 281.87999999999994,
-            "b": 702.495,
+            "t": 725.0120000000001,
+            "r": 266.544,
+            "b": 712.062,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -314,19 +491,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 704.499,
+            "r": 93.85049999999998,
+            "b": 694.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            7
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Purpose",
+      "text": "Purpose",
       "level": 1
     },
     {
@@ -342,19 +519,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 664.6856,
-            "r": 474.2216000000001,
-            "b": 591.3756,
+            "t": 684.9194,
+            "r": 459.7516999999996,
+            "b": 643.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            586
+            363
           ]
         }
       ],
-      "orig": "HR opens case HR-OFF-24 no later than the employee's last business day. This section is identified as NSH-HR-240-P01-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "HR opens case HR-OFF-24 no later than the employee's last business day. This section is identified as NSH-HR-240-P01-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This standard coordinates an employee's departure from Northstar Health. It establishes a single People Operations case, assigns work to the manager and support functions, and gives the departing employee clear instructions for records and company property. The objective is an orderly handoff without extending access or retaining equipment beyond business need.",
+      "text": "This standard coordinates an employee's departure from Northstar Health. It establishes a single People Operations case, assigns work to the manager and support functions, and gives the departing employee clear instructions for records and company property. The objective is an orderly handoff without extending access or retaining equipment beyond business need."
     },
     {
       "self_ref": "#/texts/6",
@@ -369,19 +546,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
+            "t": 637.899,
+            "r": 83.35049999999998,
+            "b": 628.1865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            22
+            5
           ]
         }
       ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
+      "orig": "Scope",
+      "text": "Scope",
       "level": 1
     },
     {
@@ -397,19 +574,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 481.2044000000001,
-            "b": 481.2156,
+            "t": 618.3194,
+            "r": 456.5478999999997,
+            "b": 577.1619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            603
+            421
           ]
         }
       ],
-      "orig": "Company laptops and badges are due to the designated return desk within 5 business days. This section is identified as NSH-HR-240-P01-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Company laptops and badges are due to the designated return desk within 5 business days. This section is identified as NSH-HR-240-P01-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The standard applies to voluntary resignations, involuntary separations, retirement, end of a temporary appointment, and transfers to a position that requires a materially different access or equipment profile. It covers employees in United States operations. Vendor and contractor departures are handled through vendor management and the sponsoring department, although their access may require similar technical action.",
+      "text": "The standard applies to voluntary resignations, involuntary separations, retirement, end of a temporary appointment, and transfers to a position that requires a materially different access or equipment profile. It covers employees in United States operations. Vendor and contractor departures are handled through vendor management and the sponsoring department, although their access may require similar technical action."
     },
     {
       "self_ref": "#/texts/8",
@@ -424,19 +601,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
+            "t": 571.299,
+            "r": 106.09349999999998,
+            "b": 561.5865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            36
+            11
           ]
         }
       ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
+      "orig": "Definitions",
+      "text": "Definitions",
       "level": 1
     },
     {
@@ -452,22 +629,186 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 444.3656,
-            "r": 487.2672000000002,
-            "b": 371.05559999999997,
+            "t": 551.7194,
+            "r": 467.15529999999956,
+            "b": 510.5619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            596
+            363
           ]
         }
       ],
-      "orig": "HR records receipt but IT alone confirms account closure and device sanitization. This section is identified as NSH-HR-240-P01-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "HR records receipt but IT alone confirms account closure and device sanitization. This section is identified as NSH-HR-240-P01-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Last business day means the final date the employee is expected to perform work, whether onsite or remote. Separation effective date means the employment end date recorded by People Operations; it may differ from the last day worked. Company property includes devices, badges, keys, payment cards, documents, storage media, tools, and other items issued for work.",
+      "text": "Last business day means the final date the employee is expected to perform work, whether onsite or remote. Separation effective date means the employment end date recorded by People Operations; it may differ from the last day worked. Company property includes devices, badges, keys, payment cards, documents, storage media, tools, and other items issued for work."
     },
     {
       "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 503.11940000000004,
+            "r": 462.0424999999997,
+            "b": 473.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            229
+          ]
+        }
+      ],
+      "orig": "Offboarding case is the People Operations record used to coordinate the departure. It does not replace IT, Facilities, Payroll, or records-management systems that contain the authoritative completion evidence for those functions.",
+      "text": "Offboarding case is the People Operations record used to coordinate the departure. It does not replace IT, Facilities, Payroll, or records-management systems that contain the authoritative completion evidence for those functions."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 467.259,
+            "r": 123.60749999999997,
+            "b": 457.54650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "Case Initiation",
+      "text": "Case Initiation",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 447.67940000000004,
+            "r": 478.6922999999997,
+            "b": 417.6819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            309
+          ]
+        }
+      ],
+      "orig": "HR opens case HR-OFF-24 no later than the employee's last business day. When advance notice is available, the People Operations Coordinator opens it promptly after the separation is approved so dependent teams have time to prepare. An urgent separation may require same-day activation and restricted handling.",
+      "text": "HR opens case HR-OFF-24 no later than the employee's last business day. When advance notice is available, the People Operations Coordinator opens it promptly after the separation is approved so dependent teams have time to prepare. An urgent separation may require same-day activation and restricted handling."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 410.2394,
+            "r": 453.30259999999964,
+            "b": 380.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            315
+          ]
+        }
+      ],
+      "orig": "The case records the employee identifier, department, manager, assigned site, last business day, separation effective date, property known to be assigned, and the functions requiring tasks. Sensitive reasons for separation are limited to the People Operations record and are not copied into general service tickets.",
+      "text": "The case records the employee identifier, department, manager, assigned site, last business day, separation effective date, property known to be assigned, and the functions requiring tasks. Sensitive reasons for separation are limited to the People Operations record and are not copied into general service tickets."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 374.37899999999996,
+            "r": 191.3115,
+            "b": 364.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "Responsibilities at a Glance",
+      "text": "Responsibilities at a Glance",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 354.7994,
+            "r": 472.69969999999955,
+            "b": 313.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            389
+          ]
+        }
+      ],
+      "orig": "The manager plans the work handoff and identifies department property. People Operations controls the case and employment record. IT performs account and device actions. Facilities handles badges, keys, and local access items. Payroll prepares final-pay processing from authorized HR information. The employee returns property and provides any information needed to reconcile issued items.",
+      "text": "The manager plans the work handoff and identifies department property. People Operations controls the case and employment record. IT performs account and device actions. Facilities handles badges, keys, and local access items. Payroll prepares final-pay processing from authorized HR information. The employee returns property and provides any information needed to reconcile issued items."
+    },
+    {
+      "self_ref": "#/texts/16",
       "parent": {
         "$ref": "#/body"
       },
@@ -494,7 +835,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/17",
       "parent": {
         "$ref": "#/body"
       },
@@ -521,7 +862,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/18",
       "parent": {
         "$ref": "#/body"
       },
@@ -548,7 +889,7 @@
       "text": "NSH-HR-240"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/19",
       "parent": {
         "$ref": "#/body"
       },
@@ -575,200 +916,510 @@
       "text": "Employee Offboarding Standard"
     },
     {
-      "self_ref": "#/texts/14",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 740.85,
-            "r": 313.55999999999995,
-            "b": 726.975,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            33
-          ]
-        }
-      ],
-      "orig": "Employee Offboarding Standard - 2",
-      "text": "Employee Offboarding Standard - 2",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/15",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            23
-          ]
-        }
-      ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/16",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 481.2044000000001,
-            "b": 615.8556,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            603
-          ]
-        }
-      ],
-      "orig": "Company laptops and badges are due to the designated return desk within 5 business days. This section is identified as NSH-HR-240-P02-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Company laptops and badges are due to the designated return desk within 5 business days. This section is identified as NSH-HR-240-P02-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/17",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            17
-          ]
-        }
-      ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/18",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 579.0056,
-            "r": 486.7612000000002,
-            "b": 505.6956,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            596
-          ]
-        }
-      ],
-      "orig": "HR records receipt but IT alone confirms account closure and device sanitization. This section is identified as NSH-HR-240-P02-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "HR records receipt but IT alone confirms account closure and device sanitization. This section is identified as NSH-HR-240-P02-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/19",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 494.616,
-            "r": 228.53999999999996,
-            "b": 483.516,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            29
-          ]
-        }
-      ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
-      "level": 1
-    },
-    {
       "self_ref": "#/texts/20",
       "parent": {
         "$ref": "#/body"
       },
       "children": [],
       "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 745.892,
+            "r": 461.04599999999976,
+            "b": 732.942,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            57
+          ]
+        }
+      ],
+      "orig": "Employee Offboarding Standard - Preparation and Final Day",
+      "text": "Employee Offboarding Standard - Preparation and Final Day",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 725.379,
+            "r": 156.28350000000003,
+            "b": 715.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Manager Preparation",
+      "text": "Manager Preparation",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
       "label": "text",
       "prov": [
         {
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 474.2216000000001,
-            "b": 395.5356,
+            "t": 705.7994,
+            "r": 450.97859999999963,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            586
+            401
           ]
         }
       ],
-      "orig": "HR opens case HR-OFF-24 no later than the employee's last business day. This section is identified as NSH-HR-240-P02-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "HR opens case HR-OFF-24 no later than the employee's last business day. This section is identified as NSH-HR-240-P02-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The manager reviews current assignments, shared resources, schedules, vendor contacts, purchasing responsibilities, and physical items before the last business day. Work is reassigned to a role or team queue rather than to an informal personal account. The manager identifies files that belong in an approved shared location and avoids asking the employee to forward business records to private email.",
+      "text": "The manager reviews current assignments, shared resources, schedules, vendor contacts, purchasing responsibilities, and physical items before the last business day. Work is reassigned to a role or team queue rather than to an informal personal account. The manager identifies files that belong in an approved shared location and avoids asking the employee to forward business records to private email."
     },
     {
-      "self_ref": "#/texts/21",
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 468.9812999999997,
+            "b": 616.0418999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            356
+          ]
+        }
+      ],
+      "orig": "The manager also confirms the expected final-day schedule with People Operations. For an involuntary or urgent separation, the manager follows the communication plan and does not disclose the action before the authorized time. Operational continuity planning should be specific enough to preserve work without revealing confidential employment information.",
+      "text": "The manager also confirms the expected final-day schedule with People Operations. For an involuntary or urgent separation, the manager follows the communication plan and does not disclose the action before the authorized time. Operational continuity planning should be specific enough to preserve work without revealing confidential employment information."
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 610.179,
+            "r": 164.4525,
+            "b": 600.4665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "Employee Instructions",
+      "text": "Employee Instructions",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 590.5994,
+            "r": 474.04429999999974,
+            "b": 549.4418999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            396
+          ]
+        }
+      ],
+      "orig": "People Operations sends written instructions describing the final-day schedule, property-return options, benefit and pay contacts, and how to request personal copies of eligible employment records. The employee is told not to delete, remove, or retain business files. Personal items should be removed from company devices only through an approved method that does not affect business information.",
+      "text": "People Operations sends written instructions describing the final-day schedule, property-return options, benefit and pay contacts, and how to request personal copies of eligible employment records. The employee is told not to delete, remove, or retain business files. Personal items should be removed from company devices only through an approved method that does not affect business information."
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 541.9993999999999,
+            "r": 472.6498999999998,
+            "b": 512.0019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            269
+          ]
+        }
+      ],
+      "orig": "If the employee has equipment at home or another site, the instructions identify the designated return desk or an approved shipment method. The employee should report missing, damaged, or inaccessible items immediately instead of substituting personally owned property.",
+      "text": "If the employee has equipment at home or another site, the instructions identify the designated return desk or an approved shipment method. The employee should report missing, damaged, or inaccessible items immediately instead of substituting personally owned property."
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 506.139,
+            "r": 171.435,
+            "b": 496.42650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Functional Notifications",
+      "text": "Functional Notifications",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 486.55940000000004,
+            "r": 462.9886999999996,
+            "b": 456.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            326
+          ]
+        }
+      ],
+      "orig": "People Operations assigns tasks to IT, Facilities, Payroll, the manager, and any other necessary function. Each notice provides the employee identifier, effective timing, assigned location, and the action relevant to that team. It should omit the separation reason unless a function has a legitimate need for that information.",
+      "text": "People Operations assigns tasks to IT, Facilities, Payroll, the manager, and any other necessary function. Each notice provides the employee identifier, effective timing, assigned location, and the action relevant to that team. It should omit the separation reason unless a function has a legitimate need for that information."
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 449.11940000000004,
+            "r": 471.7285999999997,
+            "b": 407.9619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            345
+          ]
+        }
+      ],
+      "orig": "IT receives the access-disablement timing and device inventory. Facilities receives badge, key, parking, and building-access information. Payroll receives the authorized employment dates and pay instructions. Procurement or Finance is notified when the employee holds purchasing authority, a payment card, or responsibility for a vendor account.",
+      "text": "IT receives the access-disablement timing and device inventory. Facilities receives badge, key, parking, and building-access information. Payroll receives the authorized employment dates and pay instructions. Procurement or Finance is notified when the employee holds purchasing authority, a payment card, or responsibility for a vendor account."
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 402.099,
+            "r": 195.96299999999994,
+            "b": 392.3865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "Last-Business-Day Checklist",
+      "text": "Last-Business-Day Checklist",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 382.5194,
+            "r": 285.8418000000001,
+            "b": 374.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            61
+          ]
+        }
+      ],
+      "orig": "1. The manager completes the work and responsibility handoff.",
+      "text": "The manager completes the work and responsibility handoff.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 367.3994,
+            "r": 305.6622000000001,
+            "b": 359.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            68
+          ]
+        }
+      ],
+      "orig": "2. The employee returns onsite items that are immediately available.",
+      "text": "The employee returns onsite items that are immediately available.",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 352.2794,
+            "r": 330.57880000000006,
+            "b": 344.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            74
+          ]
+        }
+      ],
+      "orig": "3. People Operations confirms contact details for post-employment notices.",
+      "text": "People Operations confirms contact details for post-employment notices.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 337.1594,
+            "r": 265.5400000000001,
+            "b": 329.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            59
+          ]
+        }
+      ],
+      "orig": "4. Facilities records badges and keys received at the site.",
+      "text": "Facilities records badges and keys received at the site.",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 322.0394,
+            "r": 249.39650000000015,
+            "b": 314.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            54
+          ]
+        }
+      ],
+      "orig": "5. IT carries out access actions at the approved time.",
+      "text": "IT carries out access actions at the approved time.",
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 306.9194,
+            "r": 374.8758999999999,
+            "b": 299.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            82
+          ]
+        }
+      ],
+      "orig": "6. The manager reports any newly discovered property or shared-account dependency.",
+      "text": "The manager reports any newly discovered property or shared-account dependency.",
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 291.7994,
+            "r": 468.9812999999996,
+            "b": 261.80189999999993,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            246
+          ]
+        }
+      ],
+      "orig": "Completion of the HR conversation does not prove that technical access is closed. The offboarding case remains open until the responsible functions provide their own completion status or People Operations records an approved unresolved-item plan.",
+      "text": "Completion of the HR conversation does not prove that technical access is closed. The offboarding case remains open until the responsible functions provide their own completion status or People Operations records an approved unresolved-item plan."
+    },
+    {
+      "self_ref": "#/texts/38",
       "parent": {
         "$ref": "#/body"
       },
@@ -795,7 +1446,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/39",
       "parent": {
         "$ref": "#/body"
       },
@@ -822,7 +1473,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/40",
       "parent": {
         "$ref": "#/body"
       },
@@ -849,7 +1500,7 @@
       "text": "NSH-HR-240"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/41",
       "parent": {
         "$ref": "#/body"
       },
@@ -876,7 +1527,7 @@
       "text": "Employee Offboarding Standard"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/42",
       "parent": {
         "$ref": "#/body"
       },
@@ -888,23 +1539,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 313.55999999999995,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 394.8959999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            33
+            47
           ]
         }
       ],
-      "orig": "Employee Offboarding Standard - 3",
-      "text": "Employee Offboarding Standard - 3",
+      "orig": "Employee Offboarding Standard - Property Return",
+      "text": "Employee Offboarding Standard - Property Return",
       "level": 1
     },
     {
-      "self_ref": "#/texts/26",
+      "self_ref": "#/texts/43",
       "parent": {
         "$ref": "#/body"
       },
@@ -916,23 +1567,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 132.35399999999998,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            15
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "Return Deadline",
+      "text": "Return Deadline",
       "level": 1
     },
     {
-      "self_ref": "#/texts/27",
+      "self_ref": "#/texts/44",
       "parent": {
         "$ref": "#/body"
       },
@@ -944,50 +1595,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 486.7612000000002,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 480.5514999999995,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            596
+            348
           ]
         }
       ],
-      "orig": "HR records receipt but IT alone confirms account closure and device sanitization. This section is identified as NSH-HR-240-P03-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "HR records receipt but IT alone confirms account closure and device sanitization. This section is identified as NSH-HR-240-P03-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Company laptops and badges are due to the designated return desk within 5 business days. The period begins after the employee's last business day unless People Operations gives an earlier written instruction for an urgent separation. A site handoff completed on the final day satisfies the requirement when the receiving function records the items.",
+      "text": "Company laptops and badges are due to the designated return desk within 5 business days. The period begins after the employee's last business day unless People Operations gives an earlier written instruction for an urgent separation. A site handoff completed on the final day satisfies the requirement when the receiving function records the items."
     },
     {
-      "self_ref": "#/texts/28",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 3,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 146.544,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            16
-          ]
-        }
-      ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/45",
       "parent": {
         "$ref": "#/body"
       },
@@ -999,22 +1622,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 474.2216000000001,
-            "b": 505.6956,
+            "t": 657.1994,
+            "r": 470.83219999999966,
+            "b": 616.0418999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            586
+            335
           ]
         }
       ],
-      "orig": "HR opens case HR-OFF-24 no later than the employee's last business day. This section is identified as NSH-HR-240-P03-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "HR opens case HR-OFF-24 no later than the employee's last business day. This section is identified as NSH-HR-240-P03-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Other property should be returned on the same schedule unless its issuing department provides a different written direction. Examples include monitors, mobile devices, keys, payment cards, security tokens, removable media, tools, and paper records. The employee should not discard an item merely because it appears obsolete or damaged.",
+      "text": "Other property should be returned on the same schedule unless its issuing department provides a different written direction. Examples include monitors, mobile devices, keys, payment cards, security tokens, removable media, tools, and paper records. The employee should not discard an item merely because it appears obsolete or damaged."
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/46",
       "parent": {
         "$ref": "#/body"
       },
@@ -1026,23 +1649,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 107.84399999999998,
-            "b": 483.516,
+            "t": 610.179,
+            "r": 121.26599999999998,
+            "b": 600.4665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            11
+            13
           ]
         }
       ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
+      "orig": "Onsite Return",
+      "text": "Onsite Return",
       "level": 1
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/47",
       "parent": {
         "$ref": "#/body"
       },
@@ -1054,22 +1677,268 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 481.2044000000001,
-            "b": 395.5356,
+            "t": 590.5994,
+            "r": 453.7258999999997,
+            "b": 549.4418999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            603
+            371
           ]
         }
       ],
-      "orig": "Company laptops and badges are due to the designated return desk within 5 business days. This section is identified as NSH-HR-240-P03-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Company laptops and badges are due to the designated return desk within 5 business days. This section is identified as NSH-HR-240-P03-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The return desk checks the item against the inventory provided with HR-OFF-24. The receiving staff member records the asset or badge number, visible condition, date, and method of receipt. The employee receives a confirmation that lists what was accepted. A receipt acknowledges custody only; it does not certify device sanitation or completion of every offboarding task.",
+      "text": "The return desk checks the item against the inventory provided with HR-OFF-24. The receiving staff member records the asset or badge number, visible condition, date, and method of receipt. The employee receives a confirmation that lists what was accepted. A receipt acknowledges custody only; it does not certify device sanitation or completion of every offboarding task."
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 541.9993999999999,
+            "r": 479.60529999999983,
+            "b": 512.0019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            249
+          ]
+        }
+      ],
+      "orig": "Unlisted property is accepted when ownership can be reasonably established and then referred to the issuing function. Personal possessions mistakenly delivered with company equipment are separated and handled under the site's lost-property practice.",
+      "text": "Unlisted property is accepted when ownership can be reasonably established and then referred to the issuing function. Personal possessions mistakenly delivered with company equipment are separated and handled under the site's lost-property practice."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 506.139,
+            "r": 130.0125,
+            "b": 496.42650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Shipped Return",
+      "text": "Shipped Return",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 486.55940000000004,
+            "r": 471.75349999999963,
+            "b": 445.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            367
+          ]
+        }
+      ],
+      "orig": "When an onsite handoff is impractical, People Operations or IT supplies the approved carrier method and packing directions. The employee uses the provided label, retains the tracking number, and avoids adding unrelated items to the package. Shipment is considered initiated when the carrier accepts it, but final receipt occurs when Northstar Health records delivery.",
+      "text": "When an onsite handoff is impractical, People Operations or IT supplies the approved carrier method and packing directions. The employee uses the provided label, retains the tracking number, and avoids adding unrelated items to the package. Shipment is considered initiated when the carrier accepts it, but final receipt occurs when Northstar Health records delivery."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 437.9594,
+            "r": 433.03399999999965,
+            "b": 407.9619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            254
+          ]
+        }
+      ],
+      "orig": "If a carrier delay threatens the deadline, the employee sends the tracking information to the offboarding contact before the fifth business day. A lost shipment is escalated to the team that issued the label so a carrier claim and asset review can begin.",
+      "text": "If a carrier delay threatens the deadline, the employee sends the tracking information to the offboarding contact before the fifth business day. A lost shipment is escalated to the team that issued the label so a carrier claim and asset review can begin."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 402.099,
+            "r": 184.87499999999997,
+            "b": 392.3865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Missing or Damaged Items",
+      "text": "Missing or Damaged Items",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 382.5194,
+            "r": 444.98599999999954,
+            "b": 341.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            355
+          ]
+        }
+      ],
+      "orig": "The employee reports loss, theft, damage, or inability to retrieve an item as soon as it is known. The report should identify the item, last known location, and relevant circumstances without including unnecessary confidential content. Security-related loss may require immediate reporting through the incident channel in addition to the offboarding case.",
+      "text": "The employee reports loss, theft, damage, or inability to retrieve an item as soon as it is known. The report should identify the item, last known location, and relevant circumstances without including unnecessary confidential content. Security-related loss may require immediate reporting through the incident channel in addition to the offboarding case."
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 333.9194,
+            "r": 475.45529999999974,
+            "b": 303.9219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            253
+          ]
+        }
+      ],
+      "orig": "Managers and receiving staff must not negotiate personal payment or replacement outside an authorized company process. People Operations coordinates any employment communication, while Finance or the issuing function determines allowable recovery steps.",
+      "text": "Managers and receiving staff must not negotiate personal payment or replacement outside an authorized company process. People Operations coordinates any employment communication, while Finance or the issuing function determines allowable recovery steps."
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 298.05899999999997,
+            "r": 164.45250000000001,
+            "b": 288.3465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Receipt Reconciliation",
+      "text": "Receipt Reconciliation",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 278.47939999999994,
+            "r": 459.28689999999955,
+            "b": 248.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            282
+          ]
+        }
+      ],
+      "orig": "People Operations records that an item was received based on evidence from the return desk, Facilities, or IT. Inventory discrepancies are assigned to the owning function. An open discrepancy does not justify keeping an employee account active after the authorized disablement time.",
+      "text": "People Operations records that an item was received based on evidence from the return desk, Facilities, or IT. Inventory discrepancies are assigned to the owning function. An open discrepancy does not justify keeping an employee account active after the authorized disablement time."
+    },
+    {
+      "self_ref": "#/texts/57",
       "parent": {
         "$ref": "#/body"
       },
@@ -1096,7 +1965,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/58",
       "parent": {
         "$ref": "#/body"
       },
@@ -1123,7 +1992,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/59",
       "parent": {
         "$ref": "#/body"
       },
@@ -1150,7 +2019,7 @@
       "text": "NSH-HR-240"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/60",
       "parent": {
         "$ref": "#/body"
       },
@@ -1177,7 +2046,7 @@
       "text": "Employee Offboarding Standard"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/61",
       "parent": {
         "$ref": "#/body"
       },
@@ -1189,23 +2058,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 313.55999999999995,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 509.28999999999974,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            33
+            64
           ]
         }
       ],
-      "orig": "Employee Offboarding Standard - 4",
-      "text": "Employee Offboarding Standard - 4",
+      "orig": "Employee Offboarding Standard - Interviews, Records, and Closure",
+      "text": "Employee Offboarding Standard - Interviews, Records, and Closure",
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/62",
       "parent": {
         "$ref": "#/body"
       },
@@ -1217,23 +2086,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 141.11100000000002,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            15
+            17
           ]
         }
       ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
+      "orig": "Exit Conversation",
+      "text": "Exit Conversation",
       "level": 1
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/63",
       "parent": {
         "$ref": "#/body"
       },
@@ -1245,22 +2114,49 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 474.2216000000001,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 463.90169999999966,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            586
+            384
           ]
         }
       ],
-      "orig": "HR opens case HR-OFF-24 no later than the employee's last business day. This section is identified as NSH-HR-240-P04-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "HR opens case HR-OFF-24 no later than the employee's last business day. This section is identified as NSH-HR-240-P04-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "People Operations may offer a voluntary exit interview to collect feedback about the work experience, supervision, processes, and reasons for departure. The interview should not delay final-day actions. Employees may decline or choose to provide written comments. The interviewer explains how the information will be summarized and avoids promising a particular investigative outcome.",
+      "text": "People Operations may offer a voluntary exit interview to collect feedback about the work experience, supervision, processes, and reasons for departure. The interview should not delay final-day actions. Employees may decline or choose to provide written comments. The interviewer explains how the information will be summarized and avoids promising a particular investigative outcome."
     },
     {
-      "self_ref": "#/texts/39",
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 449.5924999999997,
+            "b": 627.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            286
+          ]
+        }
+      ],
+      "orig": "An allegation involving misconduct, retaliation, safety, security, or compliance is routed to the appropriate review channel rather than left only in an exit-interview note. The interviewer records enough information for triage while limiting access to the underlying employment record.",
+      "text": "An allegation involving misconduct, retaliation, safety, security, or compliance is routed to the appropriate review channel rather than left only in an exit-interview note. The interviewer records enough information for triage while limiting access to the underlying employment record."
+    },
+    {
+      "self_ref": "#/texts/65",
       "parent": {
         "$ref": "#/body"
       },
@@ -1272,9 +2168,255 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
+            "t": 621.3389999999999,
+            "r": 224.544,
+            "b": 611.6265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "Final Pay and Benefits Information",
+      "text": "Final Pay and Benefits Information",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 601.7593999999999,
+            "r": 487.66459999999967,
+            "b": 571.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            286
+          ]
+        }
+      ],
+      "orig": "Payroll processes final pay using the separation data and instructions authorized by People Operations. Timing and treatment of unused PTO depend on the employee's work location and applicable requirements. Managers do not quote a guaranteed payout from the visible timekeeping balance.",
+      "text": "Payroll processes final pay using the separation data and instructions authorized by People Operations. Timing and treatment of unused PTO depend on the employee's work location and applicable requirements. Managers do not quote a guaranteed payout from the visible timekeeping balance."
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 564.3194,
+            "r": 468.1014999999996,
+            "b": 523.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            344
+          ]
+        }
+      ],
+      "orig": "People Operations provides information about benefit continuation, retirement-plan contacts, tax forms, and address changes through approved notices. Questions about deductions or a posted pay statement go to Payroll Support. The offboarding case may note that information was sent without duplicating the contents of protected benefit records.",
+      "text": "People Operations provides information about benefit continuation, retirement-plan contacts, tax forms, and address changes through approved notices. Questions about deductions or a posted pay statement go to Payroll Support. The offboarding case may note that information was sent without duplicating the contents of protected benefit records."
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 517.299,
+            "r": 195.9945,
+            "b": 507.5865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "Access and Device Evidence",
+      "text": "Access and Device Evidence",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 497.7194,
+            "r": 447.27679999999975,
+            "b": 456.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            340
+          ]
+        }
+      ],
+      "orig": "HR records receipt but IT alone confirms account closure and device sanitization. The IT completion record identifies the technical checklist or service ticket, the action time, assigned devices, and unresolved exceptions. A manager statement that access is no longer needed is an instruction, not technical proof that disablement occurred.",
+      "text": "HR records receipt but IT alone confirms account closure and device sanitization. The IT completion record identifies the technical checklist or service ticket, the action time, assigned devices, and unresolved exceptions. A manager statement that access is no longer needed is an instruction, not technical proof that disablement occurred."
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 449.11940000000004,
+            "r": 468.96469999999954,
+            "b": 419.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            309
+          ]
+        }
+      ],
+      "orig": "Facilities separately confirms badge and building-access actions. People Operations may view these statuses for coordination but must not mark a specialized task complete on behalf of its owner. A device returned to the desk remains subject to IT custody, inspection, and sanitation requirements before reuse.",
+      "text": "Facilities separately confirms badge and building-access actions. People Operations may view these statuses for coordination but must not mark a specialized task complete on behalf of its owner. A device returned to the desk remains subject to IT custody, inspection, and sanitation requirements before reuse."
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 413.259,
+            "r": 148.09349999999998,
+            "b": 403.54650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Closing HR-OFF-24",
+      "text": "Closing HR-OFF-24",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 393.67940000000004,
+            "r": 484.65169999999955,
+            "b": 363.6819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            307
+          ]
+        }
+      ],
+      "orig": "The People Operations Coordinator reviews the case for required task responses, property receipts, final communication, and an owner for every unresolved item. A case may close with a documented follow-up task when a shipped item is delayed, provided access actions are complete and accountability is clear.",
+      "text": "The People Operations Coordinator reviews the case for required task responses, property receipts, final communication, and an owner for every unresolved item. A case may close with a documented follow-up task when a shipped item is delayed, provided access actions are complete and accountability is clear."
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 356.2394,
+            "r": 457.44429999999954,
+            "b": 337.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            205
+          ]
+        }
+      ],
+      "orig": "The closure note distinguishes completed actions from pending recovery work. It should not paste passwords, security details, medical information, or investigative material into the general case narrative.",
+      "text": "The closure note distinguishes completed actions from pending recovery work. It should not paste passwords, security details, medical information, or investigative material into the general case narrative."
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 331.539,
+            "r": 139.347,
+            "b": 321.8265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1283,12 +2425,12 @@
           ]
         }
       ],
-      "orig": "Related policies",
-      "text": "Related policies",
+      "orig": "Record Retention",
+      "text": "Record Retention",
       "level": 1
     },
     {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/75",
       "parent": {
         "$ref": "#/body"
       },
@@ -1300,77 +2442,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 481.2044000000001,
-            "b": 505.6956,
+            "t": 311.9594,
+            "r": 453.7424999999996,
+            "b": 281.9619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            603
+            317
           ]
         }
       ],
-      "orig": "Company laptops and badges are due to the designated return desk within 5 business days. This section is identified as NSH-HR-240-P04-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Company laptops and badges are due to the designated return desk within 5 business days. This section is identified as NSH-HR-240-P04-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "People Operations retains the offboarding case with the employment record under the applicable retention schedule. IT, Facilities, Payroll, and Finance keep their functional evidence in their own systems. References between records should use stable case or ticket identifiers rather than duplicate sensitive content.",
+      "text": "People Operations retains the offboarding case with the employment record under the applicable retention schedule. IT, Facilities, Payroll, and Finance keep their functional evidence in their own systems. References between records should use stable case or ticket identifiers rather than duplicate sensitive content."
     },
     {
-      "self_ref": "#/texts/41",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            20
-          ]
-        }
-      ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/42",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 4,
-          "bbox": {
-            "l": 54.72,
-            "t": 468.8456,
-            "r": 487.2672000000002,
-            "b": 395.5356,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            596
-          ]
-        }
-      ],
-      "orig": "HR records receipt but IT alone confirms account closure and device sanitization. This section is identified as NSH-HR-240-P04-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "HR records receipt but IT alone confirms account closure and device sanitization. This section is identified as NSH-HR-240-P04-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/76",
       "parent": {
         "$ref": "#/body"
       },
@@ -1397,7 +2484,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/77",
       "parent": {
         "$ref": "#/body"
       },
@@ -1424,7 +2511,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/78",
       "parent": {
         "$ref": "#/body"
       },
@@ -1451,7 +2538,7 @@
       "text": "NSH-HR-240"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/79",
       "parent": {
         "$ref": "#/body"
       },
@@ -1478,7 +2565,7 @@
       "text": "Employee Offboarding Standard"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/80",
       "parent": {
         "$ref": "#/body"
       },
@@ -1490,23 +2577,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 313.55999999999995,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 476.6139999999997,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            33
+            57
           ]
         }
       ],
-      "orig": "Employee Offboarding Standard - 5",
-      "text": "Employee Offboarding Standard - 5",
+      "orig": "Employee Offboarding Standard - Exceptions and Governance",
+      "text": "Employee Offboarding Standard - Exceptions and Governance",
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/81",
       "parent": {
         "$ref": "#/body"
       },
@@ -1518,9 +2605,375 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 184.88549999999998,
+            "b": 715.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Exceptions and Escalation",
+      "text": "Exceptions and Escalation",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 705.7994,
+            "r": 460.2247999999997,
+            "b": 675.8018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            317
+          ]
+        }
+      ],
+      "orig": "A proposed extension of a property-return date is reviewed by People Operations with the property owner. The request should explain the barrier, identify the affected items, and propose a specific return plan. An extension does not postpone access disablement or authorize continuing work after the last business day.",
+      "text": "A proposed extension of a property-return date is reviewed by People Operations with the property owner. The request should explain the barrier, identify the affected items, and propose a specific return plan. An extension does not postpone access disablement or authorize continuing work after the last business day."
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 668.3593999999999,
+            "r": 468.9978999999996,
+            "b": 638.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            321
+          ]
+        }
+      ],
+      "orig": "Missing access confirmations are escalated to the IT Service Desk duty lead. Unreturned building credentials go to the Facilities access lead. Purchasing cards or outstanding cash advances are routed to Finance. A suspected security incident follows the security response process without waiting for the HR case to close.",
+      "text": "Missing access confirmations are escalated to the IT Service Desk duty lead. Unreturned building credentials go to the Facilities access lead. Purchasing cards or outstanding cash advances are routed to Finance. A suspected security incident follows the security response process without waiting for the HR case to close."
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 632.499,
+            "r": 142.28699999999998,
+            "b": 622.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "Special Situations",
+      "text": "Special Situations",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/85",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 612.9194,
+            "r": 474.9987999999996,
+            "b": 571.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            359
+          ]
+        }
+      ],
+      "orig": "For an employee who is unavailable because of an emergency, People Operations identifies an authorized contact and gives only the information required to arrange return. Family members or other third parties are not asked to access company systems. If property is at a company site, the manager and Facilities secure it until the issuing team assumes custody.",
+      "text": "For an employee who is unavailable because of an emergency, People Operations identifies an authorized contact and gives only the information required to arrange return. Family members or other third parties are not asked to access company systems. If property is at a company site, the manager and Facilities secure it until the issuing team assumes custody."
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 564.3194,
+            "r": 459.28689999999983,
+            "b": 534.3218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            258
+          ]
+        }
+      ],
+      "orig": "A transfer within Northstar Health may retain selected access and equipment when the receiving manager and owning functions approve. The case must identify what continues and what ends. It is not acceptable to skip review merely because employment continues.",
+      "text": "A transfer within Northstar Health may retain selected access and equipment when the receiving manager and owning functions approve. The case must identify what continues and what ends. It is not acceptable to skip review merely because employment continues."
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 528.459,
+            "r": 149.8575,
+            "b": 518.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Related Documents",
+      "text": "Related Documents",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 508.87940000000003,
+            "r": 211.09200000000007,
+            "b": 501.2019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "- NSH-HR-101, Employee Handbook 2026",
+      "text": "NSH-HR-101, Employee Handbook 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 493.7594,
+            "r": 264.61040000000014,
+            "b": 486.0819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            51
+          ]
+        }
+      ],
+      "orig": "- NSH-HR-330, Leave of Absence and PTO Coordination",
+      "text": "NSH-HR-330, Leave of Absence and PTO Coordination",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 478.6394,
+            "r": 203.6967000000001,
+            "b": 470.9619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            38
+          ]
+        }
+      ],
+      "orig": "- NSH-IT-220, Device and Access Policy",
+      "text": "NSH-IT-220, Device and Access Policy",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 463.5194,
+            "r": 225.84110000000013,
+            "b": 455.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            45
+          ]
+        }
+      ],
+      "orig": "- NSH-IT-225, Technical Offboarding Checklist",
+      "text": "NSH-IT-225, Technical Offboarding Checklist",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 448.3994,
+            "r": 254.92430000000013,
+            "b": 440.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            49
+          ]
+        }
+      ],
+      "orig": "- NSH-FAC-130, Building Badge and Access Standard",
+      "text": "NSH-FAC-130, Building Badge and Access Standard",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 433.2794,
+            "r": 198.6420000000001,
+            "b": 425.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            39
+          ]
+        }
+      ],
+      "orig": "- Applicable records-retention schedule",
+      "text": "Applicable records-retention schedule",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 419.739,
+            "r": 192.46649999999997,
+            "b": 410.0265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1529,12 +2982,12 @@
           ]
         }
       ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
+      "orig": "Training and Quality Review",
+      "text": "Training and Quality Review",
       "level": 1
     },
     {
-      "self_ref": "#/texts/49",
+      "self_ref": "#/texts/95",
       "parent": {
         "$ref": "#/body"
       },
@@ -1546,22 +2999,49 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 481.2044000000001,
-            "b": 615.8556,
+            "t": 400.1594,
+            "r": 482.3276999999998,
+            "b": 359.00190000000003,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            603
+            370
           ]
         }
       ],
-      "orig": "Company laptops and badges are due to the designated return desk within 5 business days. This section is identified as NSH-HR-240-P05-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Company laptops and badges are due to the designated return desk within 5 business days. This section is identified as NSH-HR-240-P05-A. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "People Operations Coordinators and managers receive role-based instruction on case initiation, confidentiality, functional ownership, and property communication. IT and Facilities train their own personnel on technical and physical controls. Sample cases may be reviewed for timeliness, missing assignments, unsupported completion, and unclear unresolved-item ownership.",
+      "text": "People Operations Coordinators and managers receive role-based instruction on case initiation, confidentiality, functional ownership, and property communication. IT and Facilities train their own personnel on technical and physical controls. Sample cases may be reviewed for timeliness, missing assignments, unsupported completion, and unclear unresolved-item ownership."
     },
     {
-      "self_ref": "#/texts/50",
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 351.55940000000004,
+            "r": 458.8220999999996,
+            "b": 332.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            194
+          ]
+        }
+      ],
+      "orig": "Quality findings are corrected in the source system and used to improve instructions. They are not resolved by inserting a general statement that all tasks were complete when evidence is absent.",
+      "text": "Quality findings are corrected in the source system and used to improve instructions. They are not resolved by inserting a general statement that all tasks were complete when evidence is absent."
+    },
+    {
+      "self_ref": "#/texts/97",
       "parent": {
         "$ref": "#/body"
       },
@@ -1573,23 +3053,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
+            "t": 326.859,
+            "r": 166.79399999999998,
+            "b": 317.1465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            14
+            20
           ]
         }
       ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
+      "orig": "Ownership and Review",
+      "text": "Ownership and Review",
       "level": 1
     },
     {
-      "self_ref": "#/texts/51",
+      "self_ref": "#/texts/98",
       "parent": {
         "$ref": "#/body"
       },
@@ -1601,22 +3081,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 486.7612000000002,
-            "b": 505.6956,
+            "t": 307.2794,
+            "r": 462.05079999999964,
+            "b": 277.28189999999995,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            596
+            260
           ]
         }
       ],
-      "orig": "HR records receipt but IT alone confirms account closure and device sanitization. This section is identified as NSH-HR-240-P05-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "HR records receipt but IT alone confirms account closure and device sanitization. This section is identified as NSH-HR-240-P05-B. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The Director of People Operations owns this standard. It is reviewed annually with IT, Facilities, Payroll, Finance, and Records Management. Material changes to deadlines, systems, or ownership require a controlled revision and communication to affected staff.",
+      "text": "The Director of People Operations owns this standard. It is reviewed annually with IT, Facilities, Payroll, Finance, and Records Management. Material changes to deadlines, systems, or ownership require a controlled revision and communication to affected staff."
     },
     {
-      "self_ref": "#/texts/52",
+      "self_ref": "#/texts/99",
       "parent": {
         "$ref": "#/body"
       },
@@ -1628,23 +3108,51 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 183.19199999999995,
-            "b": 483.516,
+            "t": 271.419,
+            "r": 134.69549999999998,
+            "b": 261.7065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            21
+            16
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "Revision History",
+      "text": "Revision History",
       "level": 1
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/100",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 206.45899999999995,
+            "r": 92.08649999999999,
+            "b": 196.74649999999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            7
+          ]
+        }
+      ],
+      "orig": "Support",
+      "text": "Support",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/101",
       "parent": {
         "$ref": "#/body"
       },
@@ -1656,22 +3164,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 474.2216000000001,
-            "b": 395.5356,
+            "t": 186.87940000000003,
+            "r": 488.3783999999996,
+            "b": 156.88189999999997,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            586
+            333
           ]
         }
       ],
-      "orig": "HR opens case HR-OFF-24 no later than the employee's last business day. This section is identified as NSH-HR-240-P05-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "HR opens case HR-OFF-24 no later than the employee's last business day. This section is identified as NSH-HR-240-P05-C. The human-resources owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Employees and managers send routine separation questions to People Operations. Return-label and device questions go to the IT Service Desk when the instructions identify IT as the shipper. Badge and key questions go to the designated site return desk. Time-sensitive security or safety matters use their dedicated reporting channels.",
+      "text": "Employees and managers send routine separation questions to People Operations. Return-label and device questions go to the IT Service Desk when the instructions identify IT as the shipper. Badge and key questions go to the designated site return desk. Time-sensitive security or safety matters use their dedicated reporting channels."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/102",
       "parent": {
         "$ref": "#/body"
       },
@@ -1698,7 +3206,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/103",
       "parent": {
         "$ref": "#/body"
       },
@@ -1726,7 +3234,370 @@
     }
   ],
   "pictures": [],
-  "tables": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.06527328491211,
+            "t": 246.99798583984375,
+            "r": 561.5565795898438,
+            "b": 201.9371337890625,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 550.953,
+              "r": 79.76100000000001,
+              "b": 556.9655,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 550.953,
+              "r": 221.3035,
+              "b": 556.9655,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 550.953,
+              "r": 336.807,
+              "b": 556.9655,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Summary",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 550.953,
+              "r": 455.2225,
+              "b": 556.9655,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Owner",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 564.2529999999999,
+              "r": 74.71700000000001,
+              "b": 570.2655,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2026.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 564.2529999999999,
+              "r": 215.161,
+              "b": 570.2655,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2026-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 564.2529999999999,
+              "r": 418.46000000000004,
+              "b": 584.8655,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Established HR-OFF-24 timing, five-business-day property return, and functional closure evidence.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 564.2529999999999,
+              "r": 521.6980000000001,
+              "b": 570.2655,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Director of People Operations",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 4,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 550.953,
+                "r": 79.76100000000001,
+                "b": 556.9655,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 550.953,
+                "r": 221.3035,
+                "b": 556.9655,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 550.953,
+                "r": 336.807,
+                "b": 556.9655,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Summary",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 550.953,
+                "r": 455.2225,
+                "b": 556.9655,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Owner",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 564.2529999999999,
+                "r": 74.71700000000001,
+                "b": 570.2655,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2026.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 564.2529999999999,
+                "r": 215.161,
+                "b": 570.2655,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2026-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 564.2529999999999,
+                "r": 418.46000000000004,
+                "b": 584.8655,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Established HR-OFF-24 timing, five-business-day property return, and functional closure evidence.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 564.2529999999999,
+                "r": 521.6980000000001,
+                "b": 570.2655,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Director of People Operations",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
   "key_value_items": [],
   "form_items": [],
   "pages": {

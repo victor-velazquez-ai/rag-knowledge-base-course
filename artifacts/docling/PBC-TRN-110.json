@@ -4,7 +4,7 @@
   "name": "PBC-TRN-110",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 9594733346283349466,
+    "binary_hash": 14693691097235235608,
     "filename": "PBC-TRN-110.pdf"
   },
   "furniture": {
@@ -184,13 +184,190 @@
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/texts/87"
+      },
+      {
+        "$ref": "#/texts/88"
+      },
+      {
+        "$ref": "#/texts/89"
+      },
+      {
+        "$ref": "#/texts/90"
+      },
+      {
+        "$ref": "#/texts/91"
+      },
+      {
+        "$ref": "#/texts/92"
+      },
+      {
+        "$ref": "#/texts/93"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/98"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/99"
+      },
+      {
+        "$ref": "#/texts/100"
+      },
+      {
+        "$ref": "#/texts/101"
+      },
+      {
+        "$ref": "#/texts/102"
+      },
+      {
+        "$ref": "#/texts/103"
+      },
+      {
+        "$ref": "#/texts/104"
+      },
+      {
+        "$ref": "#/texts/105"
+      },
+      {
+        "$ref": "#/texts/106"
+      },
+      {
+        "$ref": "#/texts/107"
+      },
+      {
+        "$ref": "#/texts/108"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/94"
+        },
+        {
+          "$ref": "#/texts/95"
+        },
+        {
+          "$ref": "#/texts/96"
+        },
+        {
+          "$ref": "#/texts/97"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -253,15 +430,15 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "text",
+      "label": "section_header",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -271,7 +448,8 @@
         }
       ],
       "orig": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
-      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
+      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
+      "level": 1
     },
     {
       "self_ref": "#/texts/3",
@@ -286,9 +464,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 716.37,
-            "r": 326.92499999999995,
-            "b": 702.495,
+            "t": 725.0120000000001,
+            "r": 308.5859999999999,
+            "b": 712.062,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -314,19 +492,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 704.499,
+            "r": 93.85049999999998,
+            "b": 694.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            7
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Purpose",
+      "text": "Purpose",
       "level": 1
     },
     {
@@ -342,19 +520,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 664.6856,
-            "r": 498.4911999999999,
-            "b": 591.3756,
+            "t": 684.9194,
+            "r": 476.5508999999997,
+            "b": 654.9218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            559
+            331
           ]
         }
       ],
-      "orig": "Pinebridge security awareness is course PBC-TRN-A. This section is identified as PBC-TRN-110-P01-A. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge security awareness is course PBC-TRN-A. This section is identified as PBC-TRN-110-P01-A. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This standard defines Pinebridge Care's required security-awareness education, assignment, completion evidence, support, and follow-up. The training helps personnel recognize common risks and use Pinebridge reporting routes. It supplements, but does not replace, information-security, privacy, device, access, and conduct policies.",
+      "text": "This standard defines Pinebridge Care's required security-awareness education, assignment, completion evidence, support, and follow-up. The training helps personnel recognize common risks and use Pinebridge reporting routes. It supplements, but does not replace, information-security, privacy, device, access, and conduct policies."
     },
     {
       "self_ref": "#/texts/6",
@@ -369,19 +547,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
+            "t": 649.059,
+            "r": 83.35049999999998,
+            "b": 639.3465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            22
+            5
           ]
         }
       ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
+      "orig": "Scope",
+      "text": "Scope",
       "level": 1
     },
     {
@@ -397,19 +575,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 492.38239999999985,
-            "b": 481.2156,
+            "t": 629.4793999999999,
+            "r": 478.1942999999997,
+            "b": 588.3218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            559
+            347
           ]
         }
       ],
-      "orig": "New employees complete it within 21 calendar days. This section is identified as PBC-TRN-110-P01-B. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "New employees complete it within 21 calendar days. This section is identified as PBC-TRN-110-P01-B. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The standard applies to employees and other workforce members whom Pinebridge assigns the course. Managers, temporary staff, and administrators are included when they receive Pinebridge accounts or access to company information. A contract may impose additional training on a vendor, but vendor completion is tracked through the owning engagement.",
+      "text": "The standard applies to employees and other workforce members whom Pinebridge assigns the course. Managers, temporary staff, and administrators are included when they receive Pinebridge accounts or access to company information. A contract may impose additional training on a vendor, but vendor completion is tracked through the owning engagement."
     },
     {
       "self_ref": "#/texts/8",
@@ -424,19 +602,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
+            "t": 582.459,
+            "r": 136.43849999999998,
+            "b": 572.7465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            36
+            15
           ]
         }
       ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
+      "orig": "Required Course",
+      "text": "Required Course",
       "level": 1
     },
     {
@@ -452,22 +630,268 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 444.3656,
-            "r": 474.99439999999987,
-            "b": 371.05559999999997,
+            "t": 562.8793999999999,
+            "r": 471.24719999999974,
+            "b": 532.8819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            558
+            266
           ]
         }
       ],
-      "orig": "Northstar course IDs are not valid in Pinebridge. This section is identified as PBC-TRN-110-P01-C. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Northstar course IDs are not valid in Pinebridge. This section is identified as PBC-TRN-110-P01-C. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Pinebridge security awareness is course PBC-TRN-A. Training Administration assigns the course in the approved learning system. Similar titles, outside certificates, screenshots, or a course completed for another organization do not satisfy the Pinebridge assignment.",
+      "text": "Pinebridge security awareness is course PBC-TRN-A. Training Administration assigns the course in the approved learning system. Similar titles, outside certificates, screenshots, or a course completed for another organization do not satisfy the Pinebridge assignment."
     },
     {
       "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 525.4394,
+            "r": 469.90259999999967,
+            "b": 495.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            287
+          ]
+        }
+      ],
+      "orig": "Northstar course IDs are not valid in Pinebridge. Staff should not enroll in, record, or accept an NSH-labeled course as evidence for this standard. If a reminder contains an unfamiliar company code, forward the message to Learning Support for correction rather than following its links.",
+      "text": "Northstar course IDs are not valid in Pinebridge. Staff should not enroll in, record, or accept an NSH-labeled course as evidence for this standard. If a reminder contains an unfamiliar company code, forward the message to Learning Support for correction rather than following its links."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 489.579,
+            "r": 152.20949999999996,
+            "b": 479.86650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Learning Objectives",
+      "text": "Learning Objectives",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 469.99940000000004,
+            "r": 472.6581999999997,
+            "b": 440.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            292
+          ]
+        }
+      ],
+      "orig": "PBC-TRN-A teaches personnel to recognize suspicious messages and social engineering, protect credentials and authentication factors, handle company information appropriately, secure devices and workspaces, report lost equipment or unusual account activity, and locate approved support routes.",
+      "text": "PBC-TRN-A teaches personnel to recognize suspicious messages and social engineering, protect credentials and authentication factors, handle company information appropriately, secure devices and workspaces, report lost equipment or unusual account activity, and locate approved support routes."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 432.55940000000004,
+            "r": 469.4128999999998,
+            "b": 402.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            274
+          ]
+        }
+      ],
+      "orig": "The course uses general workplace examples without patient data or clinical decision-making. Training examples must not reproduce actual sensitive messages, passwords, security incidents, or employee records. Simulated content is clearly managed within the learning program.",
+      "text": "The course uses general workplace examples without patient data or clinical decision-making. Training examples must not reproduce actual sensitive messages, passwords, security incidents, or employee records. Simulated content is clearly managed within the learning program."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 396.699,
+            "r": 132.36449999999996,
+            "b": 386.98650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Responsibilities",
+      "text": "Responsibilities",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 377.11940000000004,
+            "r": 477.27299999999974,
+            "b": 335.9619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            359
+          ]
+        }
+      ],
+      "orig": "Learners complete their own assignment, participate honestly, and ask for help when access or accessibility prevents progress. Managers provide reasonable time during work and follow up on overdue assignments. Training Administration maintains learning records and course availability. Information Security owns security content and approves material changes.",
+      "text": "Learners complete their own assignment, participate honestly, and ask for help when access or accessibility prevents progress. Managers provide reasonable time during work and follow up on overdue assignments. Training Administration maintains learning records and course availability. Information Security owns security content and approves material changes."
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 330.099,
+            "r": 144.60749999999996,
+            "b": 320.3865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "Acknowledgement",
+      "text": "Acknowledgement",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 310.5194,
+            "r": 456.5561999999997,
+            "b": 280.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            295
+          ]
+        }
+      ],
+      "orig": "Completion confirms that the learner finished the assigned content and acknowledgement. It does not expand system access, certify an employee as a security specialist, or authorize investigation. Personnel continue to follow current policy and report concerns to the designated support function.",
+      "text": "Completion confirms that the learner finished the assigned content and acknowledgement. It does not expand system access, certify an employee as a security specialist, or authorize investigation. Personnel continue to follow current policy and report concerns to the designated support function."
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 273.0794000000001,
+            "r": 461.63579999999973,
+            "b": 254.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            146
+          ]
+        }
+      ],
+      "orig": "Questions raised during training should be handled through the cited Pinebridge channels rather than placed in the course's general comment field.",
+      "text": "Questions raised during training should be handled through the cited Pinebridge channels rather than placed in the course's general comment field."
+    },
+    {
+      "self_ref": "#/texts/19",
       "parent": {
         "$ref": "#/body"
       },
@@ -494,7 +918,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/20",
       "parent": {
         "$ref": "#/body"
       },
@@ -521,7 +945,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/21",
       "parent": {
         "$ref": "#/body"
       },
@@ -548,7 +972,7 @@
       "text": "PBC-TRN-110"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/22",
       "parent": {
         "$ref": "#/body"
       },
@@ -575,7 +999,7 @@
       "text": "Security Awareness Training Standard"
     },
     {
-      "self_ref": "#/texts/14",
+      "self_ref": "#/texts/23",
       "parent": {
         "$ref": "#/body"
       },
@@ -587,23 +1011,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 358.60499999999996,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 241.638,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            40
+            25
           ]
         }
       ],
-      "orig": "Security Awareness Training Standard - 2",
-      "text": "Security Awareness Training Standard - 2",
+      "orig": "Assignment and Completion",
+      "text": "Assignment and Completion",
       "level": 1
     },
     {
-      "self_ref": "#/texts/15",
+      "self_ref": "#/texts/24",
       "parent": {
         "$ref": "#/body"
       },
@@ -615,23 +1039,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 173.20950000000002,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            23
+            21
           ]
         }
       ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
+      "orig": "New-Employee Deadline",
+      "text": "New-Employee Deadline",
       "level": 1
     },
     {
-      "self_ref": "#/texts/16",
+      "self_ref": "#/texts/25",
       "parent": {
         "$ref": "#/body"
       },
@@ -643,50 +1067,22 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 492.38239999999985,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 480.7257999999997,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            559
+            293
           ]
         }
       ],
-      "orig": "New employees complete it within 21 calendar days. This section is identified as PBC-TRN-110-P02-A. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "New employees complete it within 21 calendar days. This section is identified as PBC-TRN-110-P02-A. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "New employees complete it within 21 calendar days. The period begins on the employee's Pinebridge start date and includes weekends and company holidays. A later system-assignment date does not automatically move the requirement; an assignment error must be reported to Training Administration.",
+      "text": "New employees complete it within 21 calendar days. The period begins on the employee's Pinebridge start date and includes weekends and company holidays. A later system-assignment date does not automatically move the requirement; an assignment error must be reported to Training Administration."
     },
     {
-      "self_ref": "#/texts/17",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            17
-          ]
-        }
-      ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/18",
+      "self_ref": "#/texts/26",
       "parent": {
         "$ref": "#/body"
       },
@@ -698,22 +1094,22 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 474.48839999999984,
-            "b": 505.6956,
+            "t": 668.3593999999999,
+            "r": 479.1404999999995,
+            "b": 638.3619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            558
+            260
           ]
         }
       ],
-      "orig": "Northstar course IDs are not valid in Pinebridge. This section is identified as PBC-TRN-110-P02-B. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Northstar course IDs are not valid in Pinebridge. This section is identified as PBC-TRN-110-P02-B. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Managers should ensure that new employees can reach the learning system, know the course code, and have work time to complete it. Employees should begin early enough to resolve browser, authentication, accessibility, or scheduling problems before the deadline.",
+      "text": "Managers should ensure that new employees can reach the learning system, know the course code, and have work time to complete it. Employees should begin early enough to resolve browser, authentication, accessibility, or scheduling problems before the deadline."
     },
     {
-      "self_ref": "#/texts/19",
+      "self_ref": "#/texts/27",
       "parent": {
         "$ref": "#/body"
       },
@@ -725,23 +1121,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 228.53999999999996,
-            "b": 483.516,
+            "t": 632.499,
+            "r": 155.70599999999996,
+            "b": 622.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            18
           ]
         }
       ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
+      "orig": "Assignment Process",
+      "text": "Assignment Process",
       "level": 1
     },
     {
-      "self_ref": "#/texts/20",
+      "self_ref": "#/texts/28",
       "parent": {
         "$ref": "#/body"
       },
@@ -753,22 +1149,296 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 498.9971999999999,
-            "b": 395.5356,
+            "t": 612.9194,
+            "r": 469.00619999999964,
+            "b": 582.9218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            559
+            331
           ]
         }
       ],
-      "orig": "Pinebridge security awareness is course PBC-TRN-A. This section is identified as PBC-TRN-110-P02-C. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge security awareness is course PBC-TRN-A. This section is identified as PBC-TRN-110-P02-C. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Training Administration receives workforce data through the approved feed and assigns PBC-TRN-A to eligible learners. The learning system sends a notice that identifies the course, due date, and approved portal. Managers may remind employees but should not forward a personal course link that could expose another learner's record.",
+      "text": "Training Administration receives workforce data through the approved feed and assigns PBC-TRN-A to eligible learners. The learning system sends a notice that identifies the course, due date, and approved portal. Managers may remind employees but should not forward a personal course link that could expose another learner's record."
     },
     {
-      "self_ref": "#/texts/21",
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 577.059,
+            "r": 149.2695,
+            "b": 567.3465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Completion Criteria",
+      "text": "Completion Criteria",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 557.4793999999999,
+            "r": 472.19339999999977,
+            "b": 527.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            272
+          ]
+        }
+      ],
+      "orig": "The learning system records completion after all required modules, knowledge checks, and acknowledgement are finished. Merely opening the course, viewing most modules, downloading a certificate, or telling a manager that training was completed does not satisfy the record.",
+      "text": "The learning system records completion after all required modules, knowledge checks, and acknowledgement are finished. Merely opening the course, viewing most modules, downloading a certificate, or telling a manager that training was completed does not satisfy the record."
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 520.0394,
+            "r": 455.63489999999945,
+            "b": 490.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            277
+          ]
+        }
+      ],
+      "orig": "Learners confirm that the completion status appears before leaving the course. If it does not, they capture the course title, visible status, time, and any error and send that information to Learning Support. Screenshots must exclude unrelated learning or personal information.",
+      "text": "Learners confirm that the completion status appears before leaving the course. If it does not, they capture the course title, visible status, time, and any error and send that information to Learning Support. Screenshots must exclude unrelated learning or personal information."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 484.179,
+            "r": 120.68849999999999,
+            "b": 474.4665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Prior Training",
+      "text": "Prior Training",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 464.5994,
+            "r": 464.35819999999956,
+            "b": 434.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            330
+          ]
+        }
+      ],
+      "orig": "Training completed for a former employer, school, professional association, or outside client does not replace PBC-TRN-A. Pinebridge-specific reporting channels and expectations are part of the required content. Training Administration may recognize only a documented equivalency that Information Security has approved in writing.",
+      "text": "Training completed for a former employer, school, professional association, or outside client does not replace PBC-TRN-A. Pinebridge-specific reporting channels and expectations are part of the required content. Training Administration may recognize only a documented equivalency that Information Security has approved in writing."
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 428.739,
+            "r": 203.5545,
+            "b": 419.0265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "Internal Transfers and Rehires",
+      "text": "Internal Transfers and Rehires",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 409.1594,
+            "r": 471.2720999999996,
+            "b": 379.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            267
+          ]
+        }
+      ],
+      "orig": "Training Administration reviews the existing learning record when a person transfers or returns. A previous completion may remain valid if the assigned cycle and content version still apply. Managers must not assume that an old certificate satisfies a new assignment.",
+      "text": "Training Administration reviews the existing learning record when a person transfers or returns. A previous completion may remain valid if the assigned cycle and content version still apply. Managers must not assume that an old certificate satisfies a new assignment."
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 373.299,
+            "r": 165.618,
+            "b": 363.5865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Role-Specific Learning",
+      "text": "Role-Specific Learning",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 353.7194,
+            "r": 494.79429999999957,
+            "b": 323.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            301
+          ]
+        }
+      ],
+      "orig": "Privileged administrators, security responders, managers, and specialized teams may receive additional courses. Completing PBC-TRN-A does not remove those assignments. Conversely, advanced technical training does not replace the common Pinebridge awareness course unless a written equivalency says so.",
+      "text": "Privileged administrators, security responders, managers, and specialized teams may receive additional courses. Completing PBC-TRN-A does not remove those assignments. Conversely, advanced technical training does not replace the common Pinebridge awareness course unless a written equivalency says so."
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 316.2794,
+            "r": 464.3664999999997,
+            "b": 297.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            129
+          ]
+        }
+      ],
+      "orig": "Assignment questions should be resolved from the authoritative learning record rather than a calendar reminder or copied message.",
+      "text": "Assignment questions should be resolved from the authoritative learning record rather than a calendar reminder or copied message."
+    },
+    {
+      "self_ref": "#/texts/39",
       "parent": {
         "$ref": "#/body"
       },
@@ -795,7 +1465,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/40",
       "parent": {
         "$ref": "#/body"
       },
@@ -822,7 +1492,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/41",
       "parent": {
         "$ref": "#/body"
       },
@@ -849,7 +1519,7 @@
       "text": "PBC-TRN-110"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/42",
       "parent": {
         "$ref": "#/body"
       },
@@ -876,7 +1546,7 @@
       "text": "Security Awareness Training Standard"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/43",
       "parent": {
         "$ref": "#/body"
       },
@@ -888,23 +1558,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 358.60499999999996,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 275.89599999999996,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            40
+            32
           ]
         }
       ],
-      "orig": "Security Awareness Training Standard - 3",
-      "text": "Security Awareness Training Standard - 3",
+      "orig": "Course Support and Accessibility",
+      "text": "Course Support and Accessibility",
       "level": 1
     },
     {
-      "self_ref": "#/texts/26",
+      "self_ref": "#/texts/44",
       "parent": {
         "$ref": "#/body"
       },
@@ -916,23 +1586,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 151.04399999999995,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            18
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "Technical Problems",
+      "text": "Technical Problems",
       "level": 1
     },
     {
-      "self_ref": "#/texts/27",
+      "self_ref": "#/texts/45",
       "parent": {
         "$ref": "#/body"
       },
@@ -944,50 +1614,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 474.48839999999984,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 475.9449999999996,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            558
+            309
           ]
         }
       ],
-      "orig": "Northstar course IDs are not valid in Pinebridge. This section is identified as PBC-TRN-110-P03-A. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Northstar course IDs are not valid in Pinebridge. This section is identified as PBC-TRN-110-P03-A. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "For a course that will not open, record the browser, device type, course code, time, and exact error. Contact Learning Support through the approved channel. Do not repeatedly change security settings, install an unapproved browser extension, or use a personal computer to work around a company-device problem.",
+      "text": "For a course that will not open, record the browser, device type, course code, time, and exact error. Contact Learning Support through the approved channel. Do not repeatedly change security settings, install an unapproved browser extension, or use a personal computer to work around a company-device problem."
     },
     {
-      "self_ref": "#/texts/28",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 3,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 146.544,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            16
-          ]
-        }
-      ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/46",
       "parent": {
         "$ref": "#/body"
       },
@@ -999,22 +1641,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 498.4911999999999,
-            "b": 505.6956,
+            "t": 668.3593999999999,
+            "r": 471.7534999999997,
+            "b": 638.3619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            559
+            279
           ]
         }
       ],
-      "orig": "Pinebridge security awareness is course PBC-TRN-A. This section is identified as PBC-TRN-110-P03-B. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge security awareness is course PBC-TRN-A. This section is identified as PBC-TRN-110-P03-B. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Learning Support verifies the assignment and basic portal function. Problems involving company authentication or managed devices are referred to the IT Service Desk. Training Administration corrects due dates only when an authoritative workforce or assignment error is confirmed.",
+      "text": "Learning Support verifies the assignment and basic portal function. Problems involving company authentication or managed devices are referred to the IT Service Desk. Training Administration corrects due dates only when an authoritative workforce or assignment error is confirmed."
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/47",
       "parent": {
         "$ref": "#/body"
       },
@@ -1026,23 +1668,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 107.84399999999998,
-            "b": 483.516,
+            "t": 632.499,
+            "r": 233.30100000000007,
+            "b": 622.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            11
+            34
           ]
         }
       ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
+      "orig": "Accessibility and Language Support",
+      "text": "Accessibility and Language Support",
       "level": 1
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/48",
       "parent": {
         "$ref": "#/body"
       },
@@ -1054,22 +1696,296 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 492.8883999999999,
-            "b": 395.5356,
+            "t": 612.9194,
+            "r": 466.2256999999997,
+            "b": 582.9218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            559
+            271
           ]
         }
       ],
-      "orig": "New employees complete it within 21 calendar days. This section is identified as PBC-TRN-110-P03-C. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "New employees complete it within 21 calendar days. This section is identified as PBC-TRN-110-P03-C. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Learners who need an accessible format or other workplace support contact People Operations or the published accommodation route. Training Administration coordinates an approved version without requiring the learner to share medical details in an ordinary support ticket.",
+      "text": "Learners who need an accessible format or other workplace support contact People Operations or the published accommodation route. Training Administration coordinates an approved version without requiring the learner to share medical details in an ordinary support ticket."
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 575.4793999999999,
+            "r": 481.4561999999998,
+            "b": 545.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            311
+          ]
+        }
+      ],
+      "orig": "Available captions, keyboard navigation, transcripts, and compatible formats should be used when they meet the need. An alternate format must cover the same objectives and generate equivalent completion evidence. A manager may not excuse training informally because the default presentation is difficult to use.",
+      "text": "Available captions, keyboard navigation, transcripts, and compatible formats should be used when they meet the need. An alternate format must cover the same objectives and generate equivalent completion evidence. A manager may not excuse training informally because the default presentation is difficult to use."
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 539.619,
+            "r": 186.61800000000005,
+            "b": 529.9065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Work Time and Scheduling",
+      "text": "Work Time and Scheduling",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 520.0394,
+            "r": 473.15619999999967,
+            "b": 490.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            294
+          ]
+        }
+      ],
+      "orig": "Managers provide a reasonable opportunity to complete assigned training during scheduled work. Operational demands may affect the chosen time, but they do not erase the requirement. Employees should alert the manager before the due date when coverage or workload blocks access to training time.",
+      "text": "Managers provide a reasonable opportunity to complete assigned training during scheduled work. Operational demands may affect the chosen time, but they do not erase the requirement. Employees should alert the manager before the due date when coverage or workload blocks access to training time."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 484.179,
+            "r": 252.5580000000001,
+            "b": 474.4665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            39
+          ]
+        }
+      ],
+      "orig": "Suspected Phishing in a Training Notice",
+      "text": "Suspected Phishing in a Training Notice",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 464.5994,
+            "r": 472.18509999999964,
+            "b": 434.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            275
+          ]
+        }
+      ],
+      "orig": "Employees should examine an unexpected training message rather than trust it solely because it mentions security. Use the known learning portal or approved company bookmark. Report suspicious sender details or links through the security-reporting route without clicking them.",
+      "text": "Employees should examine an unexpected training message rather than trust it solely because it mentions security. Use the known learning portal or approved company bookmark. Report suspicious sender details or links through the security-reporting route without clicking them."
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 427.1594,
+            "r": 472.1850999999998,
+            "b": 397.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            233
+          ]
+        }
+      ],
+      "orig": "Training Administration can confirm whether an assignment is genuine. A phishing simulation and a real malicious message are both handled through the reporting channel; employees are not expected to determine intent before reporting.",
+      "text": "Training Administration can confirm whether an assignment is genuine. A phishing simulation and a real malicious message are both handled through the reporting channel; employees are not expected to determine intent before reporting."
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 391.299,
+            "r": 184.854,
+            "b": 381.5865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Course Content Questions",
+      "text": "Course Content Questions",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 371.7194,
+            "r": 460.2164999999996,
+            "b": 341.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            300
+          ]
+        }
+      ],
+      "orig": "Questions about examples, policies, or reporting paths go to Information Security through Learning Support. Course feedback should describe the lesson and issue without inserting real passwords, confidential incidents, or patient information. Security reviews material corrections before publication.",
+      "text": "Questions about examples, policies, or reporting paths go to Information Security through Learning Support. Course feedback should describe the lesson and issue without inserting real passwords, confidential incidents, or patient information. Security reviews material corrections before publication."
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 335.859,
+            "r": 181.9455,
+            "b": 326.1465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Failed Completion Record",
+      "text": "Failed Completion Record",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 316.2794,
+            "r": 486.06269999999955,
+            "b": 286.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            258
+          ]
+        }
+      ],
+      "orig": "When the course shows completed but the learning transcript does not, Learning Support checks module records and acknowledgement events. The learner should not retake the course repeatedly unless directed, because duplicate attempts can complicate diagnosis.",
+      "text": "When the course shows completed but the learning transcript does not, Learning Support checks module records and acknowledgement events. The learner should not retake the course repeatedly unless directed, because duplicate attempts can complicate diagnosis."
+    },
+    {
+      "self_ref": "#/texts/59",
       "parent": {
         "$ref": "#/body"
       },
@@ -1096,7 +2012,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/60",
       "parent": {
         "$ref": "#/body"
       },
@@ -1123,7 +2039,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/61",
       "parent": {
         "$ref": "#/body"
       },
@@ -1150,7 +2066,7 @@
       "text": "PBC-TRN-110"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/62",
       "parent": {
         "$ref": "#/body"
       },
@@ -1177,7 +2093,7 @@
       "text": "Security Awareness Training Standard"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/63",
       "parent": {
         "$ref": "#/body"
       },
@@ -1189,23 +2105,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 358.60499999999996,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 270.46399999999994,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            40
+            31
           ]
         }
       ],
-      "orig": "Security Awareness Training Standard - 4",
-      "text": "Security Awareness Training Standard - 4",
+      "orig": "Overdue Training and Escalation",
+      "text": "Overdue Training and Escalation",
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/64",
       "parent": {
         "$ref": "#/body"
       },
@@ -1217,23 +2133,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 152.78699999999998,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            15
+            17
           ]
         }
       ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
+      "orig": "Reminder Sequence",
+      "text": "Reminder Sequence",
       "level": 1
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/65",
       "parent": {
         "$ref": "#/body"
       },
@@ -1245,22 +2161,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 498.4911999999999,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 477.7460999999996,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            559
+            277
           ]
         }
       ],
-      "orig": "Pinebridge security awareness is course PBC-TRN-A. This section is identified as PBC-TRN-110-P04-A. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge security awareness is course PBC-TRN-A. This section is identified as PBC-TRN-110-P04-A. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The learning system sends reminders before the due date and marks the assignment overdue afterward. Managers receive enough status information to arrange completion but do not receive assessment answers or unrelated learning records. Reminders refer to PBC-TRN-A by exact code.",
+      "text": "The learning system sends reminders before the due date and marks the assignment overdue afterward. Managers receive enough status information to arrange completion but do not receive assessment answers or unrelated learning records. Reminders refer to PBC-TRN-A by exact code."
     },
     {
-      "self_ref": "#/texts/39",
+      "self_ref": "#/texts/66",
       "parent": {
         "$ref": "#/body"
       },
@@ -1272,23 +2188,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
+            "t": 669.939,
+            "r": 148.68149999999997,
+            "b": 660.2265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            17
           ]
         }
       ],
-      "orig": "Related policies",
-      "text": "Related policies",
+      "orig": "Manager Follow-Up",
+      "text": "Manager Follow-Up",
       "level": 1
     },
     {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/67",
       "parent": {
         "$ref": "#/body"
       },
@@ -1300,22 +2216,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 492.38239999999985,
-            "b": 505.6956,
+            "t": 650.3593999999999,
+            "r": 475.92009999999965,
+            "b": 620.3619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            559
+            318
           ]
         }
       ],
-      "orig": "New employees complete it within 21 calendar days. This section is identified as PBC-TRN-110-P04-B. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "New employees complete it within 21 calendar days. This section is identified as PBC-TRN-110-P04-B. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "When an assignment approaches its deadline, the manager confirms that the employee has access and scheduled time. If technical or accessibility support is active, the manager coordinates work expectations without asking for confidential details. The employee remains responsible for following the support instructions.",
+      "text": "When an assignment approaches its deadline, the manager confirms that the employee has access and scheduled time. If technical or accessibility support is active, the manager coordinates work expectations without asking for confidential details. The employee remains responsible for following the support instructions."
     },
     {
-      "self_ref": "#/texts/41",
+      "self_ref": "#/texts/68",
       "parent": {
         "$ref": "#/body"
       },
@@ -1327,9 +2243,283 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
+            "t": 614.499,
+            "r": 129.4455,
+            "b": 604.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Overdue Status",
+      "text": "Overdue Status",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 594.9194,
+            "r": 469.89429999999965,
+            "b": 564.9218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            329
+          ]
+        }
+      ],
+      "orig": "An overdue record is escalated to the employee, manager, and Training Administration. Information Security may require temporary access limits when risk, role, or repeated noncompletion warrants it. Any restriction follows the applicable access process; the learning system itself does not grant or remove production permissions.",
+      "text": "An overdue record is escalated to the employee, manager, and Training Administration. Information Security may require temporary access limits when risk, role, or repeated noncompletion warrants it. Any restriction follows the applicable access process; the learning system itself does not grant or remove production permissions."
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 557.4793999999999,
+            "r": 473.58779999999973,
+            "b": 527.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            276
+          ]
+        }
+      ],
+      "orig": "Managers may address an unexplained failure to complete required training under normal performance or conduct procedures. They should distinguish unwillingness from an unresolved assignment, system, leave, or accessibility issue and consult People Operations when appropriate.",
+      "text": "Managers may address an unexplained failure to complete required training under normal performance or conduct procedures. They should distinguish unwillingness from an unresolved assignment, system, leave, or accessibility issue and consult People Operations when appropriate."
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 521.619,
+            "r": 180.22349999999997,
+            "b": 511.90650000000005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Leave and Inactive Status",
+      "text": "Leave and Inactive Status",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 502.0394,
+            "r": 457.9090999999996,
+            "b": 460.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            335
+          ]
+        }
+      ],
+      "orig": "Training Administration uses authoritative workforce status when adjusting an assignment for leave or inactive service. Employees should not be asked to complete work during protected or approved leave unless People Operations confirms that the request is lawful and appropriate. On return, a new completion plan is recorded if needed.",
+      "text": "Training Administration uses authoritative workforce status when adjusting an assignment for leave or inactive service. Employees should not be asked to complete work during protected or approved leave unless People Operations confirms that the request is lawful and appropriate. On return, a new completion plan is recorded if needed."
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 455.019,
+            "r": 154.5405,
+            "b": 445.3065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Deadline Exceptions",
+      "text": "Deadline Exceptions",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 435.43940000000003,
+            "r": 459.2536999999995,
+            "b": 405.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            307
+          ]
+        }
+      ],
+      "orig": "Training Administration may correct a deadline caused by a data or system error. The Director of Training may approve a limited administrative extension for a documented operational barrier, with Information Security consulted when risk is material. A manager cannot create an extension through email alone.",
+      "text": "Training Administration may correct a deadline caused by a data or system error. The Director of Training may approve a limited administrative extension for a documented operational barrier, with Information Security consulted when risk is material. A manager cannot create an extension through email alone."
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 397.99940000000004,
+            "r": 459.7931999999996,
+            "b": 368.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            234
+          ]
+        }
+      ],
+      "orig": "An approved extension states the reason category, new due date, owner, and any interim safeguard. It applies only to the identified assignment. Repeated extensions trigger review of workload, onboarding, access, or support conditions.",
+      "text": "An approved extension states the reason category, new due date, owner, and any interim safeguard. It applies only to the identified assignment. Repeated extensions trigger review of workload, onboarding, access, or support conditions."
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 362.139,
+            "r": 226.2975,
+            "b": 352.42650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            35
+          ]
+        }
+      ],
+      "orig": "Escalation for Incorrect Population",
+      "text": "Escalation for Incorrect Population",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 342.55940000000004,
+            "r": 453.73419999999965,
+            "b": 312.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            276
+          ]
+        }
+      ],
+      "orig": "If an entire team or location lacks an assignment, Training Administration compares workforce and learning-system records, corrects the population, and communicates realistic due dates. Information Security assesses whether additional interim awareness messaging is necessary.",
+      "text": "If an entire team or location lacks an assignment, Training Administration compares workforce and learning-system records, corrects the population, and communicates realistic due dates. Information Security assesses whether additional interim awareness messaging is necessary."
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 306.699,
+            "r": 155.68499999999995,
+            "b": 296.98650000000004,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1338,12 +2528,12 @@
           ]
         }
       ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
+      "orig": "Prohibited Shortcuts",
+      "text": "Prohibited Shortcuts",
       "level": 1
     },
     {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/79",
       "parent": {
         "$ref": "#/body"
       },
@@ -1355,22 +2545,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 474.99439999999987,
-            "b": 395.5356,
+            "t": 287.11940000000004,
+            "r": 438.27959999999956,
+            "b": 257.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            558
+            263
           ]
         }
       ],
-      "orig": "Northstar course IDs are not valid in Pinebridge. This section is identified as PBC-TRN-110-P04-C. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Northstar course IDs are not valid in Pinebridge. This section is identified as PBC-TRN-110-P04-C. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "No one may take the course for another person, share answers, edit a transcript, reuse another learner's certificate, or mark completion without evidence. Suspected falsification is referred to Training Administration, People Operations, and Information Security.",
+      "text": "No one may take the course for another person, share answers, edit a transcript, reuse another learner's certificate, or mark completion without evidence. Suspected falsification is referred to Training Administration, People Operations, and Information Security."
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/80",
       "parent": {
         "$ref": "#/body"
       },
@@ -1397,7 +2587,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/81",
       "parent": {
         "$ref": "#/body"
       },
@@ -1424,7 +2614,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/82",
       "parent": {
         "$ref": "#/body"
       },
@@ -1451,7 +2641,7 @@
       "text": "PBC-TRN-110"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/83",
       "parent": {
         "$ref": "#/body"
       },
@@ -1478,7 +2668,7 @@
       "text": "Security Awareness Training Standard"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/84",
       "parent": {
         "$ref": "#/body"
       },
@@ -1490,23 +2680,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 358.60499999999996,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 280.5859999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            40
+            32
           ]
         }
       ],
-      "orig": "Security Awareness Training Standard - 5",
-      "text": "Security Awareness Training Standard - 5",
+      "orig": "Records, Quality, and Governance",
+      "text": "Records, Quality, and Governance",
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/85",
       "parent": {
         "$ref": "#/body"
       },
@@ -1518,23 +2708,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 158.6145,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            27
+            19
           ]
         }
       ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
+      "orig": "Completion Evidence",
+      "text": "Completion Evidence",
       "level": 1
     },
     {
-      "self_ref": "#/texts/49",
+      "self_ref": "#/texts/86",
       "parent": {
         "$ref": "#/body"
       },
@@ -1546,50 +2736,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 492.38239999999985,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 463.91829999999976,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            559
+            276
           ]
         }
       ],
-      "orig": "New employees complete it within 21 calendar days. This section is identified as PBC-TRN-110-P05-A. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "New employees complete it within 21 calendar days. This section is identified as PBC-TRN-110-P05-A. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The authoritative training record contains the learner identifier, course code, assigned date, due date, completion status, completion timestamp, content version, and acknowledgement. Support cases and approved exceptions are linked or referenced when they explain the record.",
+      "text": "The authoritative training record contains the learner identifier, course code, assigned date, due date, completion status, completion timestamp, content version, and acknowledgement. Support cases and approved exceptions are linked or referenced when they explain the record."
     },
     {
-      "self_ref": "#/texts/50",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 5,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            14
-          ]
-        }
-      ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/51",
+      "self_ref": "#/texts/87",
       "parent": {
         "$ref": "#/body"
       },
@@ -1601,22 +2763,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 474.48839999999984,
-            "b": 505.6956,
+            "t": 668.3593999999999,
+            "r": 458.8303999999996,
+            "b": 638.3619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            558
+            268
           ]
         }
       ],
-      "orig": "Northstar course IDs are not valid in Pinebridge. This section is identified as PBC-TRN-110-P05-B. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Northstar course IDs are not valid in Pinebridge. This section is identified as PBC-TRN-110-P05-B. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Managers may retain team status reports in approved locations for operational follow-up, but those reports are not the official transcript. Certificates are convenience copies. Training Administration corrects the learning system when reliable evidence shows an error.",
+      "text": "Managers may retain team status reports in approved locations for operational follow-up, but those reports are not the official transcript. Certificates are convenience copies. Training Administration corrects the learning system when reliable evidence shows an error."
     },
     {
-      "self_ref": "#/texts/52",
+      "self_ref": "#/texts/88",
       "parent": {
         "$ref": "#/body"
       },
@@ -1628,9 +2790,400 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 183.19199999999995,
-            "b": 483.516,
+            "t": 632.499,
+            "r": 200.625,
+            "b": 622.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "Reporting and Quality Review",
+      "text": "Reporting and Quality Review",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 612.9194,
+            "r": 489.7478999999998,
+            "b": 582.9218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            301
+          ]
+        }
+      ],
+      "orig": "Training Administration reports assignment, completion, overdue, support, and exception trends to Information Security and appropriate management. Reports should use the minimum employee detail needed for action. Published summaries use aggregate information whenever individual names are unnecessary.",
+      "text": "Training Administration reports assignment, completion, overdue, support, and exception trends to Information Security and appropriate management. Reports should use the minimum employee detail needed for action. Published summaries use aggregate information whenever individual names are unnecessary."
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 575.4793999999999,
+            "r": 451.8998999999996,
+            "b": 545.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            283
+          ]
+        }
+      ],
+      "orig": "Information Security reviews course content after significant threat changes, policy changes, or lessons from internal events. Training Administration tests navigation, accessibility features, completion recording, reminders, and manager reporting before releasing a revised version.",
+      "text": "Information Security reviews course content after significant threat changes, policy changes, or lessons from internal events. Training Administration tests navigation, accessibility features, completion recording, reminders, and manager reporting before releasing a revised version."
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 539.619,
+            "r": 139.347,
+            "b": 529.9065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Record Retention",
+      "text": "Record Retention",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 520.0394,
+            "r": 475.48849999999976,
+            "b": 490.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            257
+          ]
+        }
+      ],
+      "orig": "Training records are kept according to the corporate records schedule and any preservation hold. This standard does not create a different retention period. Local exports should be removed when they are no longer needed and the official record is confirmed.",
+      "text": "Training records are kept according to the corporate records schedule and any preservation hold. This standard does not create a different retention period. Local exports should be removed when they are no longer needed and the official record is confirmed."
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 484.179,
+            "r": 149.8575,
+            "b": 474.4665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Related Documents",
+      "text": "Related Documents",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 464.5994,
+            "r": 224.0068000000001,
+            "b": 456.9219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "- PBC-IT-220, Device and Access Policy 2026",
+      "text": "PBC-IT-220, Device and Access Policy 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 449.4794,
+            "r": 210.63550000000006,
+            "b": 441.8019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "- PBC-HR-101, Employee Handbook 2026",
+      "text": "PBC-HR-101, Employee Handbook 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 434.3594,
+            "r": 238.30770000000015,
+            "b": 426.6819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            51
+          ]
+        }
+      ],
+      "orig": "- Information-security incident reporting procedure",
+      "text": "Information-security incident reporting procedure",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 419.2394,
+            "r": 173.73370000000008,
+            "b": 411.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "- Learning-system support guide",
+      "text": "Learning-system support guide",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 405.699,
+            "r": 134.69549999999998,
+            "b": 395.98650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Revision History",
+      "text": "Revision History",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 340.739,
+            "r": 166.79399999999998,
+            "b": 331.0265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Ownership and Review",
+      "text": "Ownership and Review",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/100",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 321.1594,
+            "r": 462.9803999999997,
+            "b": 291.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            268
+          ]
+        }
+      ],
+      "orig": "The Director of Training owns administration and records for this standard. The Information Security Director owns the security-learning objectives. Both functions review the document annually and after a material course, reporting-route, or assignment-process change.",
+      "text": "The Director of Training owns administration and records for this standard. The Information Security Director owns the security-learning objectives. Both functions review the document annually and after a material course, reporting-route, or assignment-process change."
+    },
+    {
+      "self_ref": "#/texts/101",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 283.7194,
+            "r": 475.4635999999997,
+            "b": 253.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            311
+          ]
+        }
+      ],
+      "orig": "Questions about assignment or transcript status go to Learning Support. Security concerns discovered while taking the course go to the approved security-reporting channel, not into course feedback. Managers seeking team status use the authorized manager report rather than requesting screenshots from employees.",
+      "text": "Questions about assignment or transcript status go to Learning Support. Security concerns discovered while taking the course go to the approved security-reporting channel, not into course feedback. Managers seeking team status use the authorized manager report rather than requesting screenshots from employees."
+    },
+    {
+      "self_ref": "#/texts/102",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 247.85899999999992,
+            "r": 169.6815,
+            "b": 238.14650000000006,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1639,12 +3192,12 @@
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "Course Change Control",
+      "text": "Course Change Control",
       "level": 1
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/103",
       "parent": {
         "$ref": "#/body"
       },
@@ -1656,22 +3209,104 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 498.9971999999999,
-            "b": 395.5356,
+            "t": 228.2794,
+            "r": 462.9720999999996,
+            "b": 198.28189999999995,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            559
+            253
           ]
         }
       ],
-      "orig": "Pinebridge security awareness is course PBC-TRN-A. This section is identified as PBC-TRN-110-P05-C. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge security awareness is course PBC-TRN-A. This section is identified as PBC-TRN-110-P05-C. The training owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Every released version has an owner, effective date, content identifier, and test record. Training Administration checks that assignments map to the intended version and that in-progress learners receive clear handling instructions when content changes.",
+      "text": "Every released version has an owner, effective date, content identifier, and test record. Training Administration checks that assignments map to the intended version and that in-progress learners receive clear handling instructions when content changes."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/104",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 190.83939999999996,
+            "r": 477.7128999999995,
+            "b": 160.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            226
+          ]
+        }
+      ],
+      "orig": "Urgent security messaging may be issued before the full course is revised. Such a notice supplements PBC-TRN-A and identifies the policy or reporting route affected; it does not silently alter a learner's completed transcript.",
+      "text": "Urgent security messaging may be issued before the full course is revised. Such a notice supplements PBC-TRN-A and identifies the policy or reporting route affected; it does not silently alter a learner's completed transcript."
+    },
+    {
+      "self_ref": "#/texts/105",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 154.97900000000004,
+            "r": 146.37149999999997,
+            "b": 145.26649999999995,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Program Feedback",
+      "text": "Program Feedback",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/106",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 135.3994,
+            "r": 478.68399999999974,
+            "b": 105.40189999999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            276
+          ]
+        }
+      ],
+      "orig": "Learners and managers may suggest improvements through Learning Support. Feedback is grouped by navigation, accessibility, clarity, relevance, or technical operation and sent to the appropriate owner. Individual responses do not promise that a proposed change will be adopted.",
+      "text": "Learners and managers may suggest improvements through Learning Support. Feedback is grouped by navigation, accessibility, clarity, relevance, or technical operation and sent to the appropriate owner. Individual responses do not promise that a proposed change will be adopted."
+    },
+    {
+      "self_ref": "#/texts/107",
       "parent": {
         "$ref": "#/body"
       },
@@ -1698,7 +3333,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/108",
       "parent": {
         "$ref": "#/body"
       },
@@ -1726,7 +3361,370 @@
     }
   ],
   "pictures": [],
-  "tables": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.246334075927734,
+            "t": 381.1475830078125,
+            "r": 561.2348022460938,
+            "b": 338.435546875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 416.67300000000006,
+              "r": 79.76100000000001,
+              "b": 422.68550000000005,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 416.67300000000006,
+              "r": 221.3035,
+              "b": 422.68550000000005,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 416.67300000000006,
+              "r": 336.807,
+              "b": 422.68550000000005,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Summary",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 416.67300000000006,
+              "r": 455.2225,
+              "b": 422.68550000000005,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Owner",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 429.973,
+              "r": 74.71700000000001,
+              "b": 435.9855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2026.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 429.973,
+              "r": 215.161,
+              "b": 435.9855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2026-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 429.973,
+              "r": 420.63750000000005,
+              "b": 450.5855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Designated PBC-TRN-A and set the new-employee deadline at 21 calendar days.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 429.973,
+              "r": 491.343,
+              "b": 435.9855,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Director of Training",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 4,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 416.67300000000006,
+                "r": 79.76100000000001,
+                "b": 422.68550000000005,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 416.67300000000006,
+                "r": 221.3035,
+                "b": 422.68550000000005,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 416.67300000000006,
+                "r": 336.807,
+                "b": 422.68550000000005,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Summary",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 416.67300000000006,
+                "r": 455.2225,
+                "b": 422.68550000000005,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Owner",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 429.973,
+                "r": 74.71700000000001,
+                "b": 435.9855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2026.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 429.973,
+                "r": 215.161,
+                "b": 435.9855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2026-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 429.973,
+                "r": 420.63750000000005,
+                "b": 450.5855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Designated PBC-TRN-A and set the new-employee deadline at 21 calendar days.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 429.973,
+                "r": 491.343,
+                "b": 435.9855,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Director of Training",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
   "key_value_items": [],
   "form_items": [],
   "pages": {

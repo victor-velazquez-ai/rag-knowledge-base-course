@@ -70,3 +70,34 @@ Las revisiones retiradas permanecen recuperables para que la evaluación pueda c
 - Revision awareness: seis preguntas tienen un pasaje retirado o FAQ con mayor coincidencia literal que el pasaje activo.
 - Security: cuatro preguntas ACL y tres tenant negatives deben mostrar fugas en `demo-rag` y cero en el pipeline asegurado.
 - RAPTOR-style: el manual largo separa apertura (p. 3), downtime (p. 22), facilities escalation (p. 34), training (p. 41) y closeout (p. 45).
+
+## v3 lint
+
+El lint v3 se ejecutó sobre los 44 Markdown y 44 archivos `facts.json` antes de
+reemplazar el corpus v2. Revisó 223 hechos y 1,392 secciones fuente. Ninguna
+frase de más de 40 caracteres apareció en más de dos secciones; dos frases se
+repitieron y afectaron 4 secciones (0.287356 %, por debajo del objetivo de 5 %).
+Todos los valores de hechos aparecieron literalmente en su sección, los 44
+avisos estuvieron presentes una vez, y no hubo headings placeholder.
+
+El primer run detectó diez usos ordinarios de palabras reservadas por la regla
+v3 en siete documentos. Se hicieron solo estas sustituciones, sin cambiar un
+hecho de diseño: `evaluation` → `assessment` en `NSH-COMP-450`; `prompt
+dispatch` → `rapid dispatch` en `NSH-FAC-210`; tres usos de `prompt` →
+`request`/`trigger` en `NSH-FAQ-001`; `authentication prompt` →
+`authentication request` en `NSH-IT-220`; dos usos de `prompt` → `approval
+request`/`mobile approval` en `NSH-IT-240`; `handoff prompt` → `handoff cue`
+en `NSH-OPS-410`; y `this course` → `the awareness course` en `NSH-TRN-110`.
+El segundo run pasó con cero palabras meta prohibidas, cero fallos de hechos y
+cero headings genéricos. El reporte canónico es
+`artifacts/benchmarks/corpus-lint-v3.json`; después del chunking se vuelve a
+ejecutar para agregar la medición sobre los chunks HybridChunker reales.
+
+La reconstrucción final partió de 1,354 secciones HybridChunker. Para respetar
+la banda congelada de 700–1,200 sin borrar headings ni mezclar tablas, el
+postproceso determinista une como máximo dos secciones de texto adyacentes de
+la misma página cuando su texto contextualizado combinado no supera 250
+tokens. Las tablas permanecen independientes y cada chunk conserva todas sus
+referencias de origen. El resultado es 799 chunks, idénticos byte por byte en
+dos runs. Sobre esos chunks, las mismas dos frases repetidas afectan 4 chunks
+(0.500626 %), con máximo dos chunks por frase y cero violaciones.

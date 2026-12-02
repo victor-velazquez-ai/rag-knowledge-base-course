@@ -1,8 +1,8 @@
 [36mRAPTOR-style determinista · no es la reproducción UMAP + GMM del paper
 clustering=AgglomerativeClustering(metric='cosine', linkage='average')
-document_id=NSH-OPS-410 root_id=raptor-l4-264650e70c8cfcc6
-nodes_by_level={"0": 135, "1": 34, "2": 9, "3": 3, "4": 1}
-leaf_count=135 node_count=182 orphan_count=0
+document_id=NSH-OPS-410 root_id=raptor-l4-a3eb873ce7670c52
+nodes_by_level={"0": 91, "1": 23, "2": 6, "3": 2, "4": 1}
+leaf_count=91 node_count=123 orphan_count=0
 tree_cache_replayed=true
 validated=true source_page_count=45
 postgres=northstar_health.raptor_nodes db=18.6 pgvector=0.8.6

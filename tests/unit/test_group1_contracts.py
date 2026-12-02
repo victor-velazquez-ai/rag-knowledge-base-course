@@ -1,3 +1,5 @@
+import pypdfium2 as pdfium
+import pytest
 from docling_core.types.doc import DoclingDocument
 
 from rag_course.demos import rag_2_3
@@ -10,6 +12,7 @@ from rag_course.demos._group1 import (
 )
 from rag_course.demos.rag_1_2 import render as render_baseline
 from rag_course.demos.rag_2_1 import benchmark_entry, inspect_cached_document
+from rag_course.demos.rag_2_2 import render_pdf_page
 from rag_course.demos.rag_2_3 import select_samples
 from rag_course.demos.rag_2_4 import render as render_reconciliation
 from rag_course.evals.dataset import GoldenQuestion
@@ -87,12 +90,12 @@ def test_matriz_diagnostica_cubre_los_seis_fallos() -> None:
     assert matrix[5]["leak"] is True
 
 
-def test_baseline_v2_exige_entre_50_y_60_preguntas() -> None:
+def test_baseline_congelado_exige_entre_50_y_60_preguntas() -> None:
     rows = [{"query_id": f"q{index:02d}"} for index in range(1, 51)]
     validate_baseline({"per_question": rows, "aggregates": {}}, minimum_questions=50)
 
 
-def test_baseline_v2_debe_coincidir_con_hashes_congelados(tmp_path) -> None:
+def test_baseline_debe_coincidir_con_hashes_congelados(tmp_path) -> None:
     corpus = tmp_path / "corpus-manifest.json"
     golden = tmp_path / "golden.jsonl"
     corpus_hash = "c" * 64
@@ -105,7 +108,7 @@ def test_baseline_v2_debe_coincidir_con_hashes_congelados(tmp_path) -> None:
     )
 
 
-def test_baseline_v2_muestra_n_y_separa_chunk_documento_seguridad() -> None:
+def test_baseline_muestra_n_y_separa_chunk_documento_seguridad() -> None:
     aggregate = {
         "chunk_recall_at_5": {"value": 0.5, "n": 40},
         "chunk_mrr_at_10": {"value": 0.4, "n": 40},
@@ -194,6 +197,19 @@ def test_benchmark_frio_debe_coincidir_con_pdf_y_paginas(tmp_path) -> None:
         },
         corpus_manifest=corpus,
     )
+
+
+def test_pagina_de_tabla_se_renderiza_desde_el_pdf_real(tmp_path) -> None:
+    pdf_path = tmp_path / "tabla.pdf"
+    document = pdfium.PdfDocument.new()
+    page = document.new_page(72, 72)
+    page.close()
+    document.save(pdf_path)
+    document.close()
+
+    assert render_pdf_page(pdf_path, 1).startswith(b"\x89PNG\r\n\x1a\n")
+    with pytest.raises(ValueError, match="página 2 no existe"):
+        render_pdf_page(pdf_path, 2)
 
 
 def test_hybrid_chunks_compara_dos_runs_y_conserva_tabla(monkeypatch) -> None:

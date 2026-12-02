@@ -4,7 +4,7 @@
   "name": "PBC-IT-520",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 13658748237695838739,
+    "binary_hash": 16224164820597091111,
     "filename": "PBC-IT-520.pdf"
   },
   "furniture": {
@@ -184,13 +184,184 @@
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/texts/87"
+      },
+      {
+        "$ref": "#/texts/88"
+      },
+      {
+        "$ref": "#/texts/89"
+      },
+      {
+        "$ref": "#/texts/90"
+      },
+      {
+        "$ref": "#/texts/91"
+      },
+      {
+        "$ref": "#/texts/92"
+      },
+      {
+        "$ref": "#/texts/93"
+      },
+      {
+        "$ref": "#/texts/94"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/99"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/100"
+      },
+      {
+        "$ref": "#/texts/101"
+      },
+      {
+        "$ref": "#/texts/102"
+      },
+      {
+        "$ref": "#/texts/103"
+      },
+      {
+        "$ref": "#/texts/104"
+      },
+      {
+        "$ref": "#/texts/105"
+      },
+      {
+        "$ref": "#/texts/106"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/95"
+        },
+        {
+          "$ref": "#/texts/96"
+        },
+        {
+          "$ref": "#/texts/97"
+        },
+        {
+          "$ref": "#/texts/98"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -253,15 +424,15 @@
       },
       "children": [],
       "content_layer": "body",
-      "label": "text",
+      "label": "section_header",
       "prov": [
         {
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -271,7 +442,8 @@
         }
       ],
       "orig": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
-      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
+      "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE",
+      "level": 1
     },
     {
       "self_ref": "#/texts/3",
@@ -286,9 +458,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 716.37,
-            "r": 328.5750000000001,
-            "b": 702.495,
+            "t": 725.0120000000001,
+            "r": 310.1259999999998,
+            "b": 712.062,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -314,19 +486,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 704.499,
+            "r": 125.36099999999999,
+            "b": 694.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            14
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Restricted Use",
+      "text": "Restricted Use",
       "level": 1
     },
     {
@@ -342,19 +514,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 664.6856,
-            "r": 476.0155999999999,
-            "b": 591.3756,
+            "t": 684.9194,
+            "r": 464.37479999999954,
+            "b": 643.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            574
+            346
           ]
         }
       ],
-      "orig": "Pinebridge privileged recovery uses ticket PBC-PRIV-2. This section is identified as PBC-IT-520-P01-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge privileged recovery uses ticket PBC-PRIV-2. This section is identified as PBC-IT-520-P01-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The runbook is restricted to Pinebridge itadmin users. It describes recovery governance for privileged accounts and must not be copied into general support tickets, chat rooms, training screenshots, or user-facing knowledge articles. People without the authorized role should contact the IT Service Desk and provide only the operational symptoms.",
+      "text": "The runbook is restricted to Pinebridge itadmin users. It describes recovery governance for privileged accounts and must not be copied into general support tickets, chat rooms, training screenshots, or user-facing knowledge articles. People without the authorized role should contact the IT Service Desk and provide only the operational symptoms."
     },
     {
       "self_ref": "#/texts/6",
@@ -369,19 +541,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
+            "t": 637.899,
+            "r": 93.85049999999998,
+            "b": 628.1865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            22
+            7
           ]
         }
       ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
+      "orig": "Purpose",
+      "text": "Purpose",
       "level": 1
     },
     {
@@ -397,50 +569,22 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 462.2707999999999,
-            "b": 481.2156,
+            "t": 618.3194,
+            "r": 467.56199999999984,
+            "b": 588.3218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            581
+            286
           ]
         }
       ],
-      "orig": "One security lead and one platform lead approve the envelope. This section is identified as PBC-IT-520-P01-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "One security lead and one platform lead approve the envelope. This section is identified as PBC-IT-520-P01-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This runbook restores controlled administrative access when the normal privileged-access method is unavailable and business recovery cannot wait for routine remediation. It preserves independent approval, individual accountability, time-bounded access, and a complete record of actions.",
+      "text": "This runbook restores controlled administrative access when the normal privileged-access method is unavailable and business recovery cannot wait for routine remediation. It preserves independent approval, individual accountability, time-bounded access, and a complete record of actions."
     },
     {
       "self_ref": "#/texts/8",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 1,
-          "bbox": {
-            "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            36
-          ]
-        }
-      ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/9",
       "parent": {
         "$ref": "#/body"
       },
@@ -452,22 +596,241 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 444.3656,
-            "r": 472.9611999999999,
-            "b": 371.05559999999997,
+            "t": 580.8793999999999,
+            "r": 465.30439999999965,
+            "b": 550.8819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            575
+            316
           ]
         }
       ],
-      "orig": "The runbook is restricted to Pinebridge it_admin users. This section is identified as PBC-IT-520-P01-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The runbook is restricted to Pinebridge it_admin users. This section is identified as PBC-IT-520-P01-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Recovery is not a shortcut for forgotten passwords, delayed access requests, vendor convenience, or a planned maintenance window. The responding administrator must first determine that an approved privileged account is affected and that ordinary support or credential-reset processes cannot resolve the need in time.",
+      "text": "Recovery is not a shortcut for forgotten passwords, delayed access requests, vendor convenience, or a planned maintenance window. The responding administrator must first determine that an approved privileged account is affected and that ordinary support or credential-reset processes cannot resolve the need in time."
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 545.019,
+            "r": 118.368,
+            "b": 535.3065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "Prerequisites",
+      "text": "Prerequisites",
+      "level": 1
     },
     {
       "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 525.4394,
+            "r": 477.2895999999996,
+            "b": 495.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            318
+          ]
+        }
+      ],
+      "orig": "Before starting, the responder must have an authenticated Pinebridge administrator identity, current authorization for the affected platform, access to the restricted recovery record system, and a separate communication path to the approvers. The platform must be identifiable by its approved inventory name and owner.",
+      "text": "Before starting, the responder must have an authenticated Pinebridge administrator identity, current authorization for the affected platform, access to the restricted recovery record system, and a separate communication path to the approvers. The platform must be identifiable by its approved inventory name and owner."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 487.99940000000004,
+            "r": 455.6099999999997,
+            "b": 446.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            337
+          ]
+        }
+      ],
+      "orig": "Confirm the business impact, affected privileged identity, last successful access, observed error, recent changes, and whether compromise is suspected. If unauthorized activity, credential exposure, or unexplained configuration change is possible, treat the matter as a security incident and preserve evidence before attempting recovery.",
+      "text": "Confirm the business impact, affected privileged identity, last successful access, observed error, recent changes, and whether compromise is suspected. If unauthorized activity, credential exposure, or unexplained configuration change is possible, treat the matter as a security incident and preserve evidence before attempting recovery."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 440.979,
+            "r": 127.692,
+            "b": 431.2665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "Ticket Creation",
+      "text": "Ticket Creation",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 421.3994,
+            "r": 474.48419999999953,
+            "b": 391.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            322
+          ]
+        }
+      ],
+      "orig": "Pinebridge privileged recovery uses ticket PBC-PRIV-2. Open the ticket before accessing recovery material unless doing so is impossible during a declared platform emergency. The ticket records the requester, responder, affected system, business reason, failed normal methods, proposed access window, and evidence location.",
+      "text": "Pinebridge privileged recovery uses ticket PBC-PRIV-2. Open the ticket before accessing recovery material unless doing so is impossible during a declared platform emergency. The ticket records the requester, responder, affected system, business reason, failed normal methods, proposed access window, and evidence location."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 383.9594,
+            "r": 463.9016999999996,
+            "b": 365.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            209
+          ]
+        }
+      ],
+      "orig": "Do not place a password, secret, recovery code, key fragment, or sealed-envelope content in PBC-PRIV-2. The ticket contains references and custody events, while secrets remain in their approved control system.",
+      "text": "Do not place a password, secret, recovery code, key fragment, or sealed-envelope content in PBC-PRIV-2. The ticket contains references and custody events, while secrets remain in their approved control system."
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 359.259,
+            "r": 132.92099999999996,
+            "b": 349.54650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "Stop Conditions",
+      "text": "Stop Conditions",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 339.67940000000004,
+            "r": 444.5626999999996,
+            "b": 298.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            335
+          ]
+        }
+      ],
+      "orig": "Stop and escalate when the system owner cannot be confirmed, the requester is not authorized, the target identity differs from inventory, an approver has a conflict, the evidence suggests compromise, or required logging is unavailable. Operational pressure does not justify proceeding through an unresolved identity or control failure.",
+      "text": "Stop and escalate when the system owner cannot be confirmed, the requester is not authorized, the target identity differs from inventory, an approver has a conflict, the evidence suggests compromise, or required logging is unavailable. Operational pressure does not justify proceeding through an unresolved identity or control failure."
+    },
+    {
+      "self_ref": "#/texts/17",
       "parent": {
         "$ref": "#/body"
       },
@@ -494,7 +857,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/18",
       "parent": {
         "$ref": "#/body"
       },
@@ -521,7 +884,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/19",
       "parent": {
         "$ref": "#/body"
       },
@@ -548,7 +911,7 @@
       "text": "PBC-IT-520"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/20",
       "parent": {
         "$ref": "#/body"
       },
@@ -575,7 +938,7 @@
       "text": "Privileged Account Recovery Runbook"
     },
     {
-      "self_ref": "#/texts/14",
+      "self_ref": "#/texts/21",
       "parent": {
         "$ref": "#/body"
       },
@@ -587,23 +950,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 360.2550000000001,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 289.90999999999985,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            39
+            33
           ]
         }
       ],
-      "orig": "Privileged Account Recovery Runbook - 2",
-      "text": "Privileged Account Recovery Runbook - 2",
+      "orig": "Approval and Recovery Preparation",
+      "text": "Approval and Recovery Preparation",
       "level": 1
     },
     {
-      "self_ref": "#/texts/15",
+      "self_ref": "#/texts/22",
       "parent": {
         "$ref": "#/body"
       },
@@ -615,9 +978,173 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 162.68849999999998,
+            "b": 715.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Independent Approval",
+      "text": "Independent Approval",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 705.7994,
+            "r": 480.0700999999996,
+            "b": 675.8018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            280
+          ]
+        }
+      ],
+      "orig": "One security lead and one platform lead approve the envelope. The two approvals must come from separate authorized individuals who understand the stated reason and recovery window. The requester, hands-on responder, and approvers are recorded by individual administrator identity.",
+      "text": "One security lead and one platform lead approve the envelope. The two approvals must come from separate authorized individuals who understand the stated reason and recovery window. The requester, hands-on responder, and approvers are recorded by individual administrator identity."
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 668.3593999999999,
+            "r": 470.8487999999997,
+            "b": 638.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            280
+          ]
+        }
+      ],
+      "orig": "The Security Lead evaluates threat indicators, identity assurance, logging, and the appropriateness of emergency access. The Platform Lead confirms the target, service impact, technical necessity, and planned work. Either approver may refuse and require a different recovery path.",
+      "text": "The Security Lead evaluates threat indicators, identity assurance, logging, and the appropriateness of emergency access. The Platform Lead confirms the target, service impact, technical necessity, and planned work. Either approver may refuse and require a different recovery path."
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 630.9194,
+            "r": 470.3673999999997,
+            "b": 600.9218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            241
+          ]
+        }
+      ],
+      "orig": "Approvals are recorded in PBC-PRIV-2 before envelope release. A phone call may support rapid coordination but does not replace the recorded decision. Approval applies only to the named platform, privileged identity, purpose, and time window.",
+      "text": "Approvals are recorded in PBC-PRIV-2 before envelope release. A phone call may support rapid coordination but does not replace the recorded decision. Approval applies only to the named platform, privileged identity, purpose, and time window."
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 595.059,
+            "r": 149.28000000000003,
+            "b": 585.3465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "Identity Verification",
+      "text": "Identity Verification",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 575.4793999999999,
+            "r": 454.2238999999998,
+            "b": 545.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            316
+          ]
+        }
+      ],
+      "orig": "Verify the responder through the approved administrator authentication method and a second organizational source. The approving leads use directory or on-call records rather than a phone number supplied only in the recovery request. A vendor administrator must have an active sponsor and approved support engagement.",
+      "text": "Verify the responder through the approved administrator authentication method and a second organizational source. The approving leads use directory or on-call records rather than a phone number supplied only in the recovery request. A vendor administrator must have an active sponsor and approved support engagement."
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 539.619,
+            "r": 176.139,
+            "b": 529.9065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -626,12 +1153,12 @@
           ]
         }
       ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
+      "orig": "Recovery Material Check",
+      "text": "Recovery Material Check",
       "level": 1
     },
     {
-      "self_ref": "#/texts/16",
+      "self_ref": "#/texts/29",
       "parent": {
         "$ref": "#/body"
       },
@@ -643,22 +1170,49 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 462.2707999999999,
-            "b": 615.8556,
+            "t": 520.0394,
+            "r": 450.0738999999996,
+            "b": 490.0419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            581
+            311
           ]
         }
       ],
-      "orig": "One security lead and one platform lead approve the envelope. This section is identified as PBC-IT-520-P02-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "One security lead and one platform lead approve the envelope. This section is identified as PBC-IT-520-P02-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The Security Lead confirms that the recovery object is assigned to the affected platform, remains sealed or otherwise unconsumed, and has no unresolved custody discrepancy. The Platform Lead confirms the target environment and ensures that a similarly named test or legacy system will not be changed by mistake.",
+      "text": "The Security Lead confirms that the recovery object is assigned to the affected platform, remains sealed or otherwise unconsumed, and has no unresolved custody discrepancy. The Platform Lead confirms the target environment and ensures that a similarly named test or legacy system will not be changed by mistake."
     },
     {
-      "self_ref": "#/texts/17",
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 482.5994,
+            "r": 466.69049999999964,
+            "b": 452.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            228
+          ]
+        }
+      ],
+      "orig": "Recovery material is revealed only to the hands-on responder through the controlled method. It is not read aloud on a group call, pasted into a meeting chat, photographed, printed casually, or forwarded to another administrator.",
+      "text": "Recovery material is revealed only to the hands-on responder through the controlled method. It is not read aloud on a group call, pasted into a meeting chat, photographed, printed casually, or forwarded to another administrator."
+    },
+    {
+      "self_ref": "#/texts/31",
       "parent": {
         "$ref": "#/body"
       },
@@ -670,23 +1224,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
+            "t": 446.739,
+            "r": 103.18499999999999,
+            "b": 437.0265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            17
+            9
           ]
         }
       ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
+      "orig": "Work Plan",
+      "text": "Work Plan",
       "level": 1
     },
     {
-      "self_ref": "#/texts/18",
+      "self_ref": "#/texts/32",
       "parent": {
         "$ref": "#/body"
       },
@@ -698,22 +1252,49 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 472.4551999999999,
-            "b": 505.6956,
+            "t": 427.1594,
+            "r": 460.2081999999996,
+            "b": 397.1619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            575
+            274
           ]
         }
       ],
-      "orig": "The runbook is restricted to Pinebridge it_admin users. This section is identified as PBC-IT-520-P02-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The runbook is restricted to Pinebridge it_admin users. This section is identified as PBC-IT-520-P02-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Before use, the responder writes a short sequence in the ticket: access action, intended corrective change, verification, expected exit, and rollback. Identify a second administrator who can observe the session or review the live audit trail when platform capability allows.",
+      "text": "Before use, the responder writes a short sequence in the ticket: access action, intended corrective change, verification, expected exit, and rollback. Identify a second administrator who can observe the session or review the live audit trail when platform capability allows."
     },
     {
-      "self_ref": "#/texts/19",
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 389.7194,
+            "r": 464.37479999999977,
+            "b": 370.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            179
+          ]
+        }
+      ],
+      "orig": "The plan should minimize change. Restoring the normal privileged route is the goal; unrelated maintenance and opportunistic configuration work wait for a separate approved window.",
+      "text": "The plan should minimize change. Restoring the normal privileged route is the goal; unrelated maintenance and opportunistic configuration work wait for a separate approved window."
+    },
+    {
+      "self_ref": "#/texts/34",
       "parent": {
         "$ref": "#/body"
       },
@@ -725,23 +1306,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 228.53999999999996,
-            "b": 483.516,
+            "t": 365.019,
+            "r": 137.016,
+            "b": 355.3065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            14
           ]
         }
       ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
+      "orig": "Communications",
+      "text": "Communications",
       "level": 1
     },
     {
-      "self_ref": "#/texts/20",
+      "self_ref": "#/texts/35",
       "parent": {
         "$ref": "#/body"
       },
@@ -753,22 +1334,22 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 476.5215999999999,
-            "b": 395.5356,
+            "t": 345.43940000000003,
+            "r": 462.54049999999955,
+            "b": 315.44190000000003,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            574
+            317
           ]
         }
       ],
-      "orig": "Pinebridge privileged recovery uses ticket PBC-PRIV-2. This section is identified as PBC-IT-520-P02-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge privileged recovery uses ticket PBC-PRIV-2. This section is identified as PBC-IT-520-P02-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Tell the affected operations owner that controlled recovery is beginning, what service effect may occur, and when the next update is expected. Do not disclose secret-handling details. If the service supports scheduling or site operations, establish an alternate coordination channel before changing access components.",
+      "text": "Tell the affected operations owner that controlled recovery is beginning, what service effect may occur, and when the next update is expected. Do not disclose secret-handling details. If the service supports scheduling or site operations, establish an alternate coordination channel before changing access components."
     },
     {
-      "self_ref": "#/texts/21",
+      "self_ref": "#/texts/36",
       "parent": {
         "$ref": "#/body"
       },
@@ -795,7 +1376,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/37",
       "parent": {
         "$ref": "#/body"
       },
@@ -822,7 +1403,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/38",
       "parent": {
         "$ref": "#/body"
       },
@@ -849,7 +1430,7 @@
       "text": "PBC-IT-520"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/39",
       "parent": {
         "$ref": "#/body"
       },
@@ -876,7 +1457,7 @@
       "text": "Privileged Account Recovery Runbook"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/40",
       "parent": {
         "$ref": "#/body"
       },
@@ -888,23 +1469,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 360.2550000000001,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 185.66600000000003,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            39
+            18
           ]
         }
       ],
-      "orig": "Privileged Account Recovery Runbook - 3",
-      "text": "Privileged Account Recovery Runbook - 3",
+      "orig": "Recovery Execution",
+      "text": "Recovery Execution",
       "level": 1
     },
     {
-      "self_ref": "#/texts/26",
+      "self_ref": "#/texts/41",
       "parent": {
         "$ref": "#/body"
       },
@@ -916,23 +1497,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 246.13200000000006,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            37
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "Step 1 - Begin the Controlled Session",
+      "text": "Step 1 - Begin the Controlled Session",
       "level": 1
     },
     {
-      "self_ref": "#/texts/27",
+      "self_ref": "#/texts/42",
       "parent": {
         "$ref": "#/body"
       },
@@ -944,22 +1525,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 472.4551999999999,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 454.2155999999997,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            575
+            247
           ]
         }
       ],
-      "orig": "The runbook is restricted to Pinebridge it_admin users. This section is identified as PBC-IT-520-P03-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The runbook is restricted to Pinebridge it_admin users. This section is identified as PBC-IT-520-P03-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Start session capture or platform audit logging and record the start time in PBC-PRIV-2. Use the approved administrative workstation and network path. Close unrelated applications, confirm the target once more, and ensure observers are authorized.",
+      "text": "Start session capture or platform audit logging and record the start time in PBC-PRIV-2. Use the approved administrative workstation and network path. Close unrelated applications, confirm the target once more, and ensure observers are authorized."
     },
     {
-      "self_ref": "#/texts/28",
+      "self_ref": "#/texts/43",
       "parent": {
         "$ref": "#/body"
       },
@@ -971,23 +1552,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 146.544,
-            "b": 593.6759999999999,
+            "t": 669.939,
+            "r": 247.91699999999994,
+            "b": 660.2265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            37
           ]
         }
       ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
+      "orig": "Step 2 - Access the Recovery Material",
+      "text": "Step 2 - Access the Recovery Material",
       "level": 1
     },
     {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/44",
       "parent": {
         "$ref": "#/body"
       },
@@ -999,22 +1580,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 476.0155999999999,
-            "b": 505.6956,
+            "t": 650.3593999999999,
+            "r": 463.9265999999996,
+            "b": 620.3619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            574
+            283
           ]
         }
       ],
-      "orig": "Pinebridge privileged recovery uses ticket PBC-PRIV-2. This section is identified as PBC-IT-520-P03-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge privileged recovery uses ticket PBC-PRIV-2. This section is identified as PBC-IT-520-P03-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The Security Lead releases the approved envelope through the restricted control. The responder acknowledges receipt without copying the secret into the ticket. If the envelope appears previously opened, mismatched, unreadable, or incomplete, stop and invoke the escalation procedure.",
+      "text": "The Security Lead releases the approved envelope through the restricted control. The responder acknowledges receipt without copying the secret into the ticket. If the envelope appears previously opened, mismatched, unreadable, or incomplete, stop and invoke the escalation procedure."
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/45",
       "parent": {
         "$ref": "#/body"
       },
@@ -1026,23 +1607,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 107.84399999999998,
-            "b": 483.516,
+            "t": 614.499,
+            "r": 230.38200000000003,
+            "b": 604.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            11
+            35
           ]
         }
       ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
+      "orig": "Step 3 - Authenticate and Stabilize",
+      "text": "Step 3 - Authenticate and Stabilize",
       "level": 1
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/46",
       "parent": {
         "$ref": "#/body"
       },
@@ -1054,22 +1635,297 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 462.2707999999999,
-            "b": 395.5356,
+            "t": 594.9194,
+            "r": 470.3590999999996,
+            "b": 564.9218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            581
+            324
           ]
         }
       ],
-      "orig": "One security lead and one platform lead approve the envelope. This section is identified as PBC-IT-520-P03-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "One security lead and one platform lead approve the envelope. This section is identified as PBC-IT-520-P03-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Use the recovery credential only for the approved target. Confirm the system banner, environment, and privileged identity before executing a change. Stabilize the immediate access condition with the smallest reversible action. Do not disable logging, reduce unrelated security settings, or create a shared permanent account.",
+      "text": "Use the recovery credential only for the approved target. Confirm the system banner, environment, and privileged identity before executing a change. Stabilize the immediate access condition with the smallest reversible action. Do not disable logging, reduce unrelated security settings, or create a shared permanent account."
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 559.059,
+            "r": 254.8785,
+            "b": 549.3465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            38
+          ]
+        }
+      ],
+      "orig": "Step 4 - Restore Normal Administration",
+      "text": "Step 4 - Restore Normal Administration",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 539.4793999999999,
+            "r": 456.5229999999996,
+            "b": 509.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            315
+          ]
+        }
+      ],
+      "orig": "Repair the approved privileged-access path, which may include correcting an account state, reestablishing an authorized vault relationship, or restoring the normal authentication dependency. Every command or administrative action must be attributable to the individual responder through platform or session records.",
+      "text": "Repair the approved privileged-access path, which may include correcting an account state, reestablishing an authorized vault relationship, or restoring the normal authentication dependency. Every command or administrative action must be attributable to the individual responder through platform or session records."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 503.61899999999997,
+            "r": 230.42399999999995,
+            "b": 493.9065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "Step 5 - Verify Service and Access",
+      "text": "Step 5 - Verify Service and Access",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 484.0394,
+            "r": 466.6904999999996,
+            "b": 454.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            296
+          ]
+        }
+      ],
+      "orig": "Test normal administrator access using an individually assigned account. Confirm that ordinary users or dependent operations are not adversely affected. The Platform Lead reviews the relevant service indicators, and the Security Lead checks for unexplained authentication or configuration events.",
+      "text": "Test normal administrator access using an individually assigned account. Confirm that ordinary users or dependent operations are not adversely affected. The Platform Lead reviews the relevant service indicators, and the Security Lead checks for unexplained authentication or configuration events."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 448.179,
+            "r": 199.46999999999994,
+            "b": 438.4665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "Step 6 - Exit Recovery Mode",
+      "text": "Step 6 - Exit Recovery Mode",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 428.5994,
+            "r": 472.61669999999947,
+            "b": 398.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            270
+          ]
+        }
+      ],
+      "orig": "End the recovery session, record the end time, and return or close the recovery material through the controlled mechanism. Revoke temporary permissions, terminate recovery sessions, and remove temporary artifacts. Do not retain a local copy \"in case it is needed again.\"",
+      "text": "End the recovery session, record the end time, and return or close the recovery material through the controlled mechanism. Revoke temporary permissions, terminate recovery sessions, and remove temporary artifacts. Do not retain a local copy \"in case it is needed again.\""
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 392.739,
+            "r": 190.71299999999997,
+            "b": 383.0265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "Step 7 - Rotate and Reseal",
+      "text": "Step 7 - Rotate and Reseal",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 373.1594,
+            "r": 465.30439999999953,
+            "b": 343.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            302
+          ]
+        }
+      ],
+      "orig": "Replace any credential or recovery factor exposed during the event according to the platform's approved secret-management process. A new envelope is created, tested without disclosing its content, and placed under dual control. The old material is invalidated and disposed of through the secure method.",
+      "text": "Replace any credential or recovery factor exposed during the event according to the platform's approved secret-management process. A new envelope is created, tested without disclosing its content, and placed under dual control. The old material is invalidated and disposed of through the secure method."
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 337.299,
+            "r": 145.773,
+            "b": 327.5865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "Concurrent Failure",
+      "text": "Concurrent Failure",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 317.7194,
+            "r": 460.68129999999957,
+            "b": 287.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            282
+          ]
+        }
+      ],
+      "orig": "If the recovery action worsens service, stop further changes, preserve the last known state, and begin rollback. The operations owner receives a factual impact update. Security and platform leads jointly decide whether to retry, move to disaster recovery, or escalate to the vendor.",
+      "text": "If the recovery action worsens service, stop further changes, preserve the last known state, and begin rollback. The operations owner receives a factual impact update. Security and platform leads jointly decide whether to retry, move to disaster recovery, or escalate to the vendor."
+    },
+    {
+      "self_ref": "#/texts/57",
       "parent": {
         "$ref": "#/body"
       },
@@ -1096,7 +1952,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/58",
       "parent": {
         "$ref": "#/body"
       },
@@ -1123,7 +1979,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/59",
       "parent": {
         "$ref": "#/body"
       },
@@ -1150,7 +2006,7 @@
       "text": "PBC-IT-520"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/60",
       "parent": {
         "$ref": "#/body"
       },
@@ -1177,7 +2033,7 @@
       "text": "Privileged Account Recovery Runbook"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/61",
       "parent": {
         "$ref": "#/body"
       },
@@ -1189,23 +2045,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 360.2550000000001,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 300.81599999999986,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            39
+            38
           ]
         }
       ],
-      "orig": "Privileged Account Recovery Runbook - 4",
-      "text": "Privileged Account Recovery Runbook - 4",
+      "orig": "Verification, Rollback, and Escalation",
+      "text": "Verification, Rollback, and Escalation",
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/62",
       "parent": {
         "$ref": "#/body"
       },
@@ -1217,23 +2073,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 148.7025,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            15
+            21
           ]
         }
       ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
+      "orig": "Verification Criteria",
+      "text": "Verification Criteria",
       "level": 1
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/63",
       "parent": {
         "$ref": "#/body"
       },
@@ -1245,22 +2101,49 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 476.0155999999999,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 459.2702999999997,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            574
+            311
           ]
         }
       ],
-      "orig": "Pinebridge privileged recovery uses ticket PBC-PRIV-2. This section is identified as PBC-IT-520-P04-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge privileged recovery uses ticket PBC-PRIV-2. This section is identified as PBC-IT-520-P04-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Recovery is technically successful only when the normal privileged path works for an authorized individual, the affected platform is stable, temporary access is removed, logging is intact, and new recovery material is under approved control. A successful login with the emergency secret alone is not completion.",
+      "text": "Recovery is technically successful only when the normal privileged path works for an authorized individual, the affected platform is stable, temporary access is removed, logging is intact, and new recovery material is under approved control. A successful login with the emergency secret alone is not completion."
     },
     {
-      "self_ref": "#/texts/39",
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 668.3593999999999,
+            "r": 463.9182999999996,
+            "b": 638.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            281
+          ]
+        }
+      ],
+      "orig": "The Platform Lead verifies platform function and dependent administrative tasks. The Security Lead reviews session evidence, access events, secret rotation, and custody. The operations owner confirms that the reported business disruption is resolved or has a separate active owner.",
+      "text": "The Platform Lead verifies platform function and dependent administrative tasks. The Security Lead reviews session evidence, access events, secret rotation, and custody. The operations owner confirms that the reported business disruption is resolved or has a separate active owner."
+    },
+    {
+      "self_ref": "#/texts/65",
       "parent": {
         "$ref": "#/body"
       },
@@ -1272,9 +2155,228 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
+            "t": 632.499,
+            "r": 185.44199999999998,
+            "b": 622.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "Metrics and Control Health",
+      "text": "Metrics and Control Health",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 612.9194,
+            "r": 480.46849999999955,
+            "b": 582.9218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            268
+          ]
+        }
+      ],
+      "orig": "Information Security tracks recovery uses, approval delays, custody exceptions, repeated platform failures, and overdue improvement actions. Trends are reviewed with platform owners to distinguish rare emergency access from a normal process that has become unreliable.",
+      "text": "Information Security tracks recovery uses, approval delays, custody exceptions, repeated platform failures, and overdue improvement actions. Trends are reviewed with platform owners to distinguish rare emergency access from a normal process that has become unreliable."
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 575.4793999999999,
+            "r": 466.6738999999996,
+            "b": 545.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            248
+          ]
+        }
+      ],
+      "orig": "Frequent reliance on recovery material triggers examination of the privileged-access design, support coverage, documentation, and dependency resilience. Metrics never include the recovered secret or information that would enable its reconstruction.",
+      "text": "Frequent reliance on recovery material triggers examination of the privileged-access design, support coverage, documentation, and dependency resilience. Metrics never include the recovered secret or information that would enable its reconstruction."
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 539.619,
+            "r": 95.60399999999998,
+            "b": 529.9065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "Rollback",
+      "text": "Rollback",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 520.0394,
+            "r": 465.29609999999946,
+            "b": 490.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            320
+          ]
+        }
+      ],
+      "orig": "Use the written rollback when a change does not produce the expected result or creates new instability. Restore the last approved configuration where feasible, terminate temporary access, and keep the recovery session evidence. A rollback does not mean the ticket can close; it changes the incident status and next plan.",
+      "text": "Use the written rollback when a change does not produce the expected result or creates new instability. Restore the last approved configuration where feasible, terminate temporary access, and keep the recovery session evidence. A rollback does not mean the ticket can close; it changes the incident status and next plan."
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 482.5994,
+            "r": 457.93399999999957,
+            "b": 452.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            230
+          ]
+        }
+      ],
+      "orig": "If rollback is not technically safe, freeze changes and escalate to the platform service owner and vendor support under the existing contract. Record the reason a reversal was unsafe and the controls used to contain the condition.",
+      "text": "If rollback is not technically safe, freeze changes and escalate to the platform service owner and vendor support under the existing contract. Record the reason a reversal was unsafe and the controls used to contain the condition."
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 446.739,
+            "r": 148.71300000000002,
+            "b": 437.0265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Security Escalation",
+      "text": "Security Escalation",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 427.1594,
+            "r": 465.7525999999996,
+            "b": 386.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            396
+          ]
+        }
+      ],
+      "orig": "Immediately escalate unexpected use of the privileged identity, an unrecognized recovery attempt, missing logs, a custody mismatch, suspected disclosure, or evidence that the normal access failure was deliberate. Preserve authentication, vault, session, and configuration records. Do not rotate blindly if doing so could destroy evidence or expand an outage; follow the Security Lead's direction.",
+      "text": "Immediately escalate unexpected use of the privileged identity, an unrecognized recovery attempt, missing logs, a custody mismatch, suspected disclosure, or evidence that the normal access failure was deliberate. Preserve authentication, vault, session, and configuration records. Do not rotate blindly if doing so could destroy evidence or expand an outage; follow the Security Lead's direction."
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 380.139,
+            "r": 134.69549999999998,
+            "b": 370.42650000000003,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1283,12 +2385,12 @@
           ]
         }
       ],
-      "orig": "Related policies",
-      "text": "Related policies",
+      "orig": "Approval Failure",
+      "text": "Approval Failure",
       "level": 1
     },
     {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/74",
       "parent": {
         "$ref": "#/body"
       },
@@ -1300,22 +2402,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 462.2707999999999,
-            "b": 505.6956,
+            "t": 360.55940000000004,
+            "r": 458.39049999999986,
+            "b": 319.4019,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            581
+            358
           ]
         }
       ],
-      "orig": "One security lead and one platform lead approve the envelope. This section is identified as PBC-IT-520-P04-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "One security lead and one platform lead approve the envelope. This section is identified as PBC-IT-520-P04-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "If either required lead is unavailable, use the published on-call succession for that role. The same person may not fill both approval roles. Executive pressure, vendor urgency, or a pending deadline does not eliminate dual approval. If independent authorization cannot be obtained, maintain safe operations and escalate to the Information Security Director.",
+      "text": "If either required lead is unavailable, use the published on-call succession for that role. The same person may not fill both approval roles. Executive pressure, vendor urgency, or a pending deadline does not eliminate dual approval. If independent authorization cannot be obtained, maintain safe operations and escalate to the Information Security Director."
     },
     {
-      "self_ref": "#/texts/41",
+      "self_ref": "#/texts/75",
       "parent": {
         "$ref": "#/body"
       },
@@ -1327,23 +2429,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
+            "t": 313.539,
+            "r": 135.28349999999998,
+            "b": 303.8265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            20
+            17
           ]
         }
       ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
+      "orig": "Ticketing Failure",
+      "text": "Ticketing Failure",
       "level": 1
     },
     {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/76",
       "parent": {
         "$ref": "#/body"
       },
@@ -1355,22 +2457,77 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 472.9611999999999,
-            "b": 395.5356,
+            "t": 293.9594,
+            "r": 456.04159999999956,
+            "b": 263.9619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            575
+            278
           ]
         }
       ],
-      "orig": "The runbook is restricted to Pinebridge it_admin users. This section is identified as PBC-IT-520-P04-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The runbook is restricted to Pinebridge it_admin users. This section is identified as PBC-IT-520-P04-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "During an unavailable ticket system, the approvers use the restricted continuity record and capture every required field, approval time, and custody event. After restoration, enter PBC-PRIV-2 with original timestamps and attach the continuity reference. Secrets remain excluded.",
+      "text": "During an unavailable ticket system, the approvers use the restricted continuity record and capture every required field, approval time, and custody event. After restoration, enter PBC-PRIV-2 with original timestamps and attach the continuity reference. Secrets remain excluded."
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/77",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 258.09899999999993,
+            "r": 154.53,
+            "b": 248.38650000000007,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Vendor Participation",
+      "text": "Vendor Participation",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 238.51940000000002,
+            "r": 462.07569999999976,
+            "b": 208.52189999999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            243
+          ]
+        }
+      ],
+      "orig": "Vendor support may advise or observe only under an approved support relationship. The Pinebridge responder retains control of credentials and actions. Any vendor-requested deviation from the work plan requires renewed approval from both leads.",
+      "text": "Vendor support may advise or observe only under an approved support relationship. The Pinebridge responder retains control of credentials and actions. Any vendor-requested deviation from the work plan requires renewed approval from both leads."
+    },
+    {
+      "self_ref": "#/texts/79",
       "parent": {
         "$ref": "#/body"
       },
@@ -1397,7 +2554,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/80",
       "parent": {
         "$ref": "#/body"
       },
@@ -1424,7 +2581,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/81",
       "parent": {
         "$ref": "#/body"
       },
@@ -1451,7 +2608,7 @@
       "text": "PBC-IT-520"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/82",
       "parent": {
         "$ref": "#/body"
       },
@@ -1478,7 +2635,7 @@
       "text": "Privileged Account Recovery Runbook"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/83",
       "parent": {
         "$ref": "#/body"
       },
@@ -1490,9 +2647,397 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 360.2550000000001,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 229.206,
+            "b": 732.942,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Closeout and Maintenance",
+      "text": "Closeout and Maintenance",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 725.379,
+            "r": 194.20950000000002,
+            "b": 715.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "Required Closeout Evidence",
+      "text": "Required Closeout Evidence",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/85",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 705.7994,
+            "r": 451.90819999999957,
+            "b": 664.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            386
+          ]
+        }
+      ],
+      "orig": "PBC-PRIV-2 must contain the initiating condition, failed ordinary methods, identity checks, both approvals, custody references, session start and end, actions performed, verification results, rotation confirmation, new envelope reference, communications, and remaining work. Attach technical logs through approved restricted storage rather than copying sensitive output into the ticket.",
+      "text": "PBC-PRIV-2 must contain the initiating condition, failed ordinary methods, identity checks, both approvals, custody references, session start and end, actions performed, verification results, rotation confirmation, new envelope reference, communications, and remaining work. Attach technical logs through approved restricted storage rather than copying sensitive output into the ticket."
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 460.22479999999973,
+            "b": 627.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            260
+          ]
+        }
+      ],
+      "orig": "The responder writes a factual timeline and identifies any deviation from the approved plan. The Platform Lead confirms service restoration. The Security Lead confirms access cleanup, evidence sufficiency, and recovery-control restoration before final closure.",
+      "text": "The responder writes a factual timeline and identifies any deviation from the approved plan. The Platform Lead confirms service restoration. The Security Lead confirms access cleanup, evidence sufficiency, and recovery-control restoration before final closure."
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 621.3389999999999,
+            "r": 164.46300000000002,
+            "b": 611.6265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Post-Recovery Review",
+      "text": "Post-Recovery Review",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 601.7593999999999,
+            "r": 454.6388999999997,
+            "b": 571.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            299
+          ]
+        }
+      ],
+      "orig": "Information Security leads a review when recovery involved a control failure, suspected compromise, missing evidence, repeated platform issue, or material business disruption. The review distinguishes the immediate access problem from contributing process, configuration, staffing, or vendor issues.",
+      "text": "Information Security leads a review when recovery involved a control failure, suspected compromise, missing evidence, repeated platform issue, or material business disruption. The review distinguishes the immediate access problem from contributing process, configuration, staffing, or vendor issues."
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 564.3194,
+            "r": 444.5128999999997,
+            "b": 534.3218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            267
+          ]
+        }
+      ],
+      "orig": "Improvement actions receive a responsible role and tracking reference. Examples include repairing a vault integration, clarifying ownership, testing a dependency, updating on-call coverage, or replacing a recovery object. The review must not reproduce secret content.",
+      "text": "Improvement actions receive a responsible role and tracking reference. Examples include repairing a vault integration, clarifying ownership, testing a dependency, updating on-call coverage, or replacing a recovery object. The review must not reproduce secret content."
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 528.459,
+            "r": 148.71299999999997,
+            "b": 518.7465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "Periodic Readiness",
+      "text": "Periodic Readiness",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 508.87940000000003,
+            "r": 470.35909999999967,
+            "b": 467.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            350
+          ]
+        }
+      ],
+      "orig": "Security and platform owners periodically verify that recovery objects match inventory, approver rosters are current, logging works, and continuity records are accessible. Tests use controlled nonproduction methods where possible. A test that would expose a live recovery secret requires the same approval and replacement controls as an actual event.",
+      "text": "Security and platform owners periodically verify that recovery objects match inventory, approver rosters are current, logging works, and continuity records are accessible. Tests use controlled nonproduction methods where possible. A test that would expose a live recovery secret requires the same approval and replacement controls as an actual event."
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 461.859,
+            "r": 185.46300000000005,
+            "b": 452.1465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "Roles and Responsibilities",
+      "text": "Roles and Responsibilities",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 442.2794,
+            "r": 448.1980999999998,
+            "b": 401.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            356
+          ]
+        }
+      ],
+      "orig": "The responder executes only the approved plan and records the session. The Security Lead owns identity assurance, evidence protection, custody, and secret rotation. The Platform Lead owns technical target validation, service impact, and functional verification. The operations owner communicates business impact without directing security-control bypasses.",
+      "text": "The responder executes only the approved plan and records the session. The Security Lead owns identity assurance, evidence protection, custody, and secret rotation. The Platform Lead owns technical target validation, service impact, and functional verification. The operations owner communicates business impact without directing security-control bypasses."
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 395.259,
+            "r": 149.8575,
+            "b": 385.54650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Related Documents",
+      "text": "Related Documents",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 375.67940000000004,
+            "r": 224.0068000000001,
+            "b": 368.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "- PBC-IT-220, Device and Access Policy 2026",
+      "text": "PBC-IT-220, Device and Access Policy 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 360.55940000000004,
+            "r": 239.69380000000015,
+            "b": 352.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            50
+          ]
+        }
+      ],
+      "orig": "- Information-security incident response procedure",
+      "text": "Information-security incident response procedure",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 345.43940000000003,
+            "r": 210.17070000000012,
+            "b": 337.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1501,12 +3046,42 @@
           ]
         }
       ],
-      "orig": "Privileged Account Recovery Runbook - 5",
-      "text": "Privileged Account Recovery Runbook - 5",
-      "level": 1
+      "orig": "- Privileged-access management standard",
+      "text": "Privileged-access management standard",
+      "enumerated": false,
+      "marker": "-"
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 330.31940000000003,
+            "r": 174.6384000000001,
+            "b": 322.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            33
+          ]
+        }
+      ],
+      "orig": "- Platform disaster-recovery plan",
+      "text": "Platform disaster-recovery plan",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/99",
       "parent": {
         "$ref": "#/body"
       },
@@ -1518,23 +3093,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
+            "t": 316.779,
+            "r": 134.69549999999998,
+            "b": 307.0665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            27
+            16
           ]
         }
       ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
+      "orig": "Revision History",
+      "text": "Revision History",
       "level": 1
     },
     {
-      "self_ref": "#/texts/49",
+      "self_ref": "#/texts/100",
       "parent": {
         "$ref": "#/body"
       },
@@ -1546,22 +3121,49 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 462.2707999999999,
-            "b": 615.8556,
+            "t": 250.23939999999993,
+            "r": 426.98329999999964,
+            "b": 231.40190000000007,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            581
+            147
           ]
         }
       ],
-      "orig": "One security lead and one platform lead approve the envelope. This section is identified as PBC-IT-520-P05-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "One security lead and one platform lead approve the envelope. This section is identified as PBC-IT-520-P05-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The Information Security Director owns this runbook. It is reviewed after every material use and at the scheduled privileged-access control review.",
+      "text": "The Information Security Director owns this runbook. It is reviewed after every material use and at the scheduled privileged-access control review."
     },
     {
-      "self_ref": "#/texts/50",
+      "self_ref": "#/texts/101",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 223.95939999999996,
+            "r": 464.3664999999995,
+            "b": 205.12189999999998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            176
+          ]
+        }
+      ],
+      "orig": "Changes to envelope storage, approval roles, session capture, or the recovery ticket require coordinated review by Information Security and Platform Engineering before release.",
+      "text": "Changes to envelope storage, approval roles, session capture, or the recovery ticket require coordinated review by Information Security and Platform Engineering before release."
+    },
+    {
+      "self_ref": "#/texts/102",
       "parent": {
         "$ref": "#/body"
       },
@@ -1573,23 +3175,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
+            "t": 199.25900000000001,
+            "r": 176.118,
+            "b": 189.54650000000004,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            14
+            23
           ]
         }
       ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
+      "orig": "Administrator Readiness",
+      "text": "Administrator Readiness",
       "level": 1
     },
     {
-      "self_ref": "#/texts/51",
+      "self_ref": "#/texts/103",
       "parent": {
         "$ref": "#/body"
       },
@@ -1601,50 +3203,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 472.4551999999999,
-            "b": 505.6956,
+            "t": 179.6794,
+            "r": 472.1850999999994,
+            "b": 149.68190000000004,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            575
+            309
           ]
         }
       ],
-      "orig": "The runbook is restricted to Pinebridge it_admin users. This section is identified as PBC-IT-520-P05-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The runbook is restricted to Pinebridge it_admin users. This section is identified as PBC-IT-520-P05-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Administrators assigned to recovery duty review the runbook, demonstrate access to the restricted record system, and participate in a controlled exercise before serving as the primary responder. Platform and security leads verify that on-call successors understand their independent approval responsibilities.",
+      "text": "Administrators assigned to recovery duty review the runbook, demonstrate access to the restricted record system, and participate in a controlled exercise before serving as the primary responder. Platform and security leads verify that on-call successors understand their independent approval responsibilities."
     },
     {
-      "self_ref": "#/texts/52",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 5,
-          "bbox": {
-            "l": 51.84,
-            "t": 494.616,
-            "r": 183.19199999999995,
-            "b": 483.516,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            21
-          ]
-        }
-      ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/104",
       "parent": {
         "$ref": "#/body"
       },
@@ -1656,22 +3230,22 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 476.5215999999999,
-            "b": 395.5356,
+            "t": 142.23939999999993,
+            "r": 461.1377999999996,
+            "b": 112.24189999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            574
+            227
           ]
         }
       ],
-      "orig": "Pinebridge privileged recovery uses ticket PBC-PRIV-2. This section is identified as PBC-IT-520-P05-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge privileged recovery uses ticket PBC-PRIV-2. This section is identified as PBC-IT-520-P05-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Exercise records contain the scenario, participants by role, controls tested, problems found, and improvement owner. Simulations use nonproduction material and never reveal a live secret merely to prove that an envelope exists.",
+      "text": "Exercise records contain the scenario, participants by role, controls tested, problems found, and improvement owner. Simulations use nonproduction material and never reveal a live secret merely to prove that an envelope exists."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/105",
       "parent": {
         "$ref": "#/body"
       },
@@ -1698,7 +3272,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/106",
       "parent": {
         "$ref": "#/body"
       },
@@ -1726,7 +3300,370 @@
     }
   ],
   "pictures": [],
-  "tables": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.13215637207031,
+            "t": 292.2503356933594,
+            "r": 561.3297119140625,
+            "b": 249.5203857421875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 505.593,
+              "r": 79.76100000000001,
+              "b": 511.6055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 505.593,
+              "r": 221.3035,
+              "b": 511.6055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 505.593,
+              "r": 336.807,
+              "b": 511.6055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Summary",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 505.593,
+              "r": 455.2225,
+              "b": 511.6055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Owner",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 518.893,
+              "r": 74.71700000000001,
+              "b": 524.9055000000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2026.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 518.893,
+              "r": 215.161,
+              "b": 524.9055000000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2026-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 518.893,
+              "r": 427.49500000000006,
+              "b": 539.5055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Designated PBC-PRIV-2 and established Security Lead plus Platform Lead approval.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 518.893,
+              "r": 518.4350000000001,
+              "b": 524.9055000000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Information Security Director",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 4,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 505.593,
+                "r": 79.76100000000001,
+                "b": 511.6055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 505.593,
+                "r": 221.3035,
+                "b": 511.6055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 505.593,
+                "r": 336.807,
+                "b": 511.6055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Summary",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 505.593,
+                "r": 455.2225,
+                "b": 511.6055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Owner",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 518.893,
+                "r": 74.71700000000001,
+                "b": 524.9055000000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2026.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 518.893,
+                "r": 215.161,
+                "b": 524.9055000000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2026-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 518.893,
+                "r": 427.49500000000006,
+                "b": 539.5055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Designated PBC-PRIV-2 and established Security Lead plus Platform Lead approval.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 518.893,
+                "r": 518.4350000000001,
+                "b": 524.9055000000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Information Security Director",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
   "key_value_items": [],
   "form_items": [],
   "pages": {

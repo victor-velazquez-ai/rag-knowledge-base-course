@@ -1,0 +1,56 @@
+{
+  "chunks_hash": "10d6d635d1d11bd1d95d6834226dae8629a99862d2bfc68f414146ab43eb3e28",
+  "commit": "842cdd79e4f1f546f4fd254c92fa3e74998f6caa",
+  "compose_image": "pgvector/pgvector:0.8.7-pg18-bookworm@sha256:38681dc6eaf55308e2a4c6de392d131652dcfac70e1263e35cd9b5ea3fe39782",
+  "corpus_hash": "c40b45bd9344075dd0ff9b0ad95c29257030135d27f486aef5b90b4242024e53",
+  "dirty": true,
+  "docling": {
+    "model_artifact_bytes": 701224301,
+    "peak_rss_mb": 1204.113,
+    "total_wall_seconds": 580.771553,
+    "version": "2.155.0"
+  },
+  "embedding_dimensions": 1536,
+  "embedding_model": "text-embedding-3-small",
+  "embeddings_manifest_hash": "2f1b574c8dd1a71c95cdd2609a39fb3222413056d479d3abe1c12a798fca3ec8",
+  "eval_hash": "c773b5e11da2fb1de2728111eb07dd723f1ead3d1b2f4b3d935b91b120630bed",
+  "memory_total_mb": 16051.777,
+  "openai_ledger": {
+    "hard_cap_usd": 1.5,
+    "total_cost_usd": 0.0522073
+  },
+  "packages": {
+    "docling": "2.155.0",
+    "embedded-postgres": "18.6.3",
+    "fastembed": "0.9.1",
+    "langchain-anthropic": "1.7.13",
+    "langchain-claude-agent-sdk": "0.2.0",
+    "langchain-core": "1.8.5",
+    "langchain-openai": "1.8.5",
+    "langchain-postgres": "0.0.19",
+    "langgraph": "1.2.24",
+    "numpy": "2.5.5",
+    "pgvector": "0.3.6",
+    "psycopg": "3.3.9",
+    "pydantic": "2.14.4",
+    "scikit-learn": "1.9.1",
+    "torch": "2.15.0+cpu",
+    "torchvision": "0.29.2+cpu"
+  },
+  "platform": "Windows-11-10.0.26200-SP0",
+  "postgres_recording": {
+    "capture": "artifacts/captures/rag-2-4/run.json",
+    "package": "embedded-postgres==18.6.3",
+    "peak_rss_mb": 160.59,
+    "pgvector_extversion": "0.8.6",
+    "server_version": "18.6",
+    "status": "ok"
+  },
+  "python": "3.12.12",
+  "schema_version": 1,
+  "torch": {
+    "build": "2.15.0+cpu",
+    "cuda_available": false,
+    "source": "https://download.pytorch.org/whl/cpu"
+  }
+}

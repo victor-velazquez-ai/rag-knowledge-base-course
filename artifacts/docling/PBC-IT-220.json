@@ -4,7 +4,7 @@
   "name": "PBC-IT-220",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 15992645629256207767,
+    "binary_hash": 7600952289053259089,
     "filename": "PBC-IT-220.pdf"
   },
   "furniture": {
@@ -184,13 +184,175 @@
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/texts/87"
+      },
+      {
+        "$ref": "#/texts/88"
+      },
+      {
+        "$ref": "#/texts/89"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/94"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/95"
+      },
+      {
+        "$ref": "#/texts/96"
+      },
+      {
+        "$ref": "#/texts/97"
+      },
+      {
+        "$ref": "#/texts/98"
+      },
+      {
+        "$ref": "#/texts/99"
+      },
+      {
+        "$ref": "#/texts/100"
+      },
+      {
+        "$ref": "#/texts/101"
+      },
+      {
+        "$ref": "#/texts/102"
+      },
+      {
+        "$ref": "#/texts/103"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/90"
+        },
+        {
+          "$ref": "#/texts/91"
+        },
+        {
+          "$ref": "#/texts/92"
+        },
+        {
+          "$ref": "#/texts/93"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -259,9 +421,9 @@
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -287,9 +449,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 716.37,
-            "r": 273.62999999999994,
-            "b": 702.495,
+            "t": 725.0120000000001,
+            "r": 258.84399999999994,
+            "b": 712.062,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -315,19 +477,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 704.499,
+            "r": 93.85049999999998,
+            "b": 694.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            7
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Purpose",
+      "text": "Purpose",
       "level": 1
     },
     {
@@ -343,19 +505,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 664.6856,
-            "r": 478.6008,
-            "b": 591.3756,
+            "t": 684.9194,
+            "r": 482.33599999999944,
+            "b": 654.9218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            598
+            238
           ]
         }
       ],
-      "orig": "Pinebridge devices must be returned within 7 business days after separation. This section is identified as PBC-IT-220-P01-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge devices must be returned within 7 business days after separation. This section is identified as PBC-IT-220-P01-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This policy establishes how Pinebridge Care assigns, protects, supports, and recovers company devices and system access. It connects employee responsibilities with manager, People Operations, and IT tasks throughout the work relationship.",
+      "text": "This policy establishes how Pinebridge Care assigns, protects, supports, and recovers company devices and system access. It connects employee responsibilities with manager, People Operations, and IT tasks throughout the work relationship."
     },
     {
       "self_ref": "#/texts/6",
@@ -370,19 +532,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
+            "t": 649.059,
+            "r": 83.35049999999998,
+            "b": 639.3465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            22
+            5
           ]
         }
       ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
+      "orig": "Scope",
+      "text": "Scope",
       "level": 1
     },
     {
@@ -398,50 +560,22 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 454.0184,
-            "b": 481.2156,
+            "t": 629.4793999999999,
+            "r": 465.7276999999997,
+            "b": 599.4819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            562
+            293
           ]
         }
       ],
-      "orig": "The access-removal queue is PBC-IAM-END. This section is identified as PBC-IT-220-P01-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The access-removal queue is PBC-IAM-END. This section is identified as PBC-IT-220-P01-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The policy applies to Pinebridge-owned computers, mobile devices, accessories, removable media, badges with technology functions, accounts, software access, and related records. It covers employees, contractors, and other authorized users to the extent equipment or access is assigned to them.",
+      "text": "The policy applies to Pinebridge-owned computers, mobile devices, accessories, removable media, badges with technology functions, accounts, software access, and related records. It covers employees, contractors, and other authorized users to the extent equipment or access is assigned to them."
     },
     {
       "self_ref": "#/texts/8",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 1,
-          "bbox": {
-            "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            36
-          ]
-        }
-      ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/9",
       "parent": {
         "$ref": "#/body"
       },
@@ -453,22 +587,268 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 444.3656,
-            "r": 466.834,
-            "b": 371.05559999999997,
+            "t": 592.0394,
+            "r": 476.82479999999964,
+            "b": 562.0418999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            583
+            247
           ]
         }
       ],
-      "orig": "Pinebridge does not use Northstar form or ticket identifiers. This section is identified as PBC-IT-220-P01-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge does not use Northstar form or ticket identifiers. This section is identified as PBC-IT-220-P01-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Personal devices may not be used for Pinebridge work unless a separate written standard and technical enrollment permit it. Approval to use one personal device does not authorize another device, account, storage service, or family-shared computer.",
+      "text": "Personal devices may not be used for Pinebridge work unless a separate written standard and technical enrollment permit it. Approval to use one personal device does not authorize another device, account, storage service, or family-shared computer."
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 556.179,
+            "r": 111.93149999999999,
+            "b": 546.4665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "Assignment",
+      "text": "Assignment",
+      "level": 1
     },
     {
       "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 536.5994,
+            "r": 468.99789999999973,
+            "b": 506.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            267
+          ]
+        }
+      ],
+      "orig": "IT issues equipment based on an approved workforce or service request. The assignment record identifies the user, asset tag, device type, accessories, issue date, and approving manager. The recipient checks the condition and reports missing or damaged items promptly.",
+      "text": "IT issues equipment based on an approved workforce or service request. The assignment record identifies the user, asset tag, device type, accessories, issue date, and approving manager. The recipient checks the condition and reports missing or damaged items promptly."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 499.1594,
+            "r": 469.93579999999963,
+            "b": 458.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            335
+          ]
+        }
+      ],
+      "orig": "Access is granted according to job duties and approved by the responsible business owner. Users receive individual accounts and authentication factors. Shared credentials, borrowed badges, and transfer of an assigned account are prohibited. A manager may request access but cannot instruct IT to bypass an application owner's approval.",
+      "text": "Access is granted according to job duties and approved by the responsible business owner. Users receive individual accounts and authentication factors. Shared credentials, borrowed badges, and transfer of an assigned account are prohibited. A manager may request access but cannot instruct IT to bypass an application owner's approval."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 452.139,
+            "r": 130.03349999999998,
+            "b": 442.42650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Acceptable Use",
+      "text": "Acceptable Use",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 432.55940000000004,
+            "r": 472.20169999999956,
+            "b": 402.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            319
+          ]
+        }
+      ],
+      "orig": "Devices and accounts support authorized Pinebridge business. Limited incidental use may not interfere with work, expose information, create unreasonable cost, or violate another rule. Users may not disable security tools, install unapproved software, attach unknown media, or alter configuration to avoid a restriction.",
+      "text": "Devices and accounts support authorized Pinebridge business. Limited incidental use may not interfere with work, expose information, create unreasonable cost, or violate another rule. Users may not disable security tools, install unapproved software, attach unknown media, or alter configuration to avoid a restriction."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 395.11940000000004,
+            "r": 481.40639999999956,
+            "b": 365.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            287
+          ]
+        }
+      ],
+      "orig": "Company information remains in approved systems. Users do not send files to personal email, consumer storage, or unapproved messaging services for convenience. Screens must be locked when unattended, and devices must be stored out of sight when left in a vehicle during necessary travel.",
+      "text": "Company information remains in approved systems. Users do not send files to personal email, consumer storage, or unapproved messaging services for convenience. Screens must be locked when unattended, and devices must be stored out of sight when left in a vehicle during necessary travel."
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 359.259,
+            "r": 159.2025,
+            "b": 349.54650000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Pinebridge Identifiers",
+      "text": "Pinebridge Identifiers",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 339.67940000000004,
+            "r": 452.3729999999996,
+            "b": 309.6819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            276
+          ]
+        }
+      ],
+      "orig": "Pinebridge does not use Northstar form or ticket identifiers. Staff must select Pinebridge queues and records even when another company's policy has a similar title. An unfamiliar NSH code should be reported to the IT Service Desk rather than copied into a Pinebridge request.",
+      "text": "Pinebridge does not use Northstar form or ticket identifiers. Staff must select Pinebridge queues and records even when another company's policy has a similar title. An unfamiliar NSH code should be reported to the IT Service Desk rather than copied into a Pinebridge request."
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 302.2394,
+            "r": 463.39539999999977,
+            "b": 283.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            178
+          ]
+        }
+      ],
+      "orig": "The Service Desk will identify the correct Pinebridge workflow and remove misleading references from reusable instructions when an outside identifier has entered local materials.",
+      "text": "The Service Desk will identify the correct Pinebridge workflow and remove misleading references from reusable instructions when an outside identifier has entered local materials."
+    },
+    {
+      "self_ref": "#/texts/18",
       "parent": {
         "$ref": "#/body"
       },
@@ -495,7 +875,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/19",
       "parent": {
         "$ref": "#/body"
       },
@@ -522,7 +902,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/20",
       "parent": {
         "$ref": "#/body"
       },
@@ -549,7 +929,7 @@
       "text": "PBC-IT-220"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/21",
       "parent": {
         "$ref": "#/body"
       },
@@ -576,7 +956,7 @@
       "text": "Device and Access Policy 2026"
     },
     {
-      "self_ref": "#/texts/14",
+      "self_ref": "#/texts/22",
       "parent": {
         "$ref": "#/body"
       },
@@ -588,23 +968,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 305.30999999999995,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 193.42200000000003,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            33
+            20
           ]
         }
       ],
-      "orig": "Device and Access Policy 2026 - 2",
-      "text": "Device and Access Policy 2026 - 2",
+      "orig": "Security and Support",
+      "text": "Security and Support",
       "level": 1
     },
     {
-      "self_ref": "#/texts/15",
+      "self_ref": "#/texts/23",
       "parent": {
         "$ref": "#/body"
       },
@@ -616,64 +996,9 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            23
-          ]
-        }
-      ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/16",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 454.0184,
-            "b": 615.8556,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            562
-          ]
-        }
-      ],
-      "orig": "The access-removal queue is PBC-IAM-END. This section is identified as PBC-IT-220-P02-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The access-removal queue is PBC-IAM-END. This section is identified as PBC-IT-220-P02-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/17",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 2,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
+            "t": 725.379,
+            "r": 140.5335,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -682,12 +1007,12 @@
           ]
         }
       ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
+      "orig": "Device Protection",
+      "text": "Device Protection",
       "level": 1
     },
     {
-      "self_ref": "#/texts/18",
+      "self_ref": "#/texts/24",
       "parent": {
         "$ref": "#/body"
       },
@@ -699,22 +1024,49 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 466.328,
-            "b": 505.6956,
+            "t": 705.7994,
+            "r": 457.9173999999999,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            583
+            303
           ]
         }
       ],
-      "orig": "Pinebridge does not use Northstar form or ticket identifiers. This section is identified as PBC-IT-220-P02-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge does not use Northstar form or ticket identifiers. This section is identified as PBC-IT-220-P02-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Users protect equipment from theft, impact, liquids, extreme temperature, and unauthorized handling. Laptops should travel as carry-on property and should not be left unattended in public. Home use requires a work area where family members and visitors cannot view company information or use the device.",
+      "text": "Users protect equipment from theft, impact, liquids, extreme temperature, and unauthorized handling. Laptops should travel as carry-on property and should not be left unattended in public. Home use requires a work area where family members and visitors cannot view company information or use the device."
     },
     {
-      "self_ref": "#/texts/19",
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 668.3593999999999,
+            "r": 465.2960999999998,
+            "b": 638.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            292
+          ]
+        }
+      ],
+      "orig": "Security settings, encryption, endpoint protection, screen locks, and management tools must remain enabled. IT may update or restart a device to address security or reliability needs. Users should save work in approved locations and complete requested restarts within the communicated window.",
+      "text": "Security settings, encryption, endpoint protection, screen locks, and management tools must remain enabled. IT may update or restart a device to address security or reliability needs. Users should save work in approved locations and complete requested restarts within the communicated window."
+    },
+    {
+      "self_ref": "#/texts/26",
       "parent": {
         "$ref": "#/body"
       },
@@ -726,23 +1078,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 228.53999999999996,
-            "b": 483.516,
+            "t": 632.499,
+            "r": 207.03000000000003,
+            "b": 622.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            30
           ]
         }
       ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
+      "orig": "Credentials and Authentication",
+      "text": "Credentials and Authentication",
       "level": 1
     },
     {
-      "self_ref": "#/texts/20",
+      "self_ref": "#/texts/27",
       "parent": {
         "$ref": "#/body"
       },
@@ -754,22 +1106,241 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 479.10679999999996,
-            "b": 395.5356,
+            "t": 612.9194,
+            "r": 478.2191999999995,
+            "b": 582.9218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            598
+            305
           ]
         }
       ],
-      "orig": "Pinebridge devices must be returned within 7 business days after separation. This section is identified as PBC-IT-220-P02-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge devices must be returned within 7 business days after separation. This section is identified as PBC-IT-220-P02-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Passwords, tokens, recovery codes, and authentication requests belong to the assigned user. No support worker or manager should ask an employee to disclose a password. Unexpected requests, repeated sign-in failures, or a suspected credential exposure are reported immediately through an approved IT route.",
+      "text": "Passwords, tokens, recovery codes, and authentication requests belong to the assigned user. No support worker or manager should ask an employee to disclose a password. Unexpected requests, repeated sign-in failures, or a suspected credential exposure are reported immediately through an approved IT route."
     },
     {
-      "self_ref": "#/texts/21",
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 577.059,
+            "r": 167.94899999999996,
+            "b": 567.3465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Loss, Theft, or Damage",
+      "text": "Loss, Theft, or Damage",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 557.4793999999999,
+            "r": 456.05819999999954,
+            "b": 527.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            316
+          ]
+        }
+      ],
+      "orig": "Report a missing or stolen device as soon as noticed. Give the asset type, last known location and time, circumstances, and a safe callback number. Do not delay while searching extensively or attempt to confront a suspected thief. IT may lock or erase a managed device and will coordinate any needed security review.",
+      "text": "Report a missing or stolen device as soon as noticed. Give the asset type, last known location and time, circumstances, and a safe callback number. Do not delay while searching extensively or attempt to confront a suspected thief. IT may lock or erase a managed device and will coordinate any needed security review."
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 520.0394,
+            "r": 462.0673999999996,
+            "b": 490.0419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            322
+          ]
+        }
+      ],
+      "orig": "Damage that could affect safe use-such as swelling, heat, exposed wiring, liquid exposure, or a broken power connector-requires the device to be powered down and disconnected when that can be done safely. The user contacts the IT Service Desk for handling instructions and does not ship a damaged battery without approval.",
+      "text": "Damage that could affect safe use-such as swelling, heat, exposed wiring, liquid exposure, or a broken power connector-requires the device to be powered down and disconnected when that can be done safely. The user contacts the IT Service Desk for handling instructions and does not ship a damaged battery without approval."
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 484.179,
+            "r": 143.44199999999998,
+            "b": 474.4665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Technical Support",
+      "text": "Technical Support",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 464.5994,
+            "r": 462.9803999999995,
+            "b": 434.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            281
+          ]
+        }
+      ],
+      "orig": "Support requests describe the device asset tag, business effect, error message, and troubleshooting already attempted. Screenshots should exclude unrelated information. Users must not give remote-control access to an unsolicited caller or install a tool from an unverified message.",
+      "text": "Support requests describe the device asset tag, business effect, error message, and troubleshooting already attempted. Screenshots should exclude unrelated information. Users must not give remote-control access to an unsolicited caller or install a tool from an unverified message."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 427.1594,
+            "r": 457.41939999999965,
+            "b": 397.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            255
+          ]
+        }
+      ],
+      "orig": "IT may provide a loaner when repair would materially interrupt authorized work and inventory is available. The loaner is tracked as a separate assignment and follows the same security and return requirements. Files are restored only from approved storage.",
+      "text": "IT may provide a loaner when repair would materially interrupt authorized work and inventory is available. The loaner is tracked as a separate assignment and follows the same security and return requirements. Files are restored only from approved storage."
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 391.299,
+            "r": 166.21649999999994,
+            "b": 381.5865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Inspection and Privacy",
+      "text": "Inspection and Privacy",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 371.7194,
+            "r": 479.1072999999996,
+            "b": 341.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            266
+          ]
+        }
+      ],
+      "orig": "Pinebridge may manage, inspect, preserve, or recover company devices and accounts for legitimate business, security, support, compliance, or legal reasons. Employees should not expect personal privacy in company systems beyond what applicable law and policy provide.",
+      "text": "Pinebridge may manage, inspect, preserve, or recover company devices and accounts for legitimate business, security, support, compliance, or legal reasons. Employees should not expect personal privacy in company systems beyond what applicable law and policy provide."
+    },
+    {
+      "self_ref": "#/texts/36",
       "parent": {
         "$ref": "#/body"
       },
@@ -796,7 +1367,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/37",
       "parent": {
         "$ref": "#/body"
       },
@@ -823,7 +1394,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/38",
       "parent": {
         "$ref": "#/body"
       },
@@ -850,7 +1421,7 @@
       "text": "PBC-IT-220"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/39",
       "parent": {
         "$ref": "#/body"
       },
@@ -877,7 +1448,7 @@
       "text": "Device and Access Policy 2026"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/40",
       "parent": {
         "$ref": "#/body"
       },
@@ -889,37 +1460,9 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 305.30999999999995,
-            "b": 726.975,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            33
-          ]
-        }
-      ],
-      "orig": "Device and Access Policy 2026 - 3",
-      "text": "Device and Access Policy 2026 - 3",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/26",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 3,
-          "bbox": {
-            "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 745.892,
+            "r": 268.90999999999997,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -928,39 +1471,12 @@
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "Access Changes and Separation",
+      "text": "Access Changes and Separation",
       "level": 1
     },
     {
-      "self_ref": "#/texts/27",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 3,
-          "bbox": {
-            "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 466.328,
-            "b": 615.8556,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            583
-          ]
-        }
-      ],
-      "orig": "Pinebridge does not use Northstar form or ticket identifiers. This section is identified as PBC-IT-220-P03-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge does not use Northstar form or ticket identifiers. This section is identified as PBC-IT-220-P03-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/28",
+      "self_ref": "#/texts/41",
       "parent": {
         "$ref": "#/body"
       },
@@ -972,9 +1488,310 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 146.544,
-            "b": 593.6759999999999,
+            "t": 725.379,
+            "r": 121.85399999999998,
+            "b": 715.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Role Changes",
+      "text": "Role Changes",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 705.7994,
+            "r": 482.8256999999996,
+            "b": 675.8018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            287
+          ]
+        }
+      ],
+      "orig": "Managers request access changes when an employee transfers, changes responsibilities, begins leave, or no longer needs a system. Application owners review whether access remains appropriate. IT removes access that is no longer justified and records the request, approval, and completion.",
+      "text": "Managers request access changes when an employee transfers, changes responsibilities, begins leave, or no longer needs a system. Application owners review whether access remains appropriate. IT removes access that is no longer justified and records the request, approval, and completion."
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 668.3593999999999,
+            "r": 469.4294999999995,
+            "b": 638.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            246
+          ]
+        }
+      ],
+      "orig": "An employee may not continue using access from a former role merely because it still works. Unneeded or excessive access should be reported to the manager or IT Service Desk. Temporary access must have a defined business reason and end condition.",
+      "text": "An employee may not continue using access from a former role merely because it still works. Unneeded or excessive access should be reported to the manager or IT Service Desk. Temporary access must have a defined business reason and end condition."
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 632.499,
+            "r": 141.111,
+            "b": 622.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Separation Notice",
+      "text": "Separation Notice",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 612.9194,
+            "r": 476.3765999999996,
+            "b": 582.9218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            309
+          ]
+        }
+      ],
+      "orig": "People Operations provides the effective separation details through the approved workforce process. The manager identifies company devices, shared resources, system ownership, delegated mail or files, and work that needs reassignment. IT schedules actions according to the separation type and approved timing.",
+      "text": "People Operations provides the effective separation details through the approved workforce process. The manager identifies company devices, shared resources, system ownership, delegated mail or files, and work that needs reassignment. IT schedules actions according to the separation type and approved timing."
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 575.4793999999999,
+            "r": 476.79989999999975,
+            "b": 545.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            319
+          ]
+        }
+      ],
+      "orig": "The access-removal queue is PBC-IAM-END. People Operations or an authorized manager submits the separation access request there with the effective time, worker identifier, manager, known accounts, and any preservation or transition instruction. General help tickets and email messages are not substitutes for the queue.",
+      "text": "The access-removal queue is PBC-IAM-END. People Operations or an authorized manager submits the separation access request there with the effective time, worker identifier, manager, known accounts, and any preservation or transition instruction. General help tickets and email messages are not substitutes for the queue."
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 539.619,
+            "r": 140.523,
+            "b": 529.9065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "Account Removal",
+      "text": "Account Removal",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 520.0394,
+            "r": 458.80549999999965,
+            "b": 478.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            337
+          ]
+        }
+      ],
+      "orig": "IT disables interactive access at the authorized effective time and addresses sessions, tokens, remote connections, application accounts, group membership, and administrative privileges. Business owners confirm specialized systems. Mail or files are transferred only when authorized and never by sharing the departing user's credentials.",
+      "text": "IT disables interactive access at the authorized effective time and addresses sessions, tokens, remote connections, application accounts, group membership, and administrative privileges. Business owners confirm specialized systems. Mail or files are transferred only when authorized and never by sharing the departing user's credentials."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 473.019,
+            "r": 189.53699999999998,
+            "b": 463.3065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Device Return Requirement",
+      "text": "Device Return Requirement",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 453.43940000000003,
+            "r": 458.86359999999974,
+            "b": 423.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            316
+          ]
+        }
+      ],
+      "orig": "Pinebridge devices must be returned within 7 business days after separation. The period is measured using business days, not calendar days. People Operations and IT provide the return location, shipping method, and list of assigned property. A manager's desire to collect items later does not extend the requirement.",
+      "text": "Pinebridge devices must be returned within 7 business days after separation. The period is measured using business days, not calendar days. People Operations and IT provide the return location, shipping method, and list of assigned property. A manager's desire to collect items later does not extend the requirement."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 415.99940000000004,
+            "r": 456.0332999999997,
+            "b": 386.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            298
+          ]
+        }
+      ],
+      "orig": "Returned property includes the computer or mobile device, power equipment, security keys, docks, and other assigned accessories. The former user retains the carrier receipt or in-person handoff confirmation. Company files may not be erased, copied to personal storage, or withheld during a dispute.",
+      "text": "Returned property includes the computer or mobile device, power equipment, security keys, docks, and other assigned accessories. The former user retains the carrier receipt or in-person handoff confirmation. Company files may not be erased, copied to personal storage, or withheld during a dispute."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 380.139,
+            "r": 138.77999999999997,
+            "b": 370.42650000000003,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -983,12 +1800,12 @@
           ]
         }
       ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
+      "orig": "Return Obstacles",
+      "text": "Return Obstacles",
       "level": 1
     },
     {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/53",
       "parent": {
         "$ref": "#/body"
       },
@@ -1000,77 +1817,22 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 478.6008,
-            "b": 505.6956,
+            "t": 360.55940000000004,
+            "r": 435.30819999999954,
+            "b": 330.5619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            598
+            297
           ]
         }
       ],
-      "orig": "Pinebridge devices must be returned within 7 business days after separation. This section is identified as PBC-IT-220-P03-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge devices must be returned within 7 business days after separation. This section is identified as PBC-IT-220-P03-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "If travel, weather, disability, shipping availability, or another genuine barrier may prevent timely return, contact the IT Service Desk before the deadline. IT records alternate instructions or escalates the issue. Silence or an informal conversation with a coworker is not an approved extension.",
+      "text": "If travel, weather, disability, shipping availability, or another genuine barrier may prevent timely return, contact the IT Service Desk before the deadline. IT records alternate instructions or escalates the issue. Silence or an informal conversation with a coworker is not an approved extension."
     },
     {
-      "self_ref": "#/texts/30",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 3,
-          "bbox": {
-            "l": 51.84,
-            "t": 494.616,
-            "r": 107.84399999999998,
-            "b": 483.516,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            11
-          ]
-        }
-      ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/31",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 3,
-          "bbox": {
-            "l": 54.72,
-            "t": 468.8456,
-            "r": 454.5244,
-            "b": 395.5356,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            562
-          ]
-        }
-      ],
-      "orig": "The access-removal queue is PBC-IAM-END. This section is identified as PBC-IT-220-P03-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The access-removal queue is PBC-IAM-END. This section is identified as PBC-IT-220-P03-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/54",
       "parent": {
         "$ref": "#/body"
       },
@@ -1097,7 +1859,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/55",
       "parent": {
         "$ref": "#/body"
       },
@@ -1124,7 +1886,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/56",
       "parent": {
         "$ref": "#/body"
       },
@@ -1151,7 +1913,7 @@
       "text": "PBC-IT-220"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/57",
       "parent": {
         "$ref": "#/body"
       },
@@ -1178,7 +1940,7 @@
       "text": "Device and Access Policy 2026"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/58",
       "parent": {
         "$ref": "#/body"
       },
@@ -1190,23 +1952,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 305.30999999999995,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 305.4919999999999,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            33
+            38
           ]
         }
       ],
-      "orig": "Device and Access Policy 2026 - 4",
-      "text": "Device and Access Policy 2026 - 4",
+      "orig": "Recovery, Verification, and Escalation",
+      "text": "Recovery, Verification, and Escalation",
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/59",
       "parent": {
         "$ref": "#/body"
       },
@@ -1218,23 +1980,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 207.61800000000005,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            15
+            28
           ]
         }
       ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
+      "orig": "Receiving Returned Equipment",
+      "text": "Receiving Returned Equipment",
       "level": 1
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/60",
       "parent": {
         "$ref": "#/body"
       },
@@ -1246,22 +2008,49 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 478.6008,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 465.3043999999997,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            598
+            317
           ]
         }
       ],
-      "orig": "Pinebridge devices must be returned within 7 business days after separation. This section is identified as PBC-IT-220-P04-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge devices must be returned within 7 business days after separation. This section is identified as PBC-IT-220-P04-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Authorized receiving staff match the package or handoff to the asset record, note included accessories, and record visible condition without opening or powering unsafe equipment. The handoff confirmation is linked to the separation request. Unexpected personal property is set aside and referred to People Operations.",
+      "text": "Authorized receiving staff match the package or handoff to the asset record, note included accessories, and record visible condition without opening or powering unsafe equipment. The handoff confirmation is linked to the separation request. Unexpected personal property is set aside and referred to People Operations."
     },
     {
-      "self_ref": "#/texts/39",
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 668.3593999999999,
+            "r": 457.88419999999974,
+            "b": 638.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            220
+          ]
+        }
+      ],
+      "orig": "IT quarantines the device until access removal and preservation needs are confirmed. Technicians do not immediately reissue, wipe, or repair equipment that is subject to a legal, compliance, security, or management hold.",
+      "text": "IT quarantines the device until access removal and preservation needs are confirmed. Technicians do not immediately reissue, wipe, or repair equipment that is subject to a legal, compliance, security, or management hold."
+    },
+    {
+      "self_ref": "#/texts/62",
       "parent": {
         "$ref": "#/body"
       },
@@ -1273,9 +2062,119 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
+            "t": 632.499,
+            "r": 175.54049999999995,
+            "b": 622.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Sanitization and Reissue",
+      "text": "Sanitization and Reissue",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 612.9194,
+            "r": 460.2164999999996,
+            "b": 582.9218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            261
+          ]
+        }
+      ],
+      "orig": "After release from any hold, IT uses the approved sanitization and build process. Successful erase or rebuild evidence is retained with the asset record. A device passes security, hardware, update, and enrollment checks before it returns to available inventory.",
+      "text": "After release from any hold, IT uses the approved sanitization and build process. Successful erase or rebuild evidence is retained with the asset record. A device passes security, hardware, update, and enrollment checks before it returns to available inventory."
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 577.059,
+            "r": 158.62499999999997,
+            "b": 567.3465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Verification Checklist",
+      "text": "Verification Checklist",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 557.4793999999999,
+            "r": 460.1915999999996,
+            "b": 516.3218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            339
+          ]
+        }
+      ],
+      "orig": "For a separation, IT verifies that PBC-IAM-END reflects the authorized effective time, major accounts are disabled, active sessions are addressed, specialized owners responded, equipment is accounted for, and unresolved items have an assigned owner. Completion means every applicable step is confirmed or clearly left open with escalation.",
+      "text": "For a separation, IT verifies that PBC-IAM-END reflects the authorized effective time, major accounts are disabled, active sessions are addressed, specialized owners responded, equipment is accounted for, and unresolved items have an assigned owner. Completion means every applicable step is confirmed or clearly left open with escalation."
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 510.459,
+            "r": 140.53349999999998,
+            "b": 500.7465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1284,12 +2183,12 @@
           ]
         }
       ],
-      "orig": "Related policies",
-      "text": "Related policies",
+      "orig": "Overdue Property",
+      "text": "Overdue Property",
       "level": 1
     },
     {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/67",
       "parent": {
         "$ref": "#/body"
       },
@@ -1301,22 +2200,22 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 454.0184,
-            "b": 505.6956,
+            "t": 490.87940000000003,
+            "r": 465.31269999999967,
+            "b": 449.7219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            562
+            343
           ]
         }
       ],
-      "orig": "The access-removal queue is PBC-IAM-END. This section is identified as PBC-IT-220-P04-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The access-removal queue is PBC-IAM-END. This section is identified as PBC-IT-220-P04-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "When the 7-business-day period passes without confirmed return or approved alternate instructions, IT records the item as overdue and notifies the former manager and People Operations. Those functions coordinate further communication and recovery. IT may apply protective technical controls but does not negotiate repayment or threaten action.",
+      "text": "When the 7-business-day period passes without confirmed return or approved alternate instructions, IT records the item as overdue and notifies the former manager and People Operations. Those functions coordinate further communication and recovery. IT may apply protective technical controls but does not negotiate repayment or threaten action."
     },
     {
-      "self_ref": "#/texts/41",
+      "self_ref": "#/texts/68",
       "parent": {
         "$ref": "#/body"
       },
@@ -1328,23 +2227,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
+            "t": 443.859,
+            "r": 206.48399999999992,
+            "b": 434.1465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            20
+            29
           ]
         }
       ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
+      "orig": "Failed or Late Access Removal",
+      "text": "Failed or Late Access Removal",
       "level": 1
     },
     {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/69",
       "parent": {
         "$ref": "#/body"
       },
@@ -1356,22 +2255,132 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 466.834,
-            "b": 395.5356,
+            "t": 424.2794,
+            "r": 463.9099999999998,
+            "b": 394.2819,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            583
+            328
           ]
         }
       ],
-      "orig": "Pinebridge does not use Northstar form or ticket identifiers. This section is identified as PBC-IT-220-P04-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge does not use Northstar form or ticket identifiers. This section is identified as PBC-IT-220-P04-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Any account that remains usable after its authorized disablement time is treated as an access incident. IT disables the access, preserves relevant logs, and notifies Information Security. If business operations were affected or records require compliance review, the responsible function opens the appropriate additional record.",
+      "text": "Any account that remains usable after its authorized disablement time is treated as an access incident. IT disables the access, preserves relevant logs, and notifies Information Security. If business operations were affected or records require compliance review, the responsible function opens the appropriate additional record."
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 388.419,
+            "r": 104.36099999999998,
+            "b": 378.7065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "Escalation",
+      "text": "Escalation",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 368.8394,
+            "r": 466.64899999999955,
+            "b": 327.6819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            343
+          ]
+        }
+      ],
+      "orig": "Information Security leads suspected unauthorized access, credential use, or tampering. People Operations handles former-worker communication and workforce questions. Compliance or Legal directs preservation. Facilities supports physical access items and site property. The IT Service Desk coordinates routine support and records the handoffs.",
+      "text": "Information Security leads suspected unauthorized access, credential use, or tampering. People Operations handles former-worker communication and workforce questions. Compliance or Legal directs preservation. Facilities supports physical access items and site property. The IT Service Desk coordinates routine support and records the handoffs."
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 321.81899999999996,
+            "r": 151.60049999999995,
+            "b": 312.1065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Exception Authority",
+      "text": "Exception Authority",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 302.2394,
+            "r": 467.13869999999963,
+            "b": 272.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            265
+          ]
+        }
+      ],
+      "orig": "The IT Director may approve a documented operational exception to device handling. Application owners control their access approvals. No exception permits credential sharing, unauthorized retention of company information, or disregard of a preservation instruction.",
+      "text": "The IT Director may approve a documented operational exception to device handling. Application owners control their access approvals. No exception permits credential sharing, unauthorized retention of company information, or disregard of a preservation instruction."
+    },
+    {
+      "self_ref": "#/texts/74",
       "parent": {
         "$ref": "#/body"
       },
@@ -1398,7 +2407,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/75",
       "parent": {
         "$ref": "#/body"
       },
@@ -1425,7 +2434,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/76",
       "parent": {
         "$ref": "#/body"
       },
@@ -1452,7 +2461,7 @@
       "text": "PBC-IT-220"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/77",
       "parent": {
         "$ref": "#/body"
       },
@@ -1479,7 +2488,7 @@
       "text": "Device and Access Policy 2026"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/78",
       "parent": {
         "$ref": "#/body"
       },
@@ -1491,23 +2500,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 305.30999999999995,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 271.248,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            33
+            30
           ]
         }
       ],
-      "orig": "Device and Access Policy 2026 - 5",
-      "text": "Device and Access Policy 2026 - 5",
+      "orig": "Roles, Records, and Governance",
+      "text": "Roles, Records, and Governance",
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/79",
       "parent": {
         "$ref": "#/body"
       },
@@ -1519,119 +2528,9 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            27
-          ]
-        }
-      ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/49",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 5,
-          "bbox": {
-            "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 454.0184,
-            "b": 615.8556,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            562
-          ]
-        }
-      ],
-      "orig": "The access-removal queue is PBC-IAM-END. This section is identified as PBC-IT-220-P05-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The access-removal queue is PBC-IAM-END. This section is identified as PBC-IT-220-P05-A. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/50",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 5,
-          "bbox": {
-            "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            14
-          ]
-        }
-      ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
-      "level": 1
-    },
-    {
-      "self_ref": "#/texts/51",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [
-        {
-          "page_no": 5,
-          "bbox": {
-            "l": 54.72,
-            "t": 579.0056,
-            "r": 466.328,
-            "b": 505.6956,
-            "coord_origin": "BOTTOMLEFT"
-          },
-          "charspan": [
-            0,
-            583
-          ]
-        }
-      ],
-      "orig": "Pinebridge does not use Northstar form or ticket identifiers. This section is identified as PBC-IT-220-P05-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge does not use Northstar form or ticket identifiers. This section is identified as PBC-IT-220-P05-B. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
-    },
-    {
-      "self_ref": "#/texts/52",
-      "parent": {
-        "$ref": "#/body"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "section_header",
-      "prov": [
-        {
-          "page_no": 5,
-          "bbox": {
-            "l": 51.84,
-            "t": 494.616,
-            "r": 183.19199999999995,
-            "b": 483.516,
+            "t": 725.379,
+            "r": 158.62500000000003,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1640,12 +2539,12 @@
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "User Responsibilities",
+      "text": "User Responsibilities",
       "level": 1
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/80",
       "parent": {
         "$ref": "#/body"
       },
@@ -1657,22 +2556,606 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 479.10679999999996,
-            "b": 395.5356,
+            "t": 705.7994,
+            "r": 464.83129999999943,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            598
+            275
           ]
         }
       ],
-      "orig": "Pinebridge devices must be returned within 7 business days after separation. This section is identified as PBC-IT-220-P05-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Pinebridge devices must be returned within 7 business days after separation. This section is identified as PBC-IT-220-P05-C. The information-technology owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Users safeguard assigned property, use only authorized accounts and tools, report security or support concerns promptly, and return equipment as directed. They keep assignment details current and cooperate with updates, inventory checks, access reviews, and separation steps.",
+      "text": "Users safeguard assigned property, use only authorized accounts and tools, report security or support concerns promptly, and return equipment as directed. They keep assignment details current and cooperate with updates, inventory checks, access reviews, and separation steps."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/81",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 669.939,
+            "r": 178.45950000000005,
+            "b": 660.2265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Manager Responsibilities",
+      "text": "Manager Responsibilities",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 650.3593999999999,
+            "r": 471.7534999999996,
+            "b": 620.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            274
+          ]
+        }
+      ],
+      "orig": "Managers approve legitimate equipment and access needs, review access when duties change, identify company property, and initiate timely transitions. They do not collect passwords, repurpose a departing worker's account, or promise a return extension outside the IT process.",
+      "text": "Managers approve legitimate equipment and access needs, review access when duties change, identify company property, and initiate timely transitions. They do not collect passwords, repurpose a departing worker's account, or promise a return extension outside the IT process."
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 614.499,
+            "r": 261.90300000000013,
+            "b": 604.7865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "People Operations and IT Responsibilities",
+      "text": "People Operations and IT Responsibilities",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 594.9194,
+            "r": 473.11469999999963,
+            "b": 553.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            353
+          ]
+        }
+      ],
+      "orig": "People Operations supplies authoritative workforce events and coordinates employee or former-worker communications. IT maintains asset assignments, fulfills approved access, supports devices, executes access removal, receives returns, and validates sanitization. Information Security responds to suspected compromise and establishes protective controls.",
+      "text": "People Operations supplies authoritative workforce events and coordinates employee or former-worker communications. IT maintains asset assignments, fulfills approved access, supports devices, executes access removal, receives returns, and validates sanitization. Information Security responds to suspected compromise and establishes protective controls."
+    },
+    {
+      "self_ref": "#/texts/85",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 547.899,
+            "r": 93.85050000000001,
+            "b": 538.1865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            7
+          ]
+        }
+      ],
+      "orig": "Records",
+      "text": "Records",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 528.3194,
+            "r": 449.1193999999997,
+            "b": 487.1619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            328
+          ]
+        }
+      ],
+      "orig": "The authoritative record includes the assignment, asset identifier, access approvals, role changes, support history when relevant, PBC-IAM-END separation request, disablement evidence, return confirmation, holds, sanitization, and final disposition. Records are stored in approved systems under the corporate retention schedule.",
+      "text": "The authoritative record includes the assignment, asset identifier, access approvals, role changes, support history when relevant, PBC-IAM-END separation request, disablement evidence, return confirmation, holds, sanitization, and final disposition. Records are stored in approved systems under the corporate retention schedule."
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 481.299,
+            "r": 93.26249999999997,
+            "b": 471.5865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "Training",
+      "text": "Training",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 461.7194,
+            "r": 472.20169999999973,
+            "b": 431.7219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            262
+          ]
+        }
+      ],
+      "orig": "New users receive device and access expectations during onboarding and complete required security awareness. Managers receive guidance on access requests, role changes, separation notice, and the distinction between business-data transfer and credential sharing.",
+      "text": "New users receive device and access expectations during onboarding and complete required security awareness. Managers receive guidance on access requests, role changes, separation notice, and the distinction between business-data transfer and credential sharing."
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 425.859,
+            "r": 149.8575,
+            "b": 416.1465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Related Documents",
+      "text": "Related Documents",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 406.2794,
+            "r": 210.63550000000006,
+            "b": 398.6019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "- PBC-HR-101, Employee Handbook 2026",
+      "text": "PBC-HR-101, Employee Handbook 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 391.1594,
+            "r": 249.83640000000014,
+            "b": 383.4819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            49
+          ]
+        }
+      ],
+      "orig": "- PBC-IT-520, Privileged Account Recovery Runbook",
+      "text": "PBC-IT-520, Privileged Account Recovery Runbook",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 376.0394,
+            "r": 259.51420000000013,
+            "b": 368.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            51
+          ]
+        }
+      ],
+      "orig": "- PBC-TRN-110, Security Awareness Training Standard",
+      "text": "PBC-TRN-110, Security Awareness Training Standard",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 360.9194,
+            "r": 273.3752000000001,
+            "b": 353.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            56
+          ]
+        }
+      ],
+      "orig": "- PBC-COMP-310, Incident Reporting and Notification 2026",
+      "text": "PBC-COMP-310, Incident Reporting and Notification 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 347.37899999999996,
+            "r": 134.69549999999998,
+            "b": 337.6665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Revision History",
+      "text": "Revision History",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 289.719,
+            "r": 143.421,
+            "b": 280.0065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Document Control",
+      "text": "Document Control",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 270.1394,
+            "r": 464.82299999999975,
+            "b": 240.14190000000008,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            253
+          ]
+        }
+      ],
+      "orig": "The IT Director owns this policy. IT and People Operations review it annually and after a material access-removal failure, asset-loss trend, or change in separation processing. Questions about an assigned item or access record go to the IT Service Desk.",
+      "text": "The IT Director owns this policy. IT and People Operations review it annually and after a material access-removal failure, asset-loss trend, or change in separation processing. Questions about an assigned item or access record go to the IT Service Desk."
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 234.279,
+            "r": 138.20250000000001,
+            "b": 224.56650000000002,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Inventory Review",
+      "text": "Inventory Review",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 214.69939999999997,
+            "r": 465.27119999999957,
+            "b": 184.70190000000002,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            308
+          ]
+        }
+      ],
+      "orig": "IT periodically compares device assignments with workforce status, physical inventory, support records, and the access-removal queue. Unexplained differences are assigned for investigation. A missing check-in, stale owner, or duplicate asset record is corrected with evidence rather than by deleting history.",
+      "text": "IT periodically compares device assignments with workforce status, physical inventory, support records, and the access-removal queue. Unexplained differences are assigned for investigation. A missing check-in, stale owner, or duplicate asset record is corrected with evidence rather than by deleting history."
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 177.25940000000003,
+            "r": 473.6126999999995,
+            "b": 147.26189999999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            285
+          ]
+        }
+      ],
+      "orig": "Managers support these reviews by confirming who holds shared equipment and whether an assigned item is still needed. Users respond to inventory confirmations and present the asset tag when requested. Information Security reviews discrepancies that suggest unauthorized use or removal.",
+      "text": "Managers support these reviews by confirming who holds shared equipment and whether an assigned item is still needed. Users respond to inventory confirmations and present the asset tag when requested. Information Security reviews discrepancies that suggest unauthorized use or removal."
+    },
+    {
+      "self_ref": "#/texts/100",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 141.399,
+            "r": 133.54049999999998,
+            "b": 131.68650000000002,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "Secure Disposal",
+      "text": "Secure Disposal",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/101",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 121.81939999999997,
+            "r": 454.70529999999957,
+            "b": 91.82190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            256
+          ]
+        }
+      ],
+      "orig": "Equipment that cannot be reused is sanitized and transferred to an approved disposal provider. IT retains the asset disposition and destruction evidence. Employees and departments may not donate, discard, sell, or repurpose company technology on their own.",
+      "text": "Equipment that cannot be reused is sanitized and transferred to an approved disposal provider. IT retains the asset disposition and destruction evidence. Employees and departments may not donate, discard, sell, or repurpose company technology on their own."
+    },
+    {
+      "self_ref": "#/texts/102",
       "parent": {
         "$ref": "#/body"
       },
@@ -1699,7 +3182,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/103",
       "parent": {
         "$ref": "#/body"
       },
@@ -1727,7 +3210,370 @@
     }
   ],
   "pictures": [],
-  "tables": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.06427001953125,
+            "t": 323.1123962402344,
+            "r": 561.3177490234375,
+            "b": 287.2292175292969,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 474.993,
+              "r": 79.76100000000001,
+              "b": 481.0055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 474.993,
+              "r": 221.3035,
+              "b": 481.0055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 474.993,
+              "r": 336.807,
+              "b": 481.0055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Summary",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 436.08000000000004,
+              "t": 474.993,
+              "r": 455.2225,
+              "b": 481.0055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Owner",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 488.293,
+              "r": 74.71700000000001,
+              "b": 494.3055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2026.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 181.92000000000002,
+              "t": 488.293,
+              "r": 215.161,
+              "b": 494.3055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2026-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.0,
+              "t": 488.293,
+              "r": 441.85850000000005,
+              "b": 501.6055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Set the device-return period at 7 business days and designated PBC-IAM-END. IT",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 443.66550000000007,
+              "t": 488.293,
+              "r": 466.41550000000007,
+              "b": 494.3055,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Director",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 4,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 474.993,
+                "r": 79.76100000000001,
+                "b": 481.0055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 474.993,
+                "r": 221.3035,
+                "b": 481.0055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 474.993,
+                "r": 336.807,
+                "b": 481.0055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Summary",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 436.08000000000004,
+                "t": 474.993,
+                "r": 455.2225,
+                "b": 481.0055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Owner",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 488.293,
+                "r": 74.71700000000001,
+                "b": 494.3055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2026.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 181.92000000000002,
+                "t": 488.293,
+                "r": 215.161,
+                "b": 494.3055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2026-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.0,
+                "t": 488.293,
+                "r": 441.85850000000005,
+                "b": 501.6055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Set the device-return period at 7 business days and designated PBC-IAM-END. IT",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 443.66550000000007,
+                "t": 488.293,
+                "r": 466.41550000000007,
+                "b": 494.3055,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Director",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
   "key_value_items": [],
   "form_items": [],
   "pages": {

@@ -4,7 +4,7 @@
   "name": "NSH-IT-310",
   "origin": {
     "mimetype": "application/pdf",
-    "binary_hash": 13533766534272977455,
+    "binary_hash": 11839313697230259657,
     "filename": "NSH-IT-310.pdf"
   },
   "furniture": {
@@ -96,25 +96,7 @@
         "$ref": "#/texts/25"
       },
       {
-        "$ref": "#/texts/26"
-      },
-      {
-        "$ref": "#/texts/27"
-      },
-      {
-        "$ref": "#/texts/28"
-      },
-      {
-        "$ref": "#/texts/29"
-      },
-      {
-        "$ref": "#/texts/30"
-      },
-      {
-        "$ref": "#/texts/31"
-      },
-      {
-        "$ref": "#/texts/32"
+        "$ref": "#/groups/0"
       },
       {
         "$ref": "#/texts/33"
@@ -184,13 +166,201 @@
       },
       {
         "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/texts/87"
+      },
+      {
+        "$ref": "#/texts/88"
+      },
+      {
+        "$ref": "#/texts/89"
+      },
+      {
+        "$ref": "#/texts/90"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/96"
+      },
+      {
+        "$ref": "#/texts/97"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/98"
+      },
+      {
+        "$ref": "#/texts/99"
+      },
+      {
+        "$ref": "#/texts/100"
+      },
+      {
+        "$ref": "#/texts/101"
       }
     ],
     "content_layer": "body",
     "name": "_root_",
     "label": "unspecified"
   },
-  "groups": [],
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/26"
+        },
+        {
+          "$ref": "#/texts/27"
+        },
+        {
+          "$ref": "#/texts/28"
+        },
+        {
+          "$ref": "#/texts/29"
+        },
+        {
+          "$ref": "#/texts/30"
+        },
+        {
+          "$ref": "#/texts/31"
+        },
+        {
+          "$ref": "#/texts/32"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/91"
+        },
+        {
+          "$ref": "#/texts/92"
+        },
+        {
+          "$ref": "#/texts/93"
+        },
+        {
+          "$ref": "#/texts/94"
+        },
+        {
+          "$ref": "#/texts/95"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
   "texts": [
     {
       "self_ref": "#/texts/0",
@@ -259,9 +429,9 @@
           "page_no": 1,
           "bbox": {
             "l": 124.313,
-            "t": 736.0394,
+            "t": 741.7994,
             "r": 487.6869999999995,
-            "b": 728.3619,
+            "b": 734.1219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -287,9 +457,9 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 716.37,
-            "r": 289.40999999999997,
-            "b": 702.495,
+            "t": 725.0120000000001,
+            "r": 273.572,
+            "b": 712.062,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -315,19 +485,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 690.456,
-            "r": 167.196,
-            "b": 679.356,
+            "t": 704.499,
+            "r": 93.85049999999998,
+            "b": 694.7865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            19
+            7
           ]
         }
       ],
-      "orig": "Scope and authority",
-      "text": "Scope and authority",
+      "orig": "Purpose",
+      "text": "Purpose",
       "level": 1
     },
     {
@@ -343,19 +513,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 664.6856,
-            "r": 468.4071999999999,
-            "b": 591.3756,
+            "t": 684.9194,
+            "r": 474.0691999999996,
+            "b": 654.9218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            598
+            296
           ]
         }
       ],
-      "orig": "Suspected credential exposure is filed as SEC-P2 within one hour of discovery. This section is identified as NSH-IT-310-P01-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Suspected credential exposure is filed as SEC-P2 within one hour of discovery. This section is identified as NSH-IT-310-P01-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "This standard defines how Information Technology and Compliance personnel open, classify, and route suspected information-security events. Timely intake allows the Security team to preserve useful evidence and apply containment while operational owners continue approved business-continuity work.",
+      "text": "This standard defines how Information Technology and Compliance personnel open, classify, and route suspected information-security events. Timely intake allows the Security team to preserve useful evidence and apply containment while operational owners continue approved business-continuity work."
     },
     {
       "self_ref": "#/texts/6",
@@ -370,19 +540,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 580.2959999999999,
-            "r": 193.88399999999996,
-            "b": 569.1959999999999,
+            "t": 649.059,
+            "r": 83.35049999999998,
+            "b": 639.3465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            22
+            5
           ]
         }
       ],
-      "orig": "Ownership and audience",
-      "text": "Ownership and audience",
+      "orig": "Scope",
+      "text": "Scope",
       "level": 1
     },
     {
@@ -398,19 +568,19 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 554.5255999999999,
-            "r": 462.2707999999999,
-            "b": 481.2156,
+            "t": 629.4793999999999,
+            "r": 456.98779999999965,
+            "b": 588.3218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            579
+            385
           ]
         }
       ],
-      "orig": "The IT ticket does not replace compliance form NSH-FRM-310. This section is identified as NSH-IT-310-P01-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The IT ticket does not replace compliance form NSH-FRM-310. This section is identified as NSH-IT-310-P01-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The standard covers suspected credential exposure, unauthorized account use, malware alerts, lost company technology, insecure data transfer, unexpected administrative changes, and attempts to bypass technical controls. It governs the initial security ticket and handoff. It does not determine employment action, regulatory notice, insurance coverage, or final incident classification.",
+      "text": "The standard covers suspected credential exposure, unauthorized account use, malware alerts, lost company technology, insecure data transfer, unexpected administrative changes, and attempts to bypass technical controls. It governs the initial security ticket and handoff. It does not determine employment action, regulatory notice, insurance coverage, or final incident classification."
     },
     {
       "self_ref": "#/texts/8",
@@ -425,19 +595,19 @@
           "page_no": 1,
           "bbox": {
             "l": 51.84,
-            "t": 470.13599999999997,
-            "r": 253.21200000000002,
-            "b": 459.036,
+            "t": 582.459,
+            "r": 106.09349999999998,
+            "b": 572.7465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            36
+            11
           ]
         }
       ],
-      "orig": "How to identify the current revision",
-      "text": "How to identify the current revision",
+      "orig": "Definitions",
+      "text": "Definitions",
       "level": 1
     },
     {
@@ -453,22 +623,213 @@
           "page_no": 1,
           "bbox": {
             "l": 54.72,
-            "t": 444.3656,
-            "r": 462.2248,
-            "b": 371.05559999999997,
+            "t": 562.8793999999999,
+            "r": 458.8386999999996,
+            "b": 521.7219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            563
+            404
           ]
         }
       ],
-      "orig": "Containment notes use event code IR-NOTE-6. This section is identified as NSH-IT-310-P01-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Containment notes use event code IR-NOTE-6. This section is identified as NSH-IT-310-P01-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "A security event is an observable occurrence that may affect confidentiality, integrity, or availability. A security incident is an event that Security has assessed and accepted for managed response. Discovery is the time a Northstar worker or monitoring function first recognizes facts that reasonably indicate a possible event. Containment is an action intended to limit further exposure or disruption.",
+      "text": "A security event is an observable occurrence that may affect confidentiality, integrity, or availability. A security incident is an event that Security has assessed and accepted for managed response. Discovery is the time a Northstar worker or monitoring function first recognizes facts that reasonably indicate a possible event. Containment is an action intended to limit further exposure or disruption."
     },
     {
       "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 515.859,
+            "r": 121.2765,
+            "b": 506.1465,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "Intake priority",
+      "text": "Intake priority",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 496.2794,
+            "r": 467.1386999999997,
+            "b": 466.2819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            319
+          ]
+        }
+      ],
+      "orig": "Suspected credential exposure is filed as SEC-P2 within one hour of discovery. The one-hour period is an intake requirement, not a promise that the investigation will finish in that time. When complete facts are unavailable, the reporter opens the ticket with what is known and adds reliable information as it develops.",
+      "text": "Suspected credential exposure is filed as SEC-P2 within one hour of discovery. The one-hour period is an intake requirement, not a promise that the investigation will finish in that time. When complete facts are unavailable, the reporter opens the ticket with what is known and adds reliable information as it develops."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 458.8394,
+            "r": 467.59519999999975,
+            "b": 428.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            304
+          ]
+        }
+      ],
+      "orig": "Examples include a password entered into an imitation sign-in page, an unrecognized MFA approval, credentials found in a public repository, a security key lost with identifying information, or a report that another person used the account. A password change alone does not satisfy the intake requirement.",
+      "text": "Examples include a password entered into an imitation sign-in page, an unrecognized MFA approval, credentials found in a public repository, a security key lost with identifying information, or a report that another person used the account. A password change alone does not satisfy the intake requirement."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 51.84,
+            "t": 422.979,
+            "r": 186.62849999999997,
+            "b": 413.2665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "Immediate reporter actions",
+      "text": "Immediate reporter actions",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 403.3994,
+            "r": 476.3433999999997,
+            "b": 362.2419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            417
+          ]
+        }
+      ],
+      "orig": "The reporter stops the suspicious activity, avoids deleting messages or files, and contacts the Security channel. If safe, the user disconnects an affected device from ordinary network access but does not power it off unless instructed or there is a physical hazard. Screenshots, message headers, URLs, and approximate times may be useful; secrets and unrelated personal material should not be copied into the ticket.",
+      "text": "The reporter stops the suspicious activity, avoids deleting messages or files, and contacts the Security channel. If safe, the user disconnects an affected device from ordinary network access but does not power it off unless instructed or there is a physical hazard. Screenshots, message headers, URLs, and approximate times may be useful; secrets and unrelated personal material should not be copied into the ticket."
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 354.7994,
+            "r": 395.15279999999973,
+            "b": 335.9619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            174
+          ]
+        }
+      ],
+      "orig": "Urgent threats to physical safety follow emergency procedures first. This standard addresses information-security coordination and does not direct medical or clinical action.",
+      "text": "Urgent threats to physical safety follow emergency procedures first. This standard addresses information-security coordination and does not direct medical or clinical action."
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.72,
+            "t": 328.5194,
+            "r": 456.0581999999996,
+            "b": 309.6819,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            199
+          ]
+        }
+      ],
+      "orig": "An intake record may be opened by the reporter, Service Desk, monitoring team, or responder. Regardless of origin, the case preserves the earliest reliable discovery time and names the current owner.",
+      "text": "An intake record may be opened by the reporter, Service Desk, monitoring team, or responder. Regardless of origin, the case preserves the earliest reliable discovery time and names the current owner."
+    },
+    {
+      "self_ref": "#/texts/17",
       "parent": {
         "$ref": "#/body"
       },
@@ -495,7 +856,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/18",
       "parent": {
         "$ref": "#/body"
       },
@@ -522,7 +883,7 @@
       "text": "Page 1 of 5"
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/19",
       "parent": {
         "$ref": "#/body"
       },
@@ -549,7 +910,7 @@
       "text": "NSH-IT-310"
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/20",
       "parent": {
         "$ref": "#/body"
       },
@@ -576,7 +937,7 @@
       "text": "Security Incident Intake Standard"
     },
     {
-      "self_ref": "#/texts/14",
+      "self_ref": "#/texts/21",
       "parent": {
         "$ref": "#/body"
       },
@@ -588,9 +949,9 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 321.09,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 303.14,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -604,7 +965,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/15",
+      "self_ref": "#/texts/22",
       "parent": {
         "$ref": "#/body"
       },
@@ -616,23 +977,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 188.51999999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 160.956,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            23
+            22
           ]
         }
       ],
-      "orig": "Controlling requirement",
-      "text": "Controlling requirement",
+      "orig": "Required intake fields",
+      "text": "Required intake fields",
       "level": 1
     },
     {
-      "self_ref": "#/texts/16",
+      "self_ref": "#/texts/23",
       "parent": {
         "$ref": "#/body"
       },
@@ -644,22 +1005,49 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 462.2707999999999,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 458.34899999999953,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            579
+            383
           ]
         }
       ],
-      "orig": "The IT ticket does not replace compliance form NSH-FRM-310. This section is identified as NSH-IT-310-P02-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The IT ticket does not replace compliance form NSH-FRM-310. This section is identified as NSH-IT-310-P02-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The intake coordinator records the reporter, discovery time and time zone, affected account or asset, event description, current operational effect, known locations, actions already taken, and a reliable callback method. The initial record should distinguish confirmed observations from assumptions. If monitoring created the ticket, include the alert source and detection timestamp.",
+      "text": "The intake coordinator records the reporter, discovery time and time zone, affected account or asset, event description, current operational effect, known locations, actions already taken, and a reliable callback method. The initial record should distinguish confirmed observations from assumptions. If monitoring created the ticket, include the alert source and detection timestamp."
     },
     {
-      "self_ref": "#/texts/17",
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 462.0507999999996,
+            "b": 616.0418999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            337
+          ]
+        }
+      ],
+      "orig": "Do not place passwords, active tokens, private keys, recovery codes, full authentication images, or unrestricted log exports in the general intake fields. Use approved evidence storage when Security requests an artifact. A link should describe the item sufficiently for responders without exposing it to everyone who can view the ticket.",
+      "text": "Do not place passwords, active tokens, private keys, recovery codes, full authentication images, or unrestricted log exports in the general intake fields. Use approved evidence storage when Security requests an artifact. A link should describe the item sufficiently for responders without exposing it to everyone who can view the ticket."
+    },
+    {
+      "self_ref": "#/texts/25",
       "parent": {
         "$ref": "#/body"
       },
@@ -671,9 +1059,267 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 159.192,
-            "b": 593.6759999999999,
+            "t": 610.179,
+            "r": 239.727,
+            "b": 600.4665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "Opening and classification procedure",
+      "text": "Opening and classification procedure",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 590.5994,
+            "r": 416.4090999999997,
+            "b": 582.9218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            105
+          ]
+        }
+      ],
+      "orig": "1. Select the security intake service and locate the affected identity or asset by its unique identifier.",
+      "text": "Select the security intake service and locate the affected identity or asset by its unique identifier.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 575.4793999999999,
+            "r": 306.5918000000001,
+            "b": 567.8018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            68
+          ]
+        }
+      ],
+      "orig": "2. Record discovery time before performing optional troubleshooting.",
+      "text": "Record discovery time before performing optional troubleshooting.",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 560.3593999999999,
+            "r": 340.2648999999999,
+            "b": 552.6818999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            78
+          ]
+        }
+      ],
+      "orig": "3. Choose the provisional priority based on observed impact and credible risk.",
+      "text": "Choose the provisional priority based on observed impact and credible risk.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 545.2393999999999,
+            "r": 392.8868999999997,
+            "b": 537.5618999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            91
+          ]
+        }
+      ],
+      "orig": "4. Assign SEC-P2 for suspected credential exposure and route it to the Security duty queue.",
+      "text": "Assign SEC-P2 for suspected credential exposure and route it to the Security duty queue.",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 530.1193999999999,
+            "r": 439.01829999999967,
+            "b": 522.4418999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            104
+          ]
+        }
+      ],
+      "orig": "5. Notify the duty lead through the urgent channel when active misuse or continued exposure is possible.",
+      "text": "Notify the duty lead through the urgent channel when active misuse or continued exposure is possible.",
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 514.9994,
+            "r": 385.6824999999999,
+            "b": 507.3219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            90
+          ]
+        }
+      ],
+      "orig": "6. Preserve source messages, logs, or device state according to the responder's direction.",
+      "text": "Preserve source messages, logs, or device state according to the responder's direction.",
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 499.87940000000003,
+            "r": 288.6140000000001,
+            "b": 492.2019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            62
+          ]
+        }
+      ],
+      "orig": "7. Add a factual chronology as new observations are confirmed.",
+      "text": "Add a factual chronology as new observations are confirmed.",
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 484.7594,
+            "r": 453.7424999999996,
+            "b": 454.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            237
+          ]
+        }
+      ],
+      "orig": "The intake priority may change after triage. A lower final classification does not mean the reporter was wrong to open the case. Conversely, a familiar error message should not be used to downgrade evidence of active unauthorized access.",
+      "text": "The intake priority may change after triage. A lower final classification does not mean the reporter was wrong to open the case. Conversely, a familiar error message should not be used to downgrade evidence of active unauthorized access."
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.84,
+            "t": 448.899,
+            "r": 146.92799999999997,
+            "b": 439.1865,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -682,12 +1328,12 @@
           ]
         }
       ],
-      "orig": "Required workflow",
-      "text": "Required workflow",
+      "orig": "Containment notes",
+      "text": "Containment notes",
       "level": 1
     },
     {
-      "self_ref": "#/texts/18",
+      "self_ref": "#/texts/35",
       "parent": {
         "$ref": "#/body"
       },
@@ -699,22 +1345,49 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 461.7188,
-            "b": 505.6956,
+            "t": 429.31940000000003,
+            "r": 469.91919999999965,
+            "b": 399.3219,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            563
+            294
           ]
         }
       ],
-      "orig": "Containment notes use event code IR-NOTE-6. This section is identified as NSH-IT-310-P02-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Containment notes use event code IR-NOTE-6. This section is identified as NSH-IT-310-P02-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Containment notes use event code IR-NOTE-6. Each note states the action, target, operator, authorized time, actual time, result, and any operational consequence. Examples include session revocation, account suspension, device isolation, certificate removal, or blocking a malicious destination.",
+      "text": "Containment notes use event code IR-NOTE-6. Each note states the action, target, operator, authorized time, actual time, result, and any operational consequence. Examples include session revocation, account suspension, device isolation, certificate removal, or blocking a malicious destination."
     },
     {
-      "self_ref": "#/texts/19",
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.72,
+            "t": 391.87940000000003,
+            "r": 475.46359999999953,
+            "b": 361.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            300
+          ]
+        }
+      ],
+      "orig": "The note should explain dependencies before a high-impact action. Disabling an account that runs scheduled work may interrupt operations, so the responder coordinates with the system owner when delay does not increase risk. Security authority governs the containment decision during an active threat.",
+      "text": "The note should explain dependencies before a high-impact action. Disabling an account that runs scheduled work may interrupt operations, so the responder coordinates with the system owner when delay does not increase risk. Security authority governs the containment decision during an active threat."
+    },
+    {
+      "self_ref": "#/texts/37",
       "parent": {
         "$ref": "#/body"
       },
@@ -726,23 +1399,23 @@
           "page_no": 2,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 228.53999999999996,
-            "b": 483.516,
+            "t": 356.019,
+            "r": 137.016,
+            "b": 346.3065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            14
           ]
         }
       ],
-      "orig": "Timing and exception handling",
-      "text": "Timing and exception handling",
+      "orig": "Communications",
+      "text": "Communications",
       "level": 1
     },
     {
-      "self_ref": "#/texts/20",
+      "self_ref": "#/texts/38",
       "parent": {
         "$ref": "#/body"
       },
@@ -754,22 +1427,22 @@
           "page_no": 2,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 468.4071999999999,
-            "b": 395.5356,
+            "t": 336.43940000000003,
+            "r": 458.3489999999997,
+            "b": 306.44190000000003,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            598
+            275
           ]
         }
       ],
-      "orig": "Suspected credential exposure is filed as SEC-P2 within one hour of discovery. This section is identified as NSH-IT-310-P02-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Suspected credential exposure is filed as SEC-P2 within one hour of discovery. This section is identified as NSH-IT-310-P02-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Use the case channel designated by the Security duty lead. Do not discuss uncertain attribution in broad chat rooms or forward suspicious content to coworkers for opinions. Operational leaders receive verified status and business-impact information appropriate to their role.",
+      "text": "Use the case channel designated by the Security duty lead. Do not discuss uncertain attribution in broad chat rooms or forward suspicious content to coworkers for opinions. Operational leaders receive verified status and business-impact information appropriate to their role."
     },
     {
-      "self_ref": "#/texts/21",
+      "self_ref": "#/texts/39",
       "parent": {
         "$ref": "#/body"
       },
@@ -796,7 +1469,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/22",
+      "self_ref": "#/texts/40",
       "parent": {
         "$ref": "#/body"
       },
@@ -823,7 +1496,7 @@
       "text": "Page 2 of 5"
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/41",
       "parent": {
         "$ref": "#/body"
       },
@@ -850,7 +1523,7 @@
       "text": "NSH-IT-310"
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/42",
       "parent": {
         "$ref": "#/body"
       },
@@ -877,7 +1550,7 @@
       "text": "Security Incident Intake Standard"
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/43",
       "parent": {
         "$ref": "#/body"
       },
@@ -889,9 +1562,9 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 321.09,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 303.14,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -905,7 +1578,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/26",
+      "self_ref": "#/texts/44",
       "parent": {
         "$ref": "#/body"
       },
@@ -917,23 +1590,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 219.22800000000004,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 83.35050000000001,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            29
+            6
           ]
         }
       ],
-      "orig": "Records and exact identifiers",
-      "text": "Records and exact identifiers",
+      "orig": "Triage",
+      "text": "Triage",
       "level": 1
     },
     {
-      "self_ref": "#/texts/27",
+      "self_ref": "#/texts/45",
       "parent": {
         "$ref": "#/body"
       },
@@ -945,22 +1618,49 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 461.7188,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 473.1478999999996,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            563
+            357
           ]
         }
       ],
-      "orig": "Containment notes use event code IR-NOTE-6. This section is identified as NSH-IT-310-P03-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Containment notes use event code IR-NOTE-6. This section is identified as NSH-IT-310-P03-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The assigned responder validates the asset or identity, reviews the chronology, and determines whether the event is ongoing. Triage considers the access involved, exposure duration, observed actions, affected services, available logging, and whether another organization controls part of the system. The responder records the rationale for priority changes.",
+      "text": "The assigned responder validates the asset or identity, reviews the chronology, and determines whether the event is ongoing. Triage considers the access involved, exposure duration, observed actions, affected services, available logging, and whether another organization controls part of the system. The responder records the rationale for priority changes."
     },
     {
-      "self_ref": "#/texts/28",
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 465.7857999999995,
+            "b": 627.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            296
+          ]
+        }
+      ],
+      "orig": "Common early questions include whether the user initiated the activity, which credentials were entered or approved, whether the device is company managed, what network was used, and what changed after the event. Questions should gather operational facts without inviting speculation about motive.",
+      "text": "Common early questions include whether the user initiated the activity, which credentials were entered or approved, whether the device is company managed, what network was used, and what changed after the event. Questions should gather operational facts without inviting speculation about motive."
+    },
+    {
+      "self_ref": "#/texts/47",
       "parent": {
         "$ref": "#/body"
       },
@@ -972,23 +1672,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 146.544,
-            "b": 593.6759999999999,
+            "t": 621.3389999999999,
+            "r": 163.88549999999998,
+            "b": 611.6265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            21
           ]
         }
       ],
-      "orig": "Evidence quality",
-      "text": "Evidence quality",
+      "orig": "Evidence preservation",
+      "text": "Evidence preservation",
       "level": 1
     },
     {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/48",
       "parent": {
         "$ref": "#/body"
       },
@@ -1000,22 +1700,49 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 468.4071999999999,
-            "b": 505.6956,
+            "t": 601.7593999999999,
+            "r": 475.9117999999996,
+            "b": 571.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            598
+            325
           ]
         }
       ],
-      "orig": "Suspected credential exposure is filed as SEC-P2 within one hour of discovery. This section is identified as NSH-IT-310-P03-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Suspected credential exposure is filed as SEC-P2 within one hour of discovery. This section is identified as NSH-IT-310-P03-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Preserve original messages, relevant headers, authentication events, endpoint alerts, and system timestamps in approved evidence storage. Prefer source exports produced by the responsible platform over copied text. Hashing, collection metadata, or chain-of-custody controls are used when the investigation plan requires them.",
+      "text": "Preserve original messages, relevant headers, authentication events, endpoint alerts, and system timestamps in approved evidence storage. Prefer source exports produced by the responsible platform over copied text. Hashing, collection metadata, or chain-of-custody controls are used when the investigation plan requires them."
     },
     {
-      "self_ref": "#/texts/30",
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 564.3194,
+            "r": 456.5312999999995,
+            "b": 534.3218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            274
+          ]
+        }
+      ],
+      "orig": "Never ask a user to reenact a suspected compromise. Do not browse to a suspicious site to confirm its appearance, reconnect an isolated device merely to collect a screenshot, or reset a credential before Security determines whether existing sessions and tokens need capture.",
+      "text": "Never ask a user to reenact a suspected compromise. Do not browse to a suspicious site to confirm its appearance, reconnect an isolated device merely to collect a screenshot, or reset a credential before Security determines whether existing sessions and tokens need capture."
+    },
+    {
+      "self_ref": "#/texts/50",
       "parent": {
         "$ref": "#/body"
       },
@@ -1027,23 +1754,23 @@
           "page_no": 3,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 107.84399999999998,
-            "b": 483.516,
+            "t": 528.459,
+            "r": 182.51250000000005,
+            "b": 518.7465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            11
+            24
           ]
         }
       ],
-      "orig": "Audit trail",
-      "text": "Audit trail",
+      "orig": "Containment coordination",
+      "text": "Containment coordination",
       "level": 1
     },
     {
-      "self_ref": "#/texts/31",
+      "self_ref": "#/texts/51",
       "parent": {
         "$ref": "#/body"
       },
@@ -1055,22 +1782,159 @@
           "page_no": 3,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 462.2707999999999,
-            "b": 395.5356,
+            "t": 508.87940000000003,
+            "r": 472.6498999999995,
+            "b": 478.88190000000003,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            579
+            323
           ]
         }
       ],
-      "orig": "The IT ticket does not replace compliance form NSH-FRM-310. This section is identified as NSH-IT-310-P03-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The IT ticket does not replace compliance form NSH-FRM-310. This section is identified as NSH-IT-310-P03-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Security selects measures proportionate to the credible risk. Options include revoking sessions, resetting a user password, removing an authenticator, disabling a rule, blocking an address, isolating an endpoint, or suspending an account. The responder confirms success from an authoritative system view and adds IR-NOTE-6.",
+      "text": "Security selects measures proportionate to the credible risk. Options include revoking sessions, resetting a user password, removing an authenticator, disabling a rule, blocking an address, isolating an endpoint, or suspending an account. The responder confirms success from an authoritative system view and adds IR-NOTE-6."
     },
     {
-      "self_ref": "#/texts/32",
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 471.43940000000003,
+            "r": 458.3738999999996,
+            "b": 441.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            296
+          ]
+        }
+      ],
+      "orig": "If a containment step fails, record the error and establish a compensating control. For example, an application-specific account may be blocked while a central identity change propagates. The case stays active until the responder verifies the intended state or formally accepts the residual risk.",
+      "text": "If a containment step fails, record the error and establish a compensating control. For example, an application-specific account may be blocked while a central identity change propagates. The case stays active until the responder verifies the intended state or formally accepts the residual risk."
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 435.579,
+            "r": 163.2765,
+            "b": 425.86650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Operational continuity",
+      "text": "Operational continuity",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 415.99940000000004,
+            "r": 480.5016999999995,
+            "b": 374.8419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            343
+          ]
+        }
+      ],
+      "orig": "System owners identify essential nonclinical workflows affected by containment, such as scheduling support, facilities coordination, vendor logistics, or staff communications. They may establish a controlled alternate method with Security approval. Continuity arrangements must not reactivate the compromised path or create shared credentials.",
+      "text": "System owners identify essential nonclinical workflows affected by containment, such as scheduling support, facilities coordination, vendor logistics, or staff communications. They may establish a controlled alternate method with Security approval. Continuity arrangements must not reactivate the compromised path or create shared credentials."
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.84,
+            "t": 368.979,
+            "r": 174.3645,
+            "b": 359.2665,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Transfer to investigation",
+      "text": "Transfer to investigation",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 54.72,
+            "t": 349.3994,
+            "r": 467.1635999999996,
+            "b": 319.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            322
+          ]
+        }
+      ],
+      "orig": "At the end of intake, the responder records whether the case is accepted as an incident, merged with an existing event, resolved as benign, or transferred for deeper investigation. The disposition includes the evidence location, containment status, remaining owners, next review time, and any required Compliance referral.",
+      "text": "At the end of intake, the responder records whether the case is accepted as an incident, merged with an existing event, resolved as benign, or transferred for deeper investigation. The disposition includes the evidence location, containment status, remaining owners, next review time, and any required Compliance referral."
+    },
+    {
+      "self_ref": "#/texts/57",
       "parent": {
         "$ref": "#/body"
       },
@@ -1097,7 +1961,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/33",
+      "self_ref": "#/texts/58",
       "parent": {
         "$ref": "#/body"
       },
@@ -1124,7 +1988,7 @@
       "text": "Page 3 of 5"
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/59",
       "parent": {
         "$ref": "#/body"
       },
@@ -1151,7 +2015,7 @@
       "text": "NSH-IT-310"
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/60",
       "parent": {
         "$ref": "#/body"
       },
@@ -1178,7 +2042,7 @@
       "text": "Security Incident Intake Standard"
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/61",
       "parent": {
         "$ref": "#/body"
       },
@@ -1190,9 +2054,9 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 321.09,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 303.14,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1206,7 +2070,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/62",
       "parent": {
         "$ref": "#/body"
       },
@@ -1218,23 +2082,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 140.53199999999998,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 237.37500000000003,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            15
+            36
           ]
         }
       ],
-      "orig": "Escalation path",
-      "text": "Escalation path",
+      "orig": "Relationship to compliance reporting",
+      "text": "Relationship to compliance reporting",
       "level": 1
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/63",
       "parent": {
         "$ref": "#/body"
       },
@@ -1246,22 +2110,76 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 468.4071999999999,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 460.6812999999997,
+            "b": 675.8018999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            598
+            298
           ]
         }
       ],
-      "orig": "Suspected credential exposure is filed as SEC-P2 within one hour of discovery. This section is identified as NSH-IT-310-P04-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Suspected credential exposure is filed as SEC-P2 within one hour of discovery. This section is identified as NSH-IT-310-P04-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The security ticket and compliance report serve different purposes. Security intake supports technical triage, evidence collection, and containment. Compliance reporting documents the operational event, required review, approvals, and notification assessment under the applicable compliance policy.",
+      "text": "The security ticket and compliance report serve different purposes. Security intake supports technical triage, evidence collection, and containment. Compliance reporting documents the operational event, required review, approvals, and notification assessment under the applicable compliance policy."
     },
     {
-      "self_ref": "#/texts/39",
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 668.3593999999999,
+            "r": 465.2628999999998,
+            "b": 638.3619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            290
+          ]
+        }
+      ],
+      "orig": "The IT ticket does not replace compliance form NSH-FRM-310. When the event meets the compliance reporting criteria, the responsible operational function submits the signed form within its policy deadline. The security case reference may be attached or cited, subject to access restrictions.",
+      "text": "The IT ticket does not replace compliance form NSH-FRM-310. When the event meets the compliance reporting criteria, the responsible operational function submits the signed form within its policy deadline. The security case reference may be attached or cited, subject to access restrictions."
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 630.9194,
+            "r": 467.1303999999995,
+            "b": 600.9218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            305
+          ]
+        }
+      ],
+      "orig": "Security staff should not copy restricted technical evidence into the compliance form merely to make both records identical. Compliance receives the facts needed for its assessment and can request controlled access to additional evidence. Completion of one workflow does not close the other automatically.",
+      "text": "Security staff should not copy restricted technical evidence into the compliance form merely to make both records identical. Compliance receives the facts needed for its assessment and can request controlled access to additional evidence. Completion of one workflow does not close the other automatically."
+    },
+    {
+      "self_ref": "#/texts/66",
       "parent": {
         "$ref": "#/body"
       },
@@ -1273,23 +2191,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 143.20799999999997,
-            "b": 593.6759999999999,
+            "t": 595.059,
+            "r": 142.29749999999996,
+            "b": 585.3465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            16
+            19
           ]
         }
       ],
-      "orig": "Related policies",
-      "text": "Related policies",
+      "orig": "Escalation criteria",
+      "text": "Escalation criteria",
       "level": 1
     },
     {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/67",
       "parent": {
         "$ref": "#/body"
       },
@@ -1301,22 +2219,49 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 462.2707999999999,
-            "b": 505.6956,
+            "t": 575.4793999999999,
+            "r": 460.6646999999996,
+            "b": 534.3218999999999,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            579
+            359
           ]
         }
       ],
-      "orig": "The IT ticket does not replace compliance form NSH-FRM-310. This section is identified as NSH-IT-310-P04-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The IT ticket does not replace compliance form NSH-FRM-310. This section is identified as NSH-IT-310-P04-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Notify the Security duty lead immediately for active unauthorized access, exposure of a privileged credential, malware spreading between systems, loss of a device containing corporate access, interference with logs, or a control failure that prevents isolation. Notify the Compliance duty contact when the facts may require formal operational incident review.",
+      "text": "Notify the Security duty lead immediately for active unauthorized access, exposure of a privileged credential, malware spreading between systems, loss of a device containing corporate access, interference with logs, or a control failure that prevents isolation. Notify the Compliance duty contact when the facts may require formal operational incident review."
     },
     {
-      "self_ref": "#/texts/41",
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 526.8793999999999,
+            "r": 475.4718999999996,
+            "b": 496.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            267
+          ]
+        }
+      ],
+      "orig": "Facilities events, workforce concerns, and vendor failures may have separate lead functions. Security remains responsible for the technical event while coordinating with those owners. An event should not be bounced between queues because more than one policy applies.",
+      "text": "Facilities events, workforce concerns, and vendor failures may have separate lead functions. Security remains responsible for the technical event while coordinating with those owners. An event should not be bounced between queues because more than one policy applies."
+    },
+    {
+      "self_ref": "#/texts/69",
       "parent": {
         "$ref": "#/body"
       },
@@ -1328,23 +2273,23 @@
           "page_no": 4,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 169.224,
-            "b": 483.516,
+            "t": 491.019,
+            "r": 213.477,
+            "b": 481.3065,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            20
+            31
           ]
         }
       ],
-      "orig": "Failure and recovery",
-      "text": "Failure and recovery",
+      "orig": "Corrections and duplicate cases",
+      "text": "Corrections and duplicate cases",
       "level": 1
     },
     {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/70",
       "parent": {
         "$ref": "#/body"
       },
@@ -1356,22 +2301,132 @@
           "page_no": 4,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 462.2248,
-            "b": 395.5356,
+            "t": 471.43940000000003,
+            "r": 447.3016999999996,
+            "b": 441.44190000000003,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            563
+            308
           ]
         }
       ],
-      "orig": "Containment notes use event code IR-NOTE-6. This section is identified as NSH-IT-310-P04-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Containment notes use event code IR-NOTE-6. This section is identified as NSH-IT-310-P04-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "If the wrong identity or asset was selected, preserve the original ticket, restrict it if necessary, and create or correct the proper record using the audit-supported process. Explain the linkage without deleting activity. Duplicate tickets are merged only after confirming they describe the same occurrence.",
+      "text": "If the wrong identity or asset was selected, preserve the original ticket, restrict it if necessary, and create or correct the proper record using the audit-supported process. Explain the linkage without deleting activity. Duplicate tickets are merged only after confirming they describe the same occurrence."
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 435.579,
+            "r": 150.435,
+            "b": 425.86650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Information sharing",
+      "text": "Information sharing",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 415.99940000000004,
+            "r": 467.17189999999965,
+            "b": 386.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            306
+          ]
+        }
+      ],
+      "orig": "External statements, vendor notices, law-enforcement contact, and regulatory communications require the designated organizational approval. Intake personnel do not confirm an incident outside the authorized response group. Internally, share the minimum information necessary for containment and continuity.",
+      "text": "External statements, vendor notices, law-enforcement contact, and regulatory communications require the designated organizational approval. Intake personnel do not confirm an incident outside the authorized response group. Internally, share the minimum information necessary for containment and continuity."
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 51.84,
+            "t": 380.139,
+            "r": 129.456,
+            "b": 370.42650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Closure checks",
+      "text": "Closure checks",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.72,
+            "t": 360.55940000000004,
+            "r": 472.6664999999996,
+            "b": 330.5619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            332
+          ]
+        }
+      ],
+      "orig": "Before intake closes, confirm that discovery time, provisional priority, evidence location, containment result, compliance referral, and next owner are present. An unresolved task must have a due time and named role. \"User changed password\" is not a sufficient closeout when session revocation or exposure review remains incomplete.",
+      "text": "Before intake closes, confirm that discovery time, provisional priority, evidence location, containment result, compliance referral, and next owner are present. An unresolved task must have a due time and named role. \"User changed password\" is not a sufficient closeout when session revocation or exposure review remains incomplete."
+    },
+    {
+      "self_ref": "#/texts/75",
       "parent": {
         "$ref": "#/body"
       },
@@ -1398,7 +2453,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/76",
       "parent": {
         "$ref": "#/body"
       },
@@ -1425,7 +2480,7 @@
       "text": "Page 4 of 5"
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/77",
       "parent": {
         "$ref": "#/body"
       },
@@ -1452,7 +2507,7 @@
       "text": "NSH-IT-310"
     },
     {
-      "self_ref": "#/texts/46",
+      "self_ref": "#/texts/78",
       "parent": {
         "$ref": "#/body"
       },
@@ -1479,7 +2534,7 @@
       "text": "Security Incident Intake Standard"
     },
     {
-      "self_ref": "#/texts/47",
+      "self_ref": "#/texts/79",
       "parent": {
         "$ref": "#/body"
       },
@@ -1491,9 +2546,9 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 740.85,
-            "r": 321.09,
-            "b": 726.975,
+            "t": 745.892,
+            "r": 303.14,
+            "b": 732.942,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
@@ -1507,7 +2562,7 @@
       "level": 1
     },
     {
-      "self_ref": "#/texts/48",
+      "self_ref": "#/texts/80",
       "parent": {
         "$ref": "#/body"
       },
@@ -1519,23 +2574,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 714.936,
-            "r": 224.54399999999995,
-            "b": 703.836,
+            "t": 725.379,
+            "r": 181.96650000000002,
+            "b": 715.6665,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            27
+            26
           ]
         }
       ],
-      "orig": "Training and acknowledgment",
-      "text": "Training and acknowledgment",
+      "orig": "Roles and responsibilities",
+      "text": "Roles and responsibilities",
       "level": 1
     },
     {
-      "self_ref": "#/texts/49",
+      "self_ref": "#/texts/81",
       "parent": {
         "$ref": "#/body"
       },
@@ -1547,22 +2602,49 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 689.1655999999999,
-            "r": 462.2707999999999,
-            "b": 615.8556,
+            "t": 705.7994,
+            "r": 482.8173999999996,
+            "b": 664.6419,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            579
+            410
           ]
         }
       ],
-      "orig": "The IT ticket does not replace compliance form NSH-FRM-310. This section is identified as NSH-IT-310-P05-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "The IT ticket does not replace compliance form NSH-FRM-310. This section is identified as NSH-IT-310-P05-A. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Reporters provide timely, factual observations and preserve available source material. The Service Desk routes suspected security matters without conducting an informal investigation. The Security duty lead sets priority, approves containment, and assigns responders. System owners explain dependencies and verify business recovery. Compliance determines whether NSH-FRM-310 and additional review are required.",
+      "text": "Reporters provide timely, factual observations and preserve available source material. The Service Desk routes suspected security matters without conducting an informal investigation. The Security duty lead sets priority, approves containment, and assigns responders. System owners explain dependencies and verify business recovery. Compliance determines whether NSH-FRM-310 and additional review are required."
     },
     {
-      "self_ref": "#/texts/50",
+      "self_ref": "#/texts/82",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 657.1994,
+            "r": 465.7691999999998,
+            "b": 627.2018999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            313
+          ]
+        }
+      ],
+      "orig": "Identity administrators, endpoint engineers, and application owners execute authorized technical actions. They record results and avoid making unapproved changes outside the incident plan. Communications, Legal, People Operations, Procurement, or Facilities may join when the event affects their responsibilities.",
+      "text": "Identity administrators, endpoint engineers, and application owners execute authorized technical actions. They record results and avoid making unapproved changes outside the incident plan. Communications, Legal, People Operations, Procurement, or Facilities may join when the event affects their responsibilities."
+    },
+    {
+      "self_ref": "#/texts/83",
       "parent": {
         "$ref": "#/body"
       },
@@ -1574,23 +2656,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 604.776,
-            "r": 144.55199999999996,
-            "b": 593.6759999999999,
+            "t": 621.3389999999999,
+            "r": 127.69199999999998,
+            "b": 611.6265,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            14
+            13
           ]
         }
       ],
-      "orig": "Review cadence",
-      "text": "Review cadence",
+      "orig": "Recordkeeping",
+      "text": "Recordkeeping",
       "level": 1
     },
     {
-      "self_ref": "#/texts/51",
+      "self_ref": "#/texts/84",
       "parent": {
         "$ref": "#/body"
       },
@@ -1602,22 +2684,49 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 579.0056,
-            "r": 461.7188,
-            "b": 505.6956,
+            "t": 601.7593999999999,
+            "r": 450.4971999999996,
+            "b": 571.7619,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            563
+            305
           ]
         }
       ],
-      "orig": "Containment notes use event code IR-NOTE-6. This section is identified as NSH-IT-310-P05-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Containment notes use event code IR-NOTE-6. This section is identified as NSH-IT-310-P05-B. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "The security case contains intake fields, chronology, classifications, evidence links, IR-NOTE-6 containment entries, decisions, and closure status. Evidence is stored in the approved restricted location rather than attached broadly. Access is limited to roles with an incident-response or oversight need.",
+      "text": "The security case contains intake fields, chronology, classifications, evidence links, IR-NOTE-6 containment entries, decisions, and closure status. Evidence is stored in the approved restricted location rather than attached broadly. Access is limited to roles with an incident-response or oversight need."
     },
     {
-      "self_ref": "#/texts/52",
+      "self_ref": "#/texts/85",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 564.3194,
+            "r": 485.57299999999947,
+            "b": 534.3218999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            269
+          ]
+        }
+      ],
+      "orig": "Retention follows NSH-COMP-320 and any preservation notice. Case owners must not shorten retention by exporting evidence into a less protected system. When a vendor supplies logs, the record includes the source, collection time, covered time range, and transfer method.",
+      "text": "Retention follows NSH-COMP-320 and any preservation notice. Case owners must not shorten retention by exporting evidence into a less protected system. When a vendor supplies logs, the record includes the source, collection time, covered time range, and transfer method."
+    },
+    {
+      "self_ref": "#/texts/86",
       "parent": {
         "$ref": "#/body"
       },
@@ -1629,23 +2738,23 @@
           "page_no": 5,
           "bbox": {
             "l": 51.84,
-            "t": 494.616,
-            "r": 183.19199999999995,
-            "b": 483.516,
+            "t": 528.459,
+            "r": 165.63899999999992,
+            "b": 518.7465,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            21
+            22
           ]
         }
       ],
-      "orig": "Questions and support",
-      "text": "Questions and support",
+      "orig": "Training and exercises",
+      "text": "Training and exercises",
       "level": 1
     },
     {
-      "self_ref": "#/texts/53",
+      "self_ref": "#/texts/87",
       "parent": {
         "$ref": "#/body"
       },
@@ -1657,22 +2766,359 @@
           "page_no": 5,
           "bbox": {
             "l": 54.72,
-            "t": 468.8456,
-            "r": 468.4071999999999,
-            "b": 395.5356,
+            "t": 508.87940000000003,
+            "r": 458.81379999999956,
+            "b": 478.88190000000003,
             "coord_origin": "BOTTOMLEFT"
           },
           "charspan": [
             0,
-            598
+            277
           ]
         }
       ],
-      "orig": "Suspected credential exposure is filed as SEC-P2 within one hour of discovery. This section is identified as NSH-IT-310-P05-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation.",
-      "text": "Suspected credential exposure is filed as SEC-P2 within one hour of discovery. This section is identified as NSH-IT-310-P05-C. The information-security owner records the action, the controlling revision, the responsible function, and the completion timestamp in the designated operational record. Staff verify tenant, role, and current status before acting. Similar titles, informal FAQ wording, and historical revisions are reference material only; when values differ, the active policy or applicable addendum controls. Exceptions are documented rather than inferred from a prompt or conversation."
+      "orig": "Personnel authorized to triage cases complete incident-intake training and periodic exercises. Exercises cover discovery-time capture, SEC-P2 classification, secure evidence handling, containment notes, and compliance handoff. Training scenarios use fictional operational data.",
+      "text": "Personnel authorized to triage cases complete incident-intake training and periodic exercises. Exercises cover discovery-time capture, SEC-P2 classification, secure evidence handling, containment notes, and compliance handoff. Training scenarios use fictional operational data."
     },
     {
-      "self_ref": "#/texts/54",
+      "self_ref": "#/texts/88",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 471.43940000000003,
+            "r": 458.7888999999997,
+            "b": 441.44190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            228
+          ]
+        }
+      ],
+      "orig": "Supervisors review selected cases for timeliness and clarity. Findings may improve templates or coaching, but historical case records remain intact. Material control failures are tracked through the security improvement process.",
+      "text": "Supervisors review selected cases for timeliness and clarity. Findings may improve templates or coaching, but historical case records remain intact. Material control failures are tracked through the security improvement process."
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 433.99940000000004,
+            "r": 451.43509999999975,
+            "b": 404.00190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            267
+          ]
+        }
+      ],
+      "orig": "Periodic metrics include time from discovery to intake, priority changes, containment verification, unresolved ownership, and compliance referrals. Reports use the minimum case detail required for oversight and do not expose restricted evidence to a general audience.",
+      "text": "Periodic metrics include time from discovery to intake, priority changes, containment verification, unresolved ownership, and compliance referrals. Reports use the minimum case detail required for oversight and do not expose restricted evidence to a general audience."
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 398.139,
+            "r": 148.69199999999998,
+            "b": 388.42650000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Related documents",
+      "text": "Related documents",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 378.55940000000004,
+            "r": 274.7530000000001,
+            "b": 370.88190000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            58
+          ]
+        }
+      ],
+      "orig": "- NSH-IT-240, Multi-Factor Authentication Support Standard",
+      "text": "NSH-IT-240, Multi-Factor Authentication Support Standard",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 363.43940000000003,
+            "r": 241.52810000000014,
+            "b": 355.7619,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            46
+          ]
+        }
+      ],
+      "orig": "- NSH-IT-520, Service Account Recovery Runbook",
+      "text": "NSH-IT-520, Service Account Recovery Runbook",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 348.31940000000003,
+            "r": 273.8317000000001,
+            "b": 340.6419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            56
+          ]
+        }
+      ],
+      "orig": "- NSH-COMP-310, Incident Reporting and Notification 2026",
+      "text": "NSH-COMP-310, Incident Reporting and Notification 2026",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 333.1994,
+            "r": 231.84200000000013,
+            "b": 325.5219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            42
+          ]
+        }
+      ],
+      "orig": "- NSH-COMP-320, Records Retention Schedule",
+      "text": "NSH-COMP-320, Records Retention Schedule",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 318.0794,
+            "r": 242.46600000000015,
+            "b": 310.4019,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            48
+          ]
+        }
+      ],
+      "orig": "- NSH-OPS-430, Operational Incident Coordination",
+      "text": "NSH-OPS-430, Operational Incident Coordination",
+      "enumerated": false,
+      "marker": "-"
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 304.539,
+            "r": 208.80450000000002,
+            "b": 294.8265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "Ownership and revision history",
+      "text": "Ownership and revision history",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 284.9594,
+            "r": 460.64809999999966,
+            "b": 266.1219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            186
+          ]
+        }
+      ],
+      "orig": "The Director of Information Security owns this standard. Compliance owns its separate reporting requirements; application and infrastructure teams maintain technical response procedures.",
+      "text": "The Director of Information Security owns this standard. Compliance owns its separate reporting requirements; application and infrastructure teams maintain technical response procedures."
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 51.84,
+            "t": 213.29899999999998,
+            "r": 103.18499999999997,
+            "b": 203.5865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "Questions",
+      "text": "Questions",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 54.72,
+            "t": 193.71939999999995,
+            "r": 465.2794999999997,
+            "b": 174.88189999999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            214
+          ]
+        }
+      ],
+      "orig": "Authorized personnel direct classification questions to the Security duty lead. Compliance questions remain with the Compliance duty contact so a technical responder does not make the reporting determination alone.",
+      "text": "Authorized personnel direct classification questions to the Security duty lead. Compliance questions remain with the Compliance duty contact so a technical responder does not make the reporting determination alone."
+    },
+    {
+      "self_ref": "#/texts/100",
       "parent": {
         "$ref": "#/body"
       },
@@ -1699,7 +3145,7 @@
       "text": "FICTION - INTERNAL OPERATIONS ONLY - NO PATIENT DATA - NOT MEDICAL ADVICE"
     },
     {
-      "self_ref": "#/texts/55",
+      "self_ref": "#/texts/101",
       "parent": {
         "$ref": "#/body"
       },
@@ -1727,7 +3173,290 @@
     }
   ],
   "pictures": [],
-  "tables": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.295650482177734,
+            "t": 254.100341796875,
+            "r": 561.3291625976562,
+            "b": 209.96630859375,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 544.1129999999999,
+              "r": 79.76100000000001,
+              "b": 550.1255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Revision",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 544.1129999999999,
+              "r": 263.6635,
+              "b": 550.1255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Effective date",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 544.1129999999999,
+              "r": 421.52700000000004,
+              "b": 550.1255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Summary",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 54.84,
+              "t": 557.413,
+              "r": 74.71700000000001,
+              "b": 563.4255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2026.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 224.28,
+              "t": 557.413,
+              "r": 257.521,
+              "b": 563.4255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2026-01-01",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 393.72,
+              "t": 557.413,
+              "r": 535.6865,
+              "b": 578.0255,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Established one-hour SEC-P2 intake, IR-NOTE-6 containment records, and the compliance-form boundary.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 3,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 544.1129999999999,
+                "r": 79.76100000000001,
+                "b": 550.1255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Revision",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 544.1129999999999,
+                "r": 263.6635,
+                "b": 550.1255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Effective date",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 544.1129999999999,
+                "r": 421.52700000000004,
+                "b": 550.1255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Summary",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 54.84,
+                "t": 557.413,
+                "r": 74.71700000000001,
+                "b": 563.4255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2026.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 224.28,
+                "t": 557.413,
+                "r": 257.521,
+                "b": 563.4255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2026-01-01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 393.72,
+                "t": 557.413,
+                "r": 535.6865,
+                "b": 578.0255,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Established one-hour SEC-P2 intake, IR-NOTE-6 containment records, and the compliance-form boundary.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
   "key_value_items": [],
   "form_items": [],
   "pages": {

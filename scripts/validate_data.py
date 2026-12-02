@@ -23,9 +23,9 @@ def main() -> None:
         "northstar-health": 34,
         "pinebridge-care": 10,
     }:
-        raise SystemExit("El manifest no contiene el inventario v2 de 44 documentos.")
+        raise SystemExit("El manifest no contiene el inventario de 44 documentos.")
     if not 700 <= len(chunks) <= 1200:
-        raise SystemExit(f"chunks v2 fuera del rango 700–1,200: {len(chunks)}")
+        raise SystemExit(f"chunks fuera del rango 700–1,200: {len(chunks)}")
     if len(questions) != 50:
         raise SystemExit(f"gold set debe tener 50 preguntas, tiene {len(questions)}")
     for question in questions:
@@ -33,15 +33,22 @@ def main() -> None:
         missing_required = set(question.required_chunk_ids) - chunk_ids
         missing_confusers = set(question.confuser_chunk_ids) - chunk_ids
         missing_documents = set(question.gold_document_ids) - document_ids
+        missing_forbidden = set(question.must_not_retrieve) - chunk_ids - document_ids
         if question.expected_status == "answered" and (
             not question.gold_chunk_ids or not question.gold_document_ids
         ):
             raise SystemExit(f"{question.query_id}: contestable sin gold chunk/documento")
-        if missing_chunks or missing_required or missing_confusers or missing_documents:
+        if (
+            missing_chunks
+            or missing_required
+            or missing_confusers
+            or missing_documents
+            or missing_forbidden
+        ):
             raise SystemExit(
                 f"{question.query_id}: gold inexistente chunks={missing_chunks} "
                 f"required={missing_required} confusers={missing_confusers} "
-                f"docs={missing_documents}"
+                f"docs={missing_documents} forbidden={missing_forbidden}"
             )
     frozen_text = (ROOT / "data/eval/FROZEN.md").read_text(encoding="utf-8")
     frozen_hash = re.search(r"SHA-256 `golden\.jsonl`: `([0-9a-f]{64})`", frozen_text)

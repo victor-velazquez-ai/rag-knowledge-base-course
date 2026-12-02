@@ -15,6 +15,8 @@ from pydantic import BaseModel, ConfigDict
 from rag_course.config import ARTIFACTS_ROOT, DATA_ROOT
 from rag_course.manifests import hash_records, sha256_file, sha256_text, write_json
 
+ADJACENT_MERGE_MAX_TOKENS = 250
+
 
 class ChunkRecord(BaseModel):
     model_config = ConfigDict(extra="forbid")
@@ -36,6 +38,76 @@ def hybrid_chunker() -> HybridChunker:
         merge_peers=True,
         always_emit_headings=True,
     )
+
+
+def _merge_adjacent_sections(
+    records: list[ChunkRecord], document_meta: dict[str, Any]
+) -> list[ChunkRecord]:
+    """Une como máximo dos secciones vecinas de una página sin tocar tablas."""
+    encoding = tiktoken.get_encoding("cl100k_base")
+    groups: list[list[ChunkRecord]] = []
+    index = 0
+    while index < len(records):
+        first = records[index]
+        group = [first]
+        if index + 1 < len(records):
+            second = records[index + 1]
+            first_page = first.metadata["page_start"]
+            same_single_page = (
+                first_page is not None
+                and first_page == first.metadata["page_end"]
+                and first_page == second.metadata["page_start"]
+                and first_page == second.metadata["page_end"]
+            )
+            combined_embed = f"{first.embed_text}\n\n{second.embed_text}"
+            if (
+                first.metadata["kind"] == "text"
+                and second.metadata["kind"] == "text"
+                and same_single_page
+                and len(encoding.encode(combined_embed)) <= ADJACENT_MERGE_MAX_TOKENS
+            ):
+                group.append(second)
+                index += 1
+        groups.append(group)
+        index += 1
+
+    merged: list[ChunkRecord] = []
+    for ordinal, group in enumerate(groups):
+        page_content = "\n\n".join(item.page_content for item in group)
+        embed_text = "\n\n".join(item.embed_text for item in group)
+        content_sha256 = sha256_text(page_content)
+        chunk_id = (
+            f"{document_meta['tenant_id']}:{document_meta['document_id']}:"
+            f"{document_meta['revision']}:{content_sha256[:12]}:{ordinal:04d}"
+        )
+        metadata = dict(group[0].metadata)
+        section_path = []
+        source_refs = []
+        for item in group:
+            for heading in item.metadata["section_path"]:
+                if heading not in section_path:
+                    section_path.append(heading)
+            for source_ref in item.metadata["source_refs"]:
+                if source_ref not in source_refs:
+                    source_refs.append(source_ref)
+        metadata.update(
+            {
+                "chunk_id": chunk_id,
+                "content_sha256": content_sha256,
+                "section_path": section_path,
+                "source_refs": source_refs,
+                "merged_section_count": len(group),
+            }
+        )
+        merged.append(
+            ChunkRecord(
+                chunk_id=chunk_id,
+                page_content=page_content,
+                embed_text=embed_text,
+                metadata=metadata,
+            )
+        )
+    return merged
 
 
 def _document_records(document_meta: dict[str, Any], docling_root: Path) -> list[ChunkRecord]:
@@ -88,7 +160,7 @@ def _document_records(document_meta: dict[str, Any], docling_root: Path) -> list
             )
         )
         ordinal += 1
-    return records
+    return _merge_adjacent_sections(records, document_meta)
 
 
 def build_chunks_from_cache(
@@ -146,6 +218,14 @@ def build_and_prove_stability() -> dict[str, Any]:
         "chunk_id_contract": "{tenant}:{document_id}:{revision}:{content_sha12}:{ordinal:04d}",
         "tokenizer": "tiktoken:cl100k_base",
         "max_tokens": 450,
+        "adjacent_section_merge": {
+            "enabled": True,
+            "maximum_sections": 2,
+            "same_page_only": True,
+            "tables_merged": False,
+            "max_combined_embed_tokens": ADJACENT_MERGE_MAX_TOKENS,
+            "reason": "Keep the authored v3 corpus inside the frozen 700-1200 chunk design band.",
+        },
         "docling_json": {
             item.stem: sha256_file(item)
             for item in sorted((ARTIFACTS_ROOT / "docling").glob("*.json"))

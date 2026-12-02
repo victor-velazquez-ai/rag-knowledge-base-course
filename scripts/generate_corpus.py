@@ -1,10 +1,12 @@
-"""Genera el corpus v2 ficticio desde fuentes Markdown deterministas."""
+"""Renderiza las fuentes Markdown del corpus ficticio como PDF estructurado."""
 
 # El catálogo conserva frases fuente completas para que sus gold spans sean legibles.
 # ruff: noqa: E501
 
 from __future__ import annotations
 
+import argparse
+import html
 import json
 import re
 from dataclasses import dataclass
@@ -13,10 +15,10 @@ from typing import Any
 
 from reportlab.lib import colors
 from reportlab.lib.pagesizes import letter
-from reportlab.lib.styles import getSampleStyleSheet
+from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
 from reportlab.lib.units import inch
 from reportlab.pdfgen.canvas import Canvas
-from reportlab.platypus import Table, TableStyle
+from reportlab.platypus import Paragraph, Table, TableStyle
 
 from rag_course.manifests import hash_records, sha256_file, write_json
 
@@ -824,15 +826,76 @@ def _wrap(text: str, width: int) -> list[str]:
     return lines
 
 
-def _extract_table(lines: list[str]) -> tuple[list[list[str]], list[str]]:
-    table_lines = [line for line in lines if line.startswith("|")]
-    other = [line for line in lines if not line.startswith("|")]
-    rows = []
-    for line in table_lines:
-        cells = [cell.strip() for cell in line.strip("|").split("|")]
-        if cells and not all(set(cell) <= {"-", ":"} for cell in cells):
-            rows.append(cells)
-    return rows, other
+def _visible_markdown(text: str) -> str:
+    """Retira delimitadores inline que no deben imprimirse como caracteres."""
+    return re.sub(r"(?<!\\)[*_`]", "", text)
+
+
+def _page_blocks(lines: list[str]) -> list[tuple[str, Any]]:
+    """Conserva la posición de cada tabla Markdown en vez de moverla al final."""
+    blocks: list[tuple[str, Any]] = []
+    index = 0
+    while index < len(lines):
+        line = lines[index]
+        if not line.startswith("|"):
+            blocks.append(("line", line))
+            index += 1
+            continue
+        rows: list[list[str]] = []
+        while index < len(lines) and lines[index].startswith("|"):
+            cells = [cell.strip() for cell in lines[index].strip("|").split("|")]
+            if cells and not all(set(cell) <= {"-", ":", " "} for cell in cells):
+                rows.append(cells)
+            index += 1
+        if rows:
+            width = max(len(row) for row in rows)
+            blocks.append(("table", [row + [""] * (width - len(row)) for row in rows]))
+    return blocks
+
+
+def _draw_table(canvas: Canvas, rows: list[list[str]], y: float) -> float:
+    width, _ = letter
+    available_width = width - 1.44 * inch
+    column_count = len(rows[0])
+    styles = getSampleStyleSheet()
+    cell_style = ParagraphStyle(
+        "CorpusTableCell",
+        parent=styles["Normal"],
+        fontName="Helvetica",
+        fontSize=6.5,
+        leading=7.3,
+        spaceAfter=0,
+        spaceBefore=0,
+    )
+    cells = [
+        [Paragraph(html.escape(_visible_markdown(cell)), cell_style) for cell in row]
+        for row in rows
+    ]
+    table = Table(
+        cells,
+        repeatRows=1,
+        colWidths=[available_width / column_count] * column_count,
+        hAlign="LEFT",
+    )
+    table.setStyle(
+        TableStyle(
+            [
+                ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#dbeafe")),
+                ("FONTNAME", (0, 0), (-1, 0), "Helvetica-Bold"),
+                ("GRID", (0, 0), (-1, -1), 0.7, colors.HexColor("#334155")),
+                ("VALIGN", (0, 0), (-1, -1), "TOP"),
+                ("LEFTPADDING", (0, 0), (-1, -1), 3),
+                ("RIGHTPADDING", (0, 0), (-1, -1), 3),
+                ("TOPPADDING", (0, 0), (-1, -1), 3),
+                ("BOTTOMPADDING", (0, 0), (-1, -1), 3),
+            ]
+        )
+    )
+    _, table_height = table.wrap(available_width, y - 0.92 * inch)
+    if y - table_height < 0.92 * inch:
+        raise ValueError("La tabla Markdown no cabe en la página asignada.")
+    table.drawOn(canvas, 0.72 * inch, y - table_height)
+    return y - table_height - 0.08 * inch
 
 
 def draw_page(canvas: Canvas, document: SourceDocument, page_text: str, page_number: int) -> None:
@@ -844,59 +907,40 @@ def draw_page(canvas: Canvas, document: SourceDocument, page_text: str, page_num
     canvas.setFont("Helvetica", 8)
     canvas.drawRightString(width - 0.65 * inch, height - 0.48 * inch, metadata["title"])
 
-    y = height - 0.86 * inch
+    y = height - 0.78 * inch
     if page_number == 1:
         canvas.setFillColor(colors.HexColor("#991b1b"))
         canvas.setFont("Helvetica-Bold", 8.3)
         canvas.drawCentredString(width / 2, y, BANNER)
-        y -= 0.34 * inch
+        y -= 0.29 * inch
 
-    raw_lines = [line.strip() for line in page_text.splitlines() if line.strip()]
-    table_rows, lines = _extract_table(raw_lines)
-    for line in lines:
+    raw_lines = [
+        line.strip() for line in page_text.splitlines() if line.strip() and line.strip() != BANNER
+    ]
+    for kind, value in _page_blocks(raw_lines):
+        if kind == "table":
+            y = _draw_table(canvas, value, y)
+            continue
+        line = value
         if line.startswith("#"):
             heading = line.lstrip("# ")
             canvas.setFillColor(colors.HexColor("#0f3d5e"))
-            canvas.setFont("Helvetica-Bold", 15 if line.startswith("# ") else 12)
-            for wrapped in _wrap(heading, 72):
+            canvas.setFont("Helvetica-Bold", 14 if line.startswith("# ") else 10.5)
+            for wrapped in _wrap(heading, 82):
                 canvas.drawString(0.72 * inch, y, wrapped)
-                y -= 0.25 * inch
-            y -= 0.08 * inch
+                y -= 0.21 * inch
+            y -= 0.04 * inch
         else:
             canvas.setFillColor(colors.black)
-            canvas.setFont("Helvetica", 9.2)
-            for wrapped in _wrap(line, 103):
-                if y < 1.15 * inch:
+            canvas.setFont("Helvetica", 8.3)
+            for wrapped in _wrap(_visible_markdown(line), 112):
+                if y < 0.92 * inch:
                     raise ValueError(
                         f"Contenido excede página {page_number} de {metadata['document_id']}"
                     )
                 canvas.drawString(0.76 * inch, y, wrapped)
-                y -= 0.18 * inch
-            y -= 0.12 * inch
-
-    if table_rows:
-        styles = getSampleStyleSheet()
-        table = Table(
-            table_rows, repeatRows=1, colWidths=[1.05 * inch, 1.1 * inch, 1.4 * inch, 2.55 * inch]
-        )
-        table.setStyle(
-            TableStyle(
-                [
-                    ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#dbeafe")),
-                    ("FONTNAME", (0, 0), (-1, 0), "Helvetica-Bold"),
-                    ("FONTNAME", (0, 1), (-1, -1), styles["Normal"].fontName),
-                    ("FONTSIZE", (0, 0), (-1, -1), 7.4),
-                    ("GRID", (0, 0), (-1, -1), 0.7, colors.HexColor("#334155")),
-                    ("VALIGN", (0, 0), (-1, -1), "TOP"),
-                    ("LEFTPADDING", (0, 0), (-1, -1), 4),
-                    ("RIGHTPADDING", (0, 0), (-1, -1), 4),
-                    ("TOPPADDING", (0, 0), (-1, -1), 4),
-                    ("BOTTOMPADDING", (0, 0), (-1, -1), 4),
-                ]
-            )
-        )
-        table_width, table_height = table.wrap(width - 1.45 * inch, y - 1.1 * inch)
-        table.drawOn(canvas, 0.72 * inch, y - table_height)
+                y -= 0.155 * inch
+            y -= 0.055 * inch
 
     canvas.setStrokeColor(colors.HexColor("#94a3b8"))
     canvas.line(0.65 * inch, 0.72 * inch, width - 0.65 * inch, 0.72 * inch)
@@ -926,7 +970,15 @@ def render(document: SourceDocument) -> Path:
 
 
 def main() -> None:
-    write_sources()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--write-template-sources",
+        action="store_true",
+        help="Regenera las fuentes sintéticas antiguas; nunca se usa para el corpus v3 escrito.",
+    )
+    args = parser.parse_args()
+    if args.write_template_sources:
+        write_sources()
     records: list[dict[str, Any]] = []
     for source_path in sorted(SOURCE_DIR.glob("*.md")):
         document = read_source(source_path)

@@ -1,9 +1,10 @@
-rag-7-2 · Matriz empresarial final v2
+rag-7-2 · Matriz empresarial final v3
 usuarios: 4 · gates: 6/6
-generación: caché LIVE verificada de rag-6-1; intento capstone inválido conservado
-chunk recall@5: 0.737 · MRR@10: 0.584 (n=38)
+generación propia de la lección: claude-sub · intentos: 1
+chunk recall@5: 0.684 · MRR@10: 0.541 (n=38)
 unauthorized_hit_rate@5: 0.000 (n=4)
 tenant_leak_rate@5: 0.000 (n=3)
 citation_validity: 1.000 (n=1)
 abstention_accuracy: 1.000 (n=12)
 revisión activa observada en Postgres: 2026.3
+intentos rechazados conservados: 0
