@@ -1,0 +1,204 @@
+{
+  "algorithm": "RAPTOR-style determinista",
+  "clustering": {
+    "class": "AgglomerativeClustering",
+    "linkage": "average",
+    "metric": "cosine"
+  },
+  "document_id": "NSH-OPS-410",
+  "embedding_calls": [
+    {
+      "cache_hit": true,
+      "cost_usd": 2.472e-05,
+      "request_hash": "665dab75e77ef51015b6495110d3ebc07447ebeca274f72e1254bf2fe99d5fe7",
+      "text_count": 10
+    },
+    {
+      "cache_hit": true,
+      "cost_usd": 1.064e-05,
+      "request_hash": "43030a3690dd81ab3914316222f984c7f2240cd8193eb0e9e2c9ffdf7cb597fe",
+      "text_count": 3
+    },
+    {
+      "cache_hit": true,
+      "cost_usd": 7.68e-06,
+      "request_hash": "6f21069ab39fd9753dad24f8972d255c02fefea0eccca6b8402a574695b86408",
+      "text_count": 1
+    }
+  ],
+  "leaf_count": 38,
+  "max_level": 3,
+  "model_id": "gpt-6-luna",
+  "node_count": 52,
+  "openai_cost_usd": 0.00199994,
+  "orphan_count": 0,
+  "prompt_version": "raptor-summary-v1",
+  "root_id": "raptor-l3-7c0a425ce677d465",
+  "source_page_count": 36,
+  "summary_calls": [
+    {
+      "cache_hit": true,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027"
+      ],
+      "cost_usd": 5.68e-05,
+      "level": 1,
+      "request_hash": "8fbad5ebe9face796f3b643b6c8abc67ea4c461ccb80a6d426cf0fd68d8fe076"
+    },
+    {
+      "cache_hit": true,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.4:0e6de529d27d:0019",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:13e528f2353b:0003",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:3e0f879de8bc:0032",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:51ee62d05640:0023",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:63b2b89f8db2:0005",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:73d39da5f12a:0004",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:7feeb7c2b5f2:0025",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:84be34735903:0031",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:88fe75022387:0024",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:9017bc0eca61:0007",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:e22984522f23:0017",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:e4a30e834300:0006",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:f18deae565c6:0018",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009"
+      ],
+      "cost_usd": 0.0004879,
+      "level": 1,
+      "request_hash": "a6543c466a04fb8ea86d5c5fb9d12df01c03b1e45c140fcea8c7d04ecec34d16"
+    },
+    {
+      "cache_hit": true,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:a1681d6b55ad:0001"
+      ],
+      "cost_usd": 6.45e-05,
+      "level": 1,
+      "request_hash": "ff9cf7ea3bf1e6ea3a574c360e4dec79ea195c7bdf0f5bed73f42e8df4d2b97a"
+    },
+    {
+      "cache_hit": true,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.4:242aa52a202f:0016",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:a571d34469bd:0008"
+      ],
+      "cost_usd": 9.77e-05,
+      "level": 1,
+      "request_hash": "afc39515ea3647bb37d8464cf759cfa6fc84c54f1244440b9ab87dfc627f435a"
+    },
+    {
+      "cache_hit": true,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.4:2b528f72b0d4:0015"
+      ],
+      "cost_usd": 4.82e-05,
+      "level": 1,
+      "request_hash": "f7c2744942893c49db73f9d31c75191f7a167cd7632fb405822abcfc163f3777"
+    },
+    {
+      "cache_hit": true,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.4:46f68cf45e5d:0035"
+      ],
+      "cost_usd": 5.07e-05,
+      "level": 1,
+      "request_hash": "cc69bef29437d753ed8846bf4f6c8d550b7de803aa5703b5c136d489ac0d6dae"
+    },
+    {
+      "cache_hit": true,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028"
+      ],
+      "cost_usd": 0.0001074,
+      "level": 1,
+      "request_hash": "905cc2770840d410904ea76753e69a33eaaa31ad19a55e24327db9ed04d2d6de"
+    },
+    {
+      "cache_hit": true,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.4:75716dee5c61:0013",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:7d6f26e846fe:0010"
+      ],
+      "cost_usd": 8.59e-05,
+      "level": 1,
+      "request_hash": "ea6dbbe2cdbf2e3924c2c4fe91894d19cf434e46393acff16fdd469eaf06efed"
+    },
+    {
+      "cache_hit": true,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.4:badb6b50e399:0011",
+        "leaf-northstar-health:NSH-OPS-410:2026.4:e3252d986179:0029"
+      ],
+      "cost_usd": 8e-05,
+      "level": 1,
+      "request_hash": "d10664ba5a17da6a5b70132dfd0dd5a150d7cb670eab4c36fbfab86ef7337648"
+    },
+    {
+      "cache_hit": true,
+      "child_ids": [
+        "leaf-northstar-health:NSH-OPS-410:2026.4:dc74514795eb:0012"
+      ],
+      "cost_usd": 5.27e-05,
+      "level": 1,
+      "request_hash": "68c5bd6d03a898349f805db4abaccb3309996bf85a5efb91692e2cce4b5e00a4"
+    },
+    {
+      "cache_hit": true,
+      "child_ids": [
+        "raptor-l1-07522f8c03a66a78",
+        "raptor-l1-14f324687a2939bf",
+        "raptor-l1-2150100ba989aff5",
+        "raptor-l1-218b790c09877121",
+        "raptor-l1-5ef8839c90a920d7",
+        "raptor-l1-708b79b3fedcacd7",
+        "raptor-l1-a5bae268e297ac9e",
+        "raptor-l1-f2fed1b54a5702e5"
+      ],
+      "cost_usd": 0.000391,
+      "level": 2,
+      "request_hash": "3d4f891a874750f62a9e8fd11ac49211ec84a6b31bd30f4f5fe625b3eab4a970"
+    },
+    {
+      "cache_hit": true,
+      "child_ids": [
+        "raptor-l1-d9ca2ed023ecbea4"
+      ],
+      "cost_usd": 5.1e-05,
+      "level": 2,
+      "request_hash": "56954cf00675bfaa97a4a70022540ade52a9c6fdba1c445cc9c1e33707c9cc27"
+    },
+    {
+      "cache_hit": true,
+      "child_ids": [
+        "raptor-l1-f3d39f5e5ffecb5f"
+      ],
+      "cost_usd": 5.93e-05,
+      "level": 2,
+      "request_hash": "6b1bed39805475eed7d5ddb58f74f75f8340b10946e2d829c5f83b059baa20d2"
+    },
+    {
+      "cache_hit": true,
+      "child_ids": [
+        "raptor-l2-2b9a825c10c1fee9",
+        "raptor-l2-814d386a43476810",
+        "raptor-l2-dedc9d71bec3c2e4"
+      ],
+      "cost_usd": 0.0003238,
+      "level": 3,
+      "request_hash": "1f21f3f356b38a3f38a1fc2eb449f9ff3c3c76d4789a9747aa3869770b006b67"
+    }
+  ],
+  "tree_digest": "358caaf54e38a4c2d70944b992bb038cb7517be47944346bca68f22c0d9a62ba"
+}

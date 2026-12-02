@@ -1,0 +1,21 @@
+{
+  "chunk_count": 87,
+  "chunk_id_contract": "{tenant}:{document_id}:{revision}:{content_sha12}:{ordinal:04d}",
+  "chunks_sha256": "1da75983c509e3c4ddc354edf85a9676acf4d16cdb6618531281ed7bc6d75f2c",
+  "docling_json": {
+    "NSH-COMP-310": "0617f23f82bbaa3f36ffdc7105c0d9935cf86c210ca70316d47ac0fadf492c86",
+    "NSH-COMP-900": "13cc37f91e8b0978f3e3ab8d3cebfd75f29ba398406d88dec7d8dee2a5e03507",
+    "NSH-FAC-120": "93240a10b7420b98a43032201a8627ee87d5f1001c9258fa5c91361879dc3c14",
+    "NSH-HR-101": "adadc267fd651cbac1299c48928bb52f227b1f8614db6f18246d419b8cf2d33e",
+    "NSH-IT-220": "e36024ddf8ea60b8a068f87bcd8782de562ff826ceb81ee306ae99b02fccbce4",
+    "NSH-IT-520": "8f6ddeaa99f70fffd6bb92b144b712062b20f4360b8275e3773848f8f85672e5",
+    "NSH-OPS-410": "14c7fb46ea2e7109cfb311fe7e8c38b92b9af3eca0f2ef9a94c9a4c5b4636bbe",
+    "PBC-HR-101": "af1f831989935988756ff85f23af5a72e962348d26a4e527122509cfcad5dfb6",
+    "PBC-IT-220": "403bb23c7ecd060de15b91bc9e46580ca28ab4e7e405fcaf1f6d7ba3719dd276"
+  },
+  "max_tokens": 450,
+  "records_hash": "7af16e1b1b2500a5ba521ead18822ec7ebcc31402d79e1616a78dec98136fa4f",
+  "schema_version": 1,
+  "stable_rerun_proven": true,
+  "tokenizer": "tiktoken:cl100k_base"
+}

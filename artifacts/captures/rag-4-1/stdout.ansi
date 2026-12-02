@@ -1,0 +1,13 @@
+[36mChunks planos frente a una pregunta de síntesis distante
+query_id=q09 pregunta=How does the operations manual connect opening readiness, downtime ownership, reconciliation, and coordinator training?
+gold_pages=[2, 20, 24, 33]
+flat_recall_at_5=1.0000 flat_mrr_at_10=1.0000
+gold_span_coverage_at_5=0.5000
+hojas planas
+  01 northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033 dense=0.66612
+  02 northstar-health:NSH-OPS-410:2026.4:95b977069856:0037 dense=0.65488
+  03 northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036 dense=0.62733
+  04 northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002 dense=0.61855
+  05 northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014 dense=0.55961
+resultado={"flat_recall_at_5": 1.0, "gold_span_coverage_at_5": 0.5, "distant_pages": [2, 20, 24, 33]}
+[0m

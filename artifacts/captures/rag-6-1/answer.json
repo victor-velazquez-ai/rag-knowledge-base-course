@@ -1,0 +1,66 @@
+{
+  "answer": "La política exige validar un chequeo de salud no destructivo por cada dependencia registrada. Si la validación falla, debe revocarse la credencial nueva, restaurarse la versión activa anterior cuando esté disponible, y mantenerse el estado de mantenimiento. El ticket debe registrar marcas de tiempo, aprobadores, chequeos de dependencias y el resultado del rollback. Los logs de la aplicación no deben contener material de credenciales.",
+  "citation_report": {
+    "citation_coverage": 1.0,
+    "citation_validity": 1.0,
+    "errors": [],
+    "valid": true
+  },
+  "claims": [
+    {
+      "citations": [
+        {
+          "document_id": "NSH-IT-520",
+          "page": 3,
+          "ref": "S1",
+          "revision": "2026.1",
+          "span_id": "northstar-health:NSH-IT-520:2026.1:e25606e1a3a4:0003"
+        }
+      ],
+      "text": "La política exige validar un chequeo de salud no destructivo por cada dependencia registrada.",
+      "verifiable": true
+    },
+    {
+      "citations": [
+        {
+          "document_id": "NSH-IT-520",
+          "page": 3,
+          "ref": "S1",
+          "revision": "2026.1",
+          "span_id": "northstar-health:NSH-IT-520:2026.1:e25606e1a3a4:0003"
+        }
+      ],
+      "text": "Si la validación falla, debe revocarse la credencial nueva, restaurarse la versión activa anterior cuando esté disponible, y mantenerse el estado de mantenimiento.",
+      "verifiable": true
+    },
+    {
+      "citations": [
+        {
+          "document_id": "NSH-IT-520",
+          "page": 3,
+          "ref": "S1",
+          "revision": "2026.1",
+          "span_id": "northstar-health:NSH-IT-520:2026.1:e25606e1a3a4:0003"
+        }
+      ],
+      "text": "El ticket debe registrar marcas de tiempo, aprobadores, chequeos de dependencias y el resultado del rollback.",
+      "verifiable": true
+    },
+    {
+      "citations": [
+        {
+          "document_id": "NSH-IT-520",
+          "page": 3,
+          "ref": "S1",
+          "revision": "2026.1",
+          "span_id": "northstar-health:NSH-IT-520:2026.1:e25606e1a3a4:0003"
+        }
+      ],
+      "text": "Los logs de la aplicación no deben contener material de credenciales.",
+      "verifiable": true
+    }
+  ],
+  "generator_called": true,
+  "model_id": "claude-haiku-5-5",
+  "status": "answered"
+}

@@ -1,0 +1,37 @@
+{
+  "command": "uv run --frozen python -m rag_course.demos.rag_4_2 --capture-dir artifacts\\captures\\rag-4-2 --provider openai",
+  "commit": "uncommitted",
+  "corpus_hash": "1dfd465c080872b1ef341f38c51aff7069f64d2ecda649b3c109873c08253a9e",
+  "database": null,
+  "dirty": true,
+  "duration_seconds": 2.531174,
+  "eval_hash": "d799dc65e8ffdeab878caead558aae92e41910178a9fa5d214dfb617a836fc26",
+  "key_values": {
+    "leaf_count": 38,
+    "levels": 4,
+    "node_count": 52,
+    "openai_cost_usd": 0.00199994,
+    "orphan_count": 0
+  },
+  "lesson_id": "rag-4-2",
+  "model_id": "gpt-6-luna",
+  "package_versions": {
+    "docling": "2.155.0",
+    "fastembed": "0.9.1",
+    "langchain-anthropic": "1.7.13",
+    "langchain-claude-agent-sdk": "0.2.0",
+    "langchain-core": "1.8.5",
+    "langchain-openai": "1.8.5",
+    "langchain-postgres": "0.0.19",
+    "langgraph": "1.2.24",
+    "numpy": "2.5.5",
+    "pgvector": "0.3.6",
+    "psycopg": "3.3.9",
+    "pydantic": "2.14.4",
+    "scikit-learn": "1.9.1"
+  },
+  "provider": "openai",
+  "raptor_variant": "deterministic-agglomerative",
+  "schema_version": 1,
+  "timestamp_utc": "2026-12-02T05:31:33.324034+00:00"
+}

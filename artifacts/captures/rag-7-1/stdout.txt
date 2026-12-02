@@ -1,0 +1,7 @@
+rag-7-1 · CRAG cerrado
+relevant  -> ['grade:relevant', 'answer']
+ambiguous -> ['grade:ambiguous', 'rewrite', 'grade:relevant', 'answer']
+irrelevant -> ['grade:irrelevant', 'abstain']
+correcciones máximas: 1
+nodo web: ausente
+llamadas OpenAI: 5 · costo ledger: US$0.00007600

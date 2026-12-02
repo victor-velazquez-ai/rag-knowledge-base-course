@@ -1,0 +1,294 @@
+{
+  "configuration": {
+    "device": "cpu",
+    "max_concurrent_results": 1,
+    "models": [
+      "layout",
+      "tableformer"
+    ],
+    "ocr": false,
+    "queue_max_size": 1,
+    "threads": 2
+  },
+  "docling_version": "2.155.0",
+  "model_artifact_bytes": 701224301,
+  "model_artifacts": [
+    {
+      "artifact_bytes": 171764371,
+      "file_count": 6,
+      "files": [
+        {
+          "bytes": 1519,
+          "path": ".gitattributes",
+          "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+        },
+        {
+          "bytes": 3268,
+          "path": "config.json",
+          "sha256": "fdea30805ce2f5666b147fca941dcdd27ad468e27d6ed21902207d3da056a97d"
+        },
+        {
+          "bytes": 96925,
+          "path": "docling_heron_400.png",
+          "sha256": "e7f78610372b32a7938e480d2c7fa1c3037ee170bd82282a5bd026232f6e6f9e"
+        },
+        {
+          "bytes": 171658996,
+          "path": "model.safetensors",
+          "sha256": "00333a43451945aaf89db8ca9c0a17e75d1537c17db60fdb91aa95f4c7929e0c"
+        },
+        {
+          "bytes": 444,
+          "path": "preprocessor_config.json",
+          "sha256": "cd38cd59999e7a95d68e487fbe5132df3d4e5c32a0836add57e6126ba0c4eaf1"
+        },
+        {
+          "bytes": 3219,
+          "path": "README.md",
+          "sha256": "175700839bc7808eac6af1d0c23e4f483606ab2276fe01122f4093e61a1a65b6"
+        }
+      ],
+      "name": "docling-project--docling-layout-heron",
+      "revisions": [
+        "8f39ad3c0b4c58e9c2d2c84a38465abf757272d8"
+      ],
+      "source": "https://huggingface.co/docling-project/docling-layout-heron"
+    },
+    {
+      "artifact_bytes": 171223607,
+      "file_count": 5,
+      "files": [
+        {
+          "bytes": 1519,
+          "path": ".gitattributes",
+          "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+        },
+        {
+          "bytes": 878,
+          "path": "config.json",
+          "sha256": "c6e67b6cdf64fa245779d0409bb994aa96e8c1790e15ec07a65843628e232180"
+        },
+        {
+          "bytes": 171220471,
+          "path": "model.onnx",
+          "sha256": "59c81a3a2923042d85034ffc487f8f47e4854117e879aef89b2b9f728fb4922a"
+        },
+        {
+          "bytes": 445,
+          "path": "preprocessor_config.json",
+          "sha256": "54d086cf0d7d371f7fac36e5d3a0dae31e211298affc816106cc376506799d58"
+        },
+        {
+          "bytes": 294,
+          "path": "README.md",
+          "sha256": "48de0f07390f6823a225ce8aab348e7b57408534b56b71f1433ed6280456597f"
+        }
+      ],
+      "name": "docling-project--docling-layout-heron-onnx",
+      "revisions": [
+        "40bde044036bb181c130ddf6c51792187268748f"
+      ],
+      "source": "https://huggingface.co/docling-project/docling-layout-heron-onnx"
+    },
+    {
+      "artifact_bytes": 358236323,
+      "file_count": 8,
+      "files": [
+        {
+          "bytes": 1905,
+          "path": ".gitattributes",
+          "sha256": "360aba3ff7ce75396f13f0a77925fe9e79997e8d4bac064595ebb00c82700386"
+        },
+        {
+          "bytes": 5180,
+          "path": ".gitignore",
+          "sha256": "b44b404189eaff3631c470946e7350c2e88cead304d332a8ad50325e6f56e95d"
+        },
+        {
+          "bytes": 41,
+          "path": "config.json",
+          "sha256": "9c34024dc28ff47b75818f415e769809798c29bf9bde6f2ccc63a4acb62396d9"
+        },
+        {
+          "bytes": 3413,
+          "path": "README.md",
+          "sha256": "d17f233378eff1240b623b36da76ee8b40afcca05d505949713bf03f7e00822a"
+        },
+        {
+          "bytes": 212758388,
+          "path": "model_artifacts/tableformer/accurate/tableformer_accurate.safetensors",
+          "sha256": "2a7d6c924b3cd12fb99a09280ca9c33a89c5d60b93253617d2e088c1a40374d9"
+        },
+        {
+          "bytes": 7060,
+          "path": "model_artifacts/tableformer/accurate/tm_config.json",
+          "sha256": "984e122ceb8ccf84d84c9d2882f6f2302a44b4f1e577babd6289892c36f3cffd"
+        },
+        {
+          "bytes": 145453276,
+          "path": "model_artifacts/tableformer/fast/tableformer_fast.safetensors",
+          "sha256": "3119563aab5a7c96fda4d621119b63fd8806272b86c30936d15507616422f718"
+        },
+        {
+          "bytes": 7060,
+          "path": "model_artifacts/tableformer/fast/tm_config.json",
+          "sha256": "dca6762508dddfae6d57d6cb4ef822c6000119dff0f3b6489db7413118c2622a"
+        }
+      ],
+      "name": "docling-project--docling-models",
+      "revisions": [
+        "fc0f2d45e2218ea24bce5045f58a389aed16dc23"
+      ],
+      "source": "https://huggingface.co/docling-project/docling-models"
+    }
+  ],
+  "pdfs": [
+    {
+      "available_memory_mb_before": 5456.5,
+      "document_id": "NSH-COMP-310",
+      "document_json": "C:/Users/rotci/Documents/AI/rag-knowledge-base-course/artifacts/docling/NSH-COMP-310.json",
+      "document_json_sha256": "0617f23f82bbaa3f36ffdc7105c0d9935cf86c210ca70316d47ac0fadf492c86",
+      "markdown": "C:/Users/rotci/Documents/AI/rag-knowledge-base-course/artifacts/docling/NSH-COMP-310.md",
+      "markdown_sha256": "ea784c5fb71e3adc64d0a00a30ef679d350b2d93ca731081c12c3a9ee1668cd6",
+      "page_count": 7,
+      "parse_seconds": 16.180026,
+      "pdf_sha256": "f5e8c8ed8fbb5d76f20802d241ac19faec61325c5f3fa3c2e9d2b5da34ea26af",
+      "peak_rss_mb": 1116.676,
+      "stderr": "\nLoading weights:   0%|          | 0/770 [00:00<?, ?it/s]\nLoading weights:  40%|####      | 308/770 [00:00<00:00, 3025.12it/s]\nLoading weights: 100%|##########| 770/770 [00:00<00:00, 4381.73it/s]\n",
+      "table_count": 1,
+      "tables": [
+        "C:/Users/rotci/Documents/AI/rag-knowledge-base-course/artifacts/docling/tables/NSH-COMP-310-table-001.html"
+      ],
+      "wall_seconds": 19.638025
+    },
+    {
+      "available_memory_mb_before": 5250.6,
+      "document_id": "NSH-COMP-900",
+      "document_json": "C:/Users/rotci/Documents/AI/rag-knowledge-base-course/artifacts/docling/NSH-COMP-900.json",
+      "document_json_sha256": "13cc37f91e8b0978f3e3ab8d3cebfd75f29ba398406d88dec7d8dee2a5e03507",
+      "markdown": "C:/Users/rotci/Documents/AI/rag-knowledge-base-course/artifacts/docling/NSH-COMP-900.md",
+      "markdown_sha256": "099b456f8dd5930617710fb20202dd0e06c0aec5c11d4c58360bcc59fc31c6b4",
+      "page_count": 5,
+      "parse_seconds": 8.161139,
+      "pdf_sha256": "4a9c3b874d902b0a9f9bb0b01e156984d3f9de022e98a94c3c6ba40994780eca",
+      "peak_rss_mb": 1060.316,
+      "stderr": "\nLoading weights:   0%|          | 0/770 [00:00<?, ?it/s]\nLoading weights:  41%|####      | 313/770 [00:00<00:00, 3102.24it/s]\nLoading weights: 100%|##########| 770/770 [00:00<00:00, 5051.51it/s]\n",
+      "table_count": 0,
+      "tables": [],
+      "wall_seconds": 11.787138
+    },
+    {
+      "available_memory_mb_before": 5458.4,
+      "document_id": "NSH-FAC-120",
+      "document_json": "C:/Users/rotci/Documents/AI/rag-knowledge-base-course/artifacts/docling/NSH-FAC-120.json",
+      "document_json_sha256": "93240a10b7420b98a43032201a8627ee87d5f1001c9258fa5c91361879dc3c14",
+      "markdown": "C:/Users/rotci/Documents/AI/rag-knowledge-base-course/artifacts/docling/NSH-FAC-120.md",
+      "markdown_sha256": "4e701edf9ba1a9ce643b2589a56c26b323af930ac1bc9170d0c25ee0da134b18",
+      "page_count": 5,
+      "parse_seconds": 8.109358,
+      "pdf_sha256": "6763f3442ebe9e9f3186369b222f094f0728362d2ba6cc63665ae634af340219",
+      "peak_rss_mb": 1082.145,
+      "stderr": "\nLoading weights:   0%|          | 0/770 [00:00<?, ?it/s]\nLoading weights:  42%|####1     | 321/770 [00:00<00:00, 3137.99it/s]\nLoading weights: 100%|##########| 770/770 [00:00<00:00, 4848.58it/s]\n",
+      "table_count": 0,
+      "tables": [],
+      "wall_seconds": 11.721401
+    },
+    {
+      "available_memory_mb_before": 5502.1,
+      "document_id": "NSH-HR-101",
+      "document_json": "C:/Users/rotci/Documents/AI/rag-knowledge-base-course/artifacts/docling/NSH-HR-101.json",
+      "document_json_sha256": "adadc267fd651cbac1299c48928bb52f227b1f8614db6f18246d419b8cf2d33e",
+      "markdown": "C:/Users/rotci/Documents/AI/rag-knowledge-base-course/artifacts/docling/NSH-HR-101.md",
+      "markdown_sha256": "484bc504f62fa556d19687005af01d59158113ad3b46793e7c0f7fc6727f223f",
+      "page_count": 6,
+      "parse_seconds": 8.890903,
+      "pdf_sha256": "0393e3fc50b9ead27dedea70d06df1e26e0387aef2855b73fbb551eef80554b2",
+      "peak_rss_mb": 1069.281,
+      "stderr": "\nLoading weights:   0%|          | 0/770 [00:00<?, ?it/s]\nLoading weights:  45%|####4     | 343/770 [00:00<00:00, 3428.30it/s]\nLoading weights: 100%|##########| 770/770 [00:00<00:00, 5374.93it/s]\n",
+      "table_count": 0,
+      "tables": [],
+      "wall_seconds": 12.783065
+    },
+    {
+      "available_memory_mb_before": 5459.9,
+      "document_id": "NSH-IT-220",
+      "document_json": "C:/Users/rotci/Documents/AI/rag-knowledge-base-course/artifacts/docling/NSH-IT-220.json",
+      "document_json_sha256": "e36024ddf8ea60b8a068f87bcd8782de562ff826ceb81ee306ae99b02fccbce4",
+      "markdown": "C:/Users/rotci/Documents/AI/rag-knowledge-base-course/artifacts/docling/NSH-IT-220.md",
+      "markdown_sha256": "dd02aedec099d3d3c8e47c7f0934d5b20c57d87edc7f59bdc4bcfe384a37af9b",
+      "page_count": 5,
+      "parse_seconds": 8.181071,
+      "pdf_sha256": "34666577762cb637971d4686db4a23c16eeb6b0a0961cb9b18b1876e4647fbf9",
+      "peak_rss_mb": 1085.141,
+      "stderr": "\nLoading weights:   0%|          | 0/770 [00:00<?, ?it/s]\nLoading weights:  44%|####3     | 338/770 [00:00<00:00, 3300.68it/s]\nLoading weights: 100%|##########| 770/770 [00:00<00:00, 5056.77it/s]\n",
+      "table_count": 0,
+      "tables": [],
+      "wall_seconds": 11.773808
+    },
+    {
+      "available_memory_mb_before": 5461.5,
+      "document_id": "NSH-IT-520",
+      "document_json": "C:/Users/rotci/Documents/AI/rag-knowledge-base-course/artifacts/docling/NSH-IT-520.json",
+      "document_json_sha256": "8f6ddeaa99f70fffd6bb92b144b712062b20f4360b8275e3773848f8f85672e5",
+      "markdown": "C:/Users/rotci/Documents/AI/rag-knowledge-base-course/artifacts/docling/NSH-IT-520.md",
+      "markdown_sha256": "19aa5a8a8d28a750971b2d6337ea98b41b31ff0bd2d06c3c8f8199b54f8abf64",
+      "page_count": 4,
+      "parse_seconds": 7.166724,
+      "pdf_sha256": "66925868ca88879f71d395b6c60dca35e09b09faa8b857fbcfa8e2082b47e589",
+      "peak_rss_mb": 1057.262,
+      "stderr": "\nLoading weights:   0%|          | 0/770 [00:00<?, ?it/s]\nLoading weights:  42%|####2     | 325/770 [00:00<00:00, 3235.36it/s]\nLoading weights: 100%|##########| 770/770 [00:00<00:00, 4818.65it/s]\n",
+      "table_count": 0,
+      "tables": [],
+      "wall_seconds": 10.689862
+    },
+    {
+      "available_memory_mb_before": 5506.3,
+      "document_id": "NSH-OPS-410",
+      "document_json": "C:/Users/rotci/Documents/AI/rag-knowledge-base-course/artifacts/docling/NSH-OPS-410.json",
+      "document_json_sha256": "14c7fb46ea2e7109cfb311fe7e8c38b92b9af3eca0f2ef9a94c9a4c5b4636bbe",
+      "markdown": "C:/Users/rotci/Documents/AI/rag-knowledge-base-course/artifacts/docling/NSH-OPS-410.md",
+      "markdown_sha256": "8f424e67dcd91355370bbb71f49f1d7231801c11a8e871309f904cc545f7e1a3",
+      "page_count": 36,
+      "parse_seconds": 35.827488,
+      "pdf_sha256": "e8ac32e01b2ab09f232872fcd54b8da95b054af461a7d6bd12934775ea2fdc24",
+      "peak_rss_mb": 1114.273,
+      "stderr": "\nLoading weights:   0%|          | 0/770 [00:00<?, ?it/s]\nLoading weights:  43%|####2     | 330/770 [00:00<00:00, 3279.00it/s]\nLoading weights: 100%|##########| 770/770 [00:00<00:00, 4811.84it/s]\n",
+      "table_count": 0,
+      "tables": [],
+      "wall_seconds": 39.412739
+    },
+    {
+      "available_memory_mb_before": 5451.7,
+      "document_id": "PBC-HR-101",
+      "document_json": "C:/Users/rotci/Documents/AI/rag-knowledge-base-course/artifacts/docling/PBC-HR-101.json",
+      "document_json_sha256": "af1f831989935988756ff85f23af5a72e962348d26a4e527122509cfcad5dfb6",
+      "markdown": "C:/Users/rotci/Documents/AI/rag-knowledge-base-course/artifacts/docling/PBC-HR-101.md",
+      "markdown_sha256": "68e82eb501eab84d388119ea5b69490386e9e81b0e2f1178832be72dee04b737",
+      "page_count": 5,
+      "parse_seconds": 8.267291,
+      "pdf_sha256": "f30579dcdf60a60894d1c5330fa473a2f1feb204d52a467a85a8ee64abcb078a",
+      "peak_rss_mb": 1069.145,
+      "stderr": "\nLoading weights:   0%|          | 0/770 [00:00<?, ?it/s]\nLoading weights:  38%|###8      | 296/770 [00:00<00:00, 2945.77it/s]\nLoading weights: 100%|##########| 770/770 [00:00<00:00, 4855.08it/s]\n",
+      "table_count": 0,
+      "tables": [],
+      "wall_seconds": 11.843136
+    },
+    {
+      "available_memory_mb_before": 5377.3,
+      "document_id": "PBC-IT-220",
+      "document_json": "C:/Users/rotci/Documents/AI/rag-knowledge-base-course/artifacts/docling/PBC-IT-220.json",
+      "document_json_sha256": "403bb23c7ecd060de15b91bc9e46580ca28ab4e7e405fcaf1f6d7ba3719dd276",
+      "markdown": "C:/Users/rotci/Documents/AI/rag-knowledge-base-course/artifacts/docling/PBC-IT-220.md",
+      "markdown_sha256": "0389428f64f625cbaf4906c72ac5bc2dd0dd7a3661eea1c209b1e9564b72ba03",
+      "page_count": 4,
+      "parse_seconds": 7.537193,
+      "pdf_sha256": "99fa8cbfce7d0bc808783405f3aa4f3933c9947c8609b7c8333a145cab7b62cb",
+      "peak_rss_mb": 1053.387,
+      "stderr": "\nLoading weights:   0%|          | 0/770 [00:00<?, ?it/s]\nLoading weights:  45%|####4     | 345/770 [00:00<00:00, 3448.20it/s]\nLoading weights: 100%|##########| 770/770 [00:00<00:00, 4834.87it/s]\n",
+      "table_count": 0,
+      "tables": [],
+      "wall_seconds": 11.103083
+    }
+  ],
+  "schema_version": 1
+}

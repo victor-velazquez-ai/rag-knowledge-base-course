@@ -1,0 +1,17 @@
+.venv/
+.env
+.cache/
+.coord/
+.pytest-tmp/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+artifacts/request-cache/
+artifacts/openai-ledger.json
+artifacts/openai-ledger.lock
+*.lock.tmp
+

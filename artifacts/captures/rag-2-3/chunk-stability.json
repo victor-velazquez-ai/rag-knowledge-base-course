@@ -1,0 +1,98 @@
+{
+  "comparison": {
+    "first_count": 87,
+    "same_ids": true,
+    "same_page_content": true,
+    "second_count": 87
+  },
+  "manual_chunks": [
+    {
+      "chunk_id": "northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000",
+      "embed_text": "Clinic Operations Manual\nThis fictional manual coordinates administrative and facility operations across Northstar sites. It contains no clinical decision rules, treatment instructions, patient stories, or patient data.",
+      "metadata": {
+        "allowed_roles": [
+          "clinical_ops",
+          "compliance"
+        ],
+        "chunk_id": "northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000",
+        "content_sha256": "1845b798cd08d65aeb1e106495e11adc4032300657aaaf7c27a5104d02dde107",
+        "document_id": "NSH-OPS-410",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026-06-01",
+        "page_end": 1,
+        "page_start": 1,
+        "revision": "2026.4",
+        "section_path": [
+          "Clinic Operations Manual"
+        ],
+        "source_refs": [
+          "#/texts/4"
+        ],
+        "tenant_id": "northstar-health",
+        "title": "Clinic Operations Manual"
+      },
+      "page_content": "This fictional manual coordinates administrative and facility operations across Northstar sites. It contains no clinical decision rules, treatment instructions, patient stories, or patient data."
+    },
+    {
+      "chunk_id": "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+      "embed_text": "12. Manual governance and synthesis\nOperational readiness is a continuous chain: a documented opening establishes known conditions; named downtime roles preserve controlled service and reconciliation; closing transfers every exception; recurring drills prove that staff can execute those controls.\nCompliance samples opening, downtime, closing, and training records each quarter. Findings become owned improvements and, when approved, a versioned manual change rather than an untracked local workaround.",
+      "metadata": {
+        "allowed_roles": [
+          "clinical_ops",
+          "compliance"
+        ],
+        "chunk_id": "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+        "content_sha256": "95b977069856ca44b787243028b5498eb7795a448a686c9256346b53974c355a",
+        "document_id": "NSH-OPS-410",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026-06-01",
+        "page_end": 36,
+        "page_start": 36,
+        "revision": "2026.4",
+        "section_path": [
+          "12. Manual governance and synthesis"
+        ],
+        "source_refs": [
+          "#/texts/253",
+          "#/texts/254"
+        ],
+        "tenant_id": "northstar-health",
+        "title": "Clinic Operations Manual"
+      },
+      "page_content": "Operational readiness is a continuous chain: a documented opening establishes known conditions; named downtime roles preserve controlled service and reconciliation; closing transfers every exception; recurring drills prove that staff can execute those controls.\nCompliance samples opening, downtime, closing, and training records each quarter. Findings become owned improvements and, when approved, a versioned manual change rather than an untracked local workaround."
+    }
+  ],
+  "max_tokens": 450,
+  "table_chunk": {
+    "chunk_id": "northstar-health:NSH-COMP-310:2026.3:43fadd73fff8:0003",
+    "embed_text": "Reporting and retention schedule\nThe table is the controlling schedule. Deadlines run from the time the operations desk validates the initial report.\nCritical, Notify within = 30 minutes. Critical, Retain = 7 years. Critical, Operational criteria = Multi-site outage, confirmed restricted-data exposure, or regulator contact. High, Notify within = 4 hours. High, Retain = 5 years. High, Operational criteria = One-site outage over 60 minutes or repeated control failure. Standard, Notify within = 1 business day. Standard, Retain = 3 years. Standard, Operational criteria = Contained process deviation with documented recovery. Advisory, Notify within = 3 business days. Advisory, Retain = 1 year. Advisory, Operational criteria = Near miss or observation with no operational impact",
+    "metadata": {
+      "allowed_roles": [
+        "clinical_ops",
+        "compliance"
+      ],
+      "chunk_id": "northstar-health:NSH-COMP-310:2026.3:43fadd73fff8:0003",
+      "content_sha256": "43fadd73fff8145a072e44a9010d5e5642b84e10c643bf603efe468c92bae6b4",
+      "document_id": "NSH-COMP-310",
+      "fictional": true,
+      "kind": "table",
+      "knowledge_version": "2026-04-10",
+      "page_end": 3,
+      "page_start": 3,
+      "revision": "2026.3",
+      "section_path": [
+        "Reporting and retention schedule"
+      ],
+      "source_refs": [
+        "#/texts/19",
+        "#/tables/0"
+      ],
+      "tenant_id": "northstar-health",
+      "title": "Incident Reporting and Retention"
+    },
+    "page_content": "The table is the controlling schedule. Deadlines run from the time the operations desk validates the initial report.\nCritical, Notify within = 30 minutes. Critical, Retain = 7 years. Critical, Operational criteria = Multi-site outage, confirmed restricted-data exposure, or regulator contact. High, Notify within = 4 hours. High, Retain = 5 years. High, Operational criteria = One-site outage over 60 minutes or repeated control failure. Standard, Notify within = 1 business day. Standard, Retain = 3 years. Standard, Operational criteria = Contained process deviation with documented recovery. Advisory, Notify within = 3 business days. Advisory, Retain = 1 year. Advisory, Operational criteria = Near miss or observation with no operational impact"
+  },
+  "tokenizer": "tiktoken:cl100k_base"
+}

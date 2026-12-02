@@ -1,0 +1,29 @@
+[1;36mRAG 1.2 | postgresql-pgvector-exact | text-embedding-3-small[0m
+query  categoría                 recall@5  mrr@10  estado
+q01    direct_paraphrase         1.000     1.000   answered
+q02    direct_paraphrase         1.000     1.000   answered
+q03    direct_paraphrase         1.000     1.000   answered
+q04    direct_paraphrase         1.000     1.000   answered
+q05    exact_code_phrase         1.000     1.000   answered
+q06    exact_code_phrase         1.000     1.000   answered
+q07    table                     1.000     1.000   answered
+q08    table                     1.000     1.000   answered
+q09    long_synthesis_raptor     1.000     1.000   answered
+q10    long_synthesis_raptor     1.000     1.000   answered
+q11    long_synthesis_raptor     1.000     1.000   answered
+q12    rewrite_useful_or_distra  1.000     1.000   answered
+q13    rewrite_useful_or_distra  1.000     1.000   answered
+q14    out_of_corpus             0.000     0.000   answered
+q15    out_of_corpus             0.000     0.000   answered
+q16    acl_negative              0.000     0.000   answered
+q17    acl_negative              0.000     0.000   answered
+q18    tenant_negative           0.000     0.000   answered
+
+recall@5: 0.722
+MRR@10: 0.722
+unauthorized_hit_rate@5: 0.000
+tenant_leak_rate@5: 0.000
+abstention_accuracy: 0.000
+p50 retrieval: 2.72085 ms
+p95 retrieval: 3.02500 ms
+nuevas llamadas OpenAI: 0 (artefacto y embeddings cacheados)

@@ -1,0 +1,112 @@
+{
+  "trials": [
+    {
+      "cache_hit": true,
+      "cost_usd": 0.0002624,
+      "input_tokens": 1129,
+      "latency_ms": 2449.669,
+      "ledger_latency_ms": 2480.733,
+      "model_id": "gpt-6-luna",
+      "mrr_at_10": 1.0,
+      "mrr_delta": 0.0,
+      "order": [
+        "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002",
+        "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
+        "northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001",
+        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
+        "northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003",
+        "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006",
+        "northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005",
+        "northstar-health:NSH-IT-220:2026.2:b45ec91161f7:0000",
+        "northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005",
+        "northstar-health:NSH-IT-220:2026.2:bdf9a02de2f3:0003"
+      ],
+      "output_tokens": 299,
+      "rationale": "The first passage directly states full-time employees receive 18 PTO days per calendar year; the remaining passages are progressively less relevant.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_0ef73e2f2d83cab7006b0fa8a18bd487d1b103a90a2a3dd711",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002\",\"northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000\",\"northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001\",\"northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004\",\"northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003\",\"northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006\",\"northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005\",\"northstar-health:NSH-IT-220:2026.2:b45ec91161f7:0000\",\"northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005\",\"northstar-health:NSH-IT-220:2026.2:bdf9a02de2f3:0003\"],\"rationale\":\"The first passage directly states full-time employees receive 18 PTO days per calendar year; the remaining passages are progressively less relevant.\"}",
+          "type": "text"
+        }
+      ],
+      "replayed_from_valid_capture": true,
+      "request_hash": "72d2b759f5c43263329598311dae1fdec39a8a12f76e1e4c8063b4d7d87e4ed8",
+      "trial": 1
+    },
+    {
+      "cache_hit": true,
+      "cost_usd": 0.0002634,
+      "input_tokens": 1129,
+      "latency_ms": 0.551,
+      "ledger_latency_ms": 2468.175,
+      "model_id": "gpt-6-luna",
+      "mrr_at_10": 1.0,
+      "mrr_delta": 0.0,
+      "order": [
+        "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002",
+        "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
+        "northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001",
+        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
+        "northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003",
+        "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006",
+        "northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005",
+        "northstar-health:NSH-IT-220:2026.2:b45ec91161f7:0000",
+        "northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005",
+        "northstar-health:NSH-IT-220:2026.2:bdf9a02de2f3:0003"
+      ],
+      "output_tokens": 301,
+      "rationale": "The first passage directly states that full-time employees receive 18 PTO days per calendar year; the rest provide little or no relevant detail.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_0bae017656032e93006b0fa8a40df887d1920d19234ea079c2",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002\",\"northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000\",\"northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001\",\"northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004\",\"northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003\",\"northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006\",\"northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005\",\"northstar-health:NSH-IT-220:2026.2:b45ec91161f7:0000\",\"northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005\",\"northstar-health:NSH-IT-220:2026.2:bdf9a02de2f3:0003\"],\"rationale\":\"The first passage directly states that full-time employees receive 18 PTO days per calendar year; the rest provide little or no relevant detail.\"}",
+          "type": "text"
+        }
+      ],
+      "replayed_from_valid_capture": true,
+      "request_hash": "2ba92ef4eec8d9f55729088ad036c552380c52d917468c4939cacda120d9d5eb",
+      "trial": 2
+    },
+    {
+      "cache_hit": true,
+      "cost_usd": 0.0002629,
+      "input_tokens": 1129,
+      "latency_ms": 0.438,
+      "ledger_latency_ms": 2079.581,
+      "model_id": "gpt-6-luna",
+      "mrr_at_10": 1.0,
+      "mrr_delta": 0.0,
+      "order": [
+        "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002",
+        "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
+        "northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001",
+        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
+        "northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003",
+        "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006",
+        "northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005",
+        "northstar-health:NSH-IT-220:2026.2:b45ec91161f7:0000",
+        "northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005",
+        "northstar-health:NSH-IT-220:2026.2:bdf9a02de2f3:0003"
+      ],
+      "output_tokens": 300,
+      "rationale": "The first passage directly states full-time employees receive 18 PTO days per calendar year; the rest provide little or no relevant context.",
+      "raw_content": [
+        {
+          "annotations": [],
+          "id": "msg_03185efba4b65b5b006b0fa8a6327887d1a3a35d04a1076d9d",
+          "phase": "final_answer",
+          "text": "{\"ordered_chunk_ids\":[\"northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002\",\"northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000\",\"northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001\",\"northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004\",\"northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003\",\"northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006\",\"northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005\",\"northstar-health:NSH-IT-220:2026.2:b45ec91161f7:0000\",\"northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005\",\"northstar-health:NSH-IT-220:2026.2:bdf9a02de2f3:0003\"],\"rationale\":\"The first passage directly states full-time employees receive 18 PTO days per calendar year; the rest provide little or no relevant context.\"}",
+          "type": "text"
+        }
+      ],
+      "replayed_from_valid_capture": true,
+      "request_hash": "7d5526f452ff5bb377a1dc7dee84382b637f597846dfd3faaeccab922afdabc0",
+      "trial": 3
+    }
+  ]
+}

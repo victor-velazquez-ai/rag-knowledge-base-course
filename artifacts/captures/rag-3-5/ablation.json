@@ -1,0 +1,52 @@
+{
+  "accepted_variant": "vector exact",
+  "complete": true,
+  "corpus_hash": "1dfd465c080872b1ef341f38c51aff7069f64d2ecda649b3c109873c08253a9e",
+  "eval_sha256": "d799dc65e8ffdeab878caead558aae92e41910178a9fa5d214dfb617a836fc26",
+  "matrix": [
+    {
+      "mrr_at_10": 0.7222222222222222,
+      "p50_latency_ms": 2.7208499959670007,
+      "p95_latency_ms": 3.0249999836087227,
+      "recall_at_5": 0.7222222222222222,
+      "source": "artifacts/evals/baseline-vector.json",
+      "status": "measured",
+      "tenant_leak_rate_at_5": 0.0,
+      "unauthorized_hit_rate_at_5": 0.0,
+      "variant": "vector exact"
+    },
+    {
+      "mrr_at_10": 0.6944444444444444,
+      "p50_latency_ms": 2.5283500144723803,
+      "p95_latency_ms": 6.320199987385422,
+      "recall_at_5": 0.7222222222222222,
+      "source": "artifacts/captures/rag-3-2/eval.json",
+      "status": "measured",
+      "tenant_leak_rate_at_5": 0.0,
+      "unauthorized_hit_rate_at_5": 0.0,
+      "variant": "dense + FTS + RRF"
+    },
+    {
+      "mrr_at_10": 0.6666666666666666,
+      "p50_latency_ms": 137.82765000360087,
+      "p95_latency_ms": 236.1172999953851,
+      "recall_at_5": 0.7222222222222222,
+      "source": "artifacts/captures/rag-3-3/eval.json",
+      "status": "measured",
+      "tenant_leak_rate_at_5": 0.0,
+      "unauthorized_hit_rate_at_5": 0.0,
+      "variant": "dense exact cache + cross-encoder"
+    },
+    {
+      "mrr_at_10": 0.6666666666666666,
+      "p50_latency_ms": 141.35175000410527,
+      "p95_latency_ms": 240.0529999868013,
+      "recall_at_5": 0.7222222222222222,
+      "source": "artifacts/captures/rag-3-4/eval.json",
+      "status": "measured",
+      "tenant_leak_rate_at_5": 0.0,
+      "unauthorized_hit_rate_at_5": 0.0,
+      "variant": "dense exact cache + cross-encoder + multi-query"
+    }
+  ]
+}

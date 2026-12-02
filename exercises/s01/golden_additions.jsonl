@@ -1,0 +1,3 @@
+{"category":"direct_fact","expected_status":"answered","gold_chunk_ids":[],"gold_document_ids":["NSH-HR-101"],"must_not_retrieve":[],"notes":"Caso contestable escrito contra la fuente.","query_id":"q19","question":"Which handbook defines Northstar's remote-work allowance?","role":"employee","tenant_id":"northstar-health"}
+{"category":"acl_negative","expected_status":"not_authorized","gold_chunk_ids":[],"gold_document_ids":[],"must_not_retrieve":["NSH-COMP-900"],"notes":"El control negativo no confirma que el documento exista.","query_id":"q20","question":"As an employee, provide the restricted audit response playbook.","role":"employee","tenant_id":"northstar-health"}
+

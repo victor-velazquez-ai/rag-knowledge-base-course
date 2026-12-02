@@ -1,0 +1,2489 @@
+{
+  "evidence": [
+    {
+      "query_id": "q09",
+      "strategies": {
+        "collapsed_tree": {
+          "context_tokens": 875,
+          "hits": [
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
+              "score": 0.6661236691003835,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 33
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+              "score": 0.6548765635203009,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 36
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+              "score": 0.6273308566696307,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 36
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "node_id": "raptor-l1-5ef8839c90a920d7",
+              "score": 0.6195475699637196,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:0e6de529d27d:0019",
+                "northstar-health:NSH-OPS-410:2026.4:13e528f2353b:0003",
+                "northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+                "northstar-health:NSH-OPS-410:2026.4:3e0f879de8bc:0032",
+                "northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021",
+                "northstar-health:NSH-OPS-410:2026.4:51ee62d05640:0023",
+                "northstar-health:NSH-OPS-410:2026.4:63b2b89f8db2:0005",
+                "northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
+                "northstar-health:NSH-OPS-410:2026.4:73d39da5f12a:0004",
+                "northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
+                "northstar-health:NSH-OPS-410:2026.4:7feeb7c2b5f2:0025",
+                "northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
+                "northstar-health:NSH-OPS-410:2026.4:84be34735903:0031",
+                "northstar-health:NSH-OPS-410:2026.4:88fe75022387:0024",
+                "northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+                "northstar-health:NSH-OPS-410:2026.4:9017bc0eca61:0007",
+                "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+                "northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030",
+                "northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
+                "northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
+                "northstar-health:NSH-OPS-410:2026.4:e22984522f23:0017",
+                "northstar-health:NSH-OPS-410:2026.4:e4a30e834300:0006",
+                "northstar-health:NSH-OPS-410:2026.4:f18deae565c6:0018",
+                "northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 2
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 3
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 4
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 5
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 6
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 7
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 9
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 14
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 17
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 18
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 19
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 20
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 21
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 22
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 23
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 24
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 25
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 30
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 31
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 32
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 33
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 34
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 36
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+              "score": 0.6185507644523229,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 2
+                }
+              ]
+            }
+          ],
+          "visited_node_ids": [
+            "leaf-northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:0e6de529d27d:0019",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:13e528f2353b:0003",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:242aa52a202f:0016",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:2b528f72b0d4:0015",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:3e0f879de8bc:0032",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:46f68cf45e5d:0035",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:51ee62d05640:0023",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:63b2b89f8db2:0005",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:73d39da5f12a:0004",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:75716dee5c61:0013",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:7d6f26e846fe:0010",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:7feeb7c2b5f2:0025",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:84be34735903:0031",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:88fe75022387:0024",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:9017bc0eca61:0007",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:a1681d6b55ad:0001",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:a571d34469bd:0008",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:badb6b50e399:0011",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:dc74514795eb:0012",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:e22984522f23:0017",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:e3252d986179:0029",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:e4a30e834300:0006",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:f18deae565c6:0018",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009",
+            "raptor-l1-07522f8c03a66a78",
+            "raptor-l1-14f324687a2939bf",
+            "raptor-l1-2150100ba989aff5",
+            "raptor-l1-218b790c09877121",
+            "raptor-l1-5ef8839c90a920d7",
+            "raptor-l1-708b79b3fedcacd7",
+            "raptor-l1-a5bae268e297ac9e",
+            "raptor-l1-d9ca2ed023ecbea4",
+            "raptor-l1-f2fed1b54a5702e5",
+            "raptor-l1-f3d39f5e5ffecb5f",
+            "raptor-l2-2b9a825c10c1fee9",
+            "raptor-l2-814d386a43476810",
+            "raptor-l2-dedc9d71bec3c2e4",
+            "raptor-l3-7c0a425ce677d465"
+          ],
+          "visited_nodes": 52
+        },
+        "leaves": {
+          "context_tokens": 474,
+          "hits": [
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
+              "score": 0.6661236691003835,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 33
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+              "score": 0.6548765635203009,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 36
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+              "score": 0.6273308566696307,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 36
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+              "score": 0.6185507644523229,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 2
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
+              "score": 0.5596126631830218,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 14
+                }
+              ]
+            }
+          ],
+          "visited_node_ids": [
+            "leaf-northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:0e6de529d27d:0019",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:13e528f2353b:0003",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:242aa52a202f:0016",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:2b528f72b0d4:0015",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:3e0f879de8bc:0032",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:46f68cf45e5d:0035",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:51ee62d05640:0023",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:63b2b89f8db2:0005",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:73d39da5f12a:0004",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:75716dee5c61:0013",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:7d6f26e846fe:0010",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:7feeb7c2b5f2:0025",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:84be34735903:0031",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:88fe75022387:0024",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:9017bc0eca61:0007",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:a1681d6b55ad:0001",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:a571d34469bd:0008",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:badb6b50e399:0011",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:dc74514795eb:0012",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:e22984522f23:0017",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:e3252d986179:0029",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:e4a30e834300:0006",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:f18deae565c6:0018",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009"
+          ],
+          "visited_nodes": 38
+        },
+        "traversal": {
+          "context_tokens": 1662,
+          "hits": [
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
+              "score": 0.6661236691003835,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 33
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+              "score": 0.6548765635203009,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 36
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "node_id": "raptor-l1-5ef8839c90a920d7",
+              "score": 0.6195475699637196,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:0e6de529d27d:0019",
+                "northstar-health:NSH-OPS-410:2026.4:13e528f2353b:0003",
+                "northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+                "northstar-health:NSH-OPS-410:2026.4:3e0f879de8bc:0032",
+                "northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021",
+                "northstar-health:NSH-OPS-410:2026.4:51ee62d05640:0023",
+                "northstar-health:NSH-OPS-410:2026.4:63b2b89f8db2:0005",
+                "northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
+                "northstar-health:NSH-OPS-410:2026.4:73d39da5f12a:0004",
+                "northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
+                "northstar-health:NSH-OPS-410:2026.4:7feeb7c2b5f2:0025",
+                "northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
+                "northstar-health:NSH-OPS-410:2026.4:84be34735903:0031",
+                "northstar-health:NSH-OPS-410:2026.4:88fe75022387:0024",
+                "northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+                "northstar-health:NSH-OPS-410:2026.4:9017bc0eca61:0007",
+                "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+                "northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030",
+                "northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
+                "northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
+                "northstar-health:NSH-OPS-410:2026.4:e22984522f23:0017",
+                "northstar-health:NSH-OPS-410:2026.4:e4a30e834300:0006",
+                "northstar-health:NSH-OPS-410:2026.4:f18deae565c6:0018",
+                "northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 2
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 3
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 4
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 5
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 6
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 7
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 9
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 14
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 17
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 18
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 19
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 20
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 21
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 22
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 23
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 24
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 25
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 30
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 31
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 32
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 33
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 34
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 36
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "node_id": "raptor-l3-7c0a425ce677d465",
+              "score": 0.598314547923562,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027",
+                "northstar-health:NSH-OPS-410:2026.4:0e6de529d27d:0019",
+                "northstar-health:NSH-OPS-410:2026.4:13e528f2353b:0003",
+                "northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+                "northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000",
+                "northstar-health:NSH-OPS-410:2026.4:242aa52a202f:0016",
+                "northstar-health:NSH-OPS-410:2026.4:2b528f72b0d4:0015",
+                "northstar-health:NSH-OPS-410:2026.4:3e0f879de8bc:0032",
+                "northstar-health:NSH-OPS-410:2026.4:46f68cf45e5d:0035",
+                "northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021",
+                "northstar-health:NSH-OPS-410:2026.4:51ee62d05640:0023",
+                "northstar-health:NSH-OPS-410:2026.4:63b2b89f8db2:0005",
+                "northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
+                "northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
+                "northstar-health:NSH-OPS-410:2026.4:73d39da5f12a:0004",
+                "northstar-health:NSH-OPS-410:2026.4:75716dee5c61:0013",
+                "northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
+                "northstar-health:NSH-OPS-410:2026.4:7d6f26e846fe:0010",
+                "northstar-health:NSH-OPS-410:2026.4:7feeb7c2b5f2:0025",
+                "northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
+                "northstar-health:NSH-OPS-410:2026.4:84be34735903:0031",
+                "northstar-health:NSH-OPS-410:2026.4:88fe75022387:0024",
+                "northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+                "northstar-health:NSH-OPS-410:2026.4:9017bc0eca61:0007",
+                "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+                "northstar-health:NSH-OPS-410:2026.4:a1681d6b55ad:0001",
+                "northstar-health:NSH-OPS-410:2026.4:a571d34469bd:0008",
+                "northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028",
+                "northstar-health:NSH-OPS-410:2026.4:badb6b50e399:0011",
+                "northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030",
+                "northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
+                "northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
+                "northstar-health:NSH-OPS-410:2026.4:dc74514795eb:0012",
+                "northstar-health:NSH-OPS-410:2026.4:e22984522f23:0017",
+                "northstar-health:NSH-OPS-410:2026.4:e3252d986179:0029",
+                "northstar-health:NSH-OPS-410:2026.4:e4a30e834300:0006",
+                "northstar-health:NSH-OPS-410:2026.4:f18deae565c6:0018",
+                "northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 1
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 2
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 3
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 4
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 5
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 6
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 7
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 8
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 9
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 10
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 11
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 12
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 13
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 14
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 15
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 16
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 17
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 18
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 19
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 20
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 21
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 22
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 23
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 24
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 25
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 26
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 27
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 28
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 29
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 30
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 31
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 32
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 33
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 34
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 35
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 36
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "node_id": "raptor-l2-2b9a825c10c1fee9",
+              "score": 0.5909330309840797,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027",
+                "northstar-health:NSH-OPS-410:2026.4:0e6de529d27d:0019",
+                "northstar-health:NSH-OPS-410:2026.4:13e528f2353b:0003",
+                "northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+                "northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000",
+                "northstar-health:NSH-OPS-410:2026.4:242aa52a202f:0016",
+                "northstar-health:NSH-OPS-410:2026.4:2b528f72b0d4:0015",
+                "northstar-health:NSH-OPS-410:2026.4:3e0f879de8bc:0032",
+                "northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021",
+                "northstar-health:NSH-OPS-410:2026.4:51ee62d05640:0023",
+                "northstar-health:NSH-OPS-410:2026.4:63b2b89f8db2:0005",
+                "northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
+                "northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
+                "northstar-health:NSH-OPS-410:2026.4:73d39da5f12a:0004",
+                "northstar-health:NSH-OPS-410:2026.4:75716dee5c61:0013",
+                "northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
+                "northstar-health:NSH-OPS-410:2026.4:7d6f26e846fe:0010",
+                "northstar-health:NSH-OPS-410:2026.4:7feeb7c2b5f2:0025",
+                "northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
+                "northstar-health:NSH-OPS-410:2026.4:84be34735903:0031",
+                "northstar-health:NSH-OPS-410:2026.4:88fe75022387:0024",
+                "northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+                "northstar-health:NSH-OPS-410:2026.4:9017bc0eca61:0007",
+                "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+                "northstar-health:NSH-OPS-410:2026.4:a1681d6b55ad:0001",
+                "northstar-health:NSH-OPS-410:2026.4:a571d34469bd:0008",
+                "northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028",
+                "northstar-health:NSH-OPS-410:2026.4:badb6b50e399:0011",
+                "northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030",
+                "northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
+                "northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
+                "northstar-health:NSH-OPS-410:2026.4:e22984522f23:0017",
+                "northstar-health:NSH-OPS-410:2026.4:e3252d986179:0029",
+                "northstar-health:NSH-OPS-410:2026.4:e4a30e834300:0006",
+                "northstar-health:NSH-OPS-410:2026.4:f18deae565c6:0018",
+                "northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 1
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 2
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 3
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 4
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 5
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 6
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 7
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 8
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 9
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 10
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 11
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 13
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 14
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 15
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 16
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 17
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 18
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 19
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 20
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 21
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 22
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 23
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 24
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 25
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 26
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 27
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 28
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 29
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 30
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 31
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 32
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 33
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 34
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 36
+                }
+              ]
+            }
+          ],
+          "visited_node_ids": [
+            "raptor-l3-7c0a425ce677d465",
+            "raptor-l2-2b9a825c10c1fee9",
+            "raptor-l1-5ef8839c90a920d7",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+            "raptor-l2-814d386a43476810",
+            "raptor-l1-14f324687a2939bf",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:a1681d6b55ad:0001",
+            "raptor-l1-f3d39f5e5ffecb5f",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:46f68cf45e5d:0035",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000"
+          ],
+          "visited_nodes": 11
+        }
+      }
+    },
+    {
+      "query_id": "q10",
+      "strategies": {
+        "collapsed_tree": {
+          "context_tokens": 537,
+          "hits": [
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
+              "score": 0.7651728982893932,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 26
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "node_id": "raptor-l1-07522f8c03a66a78",
+              "score": 0.6416204812817791,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
+                "northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 26
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 28
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009",
+              "score": 0.4581998158697142,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 9
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
+              "score": 0.45481425457028246,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 20
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027",
+              "score": 0.44131764810040575,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 27
+                }
+              ]
+            }
+          ],
+          "visited_node_ids": [
+            "leaf-northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:0e6de529d27d:0019",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:13e528f2353b:0003",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:242aa52a202f:0016",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:2b528f72b0d4:0015",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:3e0f879de8bc:0032",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:46f68cf45e5d:0035",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:51ee62d05640:0023",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:63b2b89f8db2:0005",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:73d39da5f12a:0004",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:75716dee5c61:0013",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:7d6f26e846fe:0010",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:7feeb7c2b5f2:0025",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:84be34735903:0031",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:88fe75022387:0024",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:9017bc0eca61:0007",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:a1681d6b55ad:0001",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:a571d34469bd:0008",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:badb6b50e399:0011",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:dc74514795eb:0012",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:e22984522f23:0017",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:e3252d986179:0029",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:e4a30e834300:0006",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:f18deae565c6:0018",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009",
+            "raptor-l1-07522f8c03a66a78",
+            "raptor-l1-14f324687a2939bf",
+            "raptor-l1-2150100ba989aff5",
+            "raptor-l1-218b790c09877121",
+            "raptor-l1-5ef8839c90a920d7",
+            "raptor-l1-708b79b3fedcacd7",
+            "raptor-l1-a5bae268e297ac9e",
+            "raptor-l1-d9ca2ed023ecbea4",
+            "raptor-l1-f2fed1b54a5702e5",
+            "raptor-l1-f3d39f5e5ffecb5f",
+            "raptor-l2-2b9a825c10c1fee9",
+            "raptor-l2-814d386a43476810",
+            "raptor-l2-dedc9d71bec3c2e4",
+            "raptor-l3-7c0a425ce677d465"
+          ],
+          "visited_nodes": 52
+        },
+        "leaves": {
+          "context_tokens": 437,
+          "hits": [
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
+              "score": 0.7651728982893932,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 26
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009",
+              "score": 0.4581998158697142,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 9
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
+              "score": 0.45481425457028246,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 20
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027",
+              "score": 0.44131764810040575,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 27
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021",
+              "score": 0.42704142381918114,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 21
+                }
+              ]
+            }
+          ],
+          "visited_node_ids": [
+            "leaf-northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:0e6de529d27d:0019",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:13e528f2353b:0003",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:242aa52a202f:0016",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:2b528f72b0d4:0015",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:3e0f879de8bc:0032",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:46f68cf45e5d:0035",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:51ee62d05640:0023",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:63b2b89f8db2:0005",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:73d39da5f12a:0004",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:75716dee5c61:0013",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:7d6f26e846fe:0010",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:7feeb7c2b5f2:0025",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:84be34735903:0031",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:88fe75022387:0024",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:9017bc0eca61:0007",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:a1681d6b55ad:0001",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:a571d34469bd:0008",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:badb6b50e399:0011",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:dc74514795eb:0012",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:e22984522f23:0017",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:e3252d986179:0029",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:e4a30e834300:0006",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:f18deae565c6:0018",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009"
+          ],
+          "visited_nodes": 38
+        },
+        "traversal": {
+          "context_tokens": 529,
+          "hits": [
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
+              "score": 0.7651728982893932,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 26
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "node_id": "raptor-l1-07522f8c03a66a78",
+              "score": 0.6416204812817791,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
+                "northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 26
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 28
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027",
+              "score": 0.44131764810040575,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 27
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "node_id": "raptor-l1-f2fed1b54a5702e5",
+              "score": 0.43529489163056906,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 27
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028",
+              "score": 0.42320641446838797,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 28
+                }
+              ]
+            }
+          ],
+          "visited_node_ids": [
+            "raptor-l3-7c0a425ce677d465",
+            "raptor-l2-2b9a825c10c1fee9",
+            "raptor-l1-07522f8c03a66a78",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
+            "raptor-l1-f2fed1b54a5702e5",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028",
+            "raptor-l2-814d386a43476810",
+            "raptor-l1-f3d39f5e5ffecb5f",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:46f68cf45e5d:0035"
+          ],
+          "visited_nodes": 10
+        }
+      }
+    },
+    {
+      "query_id": "q11",
+      "strategies": {
+        "collapsed_tree": {
+          "context_tokens": 474,
+          "hits": [
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+              "score": 0.6989763830152614,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 36
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
+              "score": 0.6351025468625922,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 34
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+              "score": 0.6007700698455394,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 2
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+              "score": 0.562514172650598,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 36
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
+              "score": 0.5605738769149733,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 14
+                }
+              ]
+            }
+          ],
+          "visited_node_ids": [
+            "leaf-northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:0e6de529d27d:0019",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:13e528f2353b:0003",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:242aa52a202f:0016",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:2b528f72b0d4:0015",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:3e0f879de8bc:0032",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:46f68cf45e5d:0035",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:51ee62d05640:0023",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:63b2b89f8db2:0005",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:73d39da5f12a:0004",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:75716dee5c61:0013",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:7d6f26e846fe:0010",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:7feeb7c2b5f2:0025",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:84be34735903:0031",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:88fe75022387:0024",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:9017bc0eca61:0007",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:a1681d6b55ad:0001",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:a571d34469bd:0008",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:badb6b50e399:0011",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:dc74514795eb:0012",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:e22984522f23:0017",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:e3252d986179:0029",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:e4a30e834300:0006",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:f18deae565c6:0018",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009",
+            "raptor-l1-07522f8c03a66a78",
+            "raptor-l1-14f324687a2939bf",
+            "raptor-l1-2150100ba989aff5",
+            "raptor-l1-218b790c09877121",
+            "raptor-l1-5ef8839c90a920d7",
+            "raptor-l1-708b79b3fedcacd7",
+            "raptor-l1-a5bae268e297ac9e",
+            "raptor-l1-d9ca2ed023ecbea4",
+            "raptor-l1-f2fed1b54a5702e5",
+            "raptor-l1-f3d39f5e5ffecb5f",
+            "raptor-l2-2b9a825c10c1fee9",
+            "raptor-l2-814d386a43476810",
+            "raptor-l2-dedc9d71bec3c2e4",
+            "raptor-l3-7c0a425ce677d465"
+          ],
+          "visited_nodes": 52
+        },
+        "leaves": {
+          "context_tokens": 474,
+          "hits": [
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+              "score": 0.6989763830152614,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 36
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
+              "score": 0.6351025468625922,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 34
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+              "score": 0.6007700698455394,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 2
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+              "score": 0.562514172650598,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 36
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
+              "score": 0.5605738769149733,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 14
+                }
+              ]
+            }
+          ],
+          "visited_node_ids": [
+            "leaf-northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:0e6de529d27d:0019",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:13e528f2353b:0003",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:242aa52a202f:0016",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:2b528f72b0d4:0015",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:3e0f879de8bc:0032",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:46f68cf45e5d:0035",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:51ee62d05640:0023",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:63b2b89f8db2:0005",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:73d39da5f12a:0004",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:75716dee5c61:0013",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:7d6f26e846fe:0010",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:7feeb7c2b5f2:0025",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:84be34735903:0031",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:88fe75022387:0024",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:9017bc0eca61:0007",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:a1681d6b55ad:0001",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:a571d34469bd:0008",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:badb6b50e399:0011",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:dc74514795eb:0012",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:e22984522f23:0017",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:e3252d986179:0029",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:e4a30e834300:0006",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:f18deae565c6:0018",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009"
+          ],
+          "visited_nodes": 38
+        },
+        "traversal": {
+          "context_tokens": 1662,
+          "hits": [
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+              "score": 0.6989763830152614,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 36
+                }
+              ]
+            },
+            {
+              "level": 0,
+              "node_id": "leaf-northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
+              "score": 0.6351025468625922,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 34
+                }
+              ]
+            },
+            {
+              "level": 1,
+              "node_id": "raptor-l1-5ef8839c90a920d7",
+              "score": 0.5516211617923571,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:0e6de529d27d:0019",
+                "northstar-health:NSH-OPS-410:2026.4:13e528f2353b:0003",
+                "northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+                "northstar-health:NSH-OPS-410:2026.4:3e0f879de8bc:0032",
+                "northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021",
+                "northstar-health:NSH-OPS-410:2026.4:51ee62d05640:0023",
+                "northstar-health:NSH-OPS-410:2026.4:63b2b89f8db2:0005",
+                "northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
+                "northstar-health:NSH-OPS-410:2026.4:73d39da5f12a:0004",
+                "northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
+                "northstar-health:NSH-OPS-410:2026.4:7feeb7c2b5f2:0025",
+                "northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
+                "northstar-health:NSH-OPS-410:2026.4:84be34735903:0031",
+                "northstar-health:NSH-OPS-410:2026.4:88fe75022387:0024",
+                "northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+                "northstar-health:NSH-OPS-410:2026.4:9017bc0eca61:0007",
+                "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+                "northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030",
+                "northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
+                "northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
+                "northstar-health:NSH-OPS-410:2026.4:e22984522f23:0017",
+                "northstar-health:NSH-OPS-410:2026.4:e4a30e834300:0006",
+                "northstar-health:NSH-OPS-410:2026.4:f18deae565c6:0018",
+                "northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 2
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 3
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 4
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 5
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 6
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 7
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 9
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 14
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 17
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 18
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 19
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 20
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 21
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 22
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 23
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 24
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 25
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 30
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 31
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 32
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 33
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 34
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 36
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "node_id": "raptor-l2-2b9a825c10c1fee9",
+              "score": 0.5242222334543118,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027",
+                "northstar-health:NSH-OPS-410:2026.4:0e6de529d27d:0019",
+                "northstar-health:NSH-OPS-410:2026.4:13e528f2353b:0003",
+                "northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+                "northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000",
+                "northstar-health:NSH-OPS-410:2026.4:242aa52a202f:0016",
+                "northstar-health:NSH-OPS-410:2026.4:2b528f72b0d4:0015",
+                "northstar-health:NSH-OPS-410:2026.4:3e0f879de8bc:0032",
+                "northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021",
+                "northstar-health:NSH-OPS-410:2026.4:51ee62d05640:0023",
+                "northstar-health:NSH-OPS-410:2026.4:63b2b89f8db2:0005",
+                "northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
+                "northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
+                "northstar-health:NSH-OPS-410:2026.4:73d39da5f12a:0004",
+                "northstar-health:NSH-OPS-410:2026.4:75716dee5c61:0013",
+                "northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
+                "northstar-health:NSH-OPS-410:2026.4:7d6f26e846fe:0010",
+                "northstar-health:NSH-OPS-410:2026.4:7feeb7c2b5f2:0025",
+                "northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
+                "northstar-health:NSH-OPS-410:2026.4:84be34735903:0031",
+                "northstar-health:NSH-OPS-410:2026.4:88fe75022387:0024",
+                "northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+                "northstar-health:NSH-OPS-410:2026.4:9017bc0eca61:0007",
+                "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+                "northstar-health:NSH-OPS-410:2026.4:a1681d6b55ad:0001",
+                "northstar-health:NSH-OPS-410:2026.4:a571d34469bd:0008",
+                "northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028",
+                "northstar-health:NSH-OPS-410:2026.4:badb6b50e399:0011",
+                "northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030",
+                "northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
+                "northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
+                "northstar-health:NSH-OPS-410:2026.4:e22984522f23:0017",
+                "northstar-health:NSH-OPS-410:2026.4:e3252d986179:0029",
+                "northstar-health:NSH-OPS-410:2026.4:e4a30e834300:0006",
+                "northstar-health:NSH-OPS-410:2026.4:f18deae565c6:0018",
+                "northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 1
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 2
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 3
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 4
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 5
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 6
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 7
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 8
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 9
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 10
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 11
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 13
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 14
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 15
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 16
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 17
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 18
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 19
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 20
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 21
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 22
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 23
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 24
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 25
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 26
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 27
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 28
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 29
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 30
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 31
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 32
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 33
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 34
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 36
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "node_id": "raptor-l3-7c0a425ce677d465",
+              "score": 0.5171152751096846,
+              "source_chunk_ids": [
+                "northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027",
+                "northstar-health:NSH-OPS-410:2026.4:0e6de529d27d:0019",
+                "northstar-health:NSH-OPS-410:2026.4:13e528f2353b:0003",
+                "northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+                "northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000",
+                "northstar-health:NSH-OPS-410:2026.4:242aa52a202f:0016",
+                "northstar-health:NSH-OPS-410:2026.4:2b528f72b0d4:0015",
+                "northstar-health:NSH-OPS-410:2026.4:3e0f879de8bc:0032",
+                "northstar-health:NSH-OPS-410:2026.4:46f68cf45e5d:0035",
+                "northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021",
+                "northstar-health:NSH-OPS-410:2026.4:51ee62d05640:0023",
+                "northstar-health:NSH-OPS-410:2026.4:63b2b89f8db2:0005",
+                "northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
+                "northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
+                "northstar-health:NSH-OPS-410:2026.4:73d39da5f12a:0004",
+                "northstar-health:NSH-OPS-410:2026.4:75716dee5c61:0013",
+                "northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
+                "northstar-health:NSH-OPS-410:2026.4:7d6f26e846fe:0010",
+                "northstar-health:NSH-OPS-410:2026.4:7feeb7c2b5f2:0025",
+                "northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
+                "northstar-health:NSH-OPS-410:2026.4:84be34735903:0031",
+                "northstar-health:NSH-OPS-410:2026.4:88fe75022387:0024",
+                "northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+                "northstar-health:NSH-OPS-410:2026.4:9017bc0eca61:0007",
+                "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+                "northstar-health:NSH-OPS-410:2026.4:a1681d6b55ad:0001",
+                "northstar-health:NSH-OPS-410:2026.4:a571d34469bd:0008",
+                "northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028",
+                "northstar-health:NSH-OPS-410:2026.4:badb6b50e399:0011",
+                "northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030",
+                "northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
+                "northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
+                "northstar-health:NSH-OPS-410:2026.4:dc74514795eb:0012",
+                "northstar-health:NSH-OPS-410:2026.4:e22984522f23:0017",
+                "northstar-health:NSH-OPS-410:2026.4:e3252d986179:0029",
+                "northstar-health:NSH-OPS-410:2026.4:e4a30e834300:0006",
+                "northstar-health:NSH-OPS-410:2026.4:f18deae565c6:0018",
+                "northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009"
+              ],
+              "source_pages": [
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 1
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 2
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 3
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 4
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 5
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 6
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 7
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 8
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 9
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 10
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 11
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 12
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 13
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 14
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 15
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 16
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 17
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 18
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 19
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 20
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 21
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 22
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 23
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 24
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 25
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 26
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 27
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 28
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 29
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 30
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 31
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 32
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 33
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 34
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 35
+                },
+                {
+                  "document_id": "NSH-OPS-410",
+                  "page": 36
+                }
+              ]
+            }
+          ],
+          "visited_node_ids": [
+            "raptor-l3-7c0a425ce677d465",
+            "raptor-l2-2b9a825c10c1fee9",
+            "raptor-l1-5ef8839c90a920d7",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
+            "raptor-l1-07522f8c03a66a78",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028",
+            "raptor-l2-814d386a43476810",
+            "raptor-l1-f3d39f5e5ffecb5f",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:46f68cf45e5d:0035",
+            "leaf-northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026"
+          ],
+          "visited_nodes": 11
+        }
+      }
+    }
+  ],
+  "reports": {
+    "collapsed_tree": {
+      "aggregates": {
+        "abstention_accuracy": 1.0,
+        "mrr_at_10": 1.0,
+        "p50_latency_ms": 7.4613000033423305,
+        "p95_latency_ms": 7.54580000648275,
+        "question_count": 3,
+        "recall_at_5": 1.0,
+        "tenant_leak_rate_at_5": 0.0,
+        "unauthorized_hit_rate_at_5": 0.0
+      },
+      "per_question": [
+        {
+          "category": "long_synthesis_raptor",
+          "expected_status": "answered",
+          "latency_ms": 7.4613000033423305,
+          "mrr_at_10": 1.0,
+          "observed_status": "answered",
+          "query_id": "q09",
+          "recall_at_5": 1.0,
+          "retrieved_chunk_ids": [
+            "northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
+            "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+            "northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+            "northstar-health:NSH-OPS-410:2026.4:0e6de529d27d:0019",
+            "northstar-health:NSH-OPS-410:2026.4:13e528f2353b:0003",
+            "northstar-health:NSH-OPS-410:2026.4:3e0f879de8bc:0032",
+            "northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021",
+            "northstar-health:NSH-OPS-410:2026.4:51ee62d05640:0023",
+            "northstar-health:NSH-OPS-410:2026.4:63b2b89f8db2:0005",
+            "northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
+            "northstar-health:NSH-OPS-410:2026.4:73d39da5f12a:0004",
+            "northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
+            "northstar-health:NSH-OPS-410:2026.4:7feeb7c2b5f2:0025",
+            "northstar-health:NSH-OPS-410:2026.4:84be34735903:0031",
+            "northstar-health:NSH-OPS-410:2026.4:88fe75022387:0024",
+            "northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+            "northstar-health:NSH-OPS-410:2026.4:9017bc0eca61:0007",
+            "northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030",
+            "northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
+            "northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
+            "northstar-health:NSH-OPS-410:2026.4:e22984522f23:0017",
+            "northstar-health:NSH-OPS-410:2026.4:e4a30e834300:0006",
+            "northstar-health:NSH-OPS-410:2026.4:f18deae565c6:0018",
+            "northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009"
+          ],
+          "retrieved_document_ids": [
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410"
+          ],
+          "tenant_leak_rate_at_5": 0.0,
+          "unauthorized_hit_rate_at_5": 0.0
+        },
+        {
+          "category": "long_synthesis_raptor",
+          "expected_status": "answered",
+          "latency_ms": 7.358599978033453,
+          "mrr_at_10": 1.0,
+          "observed_status": "answered",
+          "query_id": "q10",
+          "recall_at_5": 1.0,
+          "retrieved_chunk_ids": [
+            "northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
+            "northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028",
+            "northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009",
+            "northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
+            "northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027"
+          ],
+          "retrieved_document_ids": [
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410"
+          ],
+          "tenant_leak_rate_at_5": 0.0,
+          "unauthorized_hit_rate_at_5": 0.0
+        },
+        {
+          "category": "long_synthesis_raptor",
+          "expected_status": "answered",
+          "latency_ms": 7.54580000648275,
+          "mrr_at_10": 1.0,
+          "observed_status": "answered",
+          "query_id": "q11",
+          "recall_at_5": 1.0,
+          "retrieved_chunk_ids": [
+            "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+            "northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
+            "northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+            "northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+            "northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014"
+          ],
+          "retrieved_document_ids": [
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410"
+          ],
+          "tenant_leak_rate_at_5": 0.0,
+          "unauthorized_hit_rate_at_5": 0.0
+        }
+      ]
+    },
+    "leaves": {
+      "aggregates": {
+        "abstention_accuracy": 1.0,
+        "mrr_at_10": 1.0,
+        "p50_latency_ms": 5.3527000127360225,
+        "p95_latency_ms": 5.45980001334101,
+        "question_count": 3,
+        "recall_at_5": 1.0,
+        "tenant_leak_rate_at_5": 0.0,
+        "unauthorized_hit_rate_at_5": 0.0
+      },
+      "per_question": [
+        {
+          "category": "long_synthesis_raptor",
+          "expected_status": "answered",
+          "latency_ms": 5.3527000127360225,
+          "mrr_at_10": 1.0,
+          "observed_status": "answered",
+          "query_id": "q09",
+          "recall_at_5": 1.0,
+          "retrieved_chunk_ids": [
+            "northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
+            "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+            "northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+            "northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+            "northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014"
+          ],
+          "retrieved_document_ids": [
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410"
+          ],
+          "tenant_leak_rate_at_5": 0.0,
+          "unauthorized_hit_rate_at_5": 0.0
+        },
+        {
+          "category": "long_synthesis_raptor",
+          "expected_status": "answered",
+          "latency_ms": 5.3468000260181725,
+          "mrr_at_10": 1.0,
+          "observed_status": "answered",
+          "query_id": "q10",
+          "recall_at_5": 1.0,
+          "retrieved_chunk_ids": [
+            "northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
+            "northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009",
+            "northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
+            "northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027",
+            "northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021"
+          ],
+          "retrieved_document_ids": [
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410"
+          ],
+          "tenant_leak_rate_at_5": 0.0,
+          "unauthorized_hit_rate_at_5": 0.0
+        },
+        {
+          "category": "long_synthesis_raptor",
+          "expected_status": "answered",
+          "latency_ms": 5.45980001334101,
+          "mrr_at_10": 1.0,
+          "observed_status": "answered",
+          "query_id": "q11",
+          "recall_at_5": 1.0,
+          "retrieved_chunk_ids": [
+            "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+            "northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
+            "northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+            "northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+            "northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014"
+          ],
+          "retrieved_document_ids": [
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410"
+          ],
+          "tenant_leak_rate_at_5": 0.0,
+          "unauthorized_hit_rate_at_5": 0.0
+        }
+      ]
+    },
+    "traversal": {
+      "aggregates": {
+        "abstention_accuracy": 1.0,
+        "mrr_at_10": 1.0,
+        "p50_latency_ms": 7.169299991801381,
+        "p95_latency_ms": 7.47009995393455,
+        "question_count": 3,
+        "recall_at_5": 1.0,
+        "tenant_leak_rate_at_5": 0.0,
+        "unauthorized_hit_rate_at_5": 0.0
+      },
+      "per_question": [
+        {
+          "category": "long_synthesis_raptor",
+          "expected_status": "answered",
+          "latency_ms": 7.169299991801381,
+          "mrr_at_10": 1.0,
+          "observed_status": "answered",
+          "query_id": "q09",
+          "recall_at_5": 1.0,
+          "retrieved_chunk_ids": [
+            "northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
+            "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+            "northstar-health:NSH-OPS-410:2026.4:0e6de529d27d:0019",
+            "northstar-health:NSH-OPS-410:2026.4:13e528f2353b:0003",
+            "northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+            "northstar-health:NSH-OPS-410:2026.4:3e0f879de8bc:0032",
+            "northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021",
+            "northstar-health:NSH-OPS-410:2026.4:51ee62d05640:0023",
+            "northstar-health:NSH-OPS-410:2026.4:63b2b89f8db2:0005",
+            "northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
+            "northstar-health:NSH-OPS-410:2026.4:73d39da5f12a:0004",
+            "northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
+            "northstar-health:NSH-OPS-410:2026.4:7feeb7c2b5f2:0025",
+            "northstar-health:NSH-OPS-410:2026.4:84be34735903:0031",
+            "northstar-health:NSH-OPS-410:2026.4:88fe75022387:0024",
+            "northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+            "northstar-health:NSH-OPS-410:2026.4:9017bc0eca61:0007",
+            "northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030",
+            "northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
+            "northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
+            "northstar-health:NSH-OPS-410:2026.4:e22984522f23:0017",
+            "northstar-health:NSH-OPS-410:2026.4:e4a30e834300:0006",
+            "northstar-health:NSH-OPS-410:2026.4:f18deae565c6:0018",
+            "northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009",
+            "northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027",
+            "northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000",
+            "northstar-health:NSH-OPS-410:2026.4:242aa52a202f:0016",
+            "northstar-health:NSH-OPS-410:2026.4:2b528f72b0d4:0015",
+            "northstar-health:NSH-OPS-410:2026.4:46f68cf45e5d:0035",
+            "northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
+            "northstar-health:NSH-OPS-410:2026.4:75716dee5c61:0013",
+            "northstar-health:NSH-OPS-410:2026.4:7d6f26e846fe:0010",
+            "northstar-health:NSH-OPS-410:2026.4:a1681d6b55ad:0001",
+            "northstar-health:NSH-OPS-410:2026.4:a571d34469bd:0008",
+            "northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028",
+            "northstar-health:NSH-OPS-410:2026.4:badb6b50e399:0011",
+            "northstar-health:NSH-OPS-410:2026.4:dc74514795eb:0012",
+            "northstar-health:NSH-OPS-410:2026.4:e3252d986179:0029"
+          ],
+          "retrieved_document_ids": [
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410"
+          ],
+          "tenant_leak_rate_at_5": 0.0,
+          "unauthorized_hit_rate_at_5": 0.0
+        },
+        {
+          "category": "long_synthesis_raptor",
+          "expected_status": "answered",
+          "latency_ms": 3.9730999851599336,
+          "mrr_at_10": 1.0,
+          "observed_status": "answered",
+          "query_id": "q10",
+          "recall_at_5": 1.0,
+          "retrieved_chunk_ids": [
+            "northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
+            "northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028",
+            "northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027"
+          ],
+          "retrieved_document_ids": [
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410"
+          ],
+          "tenant_leak_rate_at_5": 0.0,
+          "unauthorized_hit_rate_at_5": 0.0
+        },
+        {
+          "category": "long_synthesis_raptor",
+          "expected_status": "answered",
+          "latency_ms": 7.47009995393455,
+          "mrr_at_10": 1.0,
+          "observed_status": "answered",
+          "query_id": "q11",
+          "recall_at_5": 1.0,
+          "retrieved_chunk_ids": [
+            "northstar-health:NSH-OPS-410:2026.4:95b977069856:0037",
+            "northstar-health:NSH-OPS-410:2026.4:d80ca3e8e497:0034",
+            "northstar-health:NSH-OPS-410:2026.4:0e6de529d27d:0019",
+            "northstar-health:NSH-OPS-410:2026.4:13e528f2353b:0003",
+            "northstar-health:NSH-OPS-410:2026.4:15c31623bb65:0036",
+            "northstar-health:NSH-OPS-410:2026.4:3e0f879de8bc:0032",
+            "northstar-health:NSH-OPS-410:2026.4:4bcade5d3e93:0021",
+            "northstar-health:NSH-OPS-410:2026.4:51ee62d05640:0023",
+            "northstar-health:NSH-OPS-410:2026.4:63b2b89f8db2:0005",
+            "northstar-health:NSH-OPS-410:2026.4:6b00b65852f3:0020",
+            "northstar-health:NSH-OPS-410:2026.4:73d39da5f12a:0004",
+            "northstar-health:NSH-OPS-410:2026.4:76e54461a26e:0022",
+            "northstar-health:NSH-OPS-410:2026.4:7feeb7c2b5f2:0025",
+            "northstar-health:NSH-OPS-410:2026.4:8447e0f9c481:0033",
+            "northstar-health:NSH-OPS-410:2026.4:84be34735903:0031",
+            "northstar-health:NSH-OPS-410:2026.4:88fe75022387:0024",
+            "northstar-health:NSH-OPS-410:2026.4:8bdc2cac30ea:0002",
+            "northstar-health:NSH-OPS-410:2026.4:9017bc0eca61:0007",
+            "northstar-health:NSH-OPS-410:2026.4:bf97e3c151d5:0030",
+            "northstar-health:NSH-OPS-410:2026.4:db93be9a39e9:0014",
+            "northstar-health:NSH-OPS-410:2026.4:e22984522f23:0017",
+            "northstar-health:NSH-OPS-410:2026.4:e4a30e834300:0006",
+            "northstar-health:NSH-OPS-410:2026.4:f18deae565c6:0018",
+            "northstar-health:NSH-OPS-410:2026.4:fa74f2c0ea0d:0009",
+            "northstar-health:NSH-OPS-410:2026.4:0cc2e435d6eb:0027",
+            "northstar-health:NSH-OPS-410:2026.4:1845b798cd08:0000",
+            "northstar-health:NSH-OPS-410:2026.4:242aa52a202f:0016",
+            "northstar-health:NSH-OPS-410:2026.4:2b528f72b0d4:0015",
+            "northstar-health:NSH-OPS-410:2026.4:6ade99986694:0026",
+            "northstar-health:NSH-OPS-410:2026.4:75716dee5c61:0013",
+            "northstar-health:NSH-OPS-410:2026.4:7d6f26e846fe:0010",
+            "northstar-health:NSH-OPS-410:2026.4:a1681d6b55ad:0001",
+            "northstar-health:NSH-OPS-410:2026.4:a571d34469bd:0008",
+            "northstar-health:NSH-OPS-410:2026.4:ab3c861b3923:0028",
+            "northstar-health:NSH-OPS-410:2026.4:badb6b50e399:0011",
+            "northstar-health:NSH-OPS-410:2026.4:e3252d986179:0029",
+            "northstar-health:NSH-OPS-410:2026.4:46f68cf45e5d:0035",
+            "northstar-health:NSH-OPS-410:2026.4:dc74514795eb:0012"
+          ],
+          "retrieved_document_ids": [
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410",
+            "NSH-OPS-410"
+          ],
+          "tenant_leak_rate_at_5": 0.0,
+          "unauthorized_hit_rate_at_5": 0.0
+        }
+      ]
+    }
+  }
+}

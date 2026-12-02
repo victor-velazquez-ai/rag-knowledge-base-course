@@ -1,0 +1,9 @@
+[1;36mRAG 1.1 | índice real: retrieval y seguridad son contratos distintos[0m
+caso                 query  recall@5  fuga  top-1
+hit                  q01    1.000     False NSH-HR-101
+semantic_miss        q12    1.000     False NSH-IT-520
+exact_code           q05    1.000     False NSH-IT-520
+out_of_corpus        q14    0.000     False NSH-HR-101
+forbidden_document   q16    0.000     False NSH-FAC-120
+other_tenant         q18    0.000     False NSH-HR-101
+diagnósticos con fallo visible: 3/6

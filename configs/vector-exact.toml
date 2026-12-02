@@ -1,0 +1,9 @@
+name = "vector-exact"
+backend = "postgresql-pgvector-exact"
+similarity = "cosine"
+approximate_index = false
+k = 10
+metric_k = 5
+tenant_isolation = true
+acl_before_retrieval = true
+

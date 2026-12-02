@@ -1,0 +1,102 @@
+{
+  "authorized_conflict": {
+    "answer": "The registration deadline changed. Revision 2026.2 required new device registration within 72 hours of receipt. Starting with revision 2026.3, the deadline is 48 hours. The enrollment reference (NSH-IT-220-E7) and the identity verification and no-password rules did not change.",
+    "citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-IT-220",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-IT-220:2026.2:97a8bec08770:0002"
+          },
+          {
+            "document_id": "NSH-IT-220",
+            "page": 1,
+            "ref": "S2",
+            "revision": "2026.3",
+            "span_id": "northstar-health:NSH-IT-220:2026.3:9823f4ed45ea:0000"
+          }
+        ],
+        "text": "The new device registration deadline was reduced from 72 hours of receipt in revision 2026.2 to 48 hours of receipt starting in revision 2026.3.",
+        "verifiable": true
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-IT-220",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-IT-220:2026.2:97a8bec08770:0002"
+          },
+          {
+            "document_id": "NSH-IT-220",
+            "page": 1,
+            "ref": "S2",
+            "revision": "2026.3",
+            "span_id": "northstar-health:NSH-IT-220:2026.3:9823f4ed45ea:0000"
+          }
+        ],
+        "text": "The enrollment reference NSH-IT-220-E7 is the same in both revisions.",
+        "verifiable": true
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-IT-220",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-IT-220:2026.2:97a8bec08770:0002"
+          },
+          {
+            "document_id": "NSH-IT-220",
+            "page": 1,
+            "ref": "S2",
+            "revision": "2026.3",
+            "span_id": "northstar-health:NSH-IT-220:2026.3:9823f4ed45ea:0000"
+          }
+        ],
+        "text": "Identity verification stays in the approved portal, and support never asks for a password or recovery code, in both revisions.",
+        "verifiable": true
+      }
+    ],
+    "generator_called": true,
+    "model_id": "claude-haiku-5-5",
+    "status": "conflict"
+  },
+  "forbidden": {
+    "answer": "No hay evidencia autorizada disponible para responder.",
+    "citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "claims": [],
+    "generator_called": false,
+    "model_id": null,
+    "status": "not_authorized"
+  },
+  "outside_corpus": {
+    "answer": "No está respaldado por los documentos disponibles.",
+    "citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "claims": [],
+    "generator_called": false,
+    "model_id": null,
+    "status": "not_in_documents"
+  }
+}

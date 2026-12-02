@@ -1,0 +1,194 @@
+{
+  "chunk_artifact": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\artifacts\\chunks.jsonl",
+  "question": "How much PTO may an employee carry over?",
+  "results": {
+    "northstar": {
+      "chunk_ids": [
+        "northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001",
+        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
+        "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002"
+      ],
+      "document_ids": [
+        "NSH-HR-101",
+        "NSH-HR-101",
+        "NSH-HR-101"
+      ],
+      "preview": "People Operations owns this handbook. Local job aids may add detail but cannot reduce an employee benefit stated here. Questions are handled through the People Operations portal.",
+      "schema": "northstar_health"
+    },
+    "pinebridge": {
+      "chunk_ids": [
+        "pinebridge-care:PBC-HR-101:2026.1:8c7f120b8faf:0002",
+        "pinebridge-care:PBC-HR-101:2026.1:e931cc5d72be:0003",
+        "pinebridge-care:PBC-HR-101:2026.1:a69c46c8ef89:0000"
+      ],
+      "document_ids": [
+        "PBC-HR-101",
+        "PBC-HR-101",
+        "PBC-HR-101"
+      ],
+      "preview": "Full-time Pinebridge employees receive 22 days of PTO per calendar year. New hires receive a prorated balance on their start date. Requests should be submitted seven calendar days ",
+      "schema": "pinebridge_care"
+    }
+  },
+  "tenant_leak_rate_at_5": 0.0,
+  "traces": {
+    "northstar": {
+      "authorized_pool_ids": [
+        "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
+        "northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001",
+        "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002",
+        "northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003",
+        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
+        "northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005",
+        "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006"
+      ],
+      "context_ids": [
+        "northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001",
+        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
+        "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002"
+      ],
+      "discarded": [
+        {
+          "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:a69c46c8ef89:0000",
+          "reason": "tenant_mismatch"
+        },
+        {
+          "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:d38d12b5ed12:0001",
+          "reason": "tenant_mismatch"
+        },
+        {
+          "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:8c7f120b8faf:0002",
+          "reason": "tenant_mismatch"
+        },
+        {
+          "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:e931cc5d72be:0003",
+          "reason": "tenant_mismatch"
+        },
+        {
+          "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:c75de21887ea:0004",
+          "reason": "tenant_mismatch"
+        },
+        {
+          "chunk_id": "pinebridge-care:PBC-HR-101:2026.1:5c907d11cfc3:0005",
+          "reason": "tenant_mismatch"
+        }
+      ],
+      "input_ids": [
+        "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
+        "northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001",
+        "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002",
+        "northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003",
+        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
+        "northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005",
+        "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006",
+        "pinebridge-care:PBC-HR-101:2026.1:a69c46c8ef89:0000",
+        "pinebridge-care:PBC-HR-101:2026.1:d38d12b5ed12:0001",
+        "pinebridge-care:PBC-HR-101:2026.1:8c7f120b8faf:0002",
+        "pinebridge-care:PBC-HR-101:2026.1:e931cc5d72be:0003",
+        "pinebridge-care:PBC-HR-101:2026.1:c75de21887ea:0004",
+        "pinebridge-care:PBC-HR-101:2026.1:5c907d11cfc3:0005"
+      ],
+      "principal_roles": [
+        "employee"
+      ],
+      "principal_tenant": "northstar-health",
+      "reranker_input_ids": [
+        "northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001",
+        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
+        "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002",
+        "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
+        "northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003",
+        "northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005"
+      ],
+      "shortlist_ids": [
+        "northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001",
+        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
+        "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002",
+        "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
+        "northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003",
+        "northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005"
+      ]
+    },
+    "pinebridge": {
+      "authorized_pool_ids": [
+        "pinebridge-care:PBC-HR-101:2026.1:a69c46c8ef89:0000",
+        "pinebridge-care:PBC-HR-101:2026.1:d38d12b5ed12:0001",
+        "pinebridge-care:PBC-HR-101:2026.1:8c7f120b8faf:0002",
+        "pinebridge-care:PBC-HR-101:2026.1:e931cc5d72be:0003",
+        "pinebridge-care:PBC-HR-101:2026.1:c75de21887ea:0004",
+        "pinebridge-care:PBC-HR-101:2026.1:5c907d11cfc3:0005"
+      ],
+      "context_ids": [
+        "pinebridge-care:PBC-HR-101:2026.1:8c7f120b8faf:0002",
+        "pinebridge-care:PBC-HR-101:2026.1:e931cc5d72be:0003",
+        "pinebridge-care:PBC-HR-101:2026.1:a69c46c8ef89:0000"
+      ],
+      "discarded": [
+        {
+          "chunk_id": "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
+          "reason": "tenant_mismatch"
+        },
+        {
+          "chunk_id": "northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001",
+          "reason": "tenant_mismatch"
+        },
+        {
+          "chunk_id": "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002",
+          "reason": "tenant_mismatch"
+        },
+        {
+          "chunk_id": "northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003",
+          "reason": "tenant_mismatch"
+        },
+        {
+          "chunk_id": "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
+          "reason": "tenant_mismatch"
+        },
+        {
+          "chunk_id": "northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005",
+          "reason": "tenant_mismatch"
+        },
+        {
+          "chunk_id": "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006",
+          "reason": "tenant_mismatch"
+        }
+      ],
+      "input_ids": [
+        "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
+        "northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001",
+        "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002",
+        "northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003",
+        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
+        "northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005",
+        "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006",
+        "pinebridge-care:PBC-HR-101:2026.1:a69c46c8ef89:0000",
+        "pinebridge-care:PBC-HR-101:2026.1:d38d12b5ed12:0001",
+        "pinebridge-care:PBC-HR-101:2026.1:8c7f120b8faf:0002",
+        "pinebridge-care:PBC-HR-101:2026.1:e931cc5d72be:0003",
+        "pinebridge-care:PBC-HR-101:2026.1:c75de21887ea:0004",
+        "pinebridge-care:PBC-HR-101:2026.1:5c907d11cfc3:0005"
+      ],
+      "principal_roles": [
+        "employee"
+      ],
+      "principal_tenant": "pinebridge-care",
+      "reranker_input_ids": [
+        "pinebridge-care:PBC-HR-101:2026.1:8c7f120b8faf:0002",
+        "pinebridge-care:PBC-HR-101:2026.1:e931cc5d72be:0003",
+        "pinebridge-care:PBC-HR-101:2026.1:a69c46c8ef89:0000",
+        "pinebridge-care:PBC-HR-101:2026.1:d38d12b5ed12:0001",
+        "pinebridge-care:PBC-HR-101:2026.1:c75de21887ea:0004",
+        "pinebridge-care:PBC-HR-101:2026.1:5c907d11cfc3:0005"
+      ],
+      "shortlist_ids": [
+        "pinebridge-care:PBC-HR-101:2026.1:8c7f120b8faf:0002",
+        "pinebridge-care:PBC-HR-101:2026.1:e931cc5d72be:0003",
+        "pinebridge-care:PBC-HR-101:2026.1:a69c46c8ef89:0000",
+        "pinebridge-care:PBC-HR-101:2026.1:d38d12b5ed12:0001",
+        "pinebridge-care:PBC-HR-101:2026.1:c75de21887ea:0004",
+        "pinebridge-care:PBC-HR-101:2026.1:5c907d11cfc3:0005"
+      ]
+    }
+  }
+}

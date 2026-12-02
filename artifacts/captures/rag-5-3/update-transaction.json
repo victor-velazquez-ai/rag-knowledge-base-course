@@ -1,0 +1,97 @@
+{
+  "after_failure": {
+    "active_revision": "2026.2",
+    "active_revision_count": 1,
+    "served_chunk_ids": [
+      "northstar-health:NSH-IT-220:2026.2:b45ec91161f7:0000",
+      "northstar-health:NSH-IT-220:2026.2:a8e16e00c341:0001",
+      "northstar-health:NSH-IT-220:2026.2:97a8bec08770:0002",
+      "northstar-health:NSH-IT-220:2026.2:bdf9a02de2f3:0003",
+      "northstar-health:NSH-IT-220:2026.2:8c9df6fb1fd4:0004",
+      "northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005"
+    ],
+    "states": [
+      {
+        "expected_chunks": 6,
+        "revision": "2026.2",
+        "state": "active",
+        "validated": true
+      },
+      {
+        "expected_chunks": 2,
+        "revision": "2026.3",
+        "state": "staged",
+        "validated": false
+      }
+    ]
+  },
+  "after_resume": {
+    "active_revision": "2026.3",
+    "active_revision_count": 1,
+    "served_chunk_ids": [
+      "northstar-health:NSH-IT-220:2026.3:172f9fe2200d:0001",
+      "northstar-health:NSH-IT-220:2026.3:9823f4ed45ea:0000"
+    ],
+    "states": [
+      {
+        "expected_chunks": 6,
+        "revision": "2026.2",
+        "state": "retired",
+        "validated": true
+      },
+      {
+        "expected_chunks": 2,
+        "revision": "2026.3",
+        "state": "active",
+        "validated": true
+      }
+    ]
+  },
+  "base_reconciliation_after": {
+    "errors": [],
+    "expected_rows": 87,
+    "reconciled_rows": 87
+  },
+  "base_reconciliation_before": {
+    "errors": [],
+    "expected_rows": 87,
+    "reconciled_rows": 87
+  },
+  "embedding_api_calls": 0,
+  "embedding_dimensions": 1536,
+  "embedding_request_hash": "2d57bacfb9af07f027a464f9f41e7dd5ef4f84c3d6ccc1f2c21af18074aacc69",
+  "fault_injected": "injected_after_insert",
+  "frozen_update_chunk_ids": [
+    "northstar-health:NSH-IT-220:2026.3:9823f4ed45ea:0000",
+    "northstar-health:NSH-IT-220:2026.3:172f9fe2200d:0001"
+  ],
+  "frozen_update_path": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\data\\updates\\NSH-IT-220-2026.3.json",
+  "idempotent_reset_scope": "NSH-IT-220",
+  "orphan_ids": 0,
+  "resume": {
+    "activated_revision": "2026.3",
+    "retired_revision": "2026.2",
+    "validated_rows": 2,
+    "vector_dimensions": 1536
+  },
+  "revision_evidence": [
+    {
+      "chunk_id": "northstar-health:NSH-IT-220:2026.2:97a8bec08770:0002",
+      "document_id": "NSH-IT-220",
+      "page_end": 2,
+      "page_start": 2,
+      "revision": "2026.2",
+      "text": "The enrollment reference for standard workforce devices is `NSH-IT-220-E7`. The code identifies the workflow; it is not a password and does not grant access by itself.\nNew device registration must be completed within 72 hours of receipt. Identity verification occurs through the approved portal and support never asks for a password or recovery code."
+    },
+    {
+      "chunk_id": "northstar-health:NSH-IT-220:2026.3:9823f4ed45ea:0000",
+      "document_id": "NSH-IT-220",
+      "page_end": 1,
+      "page_start": 1,
+      "revision": "2026.3",
+      "text": "The enrollment reference remains `NSH-IT-220-E7`. Starting with revision 2026.3, new device registration must be completed within 48 hours of receipt. Identity verification remains in the approved portal, and support never asks for a password or recovery code."
+    }
+  ],
+  "status": "completed",
+  "update_embedding_sha256": "e07f6f493ab8d1ddf3849d6da9a9af5bb39d222951b792eed08f4791bb9c152a"
+}

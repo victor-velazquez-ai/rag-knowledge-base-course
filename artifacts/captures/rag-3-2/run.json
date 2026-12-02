@@ -1,0 +1,56 @@
+{
+  "authorization": "sql-prefilter-tenant-and-role",
+  "command": "uv run --frozen python -m rag_course.demos.rag_3_2 --capture-dir artifacts\\captures\\rag-3-2",
+  "commit": "uncommitted",
+  "corpus_hash": "1dfd465c080872b1ef341f38c51aff7069f64d2ecda649b3c109873c08253a9e",
+  "database": {
+    "pgdata": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\.cache\\pgdata",
+    "pgvector_extversion": "0.8.6",
+    "pid": 22108,
+    "postmaster_rss_mb": 21.648,
+    "process_count": 10,
+    "row_count": 87,
+    "rss_mb": 125.387,
+    "server_version": "18.6",
+    "tables": {
+      "northstar_health.knowledge_chunks": 76,
+      "pinebridge_care.knowledge_chunks": 11
+    }
+  },
+  "dirty": true,
+  "duration_seconds": 0.279329,
+  "eval_hash": "d799dc65e8ffdeab878caead558aae92e41910178a9fa5d214dfb617a836fc26",
+  "fts_functions": [
+    "websearch_to_tsquery",
+    "ts_rank_cd"
+  ],
+  "key_values": {
+    "db_rows": 87,
+    "mrr_at_10": 0.6944444444444444,
+    "recall_at_5": 0.7222222222222222,
+    "rrf_k": 60,
+    "tenant_leak_rate_at_5": 0.0,
+    "unauthorized_hit_rate_at_5": 0.0
+  },
+  "lesson_id": "rag-3-2",
+  "model_id": null,
+  "package_versions": {
+    "docling": "2.155.0",
+    "fastembed": "0.9.1",
+    "langchain-anthropic": "1.7.13",
+    "langchain-claude-agent-sdk": "0.2.0",
+    "langchain-core": "1.8.5",
+    "langchain-openai": "1.8.5",
+    "langchain-postgres": "0.0.19",
+    "langgraph": "1.2.24",
+    "numpy": "2.5.5",
+    "pgvector": "0.3.6",
+    "psycopg": "3.3.9",
+    "pydantic": "2.14.4",
+    "scikit-learn": "1.9.1"
+  },
+  "provider": "none",
+  "retrieval_backend": "pgvector-exact-plus-postgresql-fts",
+  "schema_version": 1,
+  "timestamp_utc": "2026-12-02T05:30:41.083307+00:00"
+}

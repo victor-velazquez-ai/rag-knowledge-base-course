@@ -1,0 +1,59 @@
+{
+  "chunks": [
+    {
+      "chunk_id": "northstar-health:NSH-IT-220:2026.3:9823f4ed45ea:0000",
+      "embed_text": "Device and Access Policy\nAccess codes and verification\nThe enrollment reference remains `NSH-IT-220-E7`. Starting with revision 2026.3, new device registration must be completed within 48 hours of receipt. Identity verification remains in the approved portal, and support never asks for a password or recovery code.",
+      "metadata": {
+        "allowed_roles": [
+          "employee",
+          "it_admin"
+        ],
+        "chunk_id": "northstar-health:NSH-IT-220:2026.3:9823f4ed45ea:0000",
+        "content_sha256": "9823f4ed45ea2c20f310b2ff3dfc667b3957c990ade54ceba28775a969b7167c",
+        "document_id": "NSH-IT-220",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026-09-01",
+        "page_end": 1,
+        "page_start": 1,
+        "revision": "2026.3",
+        "section_path": [
+          "Access codes and verification"
+        ],
+        "tenant_id": "northstar-health",
+        "title": "Device and Access Policy"
+      },
+      "page_content": "The enrollment reference remains `NSH-IT-220-E7`. Starting with revision 2026.3, new device registration must be completed within 48 hours of receipt. Identity verification remains in the approved portal, and support never asks for a password or recovery code."
+    },
+    {
+      "chunk_id": "northstar-health:NSH-IT-220:2026.3:172f9fe2200d:0001",
+      "embed_text": "Device and Access Policy\nExceptions and review\nAn access exception requires an owner, documented business reason, compensating control, and expiration date no longer than 60 days. IT Security reviews active exceptions every two weeks. An expired exception fails closed until a new review is approved.",
+      "metadata": {
+        "allowed_roles": [
+          "employee",
+          "it_admin"
+        ],
+        "chunk_id": "northstar-health:NSH-IT-220:2026.3:172f9fe2200d:0001",
+        "content_sha256": "172f9fe2200df433fce90c0c193a9a2bcc0c2103633e8188bb668aa4e435703b",
+        "document_id": "NSH-IT-220",
+        "fictional": true,
+        "kind": "text",
+        "knowledge_version": "2026-09-01",
+        "page_end": 2,
+        "page_start": 2,
+        "revision": "2026.3",
+        "section_path": [
+          "Exceptions and review"
+        ],
+        "tenant_id": "northstar-health",
+        "title": "Device and Access Policy"
+      },
+      "page_content": "An access exception requires an owner, documented business reason, compensating control, and expiration date no longer than 60 days. IT Security reviews active exceptions every two weeks. An expired exception fails closed until a new review is approved."
+    }
+  ],
+  "document_id": "NSH-IT-220",
+  "revision": "2026.3",
+  "schema_version": 1,
+  "source_path": "data/sources/updates/NSH-IT-220-2026.3.md",
+  "source_sha256": "9765cedfac79ebc5bae2d3dcd77f843e9754a66fe02563a2af368f34cbebd04d"
+}

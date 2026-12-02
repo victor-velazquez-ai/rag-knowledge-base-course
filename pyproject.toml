@@ -1,0 +1,73 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rag-knowledge-base-course"
+version = "0.1.0"
+description = "Curso reproducible de RAG empresarial, evaluación, seguridad y RAPTOR"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { text = "MIT" }
+authors = [{ name = "Victor Miguel Velazquez Espitia" }]
+dependencies = [
+  "docling==2.155.0",
+  "langchain-core==1.8.5",
+  "langchain-openai==1.8.5",
+  "langchain-anthropic==1.7.13",
+  "langchain-claude-agent-sdk==0.2.0",
+  "langchain-postgres==0.0.19",
+  "langgraph==1.2.24",
+  "psycopg[binary,pool]==3.3.9",
+  "pgvector==0.3.6",
+  "fastembed==0.9.1",
+  "scikit-learn==1.9.1",
+  "numpy==2.5.5",
+  "pydantic==2.14.4",
+  "reportlab==4.4.9",
+  "psutil==7.2.1",
+  "torch==2.15.0",
+  "torchvision==0.29.2",
+]
+
+[project.optional-dependencies]
+recording-postgres = ["embedded-postgres==18.6.3"]
+
+[dependency-groups]
+dev = [
+  "pytest==9.2.0",
+  "ruff==0.17.6",
+]
+
+[tool.uv]
+default-groups = ["dev"]
+cache-dir = ".cache/uv"
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+torchvision = { index = "pytorch-cpu" }
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rag_course"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-config --strict-markers --basetemp=.pytest-tmp"
+markers = [
+  "integration: requiere Postgres y nunca corre en make check",
+  "live: requiere un proveedor real y nunca corre en make check",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+extend-exclude = ["artifacts", "data/pdfs", ".cache", ".coord"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+

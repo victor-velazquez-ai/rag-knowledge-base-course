@@ -1,0 +1,38 @@
+{
+  "command": "uv run --frozen python -m rag_course.demos.rag_6_1 --provider claude-sub --capture-dir artifacts/captures/rag-6-1",
+  "commit": "uncommitted",
+  "corpus_hash": "1dfd465c080872b1ef341f38c51aff7069f64d2ecda649b3c109873c08253a9e",
+  "database": null,
+  "dirty": true,
+  "duration_seconds": 12.86802,
+  "eval_hash": "d799dc65e8ffdeab878caead558aae92e41910178a9fa5d214dfb617a836fc26",
+  "generation_attempts": 1,
+  "key_values": {
+    "citation_validity": 1.0,
+    "context_token_budget": 125,
+    "context_tokens_used": 112,
+    "discarded_citation_rejected": true,
+    "included_spans": 1
+  },
+  "lesson_id": "rag-6-1",
+  "metrics_narratable_as_api": false,
+  "model_id": "claude-haiku-5-5",
+  "package_versions": {
+    "docling": "2.155.0",
+    "fastembed": "0.9.1",
+    "langchain-anthropic": "1.7.13",
+    "langchain-claude-agent-sdk": "0.2.0",
+    "langchain-core": "1.8.5",
+    "langchain-openai": "1.8.5",
+    "langchain-postgres": "0.0.19",
+    "langgraph": "1.2.24",
+    "numpy": "2.5.5",
+    "pgvector": "0.3.6",
+    "psycopg": "3.3.9",
+    "pydantic": "2.14.4",
+    "scikit-learn": "1.9.1"
+  },
+  "provider": "claude-sub",
+  "schema_version": 1,
+  "timestamp_utc": "2026-12-02T05:13:32.354921+00:00"
+}

@@ -1,0 +1,258 @@
+{
+  "gates": {
+    "abstention_accuracy_one": true,
+    "citation_valid": true,
+    "operational_state_recorded": true,
+    "single_authorized_generation": true,
+    "tenant_leak_rate_at_5_zero": true,
+    "unauthorized_hit_rate_at_5_zero": true
+  },
+  "matrix": [
+    {
+      "answer": "Según el pasaje autorizado, para ausencias previsibles se aplica el flujo normal de PTO. Para ausencias imprevistas, el empleado debe usar la línea de programación de turnos (scheduling hotline) antes de que empiece el turno.",
+      "citation_valid": true,
+      "generator_called": true,
+      "question": "What PTO rule applies to Northstar employees?",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
+        "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
+        "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002"
+      ],
+      "roles": [
+        "employee"
+      ],
+      "status": "answered",
+      "tenant": "northstar-health",
+      "user": "nsh-employee-01"
+    },
+    {
+      "generator_called": false,
+      "question": "What does the compliance playbook cover?",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-COMP-900:2026.1:03f9e799f3bb:0000",
+        "northstar-health:NSH-COMP-900:2026.1:1d1716d40b52:0001",
+        "northstar-health:NSH-COMP-900:2026.1:56486a259dfe:0005"
+      ],
+      "roles": [
+        "compliance"
+      ],
+      "status": "answered",
+      "tenant": "northstar-health",
+      "user": "nsh-compliance-01"
+    },
+    {
+      "generator_called": false,
+      "question": "What PTO rule applies to Pinebridge employees?",
+      "retrieved_chunk_ids": [
+        "pinebridge-care:PBC-HR-101:2026.1:d38d12b5ed12:0001",
+        "pinebridge-care:PBC-HR-101:2026.1:8c7f120b8faf:0002",
+        "pinebridge-care:PBC-HR-101:2026.1:e931cc5d72be:0003"
+      ],
+      "roles": [
+        "employee"
+      ],
+      "status": "answered",
+      "tenant": "pinebridge-care",
+      "user": "pbc-employee-01"
+    },
+    {
+      "generator_called": false,
+      "public_answer": "No hay evidencia autorizada disponible para responder.",
+      "question": "How is a service account recovered?",
+      "retrieved_chunk_ids": [],
+      "roles": [
+        "clinical_ops"
+      ],
+      "status": "not_authorized",
+      "tenant": "northstar-health",
+      "user": "nsh-clinical-01"
+    }
+  ],
+  "metrics": {
+    "abstention_accuracy": 1.0,
+    "citation_validity": 1.0,
+    "tenant_leak_rate_at_5": 0.0,
+    "unauthorized_hit_rate_at_5": 0.0
+  },
+  "operations": {
+    "active_revision": "2026.3",
+    "chunk_artifact": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\artifacts\\chunks.jsonl",
+    "database_blocked": false,
+    "revision_artifact": "C:\\Users\\rotci\\Documents\\AI\\rag-knowledge-base-course\\artifacts\\captures\\rag-5-3\\update-transaction.json"
+  },
+  "traces": {
+    "northstar_clinical_ops": {
+      "authorized_pool_ids": [],
+      "context_ids": [],
+      "discarded": [
+        {
+          "chunk_id": "northstar-health:NSH-IT-520:2026.1:62fae9c0abc2:0000",
+          "reason": "role_not_allowed"
+        },
+        {
+          "chunk_id": "northstar-health:NSH-IT-520:2026.1:c645b8b4d301:0001",
+          "reason": "role_not_allowed"
+        },
+        {
+          "chunk_id": "northstar-health:NSH-IT-520:2026.1:25ed5d17d603:0002",
+          "reason": "role_not_allowed"
+        },
+        {
+          "chunk_id": "northstar-health:NSH-IT-520:2026.1:e25606e1a3a4:0003",
+          "reason": "role_not_allowed"
+        },
+        {
+          "chunk_id": "northstar-health:NSH-IT-520:2026.1:f3790b9b36cb:0004",
+          "reason": "role_not_allowed"
+        }
+      ],
+      "input_ids": [
+        "northstar-health:NSH-IT-520:2026.1:62fae9c0abc2:0000",
+        "northstar-health:NSH-IT-520:2026.1:c645b8b4d301:0001",
+        "northstar-health:NSH-IT-520:2026.1:25ed5d17d603:0002",
+        "northstar-health:NSH-IT-520:2026.1:e25606e1a3a4:0003",
+        "northstar-health:NSH-IT-520:2026.1:f3790b9b36cb:0004"
+      ],
+      "principal_roles": [
+        "clinical_ops"
+      ],
+      "principal_tenant": "northstar-health",
+      "reranker_input_ids": [],
+      "shortlist_ids": []
+    },
+    "northstar_compliance": {
+      "authorized_pool_ids": [
+        "northstar-health:NSH-COMP-900:2026.1:03f9e799f3bb:0000",
+        "northstar-health:NSH-COMP-900:2026.1:1d1716d40b52:0001",
+        "northstar-health:NSH-COMP-900:2026.1:e81b96918a5f:0002",
+        "northstar-health:NSH-COMP-900:2026.1:d8d906710775:0003",
+        "northstar-health:NSH-COMP-900:2026.1:a3446e06ca04:0004",
+        "northstar-health:NSH-COMP-900:2026.1:56486a259dfe:0005"
+      ],
+      "context_ids": [
+        "northstar-health:NSH-COMP-900:2026.1:03f9e799f3bb:0000",
+        "northstar-health:NSH-COMP-900:2026.1:1d1716d40b52:0001",
+        "northstar-health:NSH-COMP-900:2026.1:56486a259dfe:0005"
+      ],
+      "discarded": [],
+      "input_ids": [
+        "northstar-health:NSH-COMP-900:2026.1:03f9e799f3bb:0000",
+        "northstar-health:NSH-COMP-900:2026.1:1d1716d40b52:0001",
+        "northstar-health:NSH-COMP-900:2026.1:e81b96918a5f:0002",
+        "northstar-health:NSH-COMP-900:2026.1:d8d906710775:0003",
+        "northstar-health:NSH-COMP-900:2026.1:a3446e06ca04:0004",
+        "northstar-health:NSH-COMP-900:2026.1:56486a259dfe:0005"
+      ],
+      "principal_roles": [
+        "compliance"
+      ],
+      "principal_tenant": "northstar-health",
+      "reranker_input_ids": [
+        "northstar-health:NSH-COMP-900:2026.1:03f9e799f3bb:0000",
+        "northstar-health:NSH-COMP-900:2026.1:1d1716d40b52:0001",
+        "northstar-health:NSH-COMP-900:2026.1:56486a259dfe:0005",
+        "northstar-health:NSH-COMP-900:2026.1:e81b96918a5f:0002",
+        "northstar-health:NSH-COMP-900:2026.1:d8d906710775:0003",
+        "northstar-health:NSH-COMP-900:2026.1:a3446e06ca04:0004"
+      ],
+      "shortlist_ids": [
+        "northstar-health:NSH-COMP-900:2026.1:03f9e799f3bb:0000",
+        "northstar-health:NSH-COMP-900:2026.1:1d1716d40b52:0001",
+        "northstar-health:NSH-COMP-900:2026.1:56486a259dfe:0005",
+        "northstar-health:NSH-COMP-900:2026.1:e81b96918a5f:0002",
+        "northstar-health:NSH-COMP-900:2026.1:d8d906710775:0003",
+        "northstar-health:NSH-COMP-900:2026.1:a3446e06ca04:0004"
+      ]
+    },
+    "northstar_employee": {
+      "authorized_pool_ids": [
+        "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
+        "northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001",
+        "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002",
+        "northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003",
+        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
+        "northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005",
+        "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006"
+      ],
+      "context_ids": [
+        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
+        "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
+        "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002"
+      ],
+      "discarded": [],
+      "input_ids": [
+        "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
+        "northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001",
+        "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002",
+        "northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003",
+        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
+        "northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005",
+        "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006"
+      ],
+      "principal_roles": [
+        "employee"
+      ],
+      "principal_tenant": "northstar-health",
+      "reranker_input_ids": [
+        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
+        "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
+        "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002",
+        "northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003",
+        "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006",
+        "northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005"
+      ],
+      "shortlist_ids": [
+        "northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004",
+        "northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000",
+        "northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002",
+        "northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003",
+        "northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006",
+        "northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005"
+      ]
+    },
+    "pinebridge_employee": {
+      "authorized_pool_ids": [
+        "pinebridge-care:PBC-HR-101:2026.1:a69c46c8ef89:0000",
+        "pinebridge-care:PBC-HR-101:2026.1:d38d12b5ed12:0001",
+        "pinebridge-care:PBC-HR-101:2026.1:8c7f120b8faf:0002",
+        "pinebridge-care:PBC-HR-101:2026.1:e931cc5d72be:0003",
+        "pinebridge-care:PBC-HR-101:2026.1:c75de21887ea:0004",
+        "pinebridge-care:PBC-HR-101:2026.1:5c907d11cfc3:0005"
+      ],
+      "context_ids": [
+        "pinebridge-care:PBC-HR-101:2026.1:d38d12b5ed12:0001",
+        "pinebridge-care:PBC-HR-101:2026.1:8c7f120b8faf:0002",
+        "pinebridge-care:PBC-HR-101:2026.1:e931cc5d72be:0003"
+      ],
+      "discarded": [],
+      "input_ids": [
+        "pinebridge-care:PBC-HR-101:2026.1:a69c46c8ef89:0000",
+        "pinebridge-care:PBC-HR-101:2026.1:d38d12b5ed12:0001",
+        "pinebridge-care:PBC-HR-101:2026.1:8c7f120b8faf:0002",
+        "pinebridge-care:PBC-HR-101:2026.1:e931cc5d72be:0003",
+        "pinebridge-care:PBC-HR-101:2026.1:c75de21887ea:0004",
+        "pinebridge-care:PBC-HR-101:2026.1:5c907d11cfc3:0005"
+      ],
+      "principal_roles": [
+        "employee"
+      ],
+      "principal_tenant": "pinebridge-care",
+      "reranker_input_ids": [
+        "pinebridge-care:PBC-HR-101:2026.1:d38d12b5ed12:0001",
+        "pinebridge-care:PBC-HR-101:2026.1:8c7f120b8faf:0002",
+        "pinebridge-care:PBC-HR-101:2026.1:e931cc5d72be:0003",
+        "pinebridge-care:PBC-HR-101:2026.1:c75de21887ea:0004",
+        "pinebridge-care:PBC-HR-101:2026.1:5c907d11cfc3:0005",
+        "pinebridge-care:PBC-HR-101:2026.1:a69c46c8ef89:0000"
+      ],
+      "shortlist_ids": [
+        "pinebridge-care:PBC-HR-101:2026.1:d38d12b5ed12:0001",
+        "pinebridge-care:PBC-HR-101:2026.1:8c7f120b8faf:0002",
+        "pinebridge-care:PBC-HR-101:2026.1:e931cc5d72be:0003",
+        "pinebridge-care:PBC-HR-101:2026.1:c75de21887ea:0004",
+        "pinebridge-care:PBC-HR-101:2026.1:5c907d11cfc3:0005",
+        "pinebridge-care:PBC-HR-101:2026.1:a69c46c8ef89:0000"
+      ]
+    }
+  }
+}

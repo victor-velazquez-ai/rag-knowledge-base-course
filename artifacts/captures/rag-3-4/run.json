@@ -1,0 +1,39 @@
+{
+  "command": "uv run --frozen python -m rag_course.demos.rag_3_4 --capture-dir artifacts\\captures\\rag-3-4 --provider openai",
+  "commit": "uncommitted",
+  "corpus_hash": "1dfd465c080872b1ef341f38c51aff7069f64d2ecda649b3c109873c08253a9e",
+  "database": null,
+  "dirty": true,
+  "duration_seconds": 5.859302,
+  "eval_hash": "d799dc65e8ffdeab878caead558aae92e41910178a9fa5d214dfb617a836fc26",
+  "key_values": {
+    "improved_cases": 0,
+    "max_rewrite_rounds": 1,
+    "mrr_at_10": 0.6666666666666666,
+    "non_improved_cases": 2,
+    "openai_cost_usd": 6.848e-05
+  },
+  "lesson_id": "rag-3-4",
+  "model_id": "gpt-6-luna",
+  "package_versions": {
+    "docling": "2.155.0",
+    "fastembed": "0.9.1",
+    "langchain-anthropic": "1.7.13",
+    "langchain-claude-agent-sdk": "0.2.0",
+    "langchain-core": "1.8.5",
+    "langchain-openai": "1.8.5",
+    "langchain-postgres": "0.0.19",
+    "langgraph": "1.2.24",
+    "numpy": "2.5.5",
+    "pgvector": "0.3.6",
+    "psycopg": "3.3.9",
+    "pydantic": "2.14.4",
+    "scikit-learn": "1.9.1"
+  },
+  "provider": "openai",
+  "reranker_model_id": "Xenova/ms-marco-MiniLM-L-6-v2",
+  "retrieval_backend": "numpy-exact-cache",
+  "rewrite_stage_isolated_from_backend_change": true,
+  "schema_version": 1,
+  "timestamp_utc": "2026-12-02T05:31:44.468771+00:00"
+}

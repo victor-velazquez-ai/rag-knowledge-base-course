@@ -1,0 +1,18 @@
+Dense retrieval exacto · PostgreSQL + pgvector
+query_id=q01 tenant=northstar-health role=employee
+pregunta=How many paid time off days do full-time Northstar employees receive each year?
+db=18.6 pgvector=0.8.6 rows=87
+backend=PGVectorStore table + pgvector cosine exacto (<=>)
+prefiltro=tenant_id + allowed_roles dentro de SQL, antes de ORDER BY/LIMIT
+top-10 dense (ACL aplicada antes del ranking)
+  01 northstar-health:NSH-HR-101:2026.1:e6ed213ccc83:0002 dense=0.57226
+  02 northstar-health:NSH-HR-101:2026.1:15c2758a8d26:0000 dense=0.49974
+  03 northstar-health:NSH-IT-220:2026.2:b45ec91161f7:0000 dense=0.33731
+  04 northstar-health:NSH-HR-101:2026.1:282153eb3feb:0003 dense=0.32901
+  05 northstar-health:NSH-HR-101:2026.1:5ae314d7bd4c:0004 dense=0.31635
+  06 northstar-health:NSH-IT-220:2026.2:0b39b87e1777:0005 dense=0.27005
+  07 northstar-health:NSH-IT-220:2026.2:bdf9a02de2f3:0003 dense=0.24926
+  08 northstar-health:NSH-HR-101:2026.1:94be6513bc75:0001 dense=0.24849
+  09 northstar-health:NSH-HR-101:2026.1:126d62f978bd:0006 dense=0.24409
+  10 northstar-health:NSH-HR-101:2026.1:3b6da6d9a6be:0005 dense=0.23963
+agregados={"abstention_accuracy": 0.0, "mrr_at_10": 0.7222222222222222, "p50_latency_ms": 1.2812000059057027, "p95_latency_ms": 1.402099966071546, "question_count": 18, "recall_at_5": 0.7222222222222222, "tenant_leak_rate_at_5": 0.0, "unauthorized_hit_rate_at_5": 0.0}
